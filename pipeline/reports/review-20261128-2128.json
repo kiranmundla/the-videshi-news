@@ -1,0 +1,43 @@
+[
+  {
+    "id": "2d8e0dd8-1030-49db-ab44-6e9a0d9951f3",
+    "headline": "CBS Investigation: Chinese-Owned US Firms Gained Access to Nvidia's Top AI Chips",
+    "slug": "nvidia-chips-chinese-owned-us-firms-cbs-investigation",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'A CBS News investigation found the chipmaker sold advanced AI chips through its \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "142e3682-e845-47d9-ab8d-85a365b1ae65",
+    "headline": "Hockey India League Returns in January, Player Auction Set for December 7",
+    "slug": "hockey-india-league-2026-27-january-auction-december-7",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The 2026/27 season begins in the first week of January 2027, with the players' a\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "bde2fabc-6888-43a8-87a2-4483c7c1141d",
+    "headline": "Defence Stocks Rally as Motilal Oswal Backs BEL, Solar Industries and HAL",
+    "slug": "defence-stocks-rally-motilal-oswal-bel-solar-hal",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'On Friday, the Nifty India Defence index rose about 3.5 per cent on a day the Se\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "9bbf04a7-940f-42b0-b5f8-cc5a8ef0e39a",
+    "headline": "Hyderabad Passes Bengaluru to Become India's No. 2 Data Centre Hub After Mumbai",
+    "slug": "hyderabad-india-second-data-centre-hub-knight-frank",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Knight Frank India counts 15 data centre facilities in Hyderabad's development p\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

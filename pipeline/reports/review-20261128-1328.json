@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2bbfb1a8-b200-43f9-ad8f-8e0718f8003c",
+    "headline": "Taliban Reportedly Bars Women's Names From Records in Afghan Province",
+    "slug": "taliban-reportedly-bars-womens-names-records-balkh-afghanistan",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Authorities in Balkh province have reportedly ordered women's first names remove\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "db8a1f4b-05a4-4032-acef-cf102d4458e7",
+    "headline": "Ships Struck Twice in Hormuz as Repeat Attacks Test Tanker Traffic",
+    "slug": "ships-struck-twice-strait-of-hormuz-repeat-attacks",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'At least six vessels have been struck more than once in the Strait of Hormuz in \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "8ebac9ec-be01-47d4-8b18-0882331fe242",
+    "headline": "Second Bisleri Sample Found Unsafe as FSSAI Sanctions Prosecution Over Bacteria",
+    "slug": "bisleri-second-sample-unsafe-fssai-prosecution-coliform-batch-pb-201",
+    "category": "food",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'FSSAI has prohibited the sale of batch PB 201 after a sample from the company's \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

@@ -1,0 +1,36 @@
+{
+ "hook_line": "HYDERABAD PASSES BENGALURU AS INDIA'S NO. 2 DATA CENTRE HUB",
+ "hook_stat": {
+  "big": "15",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Data centre facilities in Hyderabad's development pipeline in Q3 2026"
+ },
+ "stats": [
+  {
+   "big": "36.4%",
+   "label": "Growth in Hyderabad's pipeline, from 11 facilities in 2025"
+  },
+  {
+   "big": "80",
+   "label": "Facilities in India's total pipeline across seven markets, up from 70 in 2025"
+  },
+  {
+   "big": "34",
+   "label": "Facilities in Mumbai's pipeline — India's largest market"
+  }
+ ],
+ "diaspora_bullets": [
+  "Mumbai and Hyderabad together account for 61.3 per cent of India's planned facilities",
+  "Fourteen of Hyderabad's 15 pipeline facilities exceed 50 MW"
+ ],
+ "key_entities": [
+  "Hyderabad",
+  "Bengaluru",
+  "Mumbai",
+  "Knight Frank India"
+ ],
+ "news_summary": "Hyderabad has overtaken Bengaluru and Chennai to become India's second-largest data centre market by projects in development, according to Knight Frank India.",
+ "payoff": "Mumbai remains India's largest data centre market, with 34 facilities in its pipeline.",
+ "versus": "",
+ "story_mood": "practical"
+}

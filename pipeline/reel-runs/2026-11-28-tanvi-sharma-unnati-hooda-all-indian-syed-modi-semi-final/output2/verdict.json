@@ -1,0 +1,20 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "tanvi-sharma-unnati-hooda-all-indian-syed-modi-semi-final",
+  "name": "tanvi-sharma-unnati-hooda-all-indian-syed-modi-semi-final",
+  "script": "reel-runs/2026-11-28-tanvi-sharma-unnati-hooda-all-indian-syed-modi-semi-final/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[0].label",
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

@@ -1921,5 +1921,16 @@
     "top_story_slug": "foreign-investors-record-november-inflows-indian-stocks",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-11-28T14:58:13.203828+00:00Z",
+    "subject": "The Videshi Daily \u2014 November 28, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "us-measles-cases-6039-cdc-nine-deaths-2026",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]

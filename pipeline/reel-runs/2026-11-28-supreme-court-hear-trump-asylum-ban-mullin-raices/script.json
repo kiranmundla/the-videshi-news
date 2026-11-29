@@ -1,0 +1,36 @@
+{
+ "hook_line": "SUPREME COURT TAKES UP TRUMP'S ASYLUM BAN",
+ "hook_stat": {
+  "big": "95%",
+  "eyebrow": "THE STAKES",
+  "sub": "Fall in Southwest border apprehensions in fiscal 2026, to fewer than 99,000"
+ },
+ "stats": [
+  {
+   "big": "JAN 20, 2025",
+   "label": "Trump's proclamation shut off asylum outside ports of entry \u2014 and it stays in force"
+  },
+  {
+   "big": "2",
+   "label": "Questions before the court, including whether the proclamation is lawful"
+  },
+  {
+   "big": "2027",
+   "label": "Arguments expected in spring, with a decision by late June or early July"
+  }
+ ],
+ "diaspora_bullets": [
+  "The ruling will define how far a president's border-emergency powers reach over asylum",
+  "Asylum is a pathway used by relatives of many Indian and other diaspora families"
+ ],
+ "key_entities": [
+  "U.S. Supreme Court",
+  "Trump",
+  "Mullin v. RAICES",
+  "D.C. Circuit"
+ ],
+ "news_summary": "The Supreme Court has agreed to hear Mullin v. RAICES, the challenge to President Trump's proclamation barring asylum claims by people who cross the southern border outside ports of entry.",
+ "payoff": "The ban stays in place while the case proceeds \u2014 nothing changes for asylum seekers today.",
+ "versus": "",
+ "story_mood": "tense"
+}

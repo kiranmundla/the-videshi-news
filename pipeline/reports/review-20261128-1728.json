@@ -1,0 +1,40 @@
+[
+  {
+    "id": "71782e08-e617-45cd-93a5-e982e8016dd7",
+    "headline": "Orbital AI Data Centers Run Into a Physics Wall, JPL Analysis Finds",
+    "slug": "orbital-ai-data-centers-physics-wall-turyshev-jpl-analysis",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "d09dc648-fa2a-4435-af72-c7f8b5668300",
+    "headline": "Norse Atlantic's Norwegian Arm Files for Bankruptcy as Lessors Terminate All 787",
+    "slug": "norse-atlantic-bankruptcy-norwegian-subsidiary-787-leases-terminated",
+    "category": "travel",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Lessors AerCap and BOC Aviation have terminated the leases on all 12 of the airl\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "24893bc5-1567-4bd3-86db-0400b256231d",
+    "headline": "Yeh Prem Mol Liya Opens Near Rs 4 Crore, Barjatya's Second-Biggest Opening",
+    "slug": "yeh-prem-mol-liya-box-office-day-1-barjatya-second-biggest-opener",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "df3401e4-014e-47bd-8962-2ab081e6c088",
+    "headline": "Trump Backs Iraq's Anti-Smuggling Drive as Baghdad Seizes Kurdish Crossings",
+    "slug": "trump-backs-iraq-anti-smuggling-campaign-kurdish-crossings",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]
