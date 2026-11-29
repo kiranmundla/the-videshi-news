@@ -6109,16 +6109,6 @@
       "cadence": "daily"
     },
     "fares_by_origin": {
-      "SFO": {
-        "price_min": 851,
-        "route": "SFO-BLR",
-        "origin_metro": "Bay Area",
-        "dest_metro": "Bengaluru",
-        "date_range": "Feb 23 \u2192 Mar 15",
-        "duration_days": 20,
-        "as_of": "2026-11-29",
-        "cadence": "daily"
-      },
       "JFK": {
         "price_min": 807,
         "route": "JFK-BOM",
@@ -6139,6 +6129,16 @@
         "as_of": "2026-11-28",
         "cadence": "weekly",
         "indicative": true
+      },
+      "SFO": {
+        "price_min": 851,
+        "route": "SFO-BLR",
+        "origin_metro": "Bay Area",
+        "dest_metro": "Bengaluru",
+        "date_range": "Feb 23 \u2192 Mar 15",
+        "duration_days": 20,
+        "as_of": "2026-11-29",
+        "cadence": "daily"
       },
       "LAX": {
         "price_min": 1043,
