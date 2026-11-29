@@ -721,6 +721,34 @@
       "fandango_url": "https://www.fandango.com/aakasamlo-oka-tara-2026-248235/movie-overview"
     },
     {
+      "title": "Yeh Prem Mol Liya",
+      "slug": "yeh-prem-mol-liya-2026",
+      "release_date": "2026-11-27",
+      "status": "opening",
+      "language": "Hindi",
+      "director": "Sooraj Barjatya",
+      "cast": [
+        "Ayushmann Khurrana Sharvari Anupam Kher Seema Pahwa Supriya Pathak Swanand Kirkire Geeta Agarwal Sharma Saumya Tandon Surbhi Tiwari Shruti Seth Shaad Randhawa Rajesh Kumar Girish Kulkarni Jameel Khan Krish Rao Ashnoor Kaur Kuckreja"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2026,
+      "ticket_url": "https://www.google.com/search?q=Yeh%20Prem%20Mol%20Liya%20showtimes%20near%20me",
+      "why_watch": "Yeh Prem Mol Liya is a Hindi film directed by Sooraj Barjatya, starring Ayushmann Khurrana Sharvari Anupam Kher Seema Pahwa Supriya Pathak Swanand Kirkire Geeta Agarwal Sharma Saumya Tandon Surbhi Tiwari Shruti Seth Shaad Randhawa Rajesh Kumar Girish Kulkarni Jameel Khan Krish Rao Ashnoor Kaur Kuckreja.",
+      "rating": "Opens Nov 27",
+      "rating_source": "Release date",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Yeh_Prem_Mol_Liya_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster_width": 283,
+      "poster_height": 353,
+      "trailer_url": "https://www.youtube.com/watch?v=vdhNar4uxm4",
+      "cast_details": [
+        {
+          "name": "Ayushmann Khurrana Sharvari Anupam Kher Seema Pahwa Supriya Pathak Swanand Kirkire Geeta Agarwal Sharma Saumya Tandon Surbhi Tiwari Shruti Seth Shaad Randhawa Rajesh Kumar Girish Kulkarni Jameel Khan Krish Rao Ashnoor Kaur Kuckreja",
+          "photo_url": ""
+        }
+      ]
+    },
+    {
       "title": "Mayan: Chapter-1",
       "slug": "mayan-chapter-1-2026",
       "release_date": "2026-12-03",
