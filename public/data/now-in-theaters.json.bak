@@ -1,110 +1,7 @@
 {
   "editorial_intro": "Spider-Man just dethroned The Force Awakens — $944.5M domestic, the all-time North American record — while Resident Evil took the weekend with a $60M franchise-best opening. In Indian cinema, the weekend's real story is survival: Mandaadi crossed ₹100 Cr worldwide and flattened Sardar 2, Hanuman Ansh hit ₹272 Cr India on 151x its ₹2 Cr budget, and Mirzapur: The Movie is now Pankaj Tripathi's most profitable film ever. Bollywood's Friday newcomers struggled — Vibe's ₹7.45 Cr opening beat Daayra's ₹5.63 Cr, but neither found the audience it needed — and all eyes are on Sept 24, when Nani's The Paradise arrives with record US advance sales.",
-  "generated_at": "2026-11-16T17:06:00Z",
+  "generated_at": "2026-11-23T17:02:27Z",
   "movies": [
-    {
-      "cast": [
-        "Sandra Bullock",
-        "Nicole Kidman",
-        "Joey King",
-        "Lee Pace",
-        "Maisie Williams",
-        "Xolo Maridueña",
-        "Dianne Wiest",
-        "Stockard Channing"
-      ],
-      "director": "Susanne Bier",
-      "genre": "Fantasy, Romance, Comedy",
-      "is_indian": false,
-      "language": "English",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/47/Practical_Magic_2_%28film_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "rating": "35% RT",
-      "rating_source": "Rotten Tomatoes",
-      "release_date": "2026-09-11",
-      "slug": "practical-magic-2",
-      "status": "now_playing",
-      "ticket_url": "https://www.google.com/search?q=Practical+Magic+2+showtimes+near+me",
-      "title": "Practical Magic 2",
-      "trailer_url": "https://www.youtube.com/watch?v=Ho10_4IX1jE",
-      "why_watch": "The witches are in trouble: down 59% in weekend two with just $12.2M, for a $76.8M global total on a $75M budget. Bullock and Kidman remain the draw and 1998 nostalgia runs deep — but the movie now needs genuine legs against Resident Evil to justify its budget. One for the faithful, in theaters while the coven lasts.",
-      "year": 2026,
-      "cast_details": [
-        {
-          "name": "Sandra Bullock",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg/300px-Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Nicole Kidman",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg/300px-MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Joey King",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Guests_at_the_2026_Met_Gala_072_%28Joey_King%29.jpg/300px-Guests_at_the_2026_Met_Gala_072_%28Joey_King%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Lee Pace",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Lee_Pace_at_Foundations_Season_3_press_day.jpg/300px-Lee_Pace_at_Foundations_Season_3_press_day.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Maisie Williams",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Maisie_Williams_at_DIFF_2026.jpg/300px-Maisie_Williams_at_DIFF_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Xolo Maridueña",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Xolo_Maridue%C3%B1a.jpg/300px-Xolo_Maridue%C3%B1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        }
-      ],
-      "poster_width": 260,
-      "poster_height": 385
-    },
-    {
-      "cast": [
-        "Austin Abrams",
-        "Zach Cherry",
-        "Kali Reis",
-        "Paul Walter Hauser",
-        "Johnno Wilson"
-      ],
-      "director": "Zach Cregger",
-      "genre": "Survival Horror",
-      "is_indian": false,
-      "language": "English",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Resident_Evil_2026_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "rating": "96% RT",
-      "rating_source": "Rotten Tomatoes",
-      "release_date": "2026-09-18",
-      "slug": "resident-evil-2026",
-      "status": "now_playing",
-      "ticket_url": "https://www.google.com/search?q=Resident+Evil+2026+showtimes+near+me",
-      "title": "Resident Evil",
-      "trailer_url": "https://www.youtube.com/watch?v=mNd1gb19A-c",
-      "why_watch": "The horror event of the fall delivered: a $60M domestic opening — the best in franchise history — on a $108.3M global launch. Zach Cregger (Barbarian, Weapons) ditched the lore for a lean 90-minute single-night survival ride through Raccoon City, and at 96% RT it's officially the highest-rated video game adaptation ever made. Horror cinema's I.P. era finally has a benchmark.",
-      "year": 2026,
-      "cast_details": [
-        {
-          "name": "Austin Abrams",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Austin_Abrams-60123.jpg/300px-Austin_Abrams-60123.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Zach Cherry",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Zach_Cherry_at_Toronto_International_Film_Festival_2026_-_photographed_by_Jay_Dixit_-_03872.jpg/300px-Zach_Cherry_at_Toronto_International_Film_Festival_2026_-_photographed_by_Jay_Dixit_-_03872.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Kali Reis",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kali_Reis_talking_to_Jodie_Foster_2024_%28cropped%29.png/300px-Kali_Reis_talking_to_Jodie_Foster_2024_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Paul Walter Hauser",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Paul_Walter_Hauser.jpg/300px-Paul_Walter_Hauser.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Johnno Wilson",
-          "photo_url": ""
-        }
-      ],
-      "poster_width": 260,
-      "poster_height": 385
-    },
     {
       "cast": [
         "Saoirse Ronan",
@@ -819,7 +716,44 @@
         }
       ],
       "poster_width": 283,
-      "poster_height": 353
+      "poster_height": 353,
+      "review_slug": "aakasamlo-oka-tara-review-roundup-critics",
+      "fandango_url": "https://www.fandango.com/aakasamlo-oka-tara-2026-248235/movie-overview"
+    },
+    {
+      "title": "Mayan: Chapter-1",
+      "slug": "mayan-chapter-1-2026",
+      "release_date": "2026-12-03",
+      "status": "coming_soon",
+      "language": "Malayalam",
+      "director": "Jithin K. Jose",
+      "cast": [
+        "Jayasurya",
+        "Gibin Gopinath",
+        "Aiswarya Raj"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2026,
+      "ticket_url": "https://www.google.com/search?q=Mayan%3A%20Chapter-1%20showtimes%20near%20me",
+      "why_watch": "Mayan: Chapter-1 is a Malayalam film directed by Jithin K. Jose, starring Jayasurya, Gibin Gopinath.",
+      "rating": "Opens Dec 3",
+      "rating_source": "Release date",
+      "trailer_url": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+      "cast_details": [
+        {
+          "name": "Jayasurya",
+          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jayasurya_in_2016.jpg/300px-Jayasurya_in_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Gibin Gopinath",
+          "photo_url": ""
+        },
+        {
+          "name": "Aiswarya Raj",
+          "photo_url": ""
+        }
+      ]
     },
     {
       "title": "Maatrubhumi: May War Rest in Peace",
@@ -878,5 +812,5 @@
       "poster_height": 354
     }
   ],
-  "week_of": "Nov 16 – Nov 22, 2026"
+  "week_of": "Nov 23 – Nov 29, 2026"
 }
