@@ -15,46 +15,46 @@
     "vietnam",
     "australia",
     "hawaii",
-    "japan",
     "thailand",
     "maldives",
-    "kerala",
-    "dubai",
-    "karnataka",
-    "aruba",
-    "mexico",
     "morocco",
+    "dubai",
+    "japan",
+    "aruba",
+    "kerala",
     "jamaica",
     "abu-dhabi",
-    "goa",
+    "mexico",
     "tamil-nadu",
-    "puerto-vallarta",
+    "goa",
+    "karnataka",
     "oman",
     "cabo",
     "rajasthan",
+    "puerto-vallarta",
     "himachal-pradesh",
     "uttarakhand",
     "northeast-india",
     "new-zealand",
     "riviera-maya",
+    "sri-lanka",
+    "fiji",
     "bahamas",
     "france",
-    "sri-lanka",
     "italy",
-    "fiji",
     "spain",
     "dominican-republic",
     "switzerland",
-    "portugal",
     "kenya",
     "greece",
-    "bali",
-    "cancun",
+    "portugal",
     "iceland",
-    "national-parks",
+    "cancun",
+    "bali",
     "kashmir",
-    "alaska",
+    "national-parks",
     "banff",
+    "alaska",
     "singapore",
     "south-africa",
     "london",
@@ -63,26 +63,26 @@
   "best_by_month": {
     "1": [
       "egypt",
-      "maldives",
       "thailand",
+      "maldives",
       "dubai",
-      "kerala",
       "abu-dhabi",
       "aruba",
       "jamaica",
-      "karnataka",
-      "mexico",
+      "kerala",
       "goa",
-      "puerto-vallarta",
+      "mexico",
       "tamil-nadu",
+      "karnataka",
       "cabo",
       "oman",
+      "puerto-vallarta",
       "rajasthan",
       "northeast-india",
       "new-zealand",
       "riviera-maya",
-      "bahamas",
       "sri-lanka",
+      "bahamas",
       "dominican-republic",
       "switzerland",
       "kenya",
@@ -96,26 +96,26 @@
     "2": [
       "egypt",
       "vietnam",
-      "maldives",
       "thailand",
+      "maldives",
       "dubai",
-      "kerala",
       "abu-dhabi",
       "aruba",
       "jamaica",
-      "karnataka",
-      "mexico",
+      "kerala",
       "goa",
-      "puerto-vallarta",
+      "mexico",
       "tamil-nadu",
+      "karnataka",
       "cabo",
       "oman",
+      "puerto-vallarta",
       "rajasthan",
       "northeast-india",
       "new-zealand",
       "riviera-maya",
-      "bahamas",
       "sri-lanka",
+      "bahamas",
       "dominican-republic",
       "switzerland",
       "kenya",
@@ -124,8 +124,8 @@
       "banff",
       "singapore",
       "australia",
-      "japan",
       "morocco",
+      "japan",
       "himachal-pradesh",
       "uttarakhand"
     ],
@@ -133,35 +133,35 @@
       "egypt",
       "vietnam",
       "australia",
-      "japan",
-      "maldives",
       "thailand",
+      "maldives",
       "dubai",
-      "kerala",
+      "morocco",
       "abu-dhabi",
       "aruba",
       "jamaica",
+      "japan",
+      "kerala",
       "mexico",
-      "morocco",
-      "puerto-vallarta",
       "cabo",
       "oman",
+      "puerto-vallarta",
       "rajasthan",
       "himachal-pradesh",
       "uttarakhand",
       "northeast-india",
       "new-zealand",
       "riviera-maya",
-      "bahamas",
       "sri-lanka",
+      "bahamas",
       "dominican-republic",
       "cancun",
       "iceland",
       "singapore",
       "hawaii",
-      "karnataka",
       "goa",
       "tamil-nadu",
+      "karnataka",
       "france",
       "italy",
       "spain",
@@ -177,39 +177,39 @@
       "vietnam",
       "australia",
       "hawaii",
-      "japan",
       "maldives",
+      "morocco",
       "aruba",
       "jamaica",
+      "japan",
       "mexico",
-      "morocco",
-      "puerto-vallarta",
       "cabo",
+      "puerto-vallarta",
       "himachal-pradesh",
       "uttarakhand",
       "northeast-india",
       "riviera-maya",
       "bahamas",
-      "france",
       "dominican-republic",
+      "france",
       "italy",
       "spain",
-      "bali",
       "cancun",
+      "bali",
       "kashmir",
       "singapore",
       "london",
       "thailand",
       "dubai",
-      "kerala",
       "abu-dhabi",
+      "kerala",
       "oman",
       "rajasthan",
       "new-zealand",
       "sri-lanka",
       "fiji",
-      "portugal",
       "greece",
+      "portugal",
       "iceland",
       "national-parks",
       "south-africa",
@@ -218,23 +218,23 @@
     "5": [
       "australia",
       "hawaii",
+      "morocco",
       "japan",
       "mexico",
-      "morocco",
       "cabo",
       "himachal-pradesh",
       "uttarakhand",
-      "france",
       "fiji",
+      "france",
       "italy",
       "spain",
-      "portugal",
       "greece",
+      "portugal",
       "bali",
       "kashmir",
       "national-parks",
-      "south-africa",
       "london",
+      "south-africa",
       "scandinavia",
       "egypt",
       "vietnam",
@@ -249,35 +249,35 @@
       "switzerland",
       "cancun",
       "iceland",
-      "alaska",
       "banff",
+      "alaska",
       "singapore"
     ],
     "6": [
       "hawaii",
       "himachal-pradesh",
       "uttarakhand",
-      "france",
       "fiji",
+      "france",
       "italy",
       "spain",
       "switzerland",
-      "portugal",
       "greece",
-      "bali",
+      "portugal",
       "iceland",
+      "bali",
       "kashmir",
       "national-parks",
-      "alaska",
       "banff",
+      "alaska",
       "singapore",
-      "south-africa",
       "london",
+      "south-africa",
       "scandinavia",
       "australia",
+      "morocco",
       "japan",
       "mexico",
-      "morocco",
       "cabo",
       "kenya"
     ],
@@ -286,14 +286,14 @@
       "switzerland",
       "kenya",
       "greece",
-      "bali",
       "iceland",
+      "bali",
       "kashmir",
-      "alaska",
       "banff",
+      "alaska",
       "singapore",
-      "south-africa",
       "london",
+      "south-africa",
       "scandinavia",
       "hawaii",
       "himachal-pradesh",
@@ -308,11 +308,11 @@
       "fiji",
       "switzerland",
       "kenya",
-      "bali",
       "iceland",
+      "bali",
       "kashmir",
-      "alaska",
       "banff",
+      "alaska",
       "south-africa",
       "scandinavia",
       "australia",
@@ -322,8 +322,8 @@
       "france",
       "italy",
       "spain",
-      "portugal",
       "greece",
+      "portugal",
       "national-parks",
       "singapore",
       "london"
@@ -333,27 +333,27 @@
       "hawaii",
       "himachal-pradesh",
       "uttarakhand",
-      "france",
       "fiji",
+      "france",
       "italy",
       "spain",
       "switzerland",
       "kenya",
-      "portugal",
       "greece",
-      "bali",
+      "portugal",
       "iceland",
+      "bali",
       "kashmir",
       "national-parks",
       "banff",
       "singapore",
-      "south-africa",
       "london",
+      "south-africa",
       "egypt",
+      "morocco",
       "japan",
       "kerala",
       "karnataka",
-      "morocco",
       "cabo",
       "oman",
       "rajasthan",
@@ -365,64 +365,64 @@
       "egypt",
       "australia",
       "hawaii",
+      "morocco",
       "japan",
       "kerala",
       "karnataka",
-      "morocco",
       "cabo",
       "oman",
       "rajasthan",
       "himachal-pradesh",
       "uttarakhand",
       "northeast-india",
-      "france",
       "fiji",
+      "france",
       "italy",
       "spain",
       "kenya",
-      "portugal",
       "greece",
-      "bali",
+      "portugal",
       "iceland",
+      "bali",
       "kashmir",
       "national-parks",
       "vietnam",
-      "maldives",
       "thailand",
+      "maldives",
       "dubai",
       "abu-dhabi",
       "jamaica",
-      "mexico",
       "goa",
-      "puerto-vallarta",
+      "mexico",
       "tamil-nadu",
+      "puerto-vallarta",
       "riviera-maya",
       "switzerland",
       "banff",
       "singapore",
-      "south-africa",
-      "london"
+      "london",
+      "south-africa"
     ],
     "11": [
       "egypt",
       "vietnam",
       "australia",
       "hawaii",
-      "japan",
-      "maldives",
       "thailand",
+      "maldives",
       "dubai",
-      "kerala",
+      "morocco",
       "abu-dhabi",
       "jamaica",
-      "karnataka",
-      "mexico",
-      "morocco",
+      "japan",
+      "kerala",
       "goa",
-      "puerto-vallarta",
+      "mexico",
       "tamil-nadu",
+      "karnataka",
       "cabo",
       "oman",
+      "puerto-vallarta",
       "rajasthan",
       "himachal-pradesh",
       "uttarakhand",
@@ -430,20 +430,20 @@
       "riviera-maya",
       "aruba",
       "new-zealand",
-      "bahamas",
-      "france",
       "sri-lanka",
-      "dominican-republic",
+      "bahamas",
       "fiji",
+      "dominican-republic",
+      "france",
       "italy",
       "spain",
       "switzerland",
       "kenya",
-      "portugal",
       "greece",
-      "bali",
+      "portugal",
       "cancun",
       "iceland",
+      "bali",
       "kashmir",
       "national-parks",
       "banff"
@@ -452,33 +452,33 @@
       "egypt",
       "vietnam",
       "hawaii",
-      "maldives",
       "thailand",
+      "maldives",
       "dubai",
-      "kerala",
       "abu-dhabi",
       "aruba",
       "jamaica",
-      "karnataka",
-      "mexico",
+      "kerala",
       "goa",
-      "puerto-vallarta",
+      "mexico",
       "tamil-nadu",
+      "karnataka",
       "cabo",
       "oman",
+      "puerto-vallarta",
       "rajasthan",
       "northeast-india",
       "new-zealand",
       "riviera-maya",
-      "bahamas",
       "sri-lanka",
+      "bahamas",
       "dominican-republic",
       "switzerland",
       "cancun",
       "banff",
       "australia",
-      "japan",
       "morocco",
+      "japan",
       "himachal-pradesh",
       "uttarakhand",
       "kenya"
@@ -568,7 +568,7 @@
             "id": "search_interest",
             "points": 16,
             "max": 30,
-            "reason": "Wikipedia attention +3% vs prior quarter (1,947 views/day)"
+            "reason": "Wikipedia attention +1% vs prior quarter (1,907 views/day)"
           },
           {
             "id": "fare_drop",
@@ -665,7 +665,7 @@
             "id": "search_interest",
             "points": 28,
             "max": 30,
-            "reason": "Wikipedia attention +55% vs prior quarter (7,206 views/day)"
+            "reason": "Wikipedia attention +47% vs prior quarter (6,936 views/day)"
           },
           {
             "id": "fare_drop",
@@ -765,7 +765,7 @@
             "id": "search_interest",
             "points": 30,
             "max": 30,
-            "reason": "Wikipedia attention +318% vs prior quarter (11,052 views/day)"
+            "reason": "Wikipedia attention +301% vs prior quarter (11,082 views/day)"
           },
           {
             "id": "fare_drop",
@@ -932,7 +932,7 @@
             "id": "search_interest",
             "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -16% vs prior quarter (9,455 views/day)"
+            "reason": "Wikipedia attention -14% vs prior quarter (9,434 views/day)"
           },
           {
             "id": "fare_drop",
@@ -1019,7 +1019,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 55,
+        "score": 54,
         "max_score": 80,
         "components": [
           {
@@ -1030,9 +1030,9 @@
           },
           {
             "id": "search_interest",
-            "points": 21,
+            "points": 20,
             "max": 30,
-            "reason": "Wikipedia attention +18% vs prior quarter (3,607 views/day)"
+            "reason": "Wikipedia attention +10% vs prior quarter (3,420 views/day)"
           },
           {
             "id": "fare_drop",
@@ -1188,7 +1188,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 49,
+        "score": 48,
         "max_score": 80,
         "components": [
           {
@@ -1199,9 +1199,9 @@
           },
           {
             "id": "search_interest",
-            "points": 15,
+            "points": 14,
             "max": 30,
-            "reason": "Wikipedia attention -16% vs prior quarter (2,634 views/day)"
+            "reason": "Wikipedia attention -18% vs prior quarter (2,555 views/day)"
           },
           {
             "id": "fare_drop",
@@ -1290,7 +1290,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 38,
+        "score": 39,
         "max_score": 80,
         "components": [
           {
@@ -1301,9 +1301,9 @@
           },
           {
             "id": "search_interest",
-            "points": 4,
+            "points": 5,
             "max": 30,
-            "reason": "Wikipedia attention -33% vs prior quarter (274 views/day)"
+            "reason": "Wikipedia attention -27% vs prior quarter (289 views/day)"
           },
           {
             "id": "fare_drop",
@@ -1428,7 +1428,7 @@
             "id": "search_interest",
             "points": 13,
             "max": 30,
-            "reason": "Wikipedia attention +9% vs prior quarter (563 views/day)"
+            "reason": "Wikipedia attention +9% vs prior quarter (564 views/day)"
           },
           {
             "id": "fare_drop",
@@ -1528,7 +1528,7 @@
             "id": "search_interest",
             "points": 15,
             "max": 30,
-            "reason": "Wikipedia attention +14% vs prior quarter (756 views/day)"
+            "reason": "Wikipedia attention +17% vs prior quarter (769 views/day)"
           },
           {
             "id": "fare_drop",
@@ -1628,7 +1628,7 @@
             "id": "search_interest",
             "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention +4% vs prior quarter (3,933 views/day)"
+            "reason": "Wikipedia attention +1% vs prior quarter (3,845 views/day)"
           },
           {
             "id": "fare_drop",
@@ -1729,7 +1729,7 @@
             "id": "search_interest",
             "points": 17,
             "max": 30,
-            "reason": "Wikipedia attention -2% vs prior quarter (3,125 views/day)"
+            "reason": "Wikipedia attention -4% vs prior quarter (3,070 views/day)"
           },
           {
             "id": "fare_drop",
@@ -1884,7 +1884,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 70,
+        "score": 69,
         "max_score": 80,
         "components": [
           {
@@ -1895,9 +1895,9 @@
           },
           {
             "id": "search_interest",
-            "points": 22,
+            "points": 21,
             "max": 30,
-            "reason": "Wikipedia attention +11% vs prior quarter (6,421 views/day)"
+            "reason": "Wikipedia attention +5% vs prior quarter (6,174 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2050,7 +2050,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 53,
+        "score": 54,
         "max_score": 80,
         "components": [
           {
@@ -2061,9 +2061,9 @@
           },
           {
             "id": "search_interest",
-            "points": 19,
+            "points": 20,
             "max": 30,
-            "reason": "Wikipedia attention +4% vs prior quarter (3,695 views/day)"
+            "reason": "Wikipedia attention +7% vs prior quarter (3,774 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2165,7 +2165,7 @@
             "id": "search_interest",
             "points": 27,
             "max": 30,
-            "reason": "Wikipedia attention +50% vs prior quarter (5,190 views/day)"
+            "reason": "Wikipedia attention +56% vs prior quarter (5,479 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2274,7 +2274,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 54,
+        "score": 53,
         "max_score": 80,
         "components": [
           {
@@ -2285,9 +2285,9 @@
           },
           {
             "id": "search_interest",
-            "points": 20,
+            "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -10% vs prior quarter (8,210 views/day)"
+            "reason": "Wikipedia attention -15% vs prior quarter (7,824 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2386,7 +2386,7 @@
             "id": "search_interest",
             "points": 15,
             "max": 30,
-            "reason": "Wikipedia attention -5% vs prior quarter (1,976 views/day)"
+            "reason": "Wikipedia attention -4% vs prior quarter (1,990 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2530,7 +2530,7 @@
             "id": "search_interest",
             "points": 16,
             "max": 30,
-            "reason": "Wikipedia attention -16% vs prior quarter (4,395 views/day)"
+            "reason": "Wikipedia attention -17% vs prior quarter (4,250 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2665,7 +2665,7 @@
             "id": "search_interest",
             "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -8% vs prior quarter (6,287 views/day)"
+            "reason": "Wikipedia attention -10% vs prior quarter (6,051 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2767,7 +2767,7 @@
             "id": "search_interest",
             "points": 12,
             "max": 30,
-            "reason": "Wikipedia attention -10% vs prior quarter (1,104 views/day)"
+            "reason": "Wikipedia attention -10% vs prior quarter (1,090 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2855,7 +2855,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 48,
+        "score": 49,
         "max_score": 80,
         "components": [
           {
@@ -2866,9 +2866,9 @@
           },
           {
             "id": "search_interest",
-            "points": 14,
+            "points": 15,
             "max": 30,
-            "reason": "Wikipedia attention -28% vs prior quarter (3,907 views/day)"
+            "reason": "Wikipedia attention -26% vs prior quarter (3,904 views/day)"
           },
           {
             "id": "fare_drop",
@@ -2991,7 +2991,7 @@
             "id": "search_interest",
             "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -8% vs prior quarter (6,124 views/day)"
+            "reason": "Wikipedia attention -10% vs prior quarter (5,926 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3092,7 +3092,7 @@
             "id": "search_interest",
             "points": 16,
             "max": 30,
-            "reason": "Wikipedia attention -10% vs prior quarter (3,018 views/day)"
+            "reason": "Wikipedia attention -7% vs prior quarter (3,040 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3245,7 +3245,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 66,
+        "score": 64,
         "max_score": 80,
         "components": [
           {
@@ -3256,9 +3256,9 @@
           },
           {
             "id": "search_interest",
-            "points": 22,
+            "points": 20,
             "max": 30,
-            "reason": "Wikipedia attention -6% vs prior quarter (9,799 views/day)"
+            "reason": "Wikipedia attention -8% vs prior quarter (9,544 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3372,7 +3372,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 64,
+        "score": 62,
         "max_score": 100,
         "components": [
           {
@@ -3383,9 +3383,9 @@
           },
           {
             "id": "search_interest",
-            "points": 16,
+            "points": 14,
             "max": 30,
-            "reason": "Wikipedia attention +2% vs prior quarter (1,961 views/day)"
+            "reason": "Wikipedia attention -7% vs prior quarter (1,796 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3474,7 +3474,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 46,
+        "score": 47,
         "max_score": 80,
         "components": [
           {
@@ -3485,9 +3485,9 @@
           },
           {
             "id": "search_interest",
-            "points": 12,
+            "points": 13,
             "max": 30,
-            "reason": "Wikipedia attention -15% vs prior quarter (1,434 views/day)"
+            "reason": "Wikipedia attention -7% vs prior quarter (1,500 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3587,7 +3587,7 @@
             "id": "search_interest",
             "points": 17,
             "max": 30,
-            "reason": "Wikipedia attention -2% vs prior quarter (3,075 views/day)"
+            "reason": "Wikipedia attention -5% vs prior quarter (2,996 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3675,7 +3675,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 65,
+        "score": 64,
         "max_score": 80,
         "components": [
           {
@@ -3686,9 +3686,9 @@
           },
           {
             "id": "search_interest",
-            "points": 17,
+            "points": 16,
             "max": 30,
-            "reason": "Wikipedia attention -2% vs prior quarter (3,179 views/day)"
+            "reason": "Wikipedia attention -7% vs prior quarter (3,050 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3788,7 +3788,7 @@
             "id": "search_interest",
             "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -7% vs prior quarter (6,375 views/day)"
+            "reason": "Wikipedia attention -7% vs prior quarter (6,308 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3890,7 +3890,7 @@
             "id": "search_interest",
             "points": 18,
             "max": 30,
-            "reason": "Wikipedia attention -3% vs prior quarter (4,099 views/day)"
+            "reason": "Wikipedia attention -2% vs prior quarter (4,086 views/day)"
           },
           {
             "id": "fare_drop",
@@ -3979,7 +3979,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 64,
+        "score": 63,
         "max_score": 80,
         "components": [
           {
@@ -3990,9 +3990,9 @@
           },
           {
             "id": "search_interest",
-            "points": 20,
+            "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -6% vs prior quarter (7,040 views/day)"
+            "reason": "Wikipedia attention -12% vs prior quarter (6,642 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4079,7 +4079,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 64,
+        "score": 65,
         "max_score": 80,
         "components": [
           {
@@ -4090,9 +4090,9 @@
           },
           {
             "id": "search_interest",
-            "points": 16,
+            "points": 17,
             "max": 30,
-            "reason": "Wikipedia attention -21% vs prior quarter (4,514 views/day)"
+            "reason": "Wikipedia attention -14% vs prior quarter (4,464 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4190,7 +4190,7 @@
             "id": "search_interest",
             "points": 12,
             "max": 30,
-            "reason": "Wikipedia attention -28% vs prior quarter (2,428 views/day)"
+            "reason": "Wikipedia attention -28% vs prior quarter (2,378 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4292,7 +4292,7 @@
             "id": "search_interest",
             "points": 22,
             "max": 30,
-            "reason": "Wikipedia attention -4% vs prior quarter (11,046 views/day)"
+            "reason": "Wikipedia attention -4% vs prior quarter (10,952 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4391,7 +4391,7 @@
             "id": "search_interest",
             "points": 23,
             "max": 30,
-            "reason": "Wikipedia attention +11% vs prior quarter (7,887 views/day)"
+            "reason": "Wikipedia attention +10% vs prior quarter (7,803 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4479,7 +4479,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 59,
+        "score": 58,
         "max_score": 80,
         "components": [
           {
@@ -4490,9 +4490,9 @@
           },
           {
             "id": "search_interest",
-            "points": 11,
+            "points": 10,
             "max": 30,
-            "reason": "Wikipedia attention -11% vs prior quarter (742 views/day)"
+            "reason": "Wikipedia attention -16% vs prior quarter (705 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4658,7 +4658,7 @@
             "id": "search_interest",
             "points": 13,
             "max": 30,
-            "reason": "Wikipedia attention -33% vs prior quarter (3,384 views/day)"
+            "reason": "Wikipedia attention -33% vs prior quarter (3,295 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4744,7 +4744,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 51,
+        "score": 50,
         "max_score": 80,
         "components": [
           {
@@ -4755,9 +4755,9 @@
           },
           {
             "id": "search_interest",
-            "points": 17,
+            "points": 16,
             "max": 30,
-            "reason": "Wikipedia attention -20% vs prior quarter (4,680 views/day)"
+            "reason": "Wikipedia attention -21% vs prior quarter (4,539 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4845,7 +4845,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 62,
+        "score": 61,
         "max_score": 80,
         "components": [
           {
@@ -4856,9 +4856,9 @@
           },
           {
             "id": "search_interest",
-            "points": 14,
+            "points": 13,
             "max": 30,
-            "reason": "Wikipedia attention +17% vs prior quarter (648 views/day)"
+            "reason": "Wikipedia attention +13% vs prior quarter (640 views/day)"
           },
           {
             "id": "fare_drop",
@@ -4960,7 +4960,7 @@
             "id": "search_interest",
             "points": 13,
             "max": 30,
-            "reason": "Wikipedia attention -15% vs prior quarter (1,580 views/day)"
+            "reason": "Wikipedia attention -15% vs prior quarter (1,564 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5061,7 +5061,7 @@
             "id": "search_interest",
             "points": 9,
             "max": 30,
-            "reason": "Wikipedia attention +11% vs prior quarter (215 views/day)"
+            "reason": "Wikipedia attention +11% vs prior quarter (216 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5146,7 +5146,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 24,
+        "score": 23,
         "max_score": 80,
         "components": [
           {
@@ -5157,9 +5157,9 @@
           },
           {
             "id": "search_interest",
-            "points": 14,
+            "points": 13,
             "max": 30,
-            "reason": "Wikipedia attention -7% vs prior quarter (1,553 views/day)"
+            "reason": "Wikipedia attention -10% vs prior quarter (1,495 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5247,7 +5247,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 31,
+        "score": 30,
         "max_score": 80,
         "components": [
           {
@@ -5258,9 +5258,9 @@
           },
           {
             "id": "search_interest",
-            "points": 21,
+            "points": 20,
             "max": 30,
-            "reason": "Wikipedia attention -10% vs prior quarter (9,696 views/day)"
+            "reason": "Wikipedia attention -8% vs prior quarter (9,659 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5347,7 +5347,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 30,
+        "score": 29,
         "max_score": 80,
         "components": [
           {
@@ -5358,9 +5358,9 @@
           },
           {
             "id": "search_interest",
-            "points": 20,
+            "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -6% vs prior quarter (6,584 views/day)"
+            "reason": "Wikipedia attention -9% vs prior quarter (6,394 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5460,7 +5460,7 @@
             "id": "search_interest",
             "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -11% vs prior quarter (6,858 views/day)"
+            "reason": "Wikipedia attention -8% vs prior quarter (6,870 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5546,7 +5546,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 54,
+        "score": 55,
         "max_score": 80,
         "components": [
           {
@@ -5557,9 +5557,9 @@
           },
           {
             "id": "search_interest",
-            "points": 20,
+            "points": 21,
             "max": 30,
-            "reason": "Wikipedia attention -1% vs prior quarter (5,847 views/day)"
+            "reason": "Wikipedia attention +1% vs prior quarter (5,950 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5661,7 +5661,7 @@
             "id": "search_interest",
             "points": 18,
             "max": 30,
-            "reason": "Wikipedia attention -10% vs prior quarter (5,500 views/day)"
+            "reason": "Wikipedia attention -11% vs prior quarter (5,361 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5746,7 +5746,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 62,
+        "score": 63,
         "max_score": 80,
         "components": [
           {
@@ -5757,9 +5757,9 @@
           },
           {
             "id": "search_interest",
-            "points": 14,
+            "points": 15,
             "max": 30,
-            "reason": "Wikipedia attention -14% vs prior quarter (2,130 views/day)"
+            "reason": "Wikipedia attention -7% vs prior quarter (2,250 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5846,7 +5846,7 @@
       "trending": {
         "month": 11,
         "year": 2026,
-        "score": 66,
+        "score": 67,
         "max_score": 80,
         "components": [
           {
@@ -5857,9 +5857,9 @@
           },
           {
             "id": "search_interest",
-            "points": 18,
+            "points": 19,
             "max": 30,
-            "reason": "Wikipedia attention -7% vs prior quarter (5,113 views/day)"
+            "reason": "Wikipedia attention -6% vs prior quarter (5,115 views/day)"
           },
           {
             "id": "fare_drop",
@@ -5961,7 +5961,7 @@
             "id": "search_interest",
             "points": 12,
             "max": 30,
-            "reason": "Wikipedia attention -9% vs prior quarter (1,030 views/day)"
+            "reason": "Wikipedia attention -10% vs prior quarter (1,009 views/day)"
           },
           {
             "id": "fare_drop",
@@ -6060,7 +6060,7 @@
             "id": "search_interest",
             "points": 20,
             "max": 30,
-            "reason": "Wikipedia attention -2% vs prior quarter (6,328 views/day)"
+            "reason": "Wikipedia attention -2% vs prior quarter (6,304 views/day)"
           },
           {
             "id": "fare_drop",
