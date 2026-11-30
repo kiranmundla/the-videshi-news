@@ -120,13 +120,6 @@
     "added_date": "2026-05-01"
   },
   {
-    "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/mumbai-gateway-of-india-6522114.jpg",
-    "label": "The iconic Gateway of India in Mumbai, a popular tourist attraction and historical landmark, on a sunny day. · 📷 Shubam Bhasin",
-    "source": "pexels",
-    "added_date": "2026-05-27",
-    "pexels_id": 6522114
-  },
-  {
     "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/mumbai-gateway-of-india-21319632.jpg",
     "label": "Iconic Gateway of India monument in Mumbai, a popular tourist attraction, captured at dusk. · 📷 Shivam ‎",
     "source": "pexels",
@@ -258,5 +251,12 @@
     "source": "pexels",
     "added_date": "2026-11-23",
     "pexels_id": 17161099
+  },
+  {
+    "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/indian-classical-dance-bharatanatyam-30481585.jpg",
+    "label": "Close-up of classical Indian dance footwork in Kerala attire with ghungroo anklets. · 📷 Krishna  Photography",
+    "source": "pexels",
+    "added_date": "2026-11-30",
+    "pexels_id": 30481585
   }
 ]
