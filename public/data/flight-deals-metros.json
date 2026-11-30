@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T13:26:27Z",
-  "as_of": "2026-11-29",
+  "generated_at": "2026-11-30T13:23:51Z",
+  "as_of": "2026-11-30",
   "market": "india-metros",
   "band": {
     "id": "in-3wk",
@@ -2951,8 +2951,89 @@
       "origin_metro": "Boston",
       "dest_metro": "Bengaluru",
       "band": "in-3wk",
-      "calendar": [],
-      "cheapest_overall": null
+      "calendar": [
+        {
+          "date_range": "2026-12-09 \u2192 2026-12-29",
+          "dep_date": "2026-12-09",
+          "ret_date": "2026-12-29",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 1562,
+          "price_max": 2704,
+          "cheapest_airline": "Etihad Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2026-11-30",
+          "cache_samples": 4,
+          "year": 2026,
+          "month": 12,
+          "route": "BOS-BLR",
+          "origin_metro": "Boston",
+          "dest_metro": "Bengaluru",
+          "change_vs_prev": {
+            "prev_price_min": 1470,
+            "prev_as_of": "2026-11-17",
+            "delta": -92,
+            "delta_pct": -6.3,
+            "trailing_avg_price_min": 1391,
+            "delta_vs_trailing_avg": -171,
+            "delta_vs_trailing_avg_pct": -12.3
+          }
+        },
+        {
+          "date_range": "2027-01-12 \u2192 2027-02-03",
+          "dep_date": "2027-01-12",
+          "ret_date": "2027-02-03",
+          "duration_days": 22,
+          "band": "in-3wk",
+          "price_min": 1015,
+          "price_max": 1234,
+          "cheapest_airline": "Emirates",
+          "num_samples": 4,
+          "fetched_as_of": "2026-11-30",
+          "cache_samples": 4,
+          "year": 2027,
+          "month": 1,
+          "route": "BOS-BLR",
+          "origin_metro": "Boston",
+          "dest_metro": "Bengaluru",
+          "change_vs_prev": {
+            "prev_price_min": 924,
+            "prev_as_of": "2026-11-17",
+            "delta": -91,
+            "delta_pct": -9.8,
+            "trailing_avg_price_min": 918,
+            "delta_vs_trailing_avg": -97,
+            "delta_vs_trailing_avg_pct": -10.6
+          }
+        },
+        {
+          "date_range": "2027-02-09 \u2192 2027-03-03",
+          "dep_date": "2027-02-09",
+          "ret_date": "2027-03-03",
+          "duration_days": 22,
+          "band": "in-3wk",
+          "price_min": 953,
+          "price_max": 1128,
+          "cheapest_airline": "Etihad Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2026-11-30",
+          "cache_samples": 4,
+          "year": 2027,
+          "month": 2,
+          "route": "BOS-BLR",
+          "origin_metro": "Boston",
+          "dest_metro": "Bengaluru",
+          "cheapest_month": true
+        }
+      ],
+      "cheapest_overall": {
+        "year": 2027,
+        "month": 2,
+        "band": "in-3wk",
+        "duration_days": 22,
+        "price_min": 953,
+        "date_range": "2027-02-09 \u2192 2027-03-03"
+      }
     },
     "BOS-HYD": {
       "origin": "BOS",
@@ -3162,5 +3243,5 @@
   "cadence": "weekly",
   "indicative": true,
   "fetched_as_of_oldest": "2026-11-19",
-  "fetched_as_of_newest": "2026-11-29"
+  "fetched_as_of_newest": "2026-11-30"
 }
