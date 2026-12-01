@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dc91d098-230f-46a9-a1ed-ca3134e90deb",
+    "headline": "Bomb Threats Target Parliament, Delhi Assembly and MCD; Parliament Call Declared",
+    "slug": "bomb-threats-parliament-delhi-assembly-mcd-hoax",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "b11ed7f0-faa1-41cf-a049-ac75fb2f379d",
+    "headline": "OpenAI Asks Delhi High Court to Keep Indian Copyright Law Off Overseas AI Traini",
+    "slug": "openai-delhi-high-court-copyright-overseas-ai-training-ani",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'OpenAI has asked the Delhi High Court to rule that Indian copyright law cannot c\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "d1a715ec-17ef-4fe4-9927-5544042a78b1",
+    "headline": "Russian Oil Discount for India Widens to Widest Since July as Imports Fall",
+    "slug": "russian-oil-india-discount-widest-since-july-imports-fall",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Urals crude delivered to India traded at its widest discount to Brent since July\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "f7054baa-0072-452e-b65a-0de708f697d7",
+    "headline": "Australia Adds A$1,500 Onshore Charge, Graduate Visa Now Costs A$7,250",
+    "slug": "australia-1500-onshore-visa-charge-graduate-7250",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6ff82807-1c85-41fc-b2d2-591df7dab84d",
+    "headline": "AI Could Absorb Up to 24 Million Knowledge Jobs in JPMorgan Scenario",
+    "slug": "jpmorgan-ai-24-million-knowledge-jobs-scenario",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "3eee4dee-32d4-49e8-86d4-9c7bae1d91c3",
+    "headline": "Xi Saw India's Market Outperformance as a 'Failure of Narrative,' WSJ Reports",
+    "slug": "xi-jinping-india-stock-market-failure-of-narrative-wsj",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Wall Street Journal reports Xi was frustrated in early 2024 that India's sto\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "6589930e-6f87-408b-a412-5c15801cdf48",
+    "headline": "Commercial LPG Cylinders Costlier by Up to Rs 20 From December 1; Domestic Rates",
+    "slug": "commercial-lpg-price-hike-december-1-domestic-unchanged",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "0138c2e6-b331-4a0c-867a-da4e081e979a",
+    "headline": "Pakistan Issues Rs 200 Coin Honouring Hindu Saint Mata Sahib Hasi Devi",
+    "slug": "pakistan-rs200-coin-mata-hasi-devi-bicentenary",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

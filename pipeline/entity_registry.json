@@ -31518,6 +31518,296 @@
    "resolved_confidence": "high",
    "resolved_context": "Nvidia and Partners to Deploy Over 200,000 GPUs in Israel by 2030   <div class=\"key-takeaways\"><ul>\n<li>Nvidia and partners Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 Nvidia GPUs across AI factories in Israel, coming online in phases through 2030.</li>\n<li>The buildout is already underway and uses Blackwell and Rubin GPUs with Grace and Vera CPUs and Nvidia networking; Nv",
    "notes": "auto-resolved via wikidata-context (confidence high); context: 'Nvidia and Partners to Deploy Over 200,000 GPUs in Israel by 2030   <div class=\"key-takeaways\"><ul>\\n<li>Nvidia and partners Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 Nvidia '; description: in Genesis, a son of Isaac, also known as Israel; the patriarch of the Israelites"
+  },
+  {
+   "name": "Delhi Legislative Assembly",
+   "aliases": [
+    "Delhi Legislative Assembly"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5253776",
+   "p18_file": "Delhi Vidhan Sabha.jpg",
+   "p18_quality": 800,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bomb Threats Target Parliament, Delhi Assembly and MCD; Parliament Call Declared Hoax   <div class=\"key-takeaways\"><ul>\n<li>Bomb threats were received on Monday for Parliament, the Delhi Legislative Assembly and the Municipal Corporation of Delhi, prompting search operations at all three sites.</li>\n<li>The Delhi Fire Services said the Parliament call was declared a hoax, while searches continued ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bomb Threats Target Parliament, Delhi Assembly and MCD; Parliament Call Declared Hoax   <div class=\"key-takeaways\"><ul>\\n<li>Bomb threats were received on Monday for Parliament, the Delhi Legislative A'; description: unicameral legislature of the Indian union territory of Delhi"
+  },
+  {
+   "name": "Municipal Corporation of Delhi",
+   "aliases": [
+    "Municipal Corporation of Delhi",
+    "MCD",
+    "Delhi Municipal Corporation",
+    "DMC"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1192117",
+   "p18_file": "MCD HQ.jpg",
+   "p18_quality": 2819,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bomb Threats Target Parliament, Delhi Assembly and MCD; Parliament Call Declared Hoax   <div class=\"key-takeaways\"><ul>\n<li>Bomb threats were received on Monday for Parliament, the Delhi Legislative Assembly and the Municipal Corporation of Delhi, prompting search operations at all three sites.</li>\n<li>The Delhi Fire Services said the Parliament call was declared a hoax, while searches continued ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bomb Threats Target Parliament, Delhi Assembly and MCD; Parliament Call Declared Hoax   <div class=\"key-takeaways\"><ul>\\n<li>Bomb threats were received on Monday for Parliament, the Delhi Legislative A'; description: municipal corporation in Delhi, India"
+  },
+  {
+   "name": "import",
+   "aliases": [
+    "Imports",
+    "import",
+    "importing"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q62955",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Russian Oil Discount for India Widens to Widest Since July as Imports Fall   <div class=\"key-takeaways\"><ul>\n<li>Russian Urals crude delivered to India's west coast traded at a $5.60-a-barrel discount to Dated Brent on 26–27 November, the widest since 23 July, Bloomberg reported.</li>\n<li>India's imports of Russian crude fell to about 1.65 million barrels a day in November, from a peak of about 2.",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Russian Oil Discount for India Widens to Widest Since July as Imports Fall   <div class=\"key-takeaways\"><ul>\\n<li>Russian Urals crude delivered to India\\'s west coast traded at a $5.60-a-barrel discount'; description: sum of goods and services brought into a jurisdiction"
+  },
+  {
+   "name": "Australia",
+   "aliases": [
+    "Australia",
+    "Commonwealth of Australia",
+    "Straya",
+    "Aussieland",
+    "Oz",
+    "Stralia",
+    "New Holland",
+    "New Hollandia",
+    "Nova Hollandia",
+    "Down Under",
+    "Stria",
+    "The Commonwealth of Australia",
+    "'Straya"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q408",
+   "p18_file": "Australia satellite plane.jpg",
+   "p18_quality": 5250,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Australia Adds A$1,500 Onshore Charge, Graduate Visa Now Costs A$7,250   <div class=\"key-takeaways\"><ul>\n<li>Australia has added an A$1,500 onshore application charge for visa applications lodged in Australia on or after 28 November 2026, under regulations registered on 27 November.</li>\n<li>The charge is per person, not per application: a first Temporary Graduate (subclass 485) visa now costs the",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Australia Adds A$1,500 Onshore Charge, Graduate Visa Now Costs A$7,250   <div class=\"key-takeaways\"><ul>\\n<li>Australia has added an A$1,500 onshore application charge for visa applications lodged in A'; description: country in Oceania"
+  },
+  {
+   "name": "charge",
+   "aliases": [
+    "Charge",
+    "charge",
+    "charge (theoretical physics)",
+    "physical charge (general)",
+    "generalized charge",
+    "charge (physics)",
+    "abstract charge",
+    "charge quantum number",
+    "Noether charge"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q73792",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Australia Adds A$1,500 Onshore Charge, Graduate Visa Now Costs A$7,250   <div class=\"key-takeaways\"><ul>\n<li>Australia has added an A$1,500 onshore application charge for visa applications lodged in Australia on or after 28 November 2026, under regulations registered on 27 November.</li>\n<li>The charge is per person, not per application: a first Temporary Graduate (subclass 485) visa now costs the",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Australia Adds A$1,500 Onshore Charge, Graduate Visa Now Costs A$7,250   <div class=\"key-takeaways\"><ul>\\n<li>Australia has added an A$1,500 onshore application charge for visa applications lodged in A'; description: generalization of electric charge (EM) adding color charge (QCD), mass-energy (gravitation), etc.; sometimes considered same as its charge quantum number"
+  },
+  {
+   "name": "B. L. Verma",
+   "aliases": [
+    "B. L. Verma"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q104178808",
+   "p18_file": "B. L. Verma with PM Modi 2021 (cropped).jpg",
+   "p18_quality": 473,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "B. L. Verma Resigns From Union Council of Ministers After Rajya Sabha Term Ends   B. L. Verma resigned from the Union Council of Ministers after his Rajya Sabha term ended on November 25.   \n President Droupadi Murmu has accepted B. L. Verma's resignation from the Union Council of Ministers with immediate effect, on the Prime Minister's advice, the Press Information Bureau said on Monday. \n Verma ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'B. L. Verma Resigns From Union Council of Ministers After Rajya Sabha Term Ends   B. L. Verma resigned from the Union Council of Ministers after his Rajya Sabha term ended on November 25.   \\n Presiden'; description: Indian Politician, from 2020 member of the Upper House of the Indian Parliament for Rajya Sabha"
+  },
+  {
+   "name": "Search History",
+   "aliases": [
+    "Search History",
+    "xkcd 155"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q18612128",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Google Backtracks: Search History Can Stay On Without Feeding AI Training   Google reversed its policy, allowing users to keep Search History on while opting out of AI training.   \n Google will let users keep Search Services History switched on while opting out of having their future Search activity used to train generative AI models — reversing an all-or-nothing policy announced earlier this year",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Google Backtracks: Search History Can Stay On Without Feeding AI Training   Google reversed its policy, allowing users to keep Search History on while opting out of AI training.   \\n Google will let us'; description: 155th strip of the webcomic xkcd"
+  },
+  {
+   "name": "parent",
+   "aliases": [
+    "Guardian",
+    "parent",
+    "parents",
+    "guardian"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7566",
+   "p18_file": "TSgt Pattee meets daughter.jpg",
+   "p18_quality": 1655,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Australia Student Visa Changes Split Families and Force Offshore Applications   New visa rules exclude family members for most international students in Australia.    Since 2 October 2026, most international students in Australia can no longer include a partner or children in a Student visa (subclass 500) application, and no student visa holder can add family after the visa is granted — Home Affai",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Australia Student Visa Changes Split Families and Force Offshore Applications   New visa rules exclude family members for most international students in Australia.    Since 2 October 2026, most intern'; description: progenitor or caregiver of the offspring in their own species, inverse label for property P40"
+  },
+  {
+   "name": "South Asian Football Federation",
+   "aliases": [
+    "SAFF",
+    "South Asian Football Federation"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1375117",
+   "p18_file": "SAFF-Nationen.PNG",
+   "p18_quality": 564,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "India Beat Pakistan 3-2 In SAFF Opener After Late Stoppage-Time Scare   India defeated Pakistan 3-2 in SAFF Championship opener.    India beat Pakistan 3-2 in their SAFF Championship 2026 Group B opener at the National Stadium in Dhaka on November 5.  Suhail Ahmad Bhat scored in the 13th and 19th minutes; Manglenthang Kipgen made it 3-0 in the 31st.  Pakistan's Najeeb Ullah (90+1) and Alamgir Ghaz",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'India Beat Pakistan 3-2 In SAFF Opener After Late Stoppage-Time Scare   India defeated Pakistan 3-2 in SAFF Championship opener.    India beat Pakistan 3-2 in their SAFF Championship 2026 Group B open'; description: international football association"
+  },
+  {
+   "name": "State Bank of Pakistan",
+   "aliases": [
+    "State Bank of Pakistan",
+    "SBP"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1323248",
+   "p18_file": "State bank of pakistan, multan branch.jpeg",
+   "p18_quality": 584,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Pakistan Issues Rs 200 Coin Honouring Hindu Saint Mata Sahib Hasi Devi   <div class=\"key-takeaways\"><ul>\n<li>The State Bank of Pakistan has issued a Rs 200 commemorative coin marking the 200th birth anniversary of Pujya Mata Sahib Hasi Devi, the 19th-century Hindu spiritual leader of Sindh's Shadani Darbar.</li>\n<li>The cupro-nickel coin, available since November 27 at exchange counters of all SBP",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Pakistan Issues Rs 200 Coin Honouring Hindu Saint Mata Sahib Hasi Devi   <div class=\"key-takeaways\"><ul>\\n<li>The State Bank of Pakistan has issued a Rs 200 commemorative coin marking the 200th birth a'; description: central bank of Pakistan"
+  },
+  {
+   "name": "Chiang Mai",
+   "aliases": [
+    "Chiang Mai"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q233588",
+   "p18_file": "Near the Top of Doi Inthanon 2014.jpg",
+   "p18_quality": 5472,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Thailand's Viral Lantern Festival Came With Queues, Fire Risks and 108 Cancelled Flights   <div class=\"key-takeaways\"><ul>\n<li>Thailand's Yi Peng lantern festival ran November 23-25 in Chiang Mai, drawing record crowds — the airport handled a record 41,136 passengers on November 26 alone.</li>\n<li>With more than 200,000 sky lanterns expected in the airport's safety zone, airlines cancelled 108 fli",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Thailand\\'s Viral Lantern Festival Came With Queues, Fire Risks and 108 Cancelled Flights   <div class=\"key-takeaways\"><ul>\\n<li>Thailand\\'s Yi Peng lantern festival ran November 23-25 in Chiang Mai, dra'; description: province in northern Thailand"
+  },
+  {
+   "name": "Vidit Gujrathi",
+   "aliases": [
+    "Vidit Gujrathi",
+    "Vidit Santosh Gujrathi"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q15614436",
+   "p18_file": "Vidit Gujrathi in 2024 (cropped).jpg",
+   "p18_quality": 1766,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "From Anand to Anuj Shrivatri: India's 38-Year Journey to 100 Chess Grandmasters   <div class=\"key-takeaways\"><ul>\n<li>Anuj Shrivatri, 22, from Madhya Pradesh became India's 100th chess Grandmaster on November 8, 2026, by winning the 7th ASEAN Plus Individual Open Chess Championship in the Philippines.</li>\n<li>Viswanathan Anand became India's first Grandmaster in 1988; only three Indians held the ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'From Anand to Anuj Shrivatri: India\\'s 38-Year Journey to 100 Chess Grandmasters   <div class=\"key-takeaways\"><ul>\\n<li>Anuj Shrivatri, 22, from Madhya Pradesh became India\\'s 100th chess Grandmaster on '; description: Indian chess player"
+  },
+  {
+   "name": "Félix Auger-Aliassime",
+   "aliases": [
+    "Felix Auger-Aliassime",
+    "Félix Auger-Aliassime",
+    "Felix Auger Aliassime",
+    "Auger-Aliassime",
+    "Auger Aliassime",
+    "FAA"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q20752045",
+   "p18_file": "Auger Aliassime RG21 (91) (51377187345).jpg",
+   "p18_quality": 2429,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India to Host Canada in Davis Cup Qualifiers First Round in February 2027   <div class=\"key-takeaways\"><ul>\n<li>India will host Canada in the first round of the 2027 Davis Cup Qualifiers, with the tie to be played on February 5-6 or February 6-7, 2027, at a venue in India that the All India Tennis Association has yet to confirm.</li>\n<li>Canada are the eighth seeds and are ranked No. 8 in the worl",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India to Host Canada in Davis Cup Qualifiers First Round in February 2027   <div class=\"key-takeaways\"><ul>\\n<li>India will host Canada in the first round of the 2027 Davis Cup Qualifiers, with the tie'; description: Canadian tennis player"
+  },
+  {
+   "name": "1997 Fed Cup World Group",
+   "aliases": [
+    "World Group",
+    "1997 Fed Cup World Group"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3740665",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "India to Host Canada in Davis Cup Qualifiers First Round in February 2027   <div class=\"key-takeaways\"><ul>\n<li>India will host Canada in the first round of the 2027 Davis Cup Qualifiers, with the tie to be played on February 5-6 or February 6-7, 2027, at a venue in India that the All India Tennis Association has yet to confirm.</li>\n<li>Canada are the eighth seeds and are ranked No. 8 in the worl",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'India to Host Canada in Davis Cup Qualifiers First Round in February 2027   <div class=\"key-takeaways\"><ul>\\n<li>India will host Canada in the first round of the 2027 Davis Cup Qualifiers, with the tie'; description: 1997 edition of the Fed Cup World Group"
   }
  ]
 }

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "0961ce5a-885a-4e21-ae49-f2997f16f8e7",
+    "headline": "Thailand's Viral Lantern Festival Came With Queues, Fire Risks and 108 Cancelled",
+    "slug": "thailand-yi-peng-lantern-festival-queues-fire-risk-flights",
+    "category": "travel",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "8ccd6471-4333-4570-b673-8612df124218",
+    "headline": "From Anand to Anuj Shrivatri: India's 38-Year Journey to 100 Chess Grandmasters",
+    "slug": "india-100-chess-grandmasters-anand-shrivatri-journey",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "2955094c-5b19-464b-941f-0f1da0695024",
+    "headline": "SBI Research Sees 50 Basis Point RBI Hike in December as Inflation Breaches Ceil",
+    "slug": "sbi-research-50-bps-rbi-rate-hike-december-inflation",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "08164775-0fe3-4beb-be7b-468878588361",
+    "headline": "India to Host Canada in Davis Cup Qualifiers First Round in February 2027",
+    "slug": "india-host-canada-davis-cup-qualifiers-2027-first-round",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

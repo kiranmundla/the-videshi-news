@@ -1,14 +1,27 @@
 {
-  "key_entities": ["KL Rahul", "Sunil Gavaskar", "Hagley Oval"],
+  "key_entities": [
+    "KL Rahul",
+    "Sunil Gavaskar",
+    "Hagley Oval"
+  ],
   "hook_stat": {
     "big": "2,000",
     "sub": "Test runs as an opener in SENA countries",
     "eyebrow": "BY THE NUMBERS"
   },
   "stats": [
-    {"big": "2,464", "label": "SENA runs by Sunil Gavaskar, the only other Indian opener past 2,000"},
-    {"big": "28 Tests", "label": "for Rahul to reach 2,000 SENA runs, across 53 innings"},
-    {"big": "418", "label": "runs India are chasing to win the Christchurch Test and the series"}
+    {
+      "big": "2,464",
+      "label": "SENA runs by Sunil Gavaskar, the only other Indian opener past 2,000"
+    },
+    {
+      "big": "28 Tests",
+      "label": "for Rahul to reach 2,000 SENA runs, across 53 innings"
+    },
+    {
+      "big": "418",
+      "label": "runs India are chasing to win the Test and the series"
+    }
   ],
   "diaspora_bullets": [
     "Only Indian opener with a Test century in each of the four SENA countries",
