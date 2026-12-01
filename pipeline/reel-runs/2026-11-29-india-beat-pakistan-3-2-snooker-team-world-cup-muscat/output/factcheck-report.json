@@ -1,0 +1,259 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "india-beat-pakistan-3-2-snooker-team-world-cup-muscat",
+  "verdict": "fail",
+  "held_claims": [
+    "llm_layer_unavailable: unparseable LLM response: 'choices'"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "INDIA BEAT PAKISTAN 3-2 TO WIN SNOOKER WORLD CUP",
+      "numbers": [
+        2.0,
+        3.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "India A beat Pakistan B 3-2 in the World Cup of Snooker team final in Muscat on Sunday, with Aditya Mehta winning the deciding frame 68-10 over Mubashir Raza.",
+      "numbers": [
+        2.0,
+        3.0,
+        10.0,
+        68.0
+      ],
+      "entities": [
+        "India A",
+        "Pakistan B",
+        "World Cup",
+        "Aditya Mehta",
+        "Mubashir Raza"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "3-2",
+      "numbers": [
+        2.0,
+        3.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "India A beat Pakistan B in the World Cup of Snooker team final in Muscat",
+      "numbers": [],
+      "entities": [
+        "India A",
+        "Pakistan B",
+        "World Cup"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "104",
+      "numbers": [
+        104.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Mehta's break against Rana Irfan, the highest break of the final",
+      "numbers": [],
+      "entities": [
+        "Rana Irfan"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "68-10",
+      "numbers": [
+        10.0,
+        68.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Mehta's winning score over Mubashir Raza in the deciding frame",
+      "numbers": [],
+      "entities": [
+        "Mubashir Raza"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "3-1",
+      "numbers": [
+        1.0,
+        3.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "India A's semi-final win over defending champions Pakistan A",
+      "numbers": [],
+      "entities": [
+        "India A's",
+        "Pakistan A"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "India led 2-0, were pulled back to 2-2, and won the title in a deciding frame",
+      "numbers": [
+        0.0,
+        2.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "India also beat defending champions Pakistan A 3-1 in the semi-finals",
+      "numbers": [
+        1.0,
+        3.0
+      ],
+      "entities": [
+        "Pakistan A"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "India A won the World Cup of Snooker team title in Muscat, beating Pakistan in both the semi-final and the final.",
+      "numbers": [],
+      "entities": [
+        "India A",
+        "World Cup"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Aditya Mehta",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Pankaj Advani",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Pakistan",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Muscat",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": false,
+    "error": "unparseable LLM response: 'choices'",
+    "cost_usd": 0.0,
+    "rounds": 0,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

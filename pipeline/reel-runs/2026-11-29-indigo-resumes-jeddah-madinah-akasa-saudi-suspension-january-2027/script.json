@@ -1,0 +1,38 @@
+{
+ "diaspora_bullets": [
+  "Only select IndiGo flights to Jeddah and Madinah are operating — check your flight status before leaving for the airport",
+  "Booked on Akasa inside the suspension windows: choose a full refund or free rescheduling"
+ ],
+ "hook_line": "INDIGO RESUMES SAUDI FLIGHTS AS AKASA EXTENDS SUSPENSION",
+ "hook_stat": {
+  "big": "DEC 7",
+  "eyebrow": "WHAT WE KNOW",
+  "sub": "IndiGo's Riyadh and Dammam flights remain cancelled until December 7"
+ },
+ "key_entities": [
+  "IndiGo",
+  "Akasa Air",
+  "Jeddah",
+  "Madinah",
+  "Riyadh",
+  "Dammam"
+ ],
+ "news_summary": "IndiGo resumed select flights to and from Jeddah and Madinah on November 27, while Akasa Air extended its suspension of Jeddah and Riyadh flights into January 2027.",
+ "payoff": "Schedules have changed repeatedly, so a booking is not confirmed until the airline's own status check says so.",
+ "stats": [
+  {
+   "big": "JAN 10, 2027",
+   "label": "Jeddah flights suspended until this date"
+  },
+  {
+   "big": "JAN 31, 2027",
+   "label": "Riyadh flights suspended until this date"
+  },
+  {
+   "big": "NOV 27",
+   "label": "IndiGo resumed select Jeddah and Madinah flights on this date"
+  }
+ ],
+ "story_mood": "tense",
+ "versus": ""
+}

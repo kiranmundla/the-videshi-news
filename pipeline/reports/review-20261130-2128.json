@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ea4967b2-ae30-4fb9-b8d4-0fd180e2c82b",
+    "headline": "B. L. Verma Resigns From Union Council of Ministers After Rajya Sabha Term Ends",
+    "slug": "bl-verma-resigns-union-council-ministers-rajya-sabha-term-ends",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Verma, who served as Minister of State for Consumer Affairs, Food and Public Dis\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "66449f25-ca20-4cec-93d9-6169bf9792c9",
+    "headline": "India Cuts Windfall Tax on Diesel Exports to Rs 8 a Litre From December 1",
+    "slug": "india-cuts-windfall-tax-diesel-atf-exports-december-1",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "cba22ab8-78c0-4cf8-87a9-7ca48d4b380e",
+    "headline": "Google Backtracks: Search History Can Stay On Without Feeding AI Training",
+    "slug": "google-search-history-ai-training-opt-out-decouples",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The setting lets users keep search history on while opting out of having future \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "573eee47-a200-446f-9352-d467437179bb",
+    "headline": "Nvidia and Partners to Deploy Over 200,000 GPUs in Israel by 2030",
+    "slug": "nvidia-partners-200000-gpus-israel-ai-factories-2030",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The partners will deploy more than 200,000 Nvidia GPUs across AI factories comin\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

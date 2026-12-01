@@ -1,0 +1,36 @@
+{
+  "hook_line": "CANADA'S TOP COURT UPHOLDS QUEBEC RELIGIOUS SYMBOLS BAN",
+  "hook_stat": {
+    "big": "5-2",
+    "eyebrow": "BY THE NUMBERS",
+    "sub": "the split ruling that Bill 21 does not infringe minority-language education rights"
+  },
+  "stats": [
+    {
+      "big": "51",
+      "label": "intervenors at the hearing, a record, including six provincial attorneys general"
+    },
+    {
+      "big": "7",
+      "label": "judges, unanimous that the face-covering ban cannot apply to elected lawmakers"
+    },
+    {
+      "big": "2019",
+      "label": "the year Quebec passed Bill 21, the law at the centre of the case"
+    }
+  ],
+  "diaspora_bullets": [
+    "A Sikh teacher or Muslim police officer in a covered Quebec role cannot wear a turban or hijab on duty",
+    "The ruling changes nothing for public servants in other provinces"
+  ],
+  "key_entities": [
+    "Supreme Court of Canada",
+    "Quebec",
+    "Bill 21",
+    "Richard Wagner"
+  ],
+  "news_summary": "Canada's Supreme Court has largely upheld Quebec's Bill 21, the 2019 law barring public servants in positions of authority from wearing religious symbols at work, holding that Quebec validly used the notwithstanding clause to shield the law.",
+  "payoff": "The ban stays in force for covered public-sector jobs in Quebec, and the ruling changes nothing for public servants in other provinces.",
+  "versus": null,
+  "story_mood": "tense"
+}

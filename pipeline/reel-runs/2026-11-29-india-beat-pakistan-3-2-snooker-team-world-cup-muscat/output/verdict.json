@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "india-beat-pakistan-3-2-snooker-team-world-cup-muscat",
+  "name": "india-beat-pakistan-3-2-snooker-team-world-cup-muscat",
+  "script": "reel-runs/2026-11-29-india-beat-pakistan-3-2-snooker-team-world-cup-muscat/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

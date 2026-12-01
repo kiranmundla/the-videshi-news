@@ -1,0 +1,41 @@
+[
+  {
+    "id": "47b6aae4-b984-47fb-84d9-bf577e44c064",
+    "headline": "'HanuMan Is Nobody's Property': Producer's Remark Deepens Sequel Rights Dispute",
+    "slug": "hanuman-sequel-ip-dispute-chaitanya-reddy-jai-hanuman-hanuman-2",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "120faa5c-f402-4edd-ac4e-fcc0e2ff235a",
+    "headline": "IndiGo Jet Damaged in Srinagar Landing in Poor Visibility; Runway Shut Nearly Fi",
+    "slug": "indigo-flight-damaged-srinagar-landing-runway-shut-five-hours",
+    "category": "travel",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'An IndiGo flight from Delhi was damaged while landing at Srinagar International \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: '\"IndiGo flight 6E 5304 operating from Delhi to Srinagar landed under limited vis\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "b5a85939-b67d-419c-b86a-b46c1503db58",
+    "headline": "India's Economy Grows 7.9% in September Quarter, Beating Forecasts",
+    "slug": "india-gdp-grows-7-9-percent-q2-fy27-beats-forecasts",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "595cd7b9-a6dd-46b1-8eb9-2f2ae10191c7",
+    "headline": "India's Industrial Output Jumps 13.2% in October as All 23 Manufacturing Groups ",
+    "slug": "india-industrial-output-jumps-13-2-percent-october-manufacturing",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

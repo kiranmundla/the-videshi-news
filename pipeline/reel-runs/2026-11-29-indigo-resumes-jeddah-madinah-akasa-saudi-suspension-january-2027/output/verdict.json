@@ -1,0 +1,22 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "indigo-resumes-jeddah-madinah-akasa-saudi-suspension-january-2027",
+  "name": "indigo-resumes-jeddah-madinah-akasa-saudi-suspension-january-2027",
+  "script": "reel-runs/2026-11-29-indigo-resumes-jeddah-madinah-akasa-saudi-suspension-january-2027/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[0].label",
+      "stats[1].label",
+      "diaspora_bullets[0]",
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

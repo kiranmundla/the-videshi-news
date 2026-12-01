@@ -1,0 +1,38 @@
+[
+  {
+    "id": "6b41bdb4-164a-47fe-8b26-49942a932ca8",
+    "headline": "Nasscom: AI Will Shrink IT Maintenance and Call Centres, but Open New Markets fo",
+    "slug": "nasscom-ai-reshape-not-replace-india-it-services-bpm-report",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "ce3fb6a5-799f-4c3d-86a0-54522e1aecb3",
+    "headline": "ACLU Sues to Stop Grand Jury Subpoenas Unmasking Anonymous ICE Critics Online",
+    "slug": "aclu-lawsuit-grand-jury-subpoenas-unmask-ice-critics-investigation-18",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "a86884f5-6e08-4860-bb22-b9ed4f9c3c8c",
+    "headline": "Pooran's Last-Ball Six Wins Super Over Thriller for MI Emirates Against Desert V",
+    "slug": "pooran-last-ball-six-super-over-mi-emirates-desert-vipers-ilt20",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "91ca38c9-cd6b-4cbd-94ce-255e8ec876c0",
+    "headline": "Google Built a Fake Internet, the 'Mirror Dimension,' to Test Chrome's AI Agents",
+    "slug": "google-mirror-dimension-synthetic-web-chrome-ai-agents",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

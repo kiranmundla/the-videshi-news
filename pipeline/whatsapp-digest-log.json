@@ -518,5 +518,25 @@
     "quick_hit_count": 5,
     "deadline_count": 2,
     "chars": 2023
+  },
+  {
+    "type": "whatsapp-digest",
+    "sent_at": "2026-11-29T15:13:02.041456+00:00Z",
+    "subject": "WhatsApp digest \u2014 Nov 29 (ready to paste)",
+    "sent_to": "editor@thevideshi.com",
+    "top_story_slug": "norse-atlantic-bankruptcy-norwegian-subsidiary-787-leases-terminated",
+    "quick_hit_count": 5,
+    "deadline_count": 2,
+    "chars": 2324
+  },
+  {
+    "type": "whatsapp-digest",
+    "sent_at": "2026-11-30T15:13:01.395082+00:00Z",
+    "subject": "WhatsApp digest \u2014 Nov 30 (ready to paste)",
+    "sent_to": "editor@thevideshi.com",
+    "top_story_slug": "ganga-water-treaty-expires-december-12-no-renewal-talks",
+    "quick_hit_count": 5,
+    "deadline_count": 2,
+    "chars": 2203
   }
 ]

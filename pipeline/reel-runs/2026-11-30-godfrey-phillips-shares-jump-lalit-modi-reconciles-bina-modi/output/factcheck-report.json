@@ -1,0 +1,245 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "godfrey-phillips-shares-jump-lalit-modi-reconciles-bina-modi",
+  "verdict": "fail",
+  "held_claims": [
+    "llm_layer_unavailable: unparseable LLM response: 'choices'"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "GODFREY PHILLIPS JUMPS AS LALIT MODI RECONCILES WITH MOTHER BINA MODI",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Godfrey Phillips India shares surged as much as 9.3% on Monday, November 30, after former IPL chairman Lalit Modi announced he had reconciled with his mother, Bina Modi, and brother Samir Modi, ending years of public differences over the K.K. Modi family trust.",
+      "numbers": [
+        9.3,
+        30.0
+      ],
+      "entities": [
+        "Godfrey Phillips India",
+        "Lalit Modi",
+        "Bina Modi",
+        "Samir Modi",
+        "K.K Modi"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "9.3%",
+      "numbers": [
+        9.3
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Intraday rise in Godfrey Phillips India shares on Monday, November 30, to Rs 1,964.70 on the NSE",
+      "numbers": [
+        30.0,
+        1964.7
+      ],
+      "entities": [
+        "Godfrey Phillips India"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "Rs 1,964.70",
+      "numbers": [
+        1964.7
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Intraday high for Godfrey Phillips India shares on the NSE",
+      "numbers": [],
+      "entities": [
+        "Godfrey Phillips India"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "2019",
+      "numbers": [
+        2019.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2019
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Year the K.K. Modi family trust dispute began, after K.K. Modi's death",
+      "numbers": [],
+      "entities": [
+        "K.K Modi",
+        "K.K Modi's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "16%",
+      "numbers": [
+        16.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "How far the shares are down since the start of the year, even after Monday's jump",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The stock's biggest single-day gain since February",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The dispute had raised concerns about a possible forced sale of the promoter stake",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The announcement does not by itself confirm the trust and inheritance matters are formally settled; investors will watch for a formal intimation from Godfrey Phillips India to the exchanges.",
+      "numbers": [],
+      "entities": [
+        "Godfrey Phillips India"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Godfrey Phillips India",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Lalit Modi",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Bina Modi",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "NSE",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": false,
+    "error": "unparseable LLM response: 'choices'",
+    "cost_usd": 0.0,
+    "rounds": 0,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

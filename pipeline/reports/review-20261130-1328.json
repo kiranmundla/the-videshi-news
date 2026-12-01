@@ -1,0 +1,40 @@
+[
+  {
+    "id": "8a7471d5-ea25-48fc-8f81-e22882c4332d",
+    "headline": "Minnesota Uber Driver Mohamed Yusuf Dies After Passenger Attack; Murder Charge t",
+    "slug": "uber-driver-mohamed-yusuf-dies-minnesota-charges-upgraded",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "3127db73-a695-40c0-b34a-6e83ae995490",
+    "headline": "DeepMind Chief Credits Self-Improving AI for Gemini's Leap, Keeps Human Oversigh",
+    "slug": "deepmind-kavukcuoglu-self-improvement-gemini-ft-interview",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'DeepMind chief Koray Kavukcuoglu told the Financial Times that advances in self-\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "9a60c3d3-7f0c-4177-9520-ac41df6dcf58",
+    "headline": "34 Former Officials and Experts Seek 30-Day Consultation on Delimitation Bills",
+    "slug": "34-former-officials-experts-30-day-consultation-delimitation-bills",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "d692e55f-8559-4fa1-92a6-9907e6f1ed0b",
+    "headline": "RBI Decision, GDP Data and Crude Lead a Packed Week for Indian Markets",
+    "slug": "rbi-decision-gdp-data-crude-indian-markets-week-ahead",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

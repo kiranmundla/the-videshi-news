@@ -1,0 +1,79 @@
+{
+ "id": "6b41bdb4-164a-47fe-8b26-49942a932ca8",
+ "topic_id": "7aa372d8-a0eb-4186-9027-3abab74af3bc",
+ "headline": "Nasscom: AI Will Shrink IT Maintenance and Call Centres, but Open New Markets for Indian Firms",
+ "subheadline": "The industry body's new report sees a 12\u201318 month reset for Indian IT services and BPM: automation compresses routine work and entry-level roles, while cheaper development expands the client base.",
+ "body": "<div class=\"key-takeaways\"><ul>\n<li>Nasscom's new research report, \"AI will reshape, not replace, IT services and BPM businesses in India,\" says AI will shrink the traditional markets for software maintenance, infrastructure services and call center operations.</li>\n<li>The offset: cheaper software development opens mid-market and small-business clients to Indian IT firms, and legacy modernization work that was previously uneconomic becomes viable \u2014 expanding the total addressable market.</li>\n<li>Revenue growth is decoupling from headcount: AI compresses routine effort and entry-level roles while raising demand for domain expertise and higher-order skills.</li>\n<li>Nasscom expects a 12\u201318 month reset with moderate growth while firms reconfigure portfolios and build AI-native capabilities \u2014 directly relevant to the large share of the diaspora employed in IT services.</li>\n</ul></div>\n<p>India's IT services industry is entering a 12\u201318 month reset in which artificial intelligence shrinks some of its oldest revenue pools while opening markets it could never previously serve. That is the conclusion of a <a href=\"https://nasscom.in/knowledge-center/publications/ai-will-reshape-not-replace-it-services-and-bpm-businesses-india\" target=\"_blank\" rel=\"noopener\">research report published by Nasscom</a>, the industry body, titled \"AI will reshape, not replace, IT services and BPM businesses in India,\" which drew on a detailed study based on perspectives from senior industry leaders.</p>\n<h2>Where the revenue compresses</h2>\n<p>The pressure falls on work built around routine human effort. In application maintenance, AI is automating code analysis and testing, affecting entry-level roles and reducing the scope of the traditional market. Automation of routine infrastructure management is cutting the need for human intervention in infrastructure services. And in business process management, conversational AI and automated customer support are putting structural pressure on contact centers: \"Contact centre operations are facing structural pressure as AI-enabled self-service and automation reduce the need for human handling of routine interactions,\" the report said. Nasscom's summary is blunt about the pattern: \"Where AI has primarily automated existing tasks, revenue pools are facing compression.\"</p>\n<h2>Where the opportunity expands</h2>\n<p>The same cost collapse cuts the other way. Falling software development costs make customized technology commercially viable for mid-market and small businesses that were previously priced out, expanding the total addressable market for Indian providers. AI also makes modernising outdated legacy systems economic for the first time, turning deferred upgrade programs into billable work. On the services side, Nasscom identifies AI-led engineering, managed AI services, intelligent operations and decision intelligence as emerging growth engines, with expanding enterprise demand for integration, orchestration and governance as AI is embedded into operations.</p>\n<blockquote class=\"pull-quote\"><p>\"Growth in revenue or scope is decoupling from increase in headcount.\"</p><cite>\u2014 Nasscom, \"AI will reshape, not replace, IT services and BPM businesses in India\"</cite></blockquote>\n<h2>The model underneath is changing</h2>\n<p>For decades, Indian IT revenue grew roughly in step with hiring. Nasscom says that link is breaking: revenue growth will increasingly depend on higher-value capabilities rather than proportional workforce expansion, while AI narrows the industry's traditional labour-cost advantage, intensifies competition and prompts some clients to selectively bring operations in-house. The report is equally clear on what does not change: the fundamental rationale for outsourcing remains intact, because enterprises still rely on specialised expertise, scale and operational efficiency \u2014 and growing AI complexity reinforces demand for providers who can integrate, orchestrate and scale AI-led solutions.</p>\n<h2>What to watch</h2>\n<p>Nasscom expects growth to remain moderate during the 12\u201318 month adjustment as firms reconfigure portfolios, adapt delivery models and build AI-native capabilities. For workers in the sector \u2014 including the large diaspora workforce in US technology services \u2014 the report's practical message is in its second finding: routine effort and entry-level roles are being compressed, while domain expertise and higher-order capabilities are where demand is growing.</p>",
+ "diaspora_angle": "A large share of the Indian diaspora works in IT services and BPM; the report maps which of those roles AI compresses and where demand is growing instead.",
+ "vertical": "technology",
+ "tags": [
+  "Nasscom",
+  "artificial intelligence",
+  "Indian IT services",
+  "BPM",
+  "outsourcing",
+  "jobs"
+ ],
+ "urgency": null,
+ "sources": [
+  {
+   "url": "https://nasscom.in/knowledge-center/publications/ai-will-reshape-not-replace-it-services-and-bpm-businesses-india",
+   "name": "Nasscom"
+  },
+  {
+   "url": "https://www.dailyprabhat.com/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom/",
+   "name": "ANI"
+  }
+ ],
+ "slug": "nasscom-ai-reshape-not-replace-india-it-services-bpm-report",
+ "word_count": 582,
+ "status": "published",
+ "is_featured": false,
+ "reviewed_at": null,
+ "published_at": "2026-11-29T00:47:10.496437+00:00",
+ "created_at": "2026-11-29T00:47:11.806253+00:00",
+ "updated_at": "2026-11-29T03:28:28.218825+00:00",
+ "image_url": "https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/styles/webp/public/publication_details_image/1535x735%201.png.webp?itok=hqBGs5KB",
+ "category": "technology",
+ "image_attribution": "Nasscom",
+ "image_entities": [
+  "Nasscom"
+ ],
+ "image_must_show": "Must show: Nasscom (headline subject)",
+ "image_search_query": "Nasscom",
+ "score_total": 0,
+ "gallery_images": null,
+ "image_caption": "Cover artwork published by Nasscom with its report 'AI will reshape, not replace, IT services and BPM businesses in India.' The report finds AI shrinking traditional maintenance, infrastructure and contact-centre markets while expanding opportunities in software development and legacy modernisation.",
+ "tweeted_at": "2026-11-29T03:28:26.901115+00:00",
+ "instagrammed_at": null,
+ "is_editorial": false,
+ "newslettered_at": null,
+ "data_cards": [],
+ "key_takeaways": [
+  "AI will shrink traditional IT markets like software maintenance, infrastructure services, and call centers due to automation.",
+  "Lower software development costs will open new markets for Indian IT firms, including mid-market and small businesses.",
+  "Legacy system modernization becomes economically viable with AI, creating new billable work.",
+  "Revenue growth is decoupling from headcount, with demand shifting towards higher-value skills and domain expertise.",
+  "The Indian IT industry faces a 12-18 month reset period to adapt portfolios and build AI capabilities."
+ ],
+ "enriched_at": "2026-11-29T01:14:38+00:00",
+ "cards_rendered_at": null,
+ "newsworthiness": null,
+ "diaspora_impact": null,
+ "prominence": null,
+ "display_score": null,
+ "article_type": "breaking",
+ "focal_x": 0.5,
+ "focal_y": 0.5,
+ "img_w": null,
+ "img_h": null,
+ "event_at": null,
+ "google_cluster_size": 0,
+ "signal_count": 0,
+ "llm_score": 4,
+ "social_embeds": [],
+ "reactions": {},
+ "kids_relevant": false,
+ "image_backfill_blocked": false,
+ "is_visual_story": false
+}

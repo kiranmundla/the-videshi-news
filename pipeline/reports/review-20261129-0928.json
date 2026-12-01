@@ -1,0 +1,40 @@
+[
+  {
+    "id": "9ca98370-9851-433f-9822-2343bfb071f8",
+    "headline": "IndiGo Resumes Select Jeddah, Madinah Flights; Akasa Extends Saudi Suspension to",
+    "slug": "indigo-resumes-jeddah-madinah-akasa-saudi-suspension-january-2027",
+    "category": "travel",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'IndiGo resumed select flights to Jeddah and Madinah on November 27, while keepin\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "af23e400-388a-4f19-9567-4d21737251f2",
+    "headline": "Iran Used Starlink to Support Attacks on US Forces, Washington Post Reports",
+    "slug": "iran-used-starlink-attacks-us-forces-washington-post-report",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "dc7d3ce7-8d77-4a34-b576-10321fd24d46",
+    "headline": "Sebi Weighs Separate Exchange for Pre-IPO Shares, Consultation Paper Due Soon",
+    "slug": "sebi-separate-exchange-pre-ipo-shares-consultation-paper-pandey",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "77b832f8-a8f8-4c42-8547-7af721c54718",
+    "headline": "Rahul Gandhi Appeals to Stalin as 850-Seat Delimitation Bill Splits Opposition",
+    "slug": "rahul-gandhi-stalin-delimitation-bill-850-seats-opposition-split",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

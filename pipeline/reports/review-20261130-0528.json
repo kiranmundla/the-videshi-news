@@ -1,0 +1,40 @@
+[
+  {
+    "id": "687fba11-0304-4493-90b3-314b094a57ef",
+    "headline": "Electric Car Sales Jump 72.91% in Festive Season as Tata Leads, FADA Data Show",
+    "slug": "india-electric-car-sales-festive-2026-fada-tata-leads",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "962d6277-4b05-442a-9dba-2c28a1130dd7",
+    "headline": "Delimitation Bills Tabled in Lok Sabha as Special Session Opens on 850-Seat Hous",
+    "slug": "delimitation-bills-tabled-lok-sabha-special-session-850-seats",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "d03b1179-c95f-4f54-b9a1-d46d08470030",
+    "headline": "Asia Shares Extend Rebound as AI Stocks Recover; Nvidia and US Jobs Data Loom",
+    "slug": "asia-shares-rally-ai-rebound-nvidia-fed-week",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "0f50960d-ed02-4129-ad3a-17b5d44b95db",
+    "headline": "'I'm a Big Modi Fan': Trump Praises India's Economy Ahead of G20 Summit",
+    "slug": "trump-big-modi-fan-praises-india-economy-g20",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Trump praised Prime Minister Narendra Modi's leadership and India's economy in r\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

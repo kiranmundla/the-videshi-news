@@ -1,0 +1,37 @@
+{
+  "key_entities": [
+    "Godfrey Phillips India",
+    "Lalit Modi",
+    "Bina Modi",
+    "NSE"
+  ],
+  "hook_stat": {
+    "big": "9.3%",
+    "sub": "Intraday rise in Godfrey Phillips India shares on Monday, November 30, to Rs 1,964.70 on the NSE",
+    "eyebrow": "BY THE NUMBERS"
+  },
+  "stats": [
+    {
+      "big": "Rs 1,964.70",
+      "label": "Intraday high for Godfrey Phillips India shares on the NSE"
+    },
+    {
+      "big": "2019",
+      "label": "Year the K.K. Modi family trust dispute began, after K.K. Modi's death"
+    },
+    {
+      "big": "16%",
+      "label": "How far the shares are down since the start of the year, even after Monday's jump"
+    }
+  ],
+  "diaspora_bullets": [
+    "The stock's biggest single-day gain since February",
+    "The dispute had raised concerns about a possible forced sale of the promoter stake"
+  ],
+  "story_mood": "tense",
+  "hook_line": "GODFREY PHILLIPS JUMPS AS LALIT MODI RECONCILES WITH MOTHER BINA MODI",
+  "news_summary": "Godfrey Phillips India shares surged as much as 9.3% on Monday, November 30, after former IPL chairman Lalit Modi announced he had reconciled with his mother, Bina Modi, and brother Samir Modi, ending years of public differences over the K.K. Modi family trust.",
+  "payoff": "The announcement does not by itself confirm the trust and inheritance matters are formally settled; investors will watch for a formal intimation from Godfrey Phillips India to the exchanges.",
+  "versus": null,
+  "v": "pulse2"
+}

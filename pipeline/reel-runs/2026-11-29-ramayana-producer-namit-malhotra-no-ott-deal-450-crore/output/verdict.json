@@ -1,0 +1,20 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "ramayana-producer-namit-malhotra-no-ott-deal-450-crore",
+  "name": "ramayana-producer-namit-malhotra-no-ott-deal-450-crore",
+  "script": "reel-runs/2026-11-29-ramayana-producer-namit-malhotra-no-ott-deal-450-crore/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[1].big",
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

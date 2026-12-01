@@ -1,0 +1,37 @@
+{
+  "key_entities": [
+    "Anjali Sud",
+    "SiriusXM",
+    "Tubi",
+    "Vimeo"
+  ],
+  "hook_stat": {
+    "big": "110 million",
+    "sub": "monthly active users at Tubi under Anjali Sud",
+    "eyebrow": "THE BIG PICTURE"
+  },
+  "stats": [
+    {
+      "big": "255 million",
+      "label": "monthly listeners reached across SiriusXM, Pandora and its podcast network"
+    },
+    {
+      "big": "33",
+      "label": "her age when she became CEO of Vimeo in July 2017"
+    },
+    {
+      "big": "9 years",
+      "label": "at Vimeo before leading Tubi from 2023"
+    }
+  ],
+  "diaspora_bullets": [
+    "Born in Detroit to Punjabi immigrants, raised in Flint",
+    "Takes over as SiriusXM CEO on January 1, 2027"
+  ],
+  "story_mood": "uplifting",
+  "hook_line": "DETROIT-BORN CEO TAKES OVER SIRIUSXM",
+  "news_summary": "Anjali Sud, the Detroit-born Tubi chief who became Vimeo's CEO at 33 and took it public, has been appointed CEO of SiriusXM effective January 1, 2027.",
+  "payoff": "Sud takes over a company that reaches approximately 255 million monthly listeners.",
+  "versus": null,
+  "v": "pulse2"
+}

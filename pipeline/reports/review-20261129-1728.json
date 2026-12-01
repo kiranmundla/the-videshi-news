@@ -1,0 +1,38 @@
+[
+  {
+    "id": "132e54c3-5085-482c-9d30-9b87c12ae5fb",
+    "headline": "Ramayana Producer Says No OTT Deal Signed, Denies Rs 450 Crore Reports",
+    "slug": "ramayana-producer-namit-malhotra-no-ott-deal-450-crore",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Producer Namit Malhotra says the film has not been sold to any streaming platfor\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "cec6caee-138f-42e4-848c-772ecf8df162",
+    "headline": "Hetero Ships Generic Twice-Yearly HIV Prevention Drug to Africa",
+    "slug": "hetero-generic-lenacapavir-hiv-prevention-africa-shipments",
+    "category": "lifestyle-health",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "58fa671d-4a75-4387-824a-1208adf0a236",
+    "headline": "Six IPOs Open in Busy Fortnight for India's Primary Market",
+    "slug": "six-ipos-open-india-primary-market-december-calendar",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "fc9dbecb-d2de-401c-b9e1-cc8234627e7a",
+    "headline": "Canada's Supreme Court Upholds Quebec Ban on Religious Symbols at Work",
+    "slug": "canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

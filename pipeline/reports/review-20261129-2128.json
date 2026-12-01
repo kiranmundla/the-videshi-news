@@ -1,0 +1,40 @@
+[
+  {
+    "id": "cf161982-c9c8-443c-b70c-125e04a0571d",
+    "headline": "Bangladesh and Pakistan Sign Five-Year Deal for State Trade in Essentials",
+    "slug": "bangladesh-pakistan-five-year-trade-mou-essentials",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "0597a4a2-8206-4147-a471-22bfd763e98b",
+    "headline": "Ganga Water Treaty Expires December 12, and No Renewal Talks Have Begun",
+    "slug": "ganga-water-treaty-expires-december-12-no-renewal-talks",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "dbeef1ef-194c-463d-ad44-2ff062aee65c",
+    "headline": "India Q2 GDP Due Monday: Polls See 7.6-7.7%, With Farms the Drag",
+    "slug": "india-q2-gdp-forecasts-monday-release-farm-drag",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "3edc5125-ac88-4cd4-973b-fd55ef0b87c0",
+    "headline": "Mehta Wins Decider as India Beat Pakistan 3-2 for Snooker Team World Cup",
+    "slug": "india-beat-pakistan-3-2-snooker-team-world-cup-muscat",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'India A beat Pakistan B 3-2 in Sunday's final, with Aditya Mehta winning the dec\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

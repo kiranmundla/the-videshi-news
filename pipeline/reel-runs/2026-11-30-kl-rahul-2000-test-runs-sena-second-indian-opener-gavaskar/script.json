@@ -1,0 +1,23 @@
+{
+  "key_entities": ["KL Rahul", "Sunil Gavaskar", "Hagley Oval"],
+  "hook_stat": {
+    "big": "2,000",
+    "sub": "Test runs as an opener in SENA countries",
+    "eyebrow": "BY THE NUMBERS"
+  },
+  "stats": [
+    {"big": "2,464", "label": "SENA runs by Sunil Gavaskar, the only other Indian opener past 2,000"},
+    {"big": "28 Tests", "label": "for Rahul to reach 2,000 SENA runs, across 53 innings"},
+    {"big": "418", "label": "runs India are chasing to win the Christchurch Test and the series"}
+  ],
+  "diaspora_bullets": [
+    "Only Indian opener with a Test century in each of the four SENA countries",
+    "England is his most productive SENA destination with 1,129 runs"
+  ],
+  "story_mood": "uplifting",
+  "hook_line": "KL RAHUL JOINS GAVASKAR IN SENA CLUB",
+  "news_summary": "KL Rahul became only the second Indian opener, after Sunil Gavaskar, to score 2,000 Test runs in SENA countries, reaching the mark on Day 4 of the second Test against New Zealand at Hagley Oval, Christchurch.",
+  "payoff": "Rahul is the only Indian opener with a Test century in each of the four SENA countries.",
+  "versus": null,
+  "v": "pulse2"
+}
