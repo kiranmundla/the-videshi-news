@@ -292,11 +292,36 @@ export function googleFlightsUrl(origin: string, dest: string, dep: string, ret:
 /* fetch proxy shows a false "unable to complete" error for           */
 /* united.com; verification needs a real browser. Evidence:            */
 /* research/airline-link-check-2026-11-01.md.                          */
+/*                                                                     */
+/* American — verified 2026-12-01 (link-check pass #3) in a real       */
+/* browser: the reusable contract is aa.com's /booking/search GET —    */
+/* the URL aa.com itself produces on form submit — carrying the trip   */
+/* as a URL-encoded JSON "slices" array (one {orig, dest, date} per    */
+/* leg, origNearby/destNearby false) + pax=1&adult=1&type=RoundTrip.   */
+/* JFK→HNL 2027-01-12→2027-02-02 landed on "Choose flights" (41        */
+/* results) and the same URL re-opened in a fresh tab minted a new     */
+/* session with the same results; JFK→DEL 2027-01-13→2027-02-03 by     */
+/* direct navigation landed on "Choose flights" (40 results, AA 292    */
+/* nonstop first). NEVER link the /booking/choose-flights/1?sid=…      */
+/* results URL — it is session-only and dies to a session-timeout      */
+/* page. AA's edge 403s rendered-fetch proxies, so verification and    */
+/* any future rot call need a real browser. Evidence:                  */
+/* research/airline-link-check-2026-12-01.md (goal research dir).       */
 /* ------------------------------------------------------------------ */
 
 function mmddyyyy(iso: string): string {
   const [y, m, d] = iso.split("-");
   return `${m}/${d}/${y}`;
+}
+
+/** American's slices payload: one leg out, one leg back, each with
+ *  its own ISO date — the exact shape aa.com's own search submits. */
+function aaSlices(origin: string, dest: string, dep: string, ret: string): string {
+  const slices = [
+    { orig: origin, origNearby: false, dest, destNearby: false, date: dep },
+    { orig: dest, origNearby: false, dest: origin, destNearby: false, date: ret },
+  ];
+  return encodeURIComponent(JSON.stringify(slices));
 }
 
 export const AIRLINE_LINK_TEMPLATES: Record<
@@ -318,6 +343,11 @@ export const AIRLINE_LINK_TEMPLATES: Record<
     "https://www.united.com/en/us/fsr/choose-flights" +
     `?f=${origin}&t=${dest}&d=${dep}&r=${ret}` +
     "&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
+  american: (origin, dest, dep, ret) =>
+    "https://www.aa.com/booking/search" +
+    "?locale=en_US&fareType=Lowest&pax=1&adult=1&type=RoundTrip" +
+    "&searchType=Revenue&cabin=&carriers=ALL&travelType=personal" +
+    `&slices=${aaSlices(origin, dest, dep, ret)}`,
 };
 
 /** Direct booking URL on the airline's own site for this fare, or

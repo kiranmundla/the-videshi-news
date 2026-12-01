@@ -23,7 +23,15 @@ import {
  * (research/airline-link-check-2026-11-01.md): real-browser landings
  * on "Flight Search Results" with actual listings for SFO→NRT
  * 2026-12-13→2026-12-21 and DFW→NRT 2026-12-14→2026-12-22, both
- * prefilled with route, dates and "1 Adult". */
+ * prefilled with route, dates and "1 Adult".
+ * American — verified 2026-12-01, link-check pass #3
+ * (research/airline-link-check-2026-12-01.md): real-browser landings
+ * on "Choose flights" for JFK→HNL 2027-01-12→2027-02-02 (incl. a
+ * fresh-tab re-open of the constructed URL) and JFK→DEL
+ * 2027-01-13→2027-02-03 by direct navigation, both prefilled with
+ * route, dates and 1 passenger via the /booking/search slices
+ * contract. The sid-keyed choose-flights URL is session-only and
+ * must never be produced. */
 
 describe("airlineBookingUrl — verified templates", () => {
   it("builds the verified Delta deep link (MM/DD/YYYY dates)", () => {
@@ -78,6 +86,35 @@ describe("airlineBookingUrl — verified templates", () => {
     const url = airlineBookingUrl("United", "DFW", "NRT", "2026-12-14", "2026-12-22");
     expect(url).toContain("px=1");
     expect(url).toContain("tqp=R");
+  });
+
+  it("builds the verified American deep link (slices JSON contract)", () => {
+    const url = airlineBookingUrl(
+      "American Airlines",
+      "JFK",
+      "HNL",
+      "2027-01-12",
+      "2027-02-02",
+    );
+    expect(url).toBe(
+      "https://www.aa.com/booking/search" +
+        "?locale=en_US&fareType=Lowest&pax=1&adult=1&type=RoundTrip" +
+        "&searchType=Revenue&cabin=&carriers=ALL&travelType=personal" +
+        "&slices=%5B%7B%22orig%22%3A%22JFK%22%2C%22origNearby%22%3Afalse%2C%22dest%22%3A%22HNL%22%2C%22destNearby%22%3Afalse%2C%22date%22%3A%222027-01-12%22%7D%2C%7B%22orig%22%3A%22HNL%22%2C%22origNearby%22%3Afalse%2C%22dest%22%3A%22JFK%22%2C%22destNearby%22%3Afalse%2C%22date%22%3A%222027-02-02%22%7D%5D",
+    );
+  });
+
+  it("American link carries both legs and never a session id", () => {
+    const url = airlineBookingUrl("American", "JFK", "DEL", "2027-01-13", "2027-02-03");
+    expect(url).toContain("type=RoundTrip");
+    expect(url).toContain("adult=1");
+    // The return leg is the reversed slice with the return date.
+    expect(url).toContain("%22orig%22%3A%22DEL%22");
+    expect(url).toContain("2027-02-03");
+    // The /booking/choose-flights/1?sid=… results URL is session-only
+    // (pass #3): it dies to a session-timeout page in a fresh tab.
+    expect(url).not.toContain("sid=");
+    expect(url).not.toContain("choose-flights");
   });
 
   it("JetBlue link searches for 1 adult — never the 0-traveler variant", () => {
