@@ -1,6 +1,6 @@
 {
   "editorial_intro": "Spider-Man just dethroned The Force Awakens — $944.5M domestic, the all-time North American record — while Resident Evil took the weekend with a $60M franchise-best opening. In Indian cinema, the weekend's real story is survival: Mandaadi crossed ₹100 Cr worldwide and flattened Sardar 2, Hanuman Ansh hit ₹272 Cr India on 151x its ₹2 Cr budget, and Mirzapur: The Movie is now Pankaj Tripathi's most profitable film ever. Bollywood's Friday newcomers struggled — Vibe's ₹7.45 Cr opening beat Daayra's ₹5.63 Cr, but neither found the audience it needed — and all eyes are on Sept 24, when Nani's The Paradise arrives with record US advance sales.",
-  "generated_at": "2026-11-23T17:02:27Z",
+  "generated_at": "2026-11-30T17:03:36Z",
   "movies": [
     {
       "cast": [
@@ -746,13 +746,14 @@
           "name": "Ayushmann Khurrana Sharvari Anupam Kher Seema Pahwa Supriya Pathak Swanand Kirkire Geeta Agarwal Sharma Saumya Tandon Surbhi Tiwari Shruti Seth Shaad Randhawa Rajesh Kumar Girish Kulkarni Jameel Khan Krish Rao Ashnoor Kaur Kuckreja",
           "photo_url": ""
         }
-      ]
+      ],
+      "fandango_url": "https://www.fandango.com/yeh-prem-mol-liya-248224/movie-overview"
     },
     {
       "title": "Mayan: Chapter-1",
       "slug": "mayan-chapter-1-2026",
       "release_date": "2026-12-03",
-      "status": "coming_soon",
+      "status": "opening",
       "language": "Malayalam",
       "director": "Jithin K. Jose",
       "cast": [
@@ -840,5 +841,5 @@
       "poster_height": 354
     }
   ],
-  "week_of": "Nov 23 – Nov 29, 2026"
+  "week_of": "Nov 30 – Dec 06, 2026"
 }
