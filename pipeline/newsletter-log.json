@@ -1943,5 +1943,27 @@
     "top_story_slug": "kl-rahul-2000-test-runs-sena-second-indian-opener-gavaskar",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-01T14:58:14.178985+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 01, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "thailand-yi-peng-lantern-festival-queues-fire-risk-flights",
+    "quick_hit_count": 5,
+    "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-02T14:59:16.534424+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 02, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "warren-buffett-oracle-of-omaha-dies-96-berkshire-hathaway",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]

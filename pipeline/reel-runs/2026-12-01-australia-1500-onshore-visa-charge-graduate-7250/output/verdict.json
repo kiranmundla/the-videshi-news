@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "australia-1500-onshore-visa-charge-graduate-7250",
+  "name": "australia-1500-onshore-visa-charge-graduate-7250",
+  "script": "reel-runs/2026-12-01-australia-1500-onshore-visa-charge-graduate-7250/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

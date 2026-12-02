@@ -1,0 +1,260 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "cerebras-shares-surge-nvidia-partnership-agentic-inference",
+  "verdict": "fail",
+  "held_claims": [
+    "llm_layer_unavailable: unparseable LLM response: 'choices'"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "CEREBRAS SHARES SURGE 25% AS NVIDIA PARTNERSHIP TURNS RIVAL INTO ALLY",
+      "numbers": [
+        25.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Cerebras Systems and Nvidia announced a multiyear collaboration pairing Nvidia GB300 NVL72 racks for prompt processing with Cerebras CS-3 systems for token generation, coordinated by Nvidia's Dynamo software.",
+      "numbers": [
+        3.0,
+        72.0,
+        300.0
+      ],
+      "entities": [
+        "Cerebras Systems",
+        "Nvidia GB300 NVL72",
+        "Cerebras CS-3",
+        "Nvidia's Dynamo"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "25%",
+      "numbers": [
+        25.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Cerebras shares rose in Tuesday trading, on track for their best session since its May listing",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "25%",
+      "numbers": [
+        25.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Rise in Cerebras shares in Tuesday trading",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "$185",
+      "numbers": [
+        185.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Cerebras IPO price; the stock had fallen about 46% from it by Monday's close",
+      "numbers": [
+        46.0
+      ],
+      "entities": [
+        "Cerebras IPO"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "$24.19 BILLION",
+      "numbers": [
+        24.19,
+        24190000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Cerebras market value cited by Reuters before the rally's gains",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Nvidia's GB300 NVL72 racks handle prompt processing, while Cerebras' CS-3 systems handle token generation",
+      "numbers": [
+        3.0,
+        72.0,
+        300.0
+      ],
+      "entities": [
+        "Nvidia's GB300 NVL72",
+        "Cerebras' CS-3"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The joint solution is expected to be available through Cerebras Cloud this year, and deployments in customer data centers have begun",
+      "numbers": [],
+      "entities": [
+        "Cerebras Cloud"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The 2027 roadmap extends the design to Nvidia's Vera Rubin systems and Cerebras' CS-4 and CS-5.",
+      "numbers": [
+        4.0,
+        5.0,
+        2027.0
+      ],
+      "entities": [
+        "Nvidia's Vera Rubin",
+        "Cerebras' CS-4"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Cerebras",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Nvidia",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Cerebras Systems",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "GB300",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "CS-3",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": false,
+    "error": "unparseable LLM response: 'choices'",
+    "cost_usd": 0.0,
+    "rounds": 0,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

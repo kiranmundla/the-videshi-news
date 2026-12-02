@@ -1,0 +1,36 @@
+{
+ "hook_line": "INDIA'S FACTORIES POST FASTEST PACE OF THE YEAR",
+ "hook_stat": {
+  "big": "13.2%",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Industrial output growth in October, up from 6.7% in September"
+ },
+ "stats": [
+  {
+   "big": "14.3%",
+   "label": "Manufacturing output growth in October"
+  },
+  {
+   "big": "23",
+   "label": "Manufacturing industry groups that recorded positive growth"
+  },
+  {
+   "big": "30.8%",
+   "label": "Growth in electrical equipment, the top contributor"
+  }
+ ],
+ "diaspora_bullets": [
+  "All 23 manufacturing groups grew for the first time since January 2025",
+  "Capital goods rose 22.5% and consumer durables 21.4% in October"
+ ],
+ "key_entities": [
+  "Index of Industrial Production",
+  "Ministry of Statistics and Programme Implementation",
+  "MoSPI",
+  "National Statistics Office"
+ ],
+ "news_summary": "India's Index of Industrial Production grew 13.2% year-on-year in October 2026, with manufacturing up 14.3% and all 23 manufacturing industry groups recording positive growth.",
+ "payoff": "The October figures are quick estimates and will be revised; the November IIP data is scheduled for release on December 28, 2026.",
+ "versus": "",
+ "story_mood": "celebratory"
+}

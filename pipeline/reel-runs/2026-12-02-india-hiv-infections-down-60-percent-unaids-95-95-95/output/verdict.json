@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "india-hiv-infections-down-60-percent-unaids-95-95-95",
+  "name": "india-hiv-infections-down-60-percent-unaids-95-95-95",
+  "script": "reel-runs/2026-12-02-india-hiv-infections-down-60-percent-unaids-95-95-95/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

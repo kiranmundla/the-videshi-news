@@ -1,0 +1,38 @@
+[
+  {
+    "id": "c24aa6b6-4733-46a9-8e13-e09180b374b7",
+    "headline": "Cerebras Shares Surge 25% as Nvidia Partnership Turns Rival Into Ally",
+    "slug": "cerebras-shares-surge-nvidia-partnership-agentic-inference",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "d508c8f5-fbab-40c1-9f55-dc60d7a48526",
+    "headline": "BlackRock Stays Overweight on India for 2027, Calls Market a Genuine Diversifier",
+    "slug": "blackrock-overweight-india-2027-outlook-diversifier",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The BlackRock Investment Institute said it is strategically overweight on Indian\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "d06f05cb-fcd6-4482-bf96-a454fc4fea7a",
+    "headline": "AWS re:Invent 2026: Ergo Model, Trainium3SR and Agent Guardrails Lead Day Two",
+    "slug": "aws-reinvent-2026-ergo-trainium3sr-agent-launches",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "e44c0669-2016-41a3-bcde-58b28bf97e60",
+    "headline": "Lok Sabha Passes Delimitation and Women's Quota Bills by 363 Votes to 166",
+    "slug": "lok-sabha-passes-delimitation-womens-quota-bills-363-166",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

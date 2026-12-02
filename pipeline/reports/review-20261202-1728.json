@@ -1,0 +1,40 @@
+[
+  {
+    "id": "761621c8-6f00-454d-bebf-55cf0c534717",
+    "headline": "FICCI Pitches LTCG Tax Cut for Foreign Investors, With an STT Offset",
+    "slug": "ficci-ltcg-tax-cut-foreign-investors-stt-offset-budget-2027",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "ca75e694-3455-478b-af89-4d5b7f765d2c",
+    "headline": "WhatsApp Resists India's SIM-Binding Rule as December 31 Deadline Nears",
+    "slug": "whatsapp-resists-india-sim-binding-rule-december-31-deadline",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "329ac4a9-8ffa-406e-a588-6c7e5aff617b",
+    "headline": "LNG Tanker MT Glasgow Hit by Projectile in Hormuz; Two Indian Seafarers Safe",
+    "slug": "lng-tanker-mt-glasgow-projectile-hormuz-indian-seafarers-safe",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "74fa73ac-8ba8-41f1-84b8-07bd957da555",
+    "headline": "Sikh Clerk, 64, Beaten for About 13 Minutes in Dallas; Family Seeks Hate-Crime P",
+    "slug": "sikh-clerk-beaten-13-minutes-dallas-hate-crime-probe",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

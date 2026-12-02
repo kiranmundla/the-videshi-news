@@ -1,0 +1,37 @@
+{
+ "hook_line": "AUSTRALIA ADDS A$1,500 ONSHORE VISA CHARGE",
+ "hook_stat": {
+  "big": "A$7,250",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Cost of a first Temporary Graduate visa for the main applicant"
+ },
+ "stats": [
+  {
+   "big": "A$1,500",
+   "label": "New onshore application charge, charged per person"
+  },
+  {
+   "big": "A$4,000",
+   "label": "Onshore Student visa, up from A$2,500"
+  },
+  {
+   "big": "A$13,210",
+   "label": "Onshore Partner visa, up from A$11,710"
+  }
+ ],
+ "diaspora_bullets": [
+  "Indian students and graduates in Australia face A$1,500 more per person",
+  "Graduates cannot avoid it — the subclass 485 can only be lodged onshore"
+ ],
+ "key_entities": [
+  "Australia",
+  "Temporary Graduate visa",
+  "subclass 485",
+  "Student visa",
+  "Department of Home Affairs"
+ ],
+ "news_summary": "Australia has added an A$1,500 onshore application charge for visa applications lodged in Australia on or after 28 November 2026, covering graduate, student, partner and family visas.",
+ "payoff": "Nothing in the regulations changes eligibility rules — only the price of applying from inside Australia.",
+ "versus": "",
+ "story_mood": "practical"
+}

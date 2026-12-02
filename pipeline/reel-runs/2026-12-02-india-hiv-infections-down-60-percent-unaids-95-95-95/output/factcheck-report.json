@@ -1,0 +1,293 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "india-hiv-infections-down-60-percent-unaids-95-95-95",
+  "verdict": "fail",
+  "held_claims": [
+    "llm_layer_unavailable: unparseable LLM response: 'choices'"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "INDIA CUTS NEW HIV INFECTIONS 60.6% SINCE 2010",
+      "numbers": [
+        60.6,
+        2010.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2010
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "India has recorded a 60.6 per cent decline in new HIV infections and an 89.1 per cent fall in AIDS-related deaths since 2010, according to the India HIV Mid-Term Estimates 2026 released on World AIDS Day.",
+      "numbers": [
+        60.6,
+        89.1,
+        2010.0,
+        2026.0
+      ],
+      "entities": [
+        "India HIV Mid-Term Estimates",
+        "World AIDS Day"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2010,
+          2026
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "60.6%",
+      "numbers": [
+        60.6
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Decline in new HIV infections in India since 2010, per the India HIV Mid-Term Estimates 2026",
+      "numbers": [
+        2010.0,
+        2026.0
+      ],
+      "entities": [
+        "India HIV Mid-Term Estimates"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2010,
+          2026
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "89.1%",
+      "numbers": [
+        89.1
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Fall in AIDS-related deaths in India since 2010",
+      "numbers": [
+        2010.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2010
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "94.3-91.5-96.4",
+      "numbers": [
+        91.5,
+        94.3,
+        96.4
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "India's standing against the UNAIDS 95-95-95 targets",
+      "numbers": [
+        95.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "0.18%",
+      "numbers": [
+        0.18
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Adult HIV prevalence, down from 0.32 per cent in 2010",
+      "numbers": [
+        0.32,
+        2010.0
+      ],
+      "entities": [
+        "Adult HIV"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2010
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Annual HIV testing rose from 2.67 crore in 2014-15 to 6.39 crore in 2025-26",
+      "numbers": [
+        2.67,
+        6.39,
+        15.0,
+        26.0,
+        2014.0,
+        2025.0,
+        26700000.0,
+        63900000.0
+      ],
+      "entities": [
+        "Annual HIV"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2014,
+          2025
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Treatment is free and lifelong at government facilities under the Test and Treat policy in place since 2017",
+      "numbers": [
+        2017.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2017
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The government reaffirmed its goal of ending AIDS as a public health threat by 2030.",
+      "numbers": [
+        2030.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2030
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "UNAIDS",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "India HIV Mid-Term Estimates 2026",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "National AIDS Control Organisation",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": false,
+    "error": "unparseable LLM response: 'choices'",
+    "cost_usd": 0.0,
+    "rounds": 0,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

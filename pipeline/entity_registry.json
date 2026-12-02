@@ -31808,6 +31808,170 @@
    "resolved_confidence": "low",
    "resolved_context": "India to Host Canada in Davis Cup Qualifiers First Round in February 2027   <div class=\"key-takeaways\"><ul>\n<li>India will host Canada in the first round of the 2027 Davis Cup Qualifiers, with the tie to be played on February 5-6 or February 6-7, 2027, at a venue in India that the All India Tennis Association has yet to confirm.</li>\n<li>Canada are the eighth seeds and are ranked No. 8 in the worl",
    "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'India to Host Canada in Davis Cup Qualifiers First Round in February 2027   <div class=\"key-takeaways\"><ul>\\n<li>India will host Canada in the first round of the 2027 Davis Cup Qualifiers, with the tie'; description: 1997 edition of the Fed Cup World Group"
+  },
+  {
+   "name": "Joint United Nations Programme on HIV/AIDS",
+   "aliases": [
+    "UNAIDS",
+    "Joint United Nations Programme on HIV/AIDS",
+    "United Nations Joint Programme on HIV and AIDS Secretariat (UNAIDS)"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q588982",
+   "p18_file": "UNAIDS building Geneva, Switzerland.JPG",
+   "p18_quality": 1944,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India Cuts New HIV Infections 60.6% Since 2010, Closing In on UNAIDS Targets   India's current UNAIDS 95-95-95 progress stands at 94.3-91.5-96.4, surpassing the third benchmark.   \n India has recorded a 60.6 per cent decline in new HIV infections and an 89.1 per cent fall in AIDS-related deaths since 2010, according to the India HIV Mid-Term Estimates 2026 released on World AIDS Day. \n India's pro",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"India Cuts New HIV Infections 60.6% Since 2010, Closing In on UNAIDS Targets   India's current UNAIDS 95-95-95 progress stands at 94.3-91.5-96.4, surpassing the third benchmark.   \\n India has recorded\"; description: United Nations organization"
+  },
+  {
+   "name": "World AIDS Day",
+   "aliases": [
+    "World AIDS Day"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q192373",
+   "p18_file": "Red Ribbon.svg",
+   "p18_quality": 744,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India Cuts New HIV Infections 60.6% Since 2010, Closing In on UNAIDS Targets   India's current UNAIDS 95-95-95 progress stands at 94.3-91.5-96.4, surpassing the third benchmark.   \n India has recorded a 60.6 per cent decline in new HIV infections and an 89.1 per cent fall in AIDS-related deaths since 2010, according to the India HIV Mid-Term Estimates 2026 released on World AIDS Day. \n India's pro",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"India Cuts New HIV Infections 60.6% Since 2010, Closing In on UNAIDS Targets   India's current UNAIDS 95-95-95 progress stands at 94.3-91.5-96.4, surpassing the third benchmark.   \\n India has recorded\"; description: world day"
+  },
+  {
+   "name": "printed circuit board",
+   "aliases": [
+    "PCB",
+    "printed circuit board",
+    "bare PCB",
+    "board",
+    "circuit board",
+    "printed wiring board",
+    "PWB"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q173350",
+   "p18_file": "Aurora 2ch mixer board arrived (2009-07-28 11.20.55 by c-g.).jpg",
+   "p18_quality": 2304,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Naqvi to India: 'If They Take One Step Forward, We Will Take Two'   PCB chairman Mohsin Naqvi urged India to keep politics out of cricket during meetings in Dubai.    PCB chairman Mohsin Naqvi said in Dubai that he has told Indian counterparts at ICC and ACC meetings, repeatedly, to let cricket remain cricket.  On bilateral ties, Naqvi said Pakistan will respond in kind: \"If they take one step for",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Naqvi to India: 'If They Take One Step Forward, We Will Take Two'   PCB chairman Mohsin Naqvi urged India to keep politics out of cricket during meetings in Dubai.    PCB chairman Mohsin Naqvi said in\"; description: board to support and connect electronic components"
+  },
+  {
+   "name": "Mohsin Raza Naqvi",
+   "aliases": [
+    "Mohsin Naqvi",
+    "Mohsin Raza Naqvi"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q116298669",
+   "p18_file": "Mohsin Raza Naqvi.jpg",
+   "p18_quality": 1380,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Naqvi to India: 'If They Take One Step Forward, We Will Take Two'   PCB chairman Mohsin Naqvi urged India to keep politics out of cricket during meetings in Dubai.    PCB chairman Mohsin Naqvi said in Dubai that he has told Indian counterparts at ICC and ACC meetings, repeatedly, to let cricket remain cricket.  On bilateral ties, Naqvi said Pakistan will respond in kind: \"If they take one step for",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Naqvi to India: 'If They Take One Step Forward, We Will Take Two'   PCB chairman Mohsin Naqvi urged India to keep politics out of cricket during meetings in Dubai.    PCB chairman Mohsin Naqvi said in\"; description: Pakistani politician and media mogul (born 1978)"
+  },
+  {
+   "name": "Pakistan Cricket Board",
+   "aliases": [
+    "Pakistan Cricket Board",
+    "PCB"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q927325",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Naqvi to India: 'If They Take One Step Forward, We Will Take Two'   Naqvi stated Pakistan will respond reciprocally if India takes steps to resume bilateral cricket ties.    PCB chairman Mohsin Naqvi said in Dubai that he has told Indian counterparts at ICC and ACC meetings, repeatedly, to let cricket remain cricket.  On bilateral ties, Naqvi said Pakistan will respond in kind: \"If they take one s",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Naqvi to India: 'If They Take One Step Forward, We Will Take Two'   Naqvi stated Pakistan will respond reciprocally if India takes steps to resume bilateral cricket ties.    PCB chairman Mohsin Naqvi \"; description: sports organization"
+  },
+  {
+   "name": "Men's Asian Champions Trophy",
+   "aliases": [
+    "Men's Asian Champions Trophy",
+    "Asian Hockey Champions Trophy"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4806660",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India Come From Behind to Beat Japan 4-1, Win Sixth Asian Champions Trophy   India won the Asian Champions Trophy final 4-1 against Japan.    India beat Japan 4-1 in the Men's Asian Champions Trophy final in Mohali on Thursday, November 5, 2026, to win the title for a record sixth time.  Japan led from the third minute through Kazumasa Matsumoto; Shilanand Lakra equalised in the 42nd minute before",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"India Come From Behind to Beat Japan 4-1, Win Sixth Asian Champions Trophy   India won the Asian Champions Trophy final 4-1 against Japan.    India beat Japan 4-1 in the Men's Asian Champions Trophy f\"; description: Field hockey championship"
+  },
+  {
+   "name": "Ron DeSantis",
+   "aliases": [
+    "DeSantis",
+    "Ron DeSantis",
+    "Ronald Dion DeSantis",
+    "Ronald D. DeSantis",
+    "Ronald DeSantis",
+    "Gov. DeSantis",
+    "Governor DeSantis"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3105215",
+   "p18_file": "Ron DeSantis 113th Congress.jpg",
+   "p18_quality": 675,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "DeSantis Blames Midterm Rout on GOP Failure to 'Shut Off H-1B Visas'   DeSantis blames GOP midterm losses on failure to address H-1B visa issues.    Florida Governor Ron DeSantis blamed Senate Republicans for the party's midterm defeat, asking why they had not acted to \"shut off H-1B visas\" or codify President Trump's immigration executive orders while Republicans held Congress.  Republicans lost ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"DeSantis Blames Midterm Rout on GOP Failure to 'Shut Off H-1B Visas'   DeSantis blames GOP midterm losses on failure to address H-1B visa issues.    Florida Governor Ron DeSantis blamed Senate Republi\"; description: American politician (born 1978)"
+  },
+  {
+   "name": "Trabzon Airport",
+   "aliases": [
+    "LTCG",
+    "Trabzon Airport",
+    "TZX",
+    "Trabzon"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1169859",
+   "p18_file": "Trabzon Air Base Karakas-1.jpg",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "FICCI Pitches LTCG Tax Cut for Foreign Investors, With an STT Offset   <div class=\"key-takeaways\"><ul>\n<li>FICCI, under new president Vijay Sankar, has suggested reducing long-term capital gains (LTCG) tax for foreign investors in the Union Budget 2027-28, with a higher securities transaction tax (STT) if needed to offset the revenue loss.</li>\n<li>The twist in this pitch: Sankar cautioned that ta",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'FICCI Pitches LTCG Tax Cut for Foreign Investors, With an STT Offset   <div class=\"key-takeaways\"><ul>\\n<li>FICCI, under new president Vijay Sankar, has suggested reducing long-term capital gains (LTCG'; description: airport near the city of Trabzon in the eastern Black Sea region of Turkey"
   }
  ]
 }

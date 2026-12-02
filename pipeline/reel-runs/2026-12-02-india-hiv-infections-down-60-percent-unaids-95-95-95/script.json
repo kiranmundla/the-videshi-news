@@ -1,0 +1,22 @@
+{
+ "hook_line": "INDIA CUTS NEW HIV INFECTIONS 60.6% SINCE 2010",
+ "hook_stat": {
+  "big": "60.6%",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Decline in new HIV infections in India since 2010, per the India HIV Mid-Term Estimates 2026"
+ },
+ "stats": [
+  {"big": "89.1%", "label": "Fall in AIDS-related deaths in India since 2010"},
+  {"big": "94.3-91.5-96.4", "label": "India's standing against the UNAIDS 95-95-95 targets"},
+  {"big": "0.18%", "label": "Adult HIV prevalence, down from 0.32 per cent in 2010"}
+ ],
+ "diaspora_bullets": [
+  "Annual HIV testing rose from 2.67 crore in 2014-15 to 6.39 crore in 2025-26",
+  "Treatment is free and lifelong at government facilities under the Test and Treat policy in place since 2017"
+ ],
+ "key_entities": ["UNAIDS", "India HIV Mid-Term Estimates 2026", "National AIDS Control Organisation"],
+ "news_summary": "India has recorded a 60.6 per cent decline in new HIV infections and an 89.1 per cent fall in AIDS-related deaths since 2010, according to the India HIV Mid-Term Estimates 2026 released on World AIDS Day.",
+ "payoff": "The government reaffirmed its goal of ending AIDS as a public health threat by 2030.",
+ "versus": "",
+ "story_mood": "celebratory"
+}

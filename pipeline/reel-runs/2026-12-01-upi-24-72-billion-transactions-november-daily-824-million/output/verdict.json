@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "upi-24-72-billion-transactions-november-daily-824-million",
+  "name": "upi-24-72-billion-transactions-november-daily-824-million",
+  "script": "reel-runs/2026-12-01-upi-24-72-billion-transactions-november-daily-824-million/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

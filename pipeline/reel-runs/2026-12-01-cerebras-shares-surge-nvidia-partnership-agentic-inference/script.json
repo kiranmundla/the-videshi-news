@@ -1,0 +1,37 @@
+{
+ "hook_line": "CEREBRAS SHARES SURGE 25% AS NVIDIA PARTNERSHIP TURNS RIVAL INTO ALLY",
+ "hook_stat": {
+  "big": "25%",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Cerebras shares rose in Tuesday trading, on track for their best session since its May listing"
+ },
+ "stats": [
+  {
+   "big": "25%",
+   "label": "Rise in Cerebras shares in Tuesday trading"
+  },
+  {
+   "big": "$185",
+   "label": "Cerebras IPO price; the stock had fallen about 46% from it by Monday's close"
+  },
+  {
+   "big": "$24.19 BILLION",
+   "label": "Cerebras market value cited by Reuters before the rally's gains"
+  }
+ ],
+ "diaspora_bullets": [
+  "Nvidia's GB300 NVL72 racks handle prompt processing, while Cerebras' CS-3 systems handle token generation",
+  "The joint solution is expected to be available through Cerebras Cloud this year, and deployments in customer data centers have begun"
+ ],
+ "key_entities": [
+  "Cerebras",
+  "Nvidia",
+  "Cerebras Systems",
+  "GB300",
+  "CS-3"
+ ],
+ "news_summary": "Cerebras Systems and Nvidia announced a multiyear collaboration pairing Nvidia GB300 NVL72 racks for prompt processing with Cerebras CS-3 systems for token generation, coordinated by Nvidia's Dynamo software.",
+ "payoff": "The 2027 roadmap extends the design to Nvidia's Vera Rubin systems and Cerebras' CS-4 and CS-5.",
+ "versus": "",
+ "story_mood": "celebratory"
+}

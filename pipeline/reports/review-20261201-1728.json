@@ -1,0 +1,38 @@
+[
+  {
+    "id": "7e978e46-2f3b-4ead-8dd6-7834150846a5",
+    "headline": "BCCI Scraps 9am SMAT Starts in Nagpur Over Dew and Dampness",
+    "slug": "bcci-scraps-9am-smat-starts-nagpur-dew",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "e3051f84-83ba-4c0b-a654-8ba2c21cbc71",
+    "headline": "Chelmsford to Host First Test as Ireland Face Bangladesh in May 2027",
+    "slug": "chelmsford-first-test-ireland-bangladesh-may-2027",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The venue will host its first Test match, Ireland v Bangladesh, in May 2027.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "fe3af243-bca7-4173-a11c-418745f71ede",
+    "headline": "Tacit Raises $93.5M for Headphones That Turn Silent Lip-Syncing Into Text",
+    "slug": "tacit-raises-93-5m-silent-speech-headphones",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "0051cdd5-f9bf-43c7-b774-c0509aca503e",
+    "headline": "From Gaming Chips to an AI Giant Worth About $3.6 Trillion",
+    "slug": "nvidia-gaming-chips-ai-giant-rise-in-numbers",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

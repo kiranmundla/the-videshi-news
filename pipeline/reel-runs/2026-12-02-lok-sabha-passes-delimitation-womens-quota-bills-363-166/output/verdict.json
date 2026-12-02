@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "lok-sabha-passes-delimitation-womens-quota-bills-363-166",
+  "name": "lok-sabha-passes-delimitation-womens-quota-bills-363-166",
+  "script": "reel-runs/2026-12-02-lok-sabha-passes-delimitation-womens-quota-bills-363-166/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

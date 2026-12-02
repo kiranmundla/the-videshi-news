@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3a177d07-e5e5-46fa-a942-70e07d0f74c9",
+    "headline": "Nita Ambani Returns to Bharatanatyam Stage at NMACC's Civilization to Nation Ope",
+    "slug": "nita-ambani-bharatanatyam-nmacc-civilization-to-nation",
+    "category": "lifestyle-health",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'She performed at the opening of the new season of The Great Indian Musical: Civi\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "b0d49c0d-4ca3-4739-9e31-3221bac59115",
+    "headline": "UPI Clocks 24.72 Billion Transactions in November as Daily Average Rises to 824 ",
+    "slug": "upi-24-72-billion-transactions-november-daily-824-million",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'UPI processed 24.72 billion transactions worth Rs 31.13 lakh crore in November 2\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "7c6a47f2-6091-4050-9767-d4b6c4ec3820",
+    "headline": "India Leads Soket AI's $27 Million Seed Round After VCs Balked at Model Ambition",
+    "slug": "soket-ai-27-million-seed-indiaai-mission-eka-1",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Bengaluru startup has closed a $27 million seed round led by the government'\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "d64129ec-7c00-45eb-a9f7-38b6ad593b97",
+    "headline": "UAE in Advanced Talks to Buy About $800 Million of BrahMos Missiles From India",
+    "slug": "uae-advanced-talks-brahmos-800-million-india-reuters",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The UAE is now in advanced talks to buy at least five BrahMos systems in a deal \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "446b7850-a152-41ec-b90e-70eb3b2469b4",
+    "headline": "TerraFirma Raises $290 Million to Put Robot Pilots on More Bulldozers",
+    "slug": "terrafirma-raises-290-million-series-b-robotic-construction",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "2520a2c5-ef7f-4412-8d98-50153c63dd67",
+    "headline": "Nvidia CFO Says Growth Plans 'Completely Still Intact' as Huang Faces Congress",
+    "slug": "nvidia-cfo-kress-growth-plans-intact-huang-congress",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'CFO Colette Kress said on Tuesday that the chipmaker's growth plans remain intac\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "62293990-e63e-4395-ac0a-96dbd7d434f3",
+    "headline": "Warren Buffett, the 'Oracle of Omaha' Who Built Berkshire Hathaway, Dies at 96",
+    "slug": "warren-buffett-oracle-of-omaha-dies-96-berkshire-hathaway",
+    "category": "nri-world",
+    "structural_issues": [
+      "Inline caption names venue 'Kansas School' not supported by the image file name (Warren_Buffett_KU_Visit.jpg\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "1f891dab-b294-4680-86f7-80389ee447cd",
+    "headline": "Wisconsin Infant Dies of Congenital Measles, the State's Fourth Death in Its Out",
+    "slug": "wisconsin-infant-congenital-measles-fourth-death-outbreak",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

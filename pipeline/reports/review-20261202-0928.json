@@ -1,0 +1,42 @@
+[
+  {
+    "id": "8aef6c5f-b3d0-4ad9-9619-3d9129648084",
+    "headline": "Maruti Outsells Mahindra in SUVs in November, a First This Financial Year",
+    "slug": "maruti-outsells-mahindra-suv-november-first-fy27",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "2ba4fed3-c8b6-47f7-9695-35ea64476a5f",
+    "headline": "Oil Jumps Nearly 5% on Report Israel Came 'a Step Away' From Striking Iran",
+    "slug": "oil-jumps-israel-step-away-striking-iran-report",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "2e7a8bc8-d63d-4861-ba18-217ebec2b5da",
+    "headline": "India Cuts New HIV Infections 60.6% Since 2010, Closing In on UNAIDS Targets",
+    "slug": "india-hiv-infections-down-60-percent-unaids-95-95-95",
+    "category": "lifestyle-health",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'India reported a 60.6 per cent decline in new HIV infections since 2010 in estim\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "34342248-6fcf-4ca4-b477-1ca400d74a49",
+    "headline": "Trump Hails Tariffs as US Proposes Duties of Up to 25% on Indian Goods",
+    "slug": "trump-tariffs-ustr-proposes-up-to-25-percent-indian-goods",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

@@ -1,0 +1,36 @@
+{
+ "hook_line": "UPI CLOCKS 24.72 BILLION TRANSACTIONS IN NOVEMBER",
+ "hook_stat": {
+  "big": "824 MILLION",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Average UPI transactions a day in November, up from 822 million in October"
+ },
+ "stats": [
+  {
+   "big": "24.72 BILLION",
+   "label": "UPI transactions processed in November"
+  },
+  {
+   "big": "Rs 31.13 LAKH CRORE",
+   "label": "Value of UPI transactions in November"
+  },
+  {
+   "big": "21%",
+   "label": "Year-on-year growth in UPI transaction volume"
+  }
+ ],
+ "diaspora_bullets": [
+  "UPI is now accepted in 11 countries, with Uzbekistan the latest",
+  "The UAE, Singapore and France are among the countries where UPI works at the till"
+ ],
+ "key_entities": [
+  "UPI",
+  "NPCI",
+  "National Payments Corporation of India",
+  "Reserve Bank of India"
+ ],
+ "news_summary": "UPI processed 24.72 billion transactions worth Rs 31.13 lakh crore in November, according to NPCI data, with the daily average rising to 824 million despite easing from October's record of 25.47 billion.",
+ "payoff": "December's print will show whether the daily average holds above October's level once the festive season is fully behind the data.",
+ "versus": "",
+ "story_mood": "celebratory"
+}
