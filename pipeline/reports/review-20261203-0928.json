@@ -1,0 +1,40 @@
+[
+  {
+    "id": "a0f4fd36-4958-4396-b1fc-7448571c9692",
+    "headline": "Razorpay Files Updated IPO Papers With Rs 2,700 Crore Fresh Issue and Investor S",
+    "slug": "razorpay-updated-ipo-papers-2700-crore-fresh-issue-ofs",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "4e2c5bbd-a08a-419d-8866-336afacd6d71",
+    "headline": "FDA Approves First New Early Breast Cancer Hormone Therapy in Over 20 Years",
+    "slug": "fda-approves-wilserdly-giredestrant-early-breast-cancer",
+    "category": "lifestyle-health",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The FDA has approved Wilserdly (giredestrant) as a new hormone therapy for early\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "efec8b1f-67ed-4031-baa1-ba60d12f8030",
+    "headline": "BJP MLA's Son Arrested After RTI Activist Shot Dead at Bidar Wedding",
+    "slug": "bjp-mla-son-arrested-rti-activist-shot-dead-bidar-wedding",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "79a1c872-9fd3-4f7a-a743-08f3521cc079",
+    "headline": "Debris From Intercepted Houthi Missile Injures Four at Riyadh Office Tower",
+    "slug": "debris-intercepted-houthi-missile-injures-four-riyadh-tower",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

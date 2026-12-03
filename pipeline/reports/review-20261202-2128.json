@@ -1,0 +1,38 @@
+[
+  {
+    "id": "f808eec8-6367-4388-8df1-977e612708eb",
+    "headline": "UK Universities Ask Watchdog to Inspect Home Office as Student Visa Refusals Soa",
+    "slug": "uk-universities-watchdog-home-office-student-visa-refusals",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "dd2ac337-4f7c-424b-b555-7a28b471afcd",
+    "headline": "Azim Premji Commits $1.5 Billion to Premji Invest's Fund V for AI and Hardware B",
+    "slug": "premji-invest-1-5-billion-fund-v-ai-hardware",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Premji has committed $1.5 billion from his endowment to Premji Invest's Fund V, \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "cd05dc76-f14f-49dc-9282-86fd8f1bfbd8",
+    "headline": "India to Open Women's Champions Trophy 2027 Against England in Mumbai on Februar",
+    "slug": "india-england-open-womens-champions-trophy-2027-schedule",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'India open the tournament against England at Mumbai's Brabourne Stadium on Febru\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "473bb6f2-5ce4-41b6-aef8-641bda6111ec",
+    "headline": "Google's Gemini 4 Live Starts Talking in 0.39 Seconds and Translates Over 70 Lan",
+    "slug": "google-gemini-4-live-voice-translate-launch",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

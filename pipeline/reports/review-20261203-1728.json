@@ -1,0 +1,40 @@
+[
+  {
+    "id": "8b835691-ead3-4147-8536-5b2e82c1e328",
+    "headline": "Madras High Court Lets Lakshmi Venu Sue Brother as TVS Partition Fight Moves For",
+    "slug": "lakshmi-venu-madras-high-court-sue-brother-tvs-partition",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The court granted Lakshmi Venu leave to sue her Singapore-based brother, Sudarsh\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "6d76bfc0-88dc-4a96-ae72-04fe9d625c35",
+    "headline": "Anthropic to Open Applied AI Lab in India in Early 2027 for Public-Benefit Proje",
+    "slug": "anthropic-applied-frontier-ai-lab-india-early-2027",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Anthropic announced on December 3, 2026, that it will open an applied frontier A\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "190bfe90-75c6-4143-8e92-94e3e77a6cb1",
+    "headline": "Warmer Winter Ahead: IMD Forecast Puts Himalayan Glaciers and Rabi Crops at Risk",
+    "slug": "imd-warmer-winter-glaciers-rabi-crops-el-nino",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "5f81251d-9910-4724-9c75-4ccfac8affe1",
+    "headline": "IPL 2027 Auction: 282 Players Shortlisted for 66 Slots in Goa on December 16",
+    "slug": "ipl-2027-auction-282-players-66-slots-goa-december-16",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

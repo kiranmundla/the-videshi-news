@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1ee4bf4e-06b8-4d6e-95a3-0f9d37f1b6ed",
+    "headline": "Tata Steel Scraps Rs 28,000-Crore APL Apollo Asset Sale, Cuts Stake Purchase",
+    "slug": "tata-steel-scraps-apl-apollo-asset-sale",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Tata Steel terminated its sale of its Colors and tubes businesses to APL Apollo,\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "f7f5ea74-65ca-4dc8-adc0-46a2caefdf04",
+    "headline": "Rohit Pawar Quits All NCP(SP) Posts Over Party's Delimitation Stand",
+    "slug": "rohit-pawar-quits-ncp-sp-posts-delimitation",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "0a04d995-a072-4a52-bc27-0cec8da68fd0",
+    "headline": "Groq Names Google Cloud Veteran Sachin Gupta as CEO After Yearlong Search",
+    "slug": "groq-names-sachin-gupta-ceo-google-cloud",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

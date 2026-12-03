@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "razorpay-updated-ipo-papers-2700-crore-fresh-issue-ofs",
+  "name": "razorpay-updated-ipo-papers-2700-crore-fresh-issue-ofs",
+  "script": "reel-runs/2026-12-03-razorpay-updated-ipo-papers-2700-crore-fresh-issue-ofs/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

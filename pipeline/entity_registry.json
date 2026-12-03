@@ -31972,6 +31972,428 @@
    "resolved_confidence": "high",
    "resolved_context": "FICCI Pitches LTCG Tax Cut for Foreign Investors, With an STT Offset   <div class=\"key-takeaways\"><ul>\n<li>FICCI, under new president Vijay Sankar, has suggested reducing long-term capital gains (LTCG) tax for foreign investors in the Union Budget 2027-28, with a higher securities transaction tax (STT) if needed to offset the revenue loss.</li>\n<li>The twist in this pitch: Sankar cautioned that ta",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'FICCI Pitches LTCG Tax Cut for Foreign Investors, With an STT Offset   <div class=\"key-takeaways\"><ul>\\n<li>FICCI, under new president Vijay Sankar, has suggested reducing long-term capital gains (LTCG'; description: airport near the city of Trabzon in the eastern Black Sea region of Turkey"
+  },
+  {
+   "name": "Universities UK",
+   "aliases": [
+    "Universities UK",
+    "Committee of Vice-Chancellors and Principals of the Universities of the United Kingdom",
+    "CVCP"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2495783",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "UK Universities Ask Watchdog to Inspect Home Office as Student Visa Refusals Soar   <div class=\"key-takeaways\"><ul>\n<li>Universities UK has asked the Independent Chief Inspector of Borders and Immigration to inspect the quality and consistency of Home Office student visa decisions, with a focus on credibility interviews.</li>\n<li>Refusals across one major compliance provider's university network r",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'UK Universities Ask Watchdog to Inspect Home Office as Student Visa Refusals Soar   <div class=\"key-takeaways\"><ul>\\n<li>Universities UK has asked the Independent Chief Inspector of Borders and Immigra'; description: advocacy organization for universities in the United Kingdom"
+  },
+  {
+   "name": "Brabourne Stadium",
+   "aliases": [
+    "Brabourne Stadium"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4786546",
+   "p18_file": "Brabourne.jpg",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India to Open Women's Champions Trophy 2027 Against England in Mumbai on February 14   <div class=\"key-takeaways\"><ul>\n<li>Hosts India open the inaugural ICC Women's Champions Trophy against England at Mumbai's Brabourne Stadium on Sunday, February 14, 2027, at 7:30 p.m. IST.</li>\n<li>The six-team T20 tournament — Australia, England, India, New Zealand, South Africa and Sri Lanka — runs February 1",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'India to Open Women\\'s Champions Trophy 2027 Against England in Mumbai on February 14   <div class=\"key-takeaways\"><ul>\\n<li>Hosts India open the inaugural ICC Women\\'s Champions Trophy against England a'; description: cricket ground in Mumbai in Western India"
+  },
+  {
+   "name": "Google AI Studio",
+   "aliases": [
+    "Google AI Studio"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q136556923",
+   "p18_file": "AI Studio's UI October 2025.png",
+   "p18_quality": 1919,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Google's Gemini 4 Live Starts Talking in 0.39 Seconds and Translates Over 70 Languages Live   <div class=\"key-takeaways\"><ul>\n<li>Google says Gemini 4 Live cuts time to first audio to 0.39 seconds — over three times faster than Gemini 3.8 Live, which took over a second.</li>\n<li>Gemini 4 Live Translate cuts the wait before live translation starts from over three seconds to under two seconds, acros",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Google\\'s Gemini 4 Live Starts Talking in 0.39 Seconds and Translates Over 70 Languages Live   <div class=\"key-takeaways\"><ul>\\n<li>Google says Gemini 4 Live cuts time to first audio to 0.39 seconds — o'; description: web-based IDE for prototyping with Google's generative AI models"
+  },
+  {
+   "name": "university",
+   "aliases": [
+    "Universities",
+    "university",
+    "universities",
+    "varsity"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3918",
+   "p18_file": "Raffael 058.jpg",
+   "p18_quality": 6045,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "UK Universities Ask Watchdog to Inspect Home Office as Student Visa Refusals Soar   <div class=\"key-takeaways\"><ul>\n<li>Universities UK has asked the Independent Chief Inspector of Borders and Immigration to inspect the quality and consistency of Home Office student visa decisions, with a focus on credibility interviews.</li>\n<li>Refusals across one major compliance provider's university network r",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'UK Universities Ask Watchdog to Inspect Home Office as Student Visa Refusals Soar   <div class=\"key-takeaways\"><ul>\\n<li>Universities UK has asked the Independent Chief Inspector of Borders and Immigra'; description: an institution of tertiary education and research which awards academic degrees in several academic disciplines"
+  },
+  {
+   "name": "Sachin Gupta",
+   "aliases": [
+    "Sachin Gupta"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7396738",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Groq Names Google Cloud Veteran Sachin Gupta as CEO After Yearlong Search   <div class=\"key-takeaways\"><ul><li>Groq appointed Sachin Gupta, most recently vice president and general manager of Google Cloud's Infrastructure and Solutions Group, as chief executive effective immediately on December 2, 2026.</li><li>Gupta becomes Groq's first permanent CEO since its non-exclusive licensing agreement wi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Groq Names Google Cloud Veteran Sachin Gupta as CEO After Yearlong Search   <div class=\"key-takeaways\"><ul><li>Groq appointed Sachin Gupta, most recently vice president and general manager of Google C'; description: Indian musician"
+  },
+  {
+   "name": "COVID-19",
+   "aliases": [
+    "NCP",
+    "COVID-19",
+    "coronavirus disease 2019",
+    "nCOVD-19",
+    "2019-nCoV acute respiratory disease",
+    "Novel Coronavirus Pneumonia",
+    "Covid-19",
+    "Severe Acute Respiratory Syndrome Coronavirus 2",
+    "Wuhan respiratory syndrome",
+    "severe acute respiratory syndrome type 2",
+    "nCOVD 19",
+    "CD-19",
+    "2019 novel coronavirus pneumonia",
+    "Wuhan pneumonia",
+    "COVID",
+    "COVID 19",
+    "Coronavirus disease 2019",
+    "nCOVD19",
+    "2019 NCP",
+    "COVID19",
+    "2019 novel coronavirus respiratory syndrome",
+    "seafood market pneumonia",
+    "SARS-CoV-2 infection",
+    "COVID-2019",
+    "WuRS"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q84263196",
+   "p18_file": "COVID-19-Longontsteking.jpg",
+   "p18_quality": 967,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Rohit Pawar Quits All NCP(SP) Posts Over Party's Delimitation Stand   Rohit Pawar resigned from all NCP(SP) organisational posts protesting the party's support for delimitation bills.    Rohit Pawar, the NCP(SP) MLA from Karjat-Jamkhed and grandnephew of party founder Sharad Pawar, resigned on December 2 from all his organisational posts — state general secretary and in-charge of all frontal organ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Rohit Pawar Quits All NCP(SP) Posts Over Party's Delimitation Stand   Rohit Pawar resigned from all NCP(SP) organisational posts protesting the party's support for delimitation bills.    Rohit Pawar, \"; description: contagious disease caused by SARS-CoV-2"
+  },
+  {
+   "name": "Azim Premji",
+   "aliases": [
+    "Azim Premji",
+    "Azim Hashim Premji",
+    "Azim H. Premji",
+    "Azim Premji Hasham",
+    "Azim Hasham"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q380152",
+   "p18_file": "Azim Premji - World Economic Forum Annual Meeting Davos 2009 (crop).jpg",
+   "p18_quality": 1904,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Azim Premji Commits $1.5 Billion to Premji Invest's Fund V for AI and Hardware Bets   Azim Premji committed $1.5 billion from his endowment to Premji Invest's new Fund V.   \n Azim Premji has committed $1.5 billion from his endowment to Premji Invest's Fund V, the firm's fifth fund since its US practice launched in 2014. \n Fund V unifies early-stage, growth and public investing in one evergreen poo",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Azim Premji Commits $1.5 Billion to Premji Invest's Fund V for AI and Hardware Bets   Azim Premji committed $1.5 billion from his endowment to Premji Invest's new Fund V.   \\n Azim Premji has committed\"; description: Indian business tycoon, investor, and philanthropist"
+  },
+  {
+   "name": "French defence",
+   "aliases": [
+    "French Defence",
+    "French defence",
+    "1. e4 e6"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q189253",
+   "p18_file": "French defence.png",
+   "p18_quality": 452,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Gukesh Presses With Black but Sindarov Holds Game 7 to Keep Two-Point Lead   \n<div class=\"key-takeaways\"><ul>\n<li>Game 7 of the FIDE World Chess Championship in Geneva ended in a draw after 48 moves, leaving challenger Javokhir Sindarov leading champion D Gukesh 4.5-2.5 at the halfway point of the 14-game match.</li>\n<li>Playing Black, Gukesh ditched his Berlin Defence for the French Defence and p",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Gukesh Presses With Black but Sindarov Holds Game 7 to Keep Two-Point Lead   \\n<div class=\"key-takeaways\"><ul>\\n<li>Game 7 of the FIDE World Chess Championship in Geneva ended in a draw after 48 moves, '; description: chess opening 1. e4 e6"
+  },
+  {
+   "name": "black",
+   "aliases": [
+    "Black",
+    "black",
+    "blackness"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q23445",
+   "p18_file": "Color icon black.svg",
+   "p18_quality": 300,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Gukesh Presses With Black but Sindarov Holds Game 7 to Keep Two-Point Lead   \n<div class=\"key-takeaways\"><ul>\n<li>Game 7 of the FIDE World Chess Championship in Geneva ended in a draw after 48 moves, leaving challenger Javokhir Sindarov leading champion D Gukesh 4.5-2.5 at the halfway point of the 14-game match.</li>\n<li>Playing Black, Gukesh ditched his Berlin Defence for the French Defence and p",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Gukesh Presses With Black but Sindarov Holds Game 7 to Keep Two-Point Lead   \\n<div class=\"key-takeaways\"><ul>\\n<li>Game 7 of the FIDE World Chess Championship in Geneva ended in a draw after 48 moves, '; description: color"
+  },
+  {
+   "name": "Sindarov",
+   "aliases": [
+    "Sindarov"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q138875607",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Gukesh Presses With Black but Sindarov Holds Game 7 to Keep Two-Point Lead   \n<div class=\"key-takeaways\"><ul>\n<li>Game 7 of the FIDE World Chess Championship in Geneva ended in a draw after 48 moves, leaving challenger Javokhir Sindarov leading champion D Gukesh 4.5-2.5 at the halfway point of the 14-game match.</li>\n<li>Playing Black, Gukesh ditched his Berlin Defence for the French Defence and p",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Gukesh Presses With Black but Sindarov Holds Game 7 to Keep Two-Point Lead   \\n<div class=\"key-takeaways\"><ul>\\n<li>Game 7 of the FIDE World Chess Championship in Geneva ended in a draw after 48 moves, '; description: family name"
+  },
+  {
+   "name": "Deepak P Patil",
+   "aliases": [
+    "Deepak Patil",
+    "Deepak P Patil"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q44170041",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "BJP MLA's Son Arrested After RTI Activist Shot Dead at Bidar Wedding   <div class=\"key-takeaways\"><ul>\n<li>Prateek Chauhan, son of BJP MLA and former minister Prabhu Chauhan, was arrested on Thursday with two others over the shooting of RTI activist Deepak Patil at a wedding in Aurad, Bidar district, on Wednesday evening.</li>\n<li>Patil, a former gram panchayat president from Chandori village, was",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'BJP MLA\\'s Son Arrested After RTI Activist Shot Dead at Bidar Wedding   <div class=\"key-takeaways\"><ul>\\n<li>Prateek Chauhan, son of BJP MLA and former minister Prabhu Chauhan, was arrested on Thursday '; description: researcher"
+  },
+  {
+   "name": "Razorpay",
+   "aliases": [
+    "Razorpay"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q109985545",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Razorpay Files Updated IPO Papers With Rs 2,700 Crore Fresh Issue and Investor Sell-Down   <div class=\"key-takeaways\"><ul>\n<li>Razorpay has filed an updated draft prospectus (UDRHP-I, dated December 2, 2026) for an IPO with a fresh issue of up to Rs 2,700 crore and an offer for sale of up to 30.64 crore shares.</li>\n<li>Tiger Global is the largest seller, offering up to 11.45 crore shares; co-foun",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Razorpay Files Updated IPO Papers With Rs 2,700 Crore Fresh Issue and Investor Sell-Down   <div class=\"key-takeaways\"><ul>\\n<li>Razorpay has filed an updated draft prospectus (UDRHP-I, dated December 2'; description: Indian payment gateway company"
+  },
+  {
+   "name": "Border–Gavaskar Trophy",
+   "aliases": [
+    "Border-Gavaskar Trophy",
+    "Border–Gavaskar Trophy"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3107265",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India Need 5-0 Sweep of Australia to Keep WTC Final Hopes Alive   <div class=\"key-takeaways\"><ul>\n<li>India's two-match Test series in New Zealand ended 0-0, leaving India fourth in the World Test Championship 2025-27 standings with 76 points from 13 matches and a points percentage of 48.72.</li>\n<li>India's only remaining series is five home Tests against Australia in the Border-Gavaskar Trophy i",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'India Need 5-0 Sweep of Australia to Keep WTC Final Hopes Alive   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s two-match Test series in New Zealand ended 0-0, leaving India fourth in the World Test Cha'; description: bilateral test series played between India and Australia"
+  },
+  {
+   "name": "Rohit Bhagat",
+   "aliases": [
+    "Rohit Bhagat"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q88338580",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Flipkart Names Rohit Bhagat Executive Chair and CEO From February 2027   <div class=\"key-takeaways\"><ul>\n<li>Flipkart has named Rohit Bhagat, former Asia-Pacific chairman of BlackRock and chair of the PhonePe board for nearly six years, as executive chair and CEO of Flipkart Group, effective late February 2027.</li>\n<li>Outgoing chief Kalyan Krishnamurthy's last day is December 4, 2026; chief prod",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Flipkart Names Rohit Bhagat Executive Chair and CEO From February 2027   <div class=\"key-takeaways\"><ul>\\n<li>Flipkart has named Rohit Bhagat, former Asia-Pacific chairman of BlackRock and chair of the'; description: researcher"
+  },
+  {
+   "name": "Kalyan Krishnamurthy",
+   "aliases": [
+    "Kalyan Krishnamurthy"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q142296811",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Flipkart Names Rohit Bhagat Executive Chair and CEO From February 2027   Outgoing CEO Kalyan Krishnamurthy leaves on December 4, 2026, after nearly a decade in charge.   \n Flipkart has named Rohit Bhagat, former Asia-Pacific chairman of BlackRock and chair of the PhonePe board for nearly six years, as executive chair and CEO of Flipkart Group, effective late February 2027. \n Outgoing chief Kalyan ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Flipkart Names Rohit Bhagat Executive Chair and CEO From February 2027   Outgoing CEO Kalyan Krishnamurthy leaves on December 4, 2026, after nearly a decade in charge.   \\n Flipkart has named Rohit Bha'; description: "
+  },
+  {
+   "name": "Venu Srinivasan",
+   "aliases": [
+    "Venu Srinivasan"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7920469",
+   "p18_file": "Venu Srinivasan TVS Motor Chairman.jpg",
+   "p18_quality": 1373,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Madras High Court Lets Lakshmi Venu Sue Brother as TVS Partition Fight Moves Forward   <div class=\"key-takeaways\"><ul>\n<li>The Madras High Court has granted Lakshmi Venu leave to sue her Singapore-based brother Sudarshan Venu in her partition suit over the Venu Srinivasan branch's joint family assets.</li>\n<li>Justice Hemant Chandangoudar held that the disputed property — shares in companies regis",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Madras High Court Lets Lakshmi Venu Sue Brother as TVS Partition Fight Moves Forward   <div class=\"key-takeaways\"><ul>\\n<li>The Madras High Court has granted Lakshmi Venu leave to sue her Singapore-bas'; description: Indian businessman"
+  },
+  {
+   "name": "Lakshmi Venu",
+   "aliases": [
+    "Lakshmi Venu"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q52144588",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Madras High Court Lets Lakshmi Venu Sue Brother as TVS Partition Fight Moves Forward   <div class=\"key-takeaways\"><ul>\n<li>The Madras High Court has granted Lakshmi Venu leave to sue her Singapore-based brother Sudarshan Venu in her partition suit over the Venu Srinivasan branch's joint family assets.</li>\n<li>Justice Hemant Chandangoudar held that the disputed property — shares in companies regis",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Madras High Court Lets Lakshmi Venu Sue Brother as TVS Partition Fight Moves Forward   <div class=\"key-takeaways\"><ul>\\n<li>The Madras High Court has granted Lakshmi Venu leave to sue her Singapore-bas'; description: Indian businesswoman"
+  },
+  {
+   "name": "Digital Green",
+   "aliases": [
+    "Digital Green"
+   ],
+   "type": "org",
+   "wikidata_qid": "Q17085188",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Anthropic to Open Applied AI Lab in India in Early 2027 for Public-Benefit Projects   <div class=\"key-takeaways\"><ul>\n<li>Anthropic announced on December 3 that it will start an applied frontier AI lab in India, expected to be operational in early 2027 — announced, not yet operating.</li>\n<li>A small team of local engineers will work with central and state government agencies, research institution",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Anthropic to Open Applied AI Lab in India in Early 2027 for Public-Benefit Projects   <div class=\"key-takeaways\"><ul>\\n<li>Anthropic announced on December 3 that it will start an applied frontier AI la'; description: organization"
+  },
+  {
+   "name": "player auction",
+   "aliases": [
+    "Player Auction",
+    "player auction"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q124818587",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "IPL 2027 Auction: 282 Players Shortlisted for 66 Slots in Goa on December 16   <div class=\"key-takeaways\"><ul>\n<li>282 players will go under the hammer at the TATA IPL 2027 Player Auction in Goa on December 16, competing for 66 available squad slots, including 25 reserved for overseas players.</li>\n<li>The pool, cut down from 1,220 registered players, has 208 Indians and 74 overseas players, inclu",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'IPL 2027 Auction: 282 Players Shortlisted for 66 Slots in Goa on December 16   <div class=\"key-takeaways\"><ul>\\n<li>282 players will go under the hammer at the TATA IPL 2027 Player Auction in Goa on De'; description: bidding to acauire a player for a team"
+  },
+  {
+   "name": "Ben Stokes",
+   "aliases": [
+    "Ben Stokes",
+    "Benjamin Andrew Stokes"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q4886521",
+   "p18_file": "BEN STOKES (11704837023) (cropped).jpg",
+   "p18_quality": 1793,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "IPL 2027 Auction: 282 Players Shortlisted for 66 Slots in Goa on December 16   <div class=\"key-takeaways\"><ul>\n<li>282 players will go under the hammer at the TATA IPL 2027 Player Auction in Goa on December 16, competing for 66 available squad slots, including 25 reserved for overseas players.</li>\n<li>The pool, cut down from 1,220 registered players, has 208 Indians and 74 overseas players, inclu",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'IPL 2027 Auction: 282 Players Shortlisted for 66 Slots in Goa on December 16   <div class=\"key-takeaways\"><ul>\\n<li>282 players will go under the hammer at the TATA IPL 2027 Player Auction in Goa on De'; description: cricketer (born 1991)"
+  },
+  {
+   "name": "prediction",
+   "aliases": [
+    "Forecast",
+    "prediction",
+    "forecast",
+    "prognosis"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q748250",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Warmer Winter Ahead: IMD Forecast Puts Himalayan Glaciers and Rabi Crops at Risk   <div class=\"key-takeaways\"><ul>\n<li>The IMD forecasts above-normal minimum temperatures over most of India from December 2026 to February 2027, with below-normal cold-wave duration across much of northwest, central and east India.</li>\n<li>Scientists in Uttarakhand warn that warmer winters mean snow may not stay on ",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Warmer Winter Ahead: IMD Forecast Puts Himalayan Glaciers and Rabi Crops at Risk   <div class=\"key-takeaways\"><ul>\\n<li>The IMD forecasts above-normal minimum temperatures over most of India from Decem'; description: statement about an uncertain event, which is often based upon knowledge, experience or speculation"
   }
  ]
 }

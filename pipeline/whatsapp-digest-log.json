@@ -558,5 +558,15 @@
     "quick_hit_count": 5,
     "deadline_count": 2,
     "chars": 2227
+  },
+  {
+    "type": "whatsapp-digest",
+    "sent_at": "2026-12-03T15:13:02.303723+00:00Z",
+    "subject": "WhatsApp digest \u2014 Dec 03 (ready to paste)",
+    "sent_to": "editor@thevideshi.com",
+    "top_story_slug": "uk-universities-watchdog-home-office-student-visa-refusals",
+    "quick_hit_count": 5,
+    "deadline_count": 2,
+    "chars": 2261
   }
 ]

@@ -1,0 +1,32 @@
+{
+ "hook_line": "UK UNIVERSITIES ASK WATCHDOG TO INSPECT HOME OFFICE AS STUDENT VISA REFUSALS SOAR",
+ "hook_stat": {
+  "big": "66%",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Rise in UK student visa refusals, to about 24,000 in the year ending September 2026"
+ },
+ "stats": [
+  {
+   "big": "44%",
+   "label": "Rise in refusals across one major compliance provider's university network in a year"
+  },
+  {
+   "big": "23%",
+   "label": "Fall in student visa grants to main applicants in the year ending September 2026"
+  }
+ ],
+ "diaspora_bullets": [
+  "The dispute affects international students applying for UK Student visas, including the large number of Indian applicants",
+  "The Home Office says nothing in the Student route rules has changed \u2014 but the genuine student test is being applied hard"
+ ],
+ "key_entities": [
+  "Universities UK",
+  "Home Office",
+  "Vivienne Stern",
+  "UK Visas and Immigration"
+ ],
+ "news_summary": "Universities UK has asked the Independent Chief Inspector of Borders and Immigration to inspect the quality and consistency of Home Office student visa decisions, with refusals up about 44% in a year across one major compliance provider's network, most tied to credibility interviews.",
+ "payoff": "Universities say unpredictable decisions, combined with the 5% refusal-rate licence threshold, are driving sponsors to withdraw sponsorship from students.",
+ "versus": "",
+ "story_mood": "serious"
+}

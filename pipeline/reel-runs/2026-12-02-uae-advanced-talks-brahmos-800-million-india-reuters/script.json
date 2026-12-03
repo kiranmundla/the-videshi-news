@@ -1,0 +1,36 @@
+{
+ "hook_line": "UAE IN TALKS FOR $800 MILLION OF BRAHMOS MISSILES FROM INDIA",
+ "hook_stat": {
+  "big": "$800 MILLION",
+  "eyebrow": "THE PRICE TAG",
+  "sub": "UAE in advanced talks to buy BrahMos missiles from India"
+ },
+ "stats": [
+  {
+   "big": "5",
+   "label": "BrahMos systems under discussion"
+  },
+  {
+   "big": "$375 MILLION",
+   "label": "Philippines contract from 2022"
+  },
+  {
+   "big": "$4 BILLION",
+   "label": "India's defence exports in the last financial year"
+  }
+ ],
+ "diaspora_bullets": [
+  "A Gulf state buying India's flagship missile system would deepen India-UAE security ties",
+  "The region is home to a large Indian expatriate population"
+ ],
+ "key_entities": [
+  "BrahMos",
+  "UAE",
+  "Reuters",
+  "Philippines"
+ ],
+ "news_summary": "The UAE is in advanced talks to buy at least five BrahMos supersonic cruise missile systems from India in a deal worth about $800 million, Reuters reports.",
+ "payoff": "If signed, it would be the largest BrahMos export deal yet.",
+ "versus": "",
+ "story_mood": "tense"
+}

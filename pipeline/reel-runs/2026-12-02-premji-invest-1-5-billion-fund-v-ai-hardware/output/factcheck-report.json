@@ -1,0 +1,251 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "premji-invest-1-5-billion-fund-v-ai-hardware",
+  "verdict": "fail",
+  "held_claims": [
+    "hook_stat.sub",
+    "llm_layer_unavailable: unparseable LLM response: 'choices'"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "AZIM PREMJI COMMITS $1.5 BILLION TO FUND V FOR AI AND HARDWARE BETS",
+      "numbers": [
+        1.5,
+        1500000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Azim Premji has committed $1.5 billion from his endowment to Premji Invest's Fund V, the firm's fifth fund, which will back artificial intelligence and hardware companies.",
+      "numbers": [
+        1.5,
+        1500000000.0
+      ],
+      "entities": [
+        "Azim Premji",
+        "Premji Invest's Fund V"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "$1.5 BILLION",
+      "numbers": [
+        1.5,
+        1500000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Azim Premji's endowment commitment to Premji Invest's Fund V",
+      "numbers": [],
+      "entities": [
+        "Azim Premji's",
+        "Premji Invest's Fund V"
+      ],
+      "deterministic": "fail",
+      "detail": {
+        "ungrounded_entities": [
+          "Azim Premji's"
+        ]
+      },
+      "verdicts": {
+        "deterministic": "fail"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "$600 MILLION",
+      "numbers": [
+        600.0,
+        600000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "A year Fund V could deploy across its portfolio",
+      "numbers": [],
+      "entities": [
+        "Fund V"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "25",
+      "numbers": [
+        25.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Companies the fund will back, from early stage to public",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "$900 MILLION",
+      "numbers": [
+        900.0,
+        900000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Allocation per fund for nine years, before Fund V raised it",
+      "numbers": [],
+      "entities": [
+        "Fund V"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Fund V will invest in AI infrastructure, applied AI, semiconductors and robotics",
+      "numbers": [],
+      "entities": [
+        "Fund V"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Premji Invest's profits grow the endowment behind the Azim Premji Foundation's education and healthcare work in India",
+      "numbers": [],
+      "entities": [
+        "Premji Invest's",
+        "Azim Premji Foundation's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Fund V's returns will be measured twice \u2014 against the market, and against the philanthropic work the endowment has to fund.",
+      "numbers": [],
+      "entities": [
+        "Fund V's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Azim Premji",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Premji Invest",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Sandesh Patnam",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Wipro",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": false,
+    "error": "unparseable LLM response: 'choices'",
+    "cost_usd": 0.0,
+    "rounds": 0,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

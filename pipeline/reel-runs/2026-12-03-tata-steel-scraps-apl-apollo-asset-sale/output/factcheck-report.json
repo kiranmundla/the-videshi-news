@@ -1,0 +1,215 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "tata-steel-scraps-apl-apollo-asset-sale",
+  "verdict": "fail",
+  "held_claims": [
+    "llm_layer_unavailable: unparseable LLM response: 'choices'"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "TATA STEEL SCRAPS APL APOLLO ASSET SALE",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Tata Steel's board on December 1 terminated both asset-sale agreements with APL Apollo Tubes \u2014 the Rs 16,300-crore sale of Tata Steel Colors and the transfer of its tubes business for up to Rs 11,700 crore.",
+      "numbers": [
+        1.0,
+        11700.0,
+        16300.0,
+        117000000000.0
+      ],
+      "entities": [
+        "Tata Steel's",
+        "APL Apollo Tubes",
+        "Tata Steel Colors"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "Rs 28,000 Cr",
+      "numbers": [
+        28000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Combined value of the Colors and tubes-business sales terminated by Tata Steel's board",
+      "numbers": [],
+      "entities": [
+        "Tata Steel's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "THE PRICE TAG",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "Rs 16,300 Cr",
+      "numbers": [
+        16300.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Sale of Tata Steel Colors to APL Apollo, terminated",
+      "numbers": [],
+      "entities": [
+        "Tata Steel Colors",
+        "APL Apollo"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "Rs 11,700 Cr",
+      "numbers": [
+        11700.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Tubes business transfer to APL Apollo, also terminated",
+      "numbers": [],
+      "entities": [
+        "APL Apollo"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Tata Steel keeps its Colors and tubes businesses",
+      "numbers": [],
+      "entities": [
+        "Tata Steel"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "APL Apollo shares rallied as much as 5.5% after the plan was scrapped",
+      "numbers": [
+        5.5
+      ],
+      "entities": [
+        "APL Apollo"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The mandatory open offer for up to 26% from public shareholders, at Rs 2,301.40 per share, goes ahead.",
+      "numbers": [
+        26.0,
+        2301.4
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "THE PRICE TAG",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Tata Steel",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "APL Apollo Tubes",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "T V Narendran",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": false,
+    "error": "unparseable LLM response: 'choices'",
+    "cost_usd": 0.0,
+    "rounds": 0,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}
