@@ -782,13 +782,16 @@
           "name": "Aiswarya Raj",
           "photo_url": ""
         }
-      ]
+      ],
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Mayan%2C_Chapter_1.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster_width": 273,
+      "poster_height": 365
     },
     {
       "title": "Maatrubhumi: May War Rest in Peace",
       "slug": "maatrubhumi-may-war-rest-in-peace-2026",
       "release_date": "2026-12-04",
-      "status": "coming_soon",
+      "status": "opening",
       "language": "Hindi",
       "director": "Apoorva Lakhia",
       "cast": [
