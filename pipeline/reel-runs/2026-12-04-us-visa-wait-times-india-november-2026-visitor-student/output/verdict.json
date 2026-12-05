@@ -1,0 +1,20 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "us-visa-wait-times-india-november-2026-visitor-student",
+  "name": "us-visa-wait-times-india-november-2026-visitor-student",
+  "script": "reel-runs/2026-12-04-us-visa-wait-times-india-november-2026-visitor-student/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[2].big",
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

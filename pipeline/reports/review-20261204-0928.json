@@ -1,0 +1,40 @@
+[
+  {
+    "id": "a94f1f88-25de-48dd-b1a2-1a4b4ad163c2",
+    "headline": "Indian Asylum Claims Reach 48,589 Across OECD Countries in 2025",
+    "slug": "indian-asylum-claims-oecd-2025-canada-italy-australia",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "9740f380-f2cc-4fa1-a3fc-43b89a1a865b",
+    "headline": "Telangana to Unveil 11 Policies Eyeing Rs 6.3 Lakh Crore in Investment",
+    "slug": "telangana-11-policies-6-3-lakh-crore-investment-summit",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "1afedd2d-1933-4074-b78b-1dfaac4fd056",
+    "headline": "At Least 15 Dead in Odisha's Balasore After Suspected Spurious Liquor",
+    "slug": "balasore-odisha-suspected-spurious-liquor-deaths",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "107670d6-fcce-4349-80b3-d7c7cd21a070",
+    "headline": "RBI Raises Repo Rate 50 Basis Points to 6% as Inflation Breaches 6%",
+    "slug": "rbi-raises-repo-rate-50-basis-points-6-percent-inflation",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eaddf687-1561-49d0-8f89-50d4a3892866",
+    "headline": "Tata Sons Sets Up Taskforce for a Listing Targeted Between June and August 2027",
+    "slug": "tata-sons-taskforce-listing-june-august-2027",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Tata Sons has set up a taskforce to prepare a stock-market listing targeted betw\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "ea8b132a-dc6a-4987-838e-a035059216e9",
+    "headline": "SpiceJet Operates No Scheduled Flights on Thursday as Cash Runs Out",
+    "slug": "spicejet-no-scheduled-flights-thursday-cash-crunch",
+    "category": "travel",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The airline operated no scheduled flights on Thursday, December 3, 2026, after e\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "4d136953-9a46-4a58-8483-ea072ee324fb",
+    "headline": "One UK Provider Sponsored 549 Students Who Later Claimed Asylum, Home Office Dat",
+    "slug": "uk-provider-549-students-asylum-claims-home-office-foi",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "568b8907-5c9b-45e0-911d-1cd5aba59dd3",
+    "headline": "Parliament Clears Delimitation Package as Rajya Sabha Votes 177-65 for 850-Seat ",
+    "slug": "parliament-clears-delimitation-package-rajya-sabha-850-seat-lok-sabha",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

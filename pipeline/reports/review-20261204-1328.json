@@ -1,0 +1,38 @@
+[
+  {
+    "id": "d8321bb1-2e19-4104-9e0b-07e18f3ef70a",
+    "headline": "Frisco Teen's Robotics Nonprofit Reaches Over 4,000 Children in 11 Countries",
+    "slug": "frisco-teen-aahana-basappa-robotics-nonprofit-4000-children",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Frisco senior founded the Bridge the Gap Robotics Foundation in June 2024; i\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "a4773efd-b66e-4d4c-bed9-3bf0742884e5",
+    "headline": "US Visitor Visa Waits in India Top Nine Months While Student Interviews Speed Up",
+    "slug": "us-visa-wait-times-india-november-2026-visitor-student",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "e6e01172-b387-432a-8d15-e439f0599bb7",
+    "headline": "RBI Lets NRIs and OCIs Buy Corporate Bonds Without Investment Limits From Januar",
+    "slug": "rbi-nri-oci-corporate-bonds-no-investment-limits-january-2027",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "5a65eab1-5240-4d64-843f-7ee553484189",
+    "headline": "Shah's 'Kathmullah' Remark in Rajya Sabha Sparks Opposition Demand for Apology",
+    "slug": "amit-shah-kathmullah-remark-rajya-sabha-opposition-apology",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

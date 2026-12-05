@@ -1,0 +1,42 @@
+[
+  {
+    "id": "03efc353-883b-44ec-bc03-517a6c55ff16",
+    "headline": "Indian-Origin Engineer Siddartha Khastgir Wins IMechE's Highest Annual Honour",
+    "slug": "siddartha-khastgir-imeche-james-clayton-prize",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "80f58c13-da38-4818-affe-2ceb097f1dcb",
+    "headline": "Bihar Calls December 7 Special Session to Ratify Delimitation, Women's Quota Bil",
+    "slug": "bihar-special-session-december-7-ratify-delimitation-womens-quota",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "fc390a67-cf15-4945-bcf6-7dbde99c816a",
+    "headline": "Dreamer Is a Label, Not a Status: DACA and the 2027 House Vote Explained",
+    "slug": "dreamer-daca-dream-act-2027-house-vote-explained",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "b6fc1e5c-3e1e-4437-b5e2-5716b5f05e70",
+    "headline": "Labor Watchdog Launches H-1B and PERM Audit on Fair Competition for US Workers",
+    "slug": "dol-inspector-general-h1b-perm-foreign-labor-visa-audit",
+    "category": "immigration",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'His office launched a Foreign Labor Visa Audit of the H-1B and PERM programs on \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

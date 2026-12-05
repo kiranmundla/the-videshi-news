@@ -1,0 +1,38 @@
+[
+  {
+    "id": "9a5b8680-a0b1-4e53-bf1d-3705f0eb5f76",
+    "headline": "US Judge Dismisses Bid to Sell Seized Oil Supertanker Skipper",
+    "slug": "judge-dismisses-bid-sell-seized-supertanker-skipper",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "f3341fb3-3c68-4de5-b818-52ff6a6c9f2d",
+    "headline": "Second Iranian Sea Drone Struck in Hormuz as IRGC Reports Tanker Explosion",
+    "slug": "us-strikes-second-iranian-sea-drone-hormuz-tanker-explosion",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The US military said the vessel was an Iranian sea drone attempting to lay mines\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "bce917df-13c0-4638-bb67-6d711cf8f1f9",
+    "headline": "INDIA Bloc Postpones Bhopal Rally Indefinitely After Allies Back Delimitation Bi",
+    "slug": "india-bloc-postpones-bhopal-rally-delimitation-cross-voting",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The bloc has now indefinitely postponed the follow-up Bhopal rally that was sche\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "45494745-bd63-4f97-b298-ed272ea68c80",
+    "headline": "India Gives Foreign Investors a Clearer Tax Playbook After Tiger Global Setback",
+    "slug": "india-tax-treaty-rule-75-tiger-global-foreign-investors",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

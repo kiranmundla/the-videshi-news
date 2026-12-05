@@ -1,0 +1,31 @@
+[
+  {
+    "id": "a38ecfce-3b02-476e-96b2-f8e55f20674d",
+    "headline": "Bangladesh Urges India to Begin Ganga Treaty Talks Days Before Expiry",
+    "slug": "bangladesh-urges-india-ganga-water-treaty-talks-expiry",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "4901af30-3189-4e4a-8555-245d4eb3646f",
+    "headline": "Delimitation Amendment Heads to the States: 14 Ratifications Needed, NDA Governs",
+    "slug": "delimitation-amendment-state-ratification-14-states-nda-20",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "125251b6-67cf-409a-b11a-b074f83d028e",
+    "headline": "Singapore Airlines Approves Up to $936 Million Capital Injection Into Air India",
+    "slug": "singapore-airlines-approves-936-million-air-india-capital-injection",
+    "category": "travel",
+    "structural_issues": [
+      "Inline caption names venue 'Narita International Airport' not supported by the image file name (Singapore_Airlines_A380-800%289V-SKH%29_%285441780270%29.jpg\u2026) \u2014 verify the venue or reword",
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'SIA has approved a capital injection of up to \u20b98,700 crore into Air India to mai\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "parliament-clears-delimitation-package-rajya-sabha-850-seat-lok-sabha",
+  "name": "parliament-clears-delimitation-package-rajya-sabha-850-seat-lok-sabha",
+  "script": "reel-runs/2026-12-04-parliament-clears-delimitation-package-rajya-sabha-850-seat-lok-sabha/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

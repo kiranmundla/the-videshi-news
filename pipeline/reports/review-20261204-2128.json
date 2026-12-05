@@ -1,0 +1,40 @@
+[
+  {
+    "id": "182d68fc-1ce8-4720-8654-fbdfa9ce913d",
+    "headline": "WEF Projects India's Data Entry Jobs Will Shrink 35% by 2032",
+    "slug": "wef-india-data-entry-jobs-decline-35-percent-2032",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Forum's Future of Jobs Report 2027 projects a 35% decline in data entry cler\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "dc3f402d-1bc6-471d-90be-890e4464aae0",
+    "headline": "After Delimitation Revolt, Mamata Banerjee Rethinks Tickets: Loyalty Before Cele",
+    "slug": "mamata-banerjee-ticket-rethink-delimitation-cross-voting-astrology",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "c7961003-4207-4bdd-af6e-bb0b271fcaba",
+    "headline": "Madurai Trade Body Warns Repo Rate Hike to 6% Will Squeeze MSME Borrowers",
+    "slug": "madurai-trade-body-repo-rate-hike-6-percent-msme-concern",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "a6a18e82-76e5-410b-ba08-e76af36ec67a",
+    "headline": "Modi to Visit Toronto and Ottawa December 11-12, First Bilateral Canada Trip Sin",
+    "slug": "modi-canada-visit-december-11-12-first-bilateral-since-2015",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]
