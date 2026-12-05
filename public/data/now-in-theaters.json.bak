@@ -147,50 +147,6 @@
       "poster_height": 354
     },
     {
-      "cast": [
-        "Nani",
-        "Sonali Kulkarni",
-        "Mohan Babu",
-        "Raghav Juyal"
-      ],
-      "director": "Srikanth Odela",
-      "genre": "Action, Crime",
-      "is_indian": true,
-      "language": "Telugu",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/b/bb/The_Paradise_%282026_Indian_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "rating": "Opens Sep 24",
-      "rating_source": "Release date",
-      "release_date": "2026-09-24",
-      "slug": "the-paradise-2026",
-      "status": "now_playing",
-      "ticket_url": "https://www.google.com/search?q=The+Paradise+Nani+movie+showtimes+near+me",
-      "title": "The Paradise",
-      "why_watch": "This week's must-watch list starts Thursday: Nani and Dasara director Srikanth Odela's big-budget Telugu action epic already smashed records in US advance sales — $100K in four hours through Cinemark alone, the fastest Telugu film ever to do it. Trade is projecting $1.5-2M from overseas premieres. Book your seats early; this one is tracking like a tsunami.",
-      "year": 2026,
-      "trailer_url": "https://www.youtube.com/watch?v=_cuj3JoIw7I",
-      "cast_details": [
-        {
-          "name": "Nani",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nani_at_an_interview_for_film_companion_%28cropped%29.png/300px-Nani_at_an_interview_for_film_companion_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Sonali Kulkarni",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sonali_Kulkarni_on_Day_2_of_Lakme_Fashion_Week_2017.jpg/300px-Sonali_Kulkarni_on_Day_2_of_Lakme_Fashion_Week_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Mohan Babu",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mohan_Babu_Manchu.jpg/300px-Mohan_Babu_Manchu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Raghav Juyal",
-          "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Raghav_Juyal_at_the_Zee5_event_in_Mumbai_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-        }
-      ],
-      "fandango_url": "https://www.fandango.com/the-paradise-2026-246366/movie-overview",
-      "poster_width": 258,
-      "poster_height": 387
-    },
-    {
       "title": "Dorothy",
       "slug": "dorothy-2026",
       "release_date": "2026-09-25",
