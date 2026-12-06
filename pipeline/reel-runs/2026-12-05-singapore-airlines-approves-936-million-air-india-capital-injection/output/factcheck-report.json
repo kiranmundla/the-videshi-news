@@ -1,0 +1,251 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "singapore-airlines-approves-936-million-air-india-capital-injection",
+  "verdict": "fail",
+  "held_claims": [
+    "llm_layer_unavailable: unparseable LLM response: 'choices'"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "$936 MILLION FOR AIR INDIA",
+      "numbers": [
+        936.0,
+        936000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Singapore Airlines' board has approved a capital injection of up to \u20b98,700 crore (about $936 million) into Air India, subscribing to newly issued shares to maintain its 25.1% stake.",
+      "numbers": [
+        25.1,
+        936.0,
+        8700.0,
+        936000000.0,
+        87000000000.0
+      ],
+      "entities": [
+        "Singapore Airlines'",
+        "Air India"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "$936 million",
+      "numbers": [
+        936.0,
+        936000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Singapore Airlines capital injection into Air India to maintain its 25.1% stake",
+      "numbers": [
+        25.1
+      ],
+      "entities": [
+        "Singapore Airlines",
+        "Air India"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "25.1%",
+      "numbers": [
+        25.1
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Singapore Airlines stake in Air India it will maintain",
+      "numbers": [],
+      "entities": [
+        "Singapore Airlines",
+        "Air India"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "\u20b930,000 crore",
+      "numbers": [
+        30000.0,
+        300000000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Wider equity raise from Air India's shareholders",
+      "numbers": [],
+      "entities": [
+        "Air India's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "\u20b923,000 crore",
+      "numbers": [
+        23000.0,
+        230000000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Tata Sons funding cleared over two years",
+      "numbers": [],
+      "entities": [
+        "Tata Sons"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Funding underwrites Air India's fleet renewal and network growth",
+      "numbers": [],
+      "entities": [
+        "Air India's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Money will arrive in tranches, funded from SIA's internal cash",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The approved capital injection will bolster Air India's transformation.",
+      "numbers": [],
+      "entities": [
+        "Air India's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Singapore Airlines",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Air India",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Tata Sons",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Goh Choon Phong",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": false,
+    "error": "unparseable LLM response: 'choices'",
+    "cost_usd": 0.0,
+    "rounds": 0,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

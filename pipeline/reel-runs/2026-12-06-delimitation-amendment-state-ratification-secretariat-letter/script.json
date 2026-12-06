@@ -1,0 +1,37 @@
+{
+ "hook_line": "DELIMITATION: 14 STATES MUST SAY YES",
+ "hook_stat": {
+  "big": "14 of 28",
+  "eyebrow": "WHAT WE KNOW",
+  "sub": "state assemblies must ratify the 132nd Amendment before it can reach the President"
+ },
+ "stats": [
+  {
+   "big": "850",
+   "label": "New Lok Sabha ceiling, up from 550 seats"
+  },
+  {
+   "big": "33%",
+   "label": "of seats reserved for women, intended to apply from the 2029 general election"
+  },
+  {
+   "big": "363-166",
+   "label": "Lok Sabha vote that passed the bill on December 1"
+  }
+ ],
+ "diaspora_bullets": [
+  "The amendment redraws India's parliamentary map and unlocks women's reservation from 2029",
+  "Tamil Nadu's assembly has already resolved to keep the Lok Sabha at 543 seats"
+ ],
+ "key_entities": [
+  "Rajya Sabha Secretariat",
+  "Kiren Rijiju",
+  "Droupadi Murmu",
+  "Lok Sabha",
+  "132nd Amendment"
+ ],
+ "news_summary": "The Rajya Sabha Secretariat has formally written to all state legislatures asking them to ratify the Constitution (132nd Amendment) Bill, 2026, Parliamentary Affairs Minister Kiren Rijiju said on Friday.",
+ "payoff": "The fourteenth ratification is the trigger for presidential assent and the constitution of the Delimitation Commission.",
+ "versus": "",
+ "story_mood": "tense"
+}
