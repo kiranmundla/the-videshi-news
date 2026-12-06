@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "dol-inspector-general-h1b-perm-foreign-labor-visa-audit",
+  "name": "dol-inspector-general-h1b-perm-foreign-labor-visa-audit",
+  "script": "reel-runs/2026-12-05-dol-inspector-general-h1b-perm-foreign-labor-visa-audit/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

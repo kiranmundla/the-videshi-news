@@ -1,0 +1,42 @@
+[
+  {
+    "id": "689f3778-09b6-4cfe-9003-8b4e2389b21c",
+    "headline": "Gold's Slide Is No Threat to Economy, Sitharaman Says, Backing Time for Borrower",
+    "slug": "sitharaman-gold-prices-fall-borrowers-time-reclaim-pledged-gold",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'She said the fall in gold prices since January is unusual but not a cause for co\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "b6e5da0b-aabb-4000-aac5-a4e068100b0d",
+    "headline": "At Doha Forum, Leaders Fault US-Iran War's Missing Exit Strategy and Gaza Strike",
+    "slug": "doha-forum-leaders-us-iran-war-exit-strategy-gaza-strikes",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "7a07a3ba-e54e-4dce-9213-de6280b2fff0",
+    "headline": "Huang Said 'I Do Not Recall' 138 Times in Closed House Testimony, Transcript Sho",
+    "slug": "nvidia-huang-did-not-recall-138-times-house-transcript-megaspeed",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Two House committees released the transcript of his closed-door interview on Fri\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "761060b5-77c5-434c-b636-92baccc7de5b",
+    "headline": "States Line Up Special Sessions From December 7 to Ratify Delimitation Amendment",
+    "slug": "states-special-sessions-ratify-delimitation-amendment-december",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

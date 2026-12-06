@@ -1,0 +1,38 @@
+[
+  {
+    "id": "d20acdc5-18f1-4102-ac72-6779e30e56bb",
+    "headline": "Projectile Hits Indian-Flagged Tanker Desh Viraat off Fujairah; All 33 Crew Safe",
+    "slug": "mt-desh-viraat-projectile-attack-fujairah-33-crew-safe",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "88dbbce8-52d3-4fb8-9821-c174d300b9cf",
+    "headline": "Odisha Hooch Toll: Official Bulletin Counts 33 Dead, Media Tally Reaches 37",
+    "slug": "odisha-hooch-toll-official-33-media-37-simulia-prohibition",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "12eb0785-6665-4d09-b737-4a96a32beccd",
+    "headline": "India Rejects Pakistan's 'Indian Proxies' Claim Over Balochistan Mine Attack",
+    "slug": "india-rejects-pakistan-balochistan-reko-diq-attack-claim",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "312b1733-cdbd-4b72-895f-ba45f03c63a3",
+    "headline": "ICE Agent Shoots Man in San Antonio; Police and ICE Accounts Differ",
+    "slug": "ice-agent-shoots-man-san-antonio-texas-hospital",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]
