@@ -1,0 +1,36 @@
+[
+  {
+    "id": "3a61a574-16cb-48fb-bee6-838be2811ad4",
+    "headline": "Subramanyam Renews Push to Let H-1B Workers Renew Visas Inside the US",
+    "slug": "subramanyam-h1b-domestic-visa-renewal-push",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "894f7ce6-5f08-4ac1-8235-c0f97cd36c76",
+    "headline": "From Science Fairs to Science Governance: Vamsi Mootha Joins Society for Science",
+    "slug": "vamsi-mootha-joins-society-for-science-board",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "92c5b0a3-505e-437b-8023-a219c0c7ef1f",
+    "headline": "Narayana Murthy to IT Firms: Turn AI From a Job Eliminator Into a Job Creator",
+    "slug": "narayana-murthy-ai-job-creator-it-firms-lecture",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "f388289b-a787-4b0d-9bbe-80ee1856b80e",
+    "headline": "Avengers: Doomsday Crosses Rs 100 Crore in India Advance Sales Before Release",
+    "slug": "avengers-doomsday-india-advance-sales-100-crore",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

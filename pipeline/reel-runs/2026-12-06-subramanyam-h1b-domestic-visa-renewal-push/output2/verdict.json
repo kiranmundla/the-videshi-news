@@ -1,0 +1,20 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "subramanyam-h1b-domestic-visa-renewal-push",
+  "name": "subramanyam-h1b-domestic-visa-renewal-push",
+  "script": "reel-runs/2026-12-06-subramanyam-h1b-domestic-visa-renewal-push/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[2].label",
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

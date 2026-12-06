@@ -1,0 +1,38 @@
+[
+  {
+    "id": "f1099a4a-f339-4415-924b-55f22db9d419",
+    "headline": "Rasikh Salam Leads Baroda Past Andhra for Third Syed Mushtaq Ali Trophy Title",
+    "slug": "baroda-beat-andhra-smat-final-third-title",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "bba160e2-9a55-4574-a2f5-7c58ed5db2bc",
+    "headline": "Kaku Nakhate, Who Led Bank of America in India for About 15 Years, Dies at 59",
+    "slug": "kaku-nakhate-bank-of-america-india-chief-dies-59",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Nakhate, who led the bank's India operations for about 15 years, died in Mumbai \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "a9bd06ad-e0ff-410e-9cd1-597d1e4085d6",
+    "headline": "Gold Back Above Rs 1.30 Lakh as Global Cues Outweigh RBI Rate Hike",
+    "slug": "gold-back-above-130-lakh-rbi-rate-hike",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "1f6c7678-3b6d-41c3-8754-cb614a54097f",
+    "headline": "Ramayana Confirmed for China Release in January 2027 in Global Expansion",
+    "slug": "ramayana-china-release-january-2027",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]
