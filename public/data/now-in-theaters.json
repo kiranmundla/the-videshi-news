@@ -639,7 +639,8 @@
           "photo_url": ""
         }
       ],
-      "fandango_url": "https://www.fandango.com/yeh-prem-mol-liya-248224/movie-overview"
+      "fandango_url": "https://www.fandango.com/yeh-prem-mol-liya-248224/movie-overview",
+      "review_slug": "yeh-prem-mol-liya-review-roundup-critics"
     },
     {
       "title": "Mayan: Chapter-1",
@@ -678,7 +679,8 @@
       "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Mayan%2C_Chapter_1.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "poster_width": 273,
       "poster_height": 365,
-      "fandango_url": "https://www.fandango.com/mayan-chapter-1-2026-248759/movie-overview"
+      "fandango_url": "https://www.fandango.com/mayan-chapter-1-2026-248759/movie-overview",
+      "review_slug": "mayan-chapter-1-review-roundup-critics"
     },
     {
       "title": "Maatrubhumi: May War Rest in Peace",
