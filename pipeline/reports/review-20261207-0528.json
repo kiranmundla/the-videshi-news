@@ -1,0 +1,41 @@
+[
+  {
+    "id": "e1dec195-b272-4d88-bcb5-d00cc506015c",
+    "headline": "Wall Street Goes 23/5: US Stocks Now Trade Nearly Around the Clock",
+    "slug": "us-stocks-23-5-overnight-trading-india-investors",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption names venue 'Battery Park' not supported by the image file name (NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "3e354c32-060d-49a9-a29c-1bd6ca48777c",
+    "headline": "Snowflake CEO: Governance, Not Models, Will Be the AI Moat as Agents Scale",
+    "slug": "snowflake-ceo-ramaswamy-governance-ai-moat-agents",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Ramaswamy says governance, not access to AI models, will be the enterprise moat \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "28400eaa-7413-4152-9486-5210ec7d0e8e",
+    "headline": "Air India Launches Easy Connect From Guwahati: 14 Destinations on One Ticket via",
+    "slug": "air-india-easy-connect-guwahati-14-destinations-delhi",
+    "category": "travel",
+    "structural_issues": [
+      "Inline caption names venue 'Battery Park' not supported by the image file name (NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "2f572dce-51d4-4e7f-b80a-d8f322abf47a",
+    "headline": "Moitra Asks How MPs Facing Disqualification Could Vote on Delimitation",
+    "slug": "mahua-moitra-questions-disqualification-vote-delimitation",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

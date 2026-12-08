@@ -1,0 +1,18 @@
+{
+ "hook_line": "GOLD BACK ABOVE RS 1.30 LAKH DESPITE RBI RATE HIKE",
+ "hook_stat": {"big": "Rs 1,30,250", "eyebrow": "THE PRICE TAG", "sub": "Gold price per 10 grams on December 5"},
+ "stats": [
+  {"big": "50 basis points", "label": "RBI repo rate hike, taking the rate to 6%"},
+  {"big": "6.1%", "label": "Headline inflation in October, above the RBI's 6% upper tolerance level"},
+  {"big": "Rs 1,30,010", "label": "24-carat gold per 10 grams in Mumbai on December 5"}
+ ],
+ "diaspora_bullets": [
+  "Check the day's rate before paying for jewellery or bullion",
+  "Insist on a clear breakup of gold value, making charges and GST"
+ ],
+ "key_entities": ["Reserve Bank of India", "RBI", "Monetary Policy Committee"],
+ "news_summary": "Gold traded at around Rs 1,30,250 per 10 grams on December 5, back above Rs 1.30 lakh days after the RBI raised the repo rate by 50 basis points to 6%.",
+ "payoff": "Weaker-than-expected US jobs data and a softer dollar lifted gold globally, outweighing the RBI hike.",
+ "versus": "",
+ "story_mood": "practical"
+}

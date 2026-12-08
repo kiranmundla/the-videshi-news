@@ -34004,6 +34004,929 @@
    "resolved_confidence": "medium",
    "resolved_context": "Who Is K. VijayRaghavan? The Chennai-Born Geneticist Who Built NCBS, Advised the Government — and Just Became the First Indian Foreign Secretary of the Royal Society   <div class=\"key-takeaways\"><ul>\n<li>Professor Krishnaswamy (Vijay) VijayRaghavan, 72, the Chennai-born geneticist and former Principal Scientific Adviser to the Government of India, has been appointed Foreign Secretary and a Vice Pr",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Who Is K. VijayRaghavan? The Chennai-Born Geneticist Who Built NCBS, Advised the Government — and Just Became the First Indian Foreign Secretary of the Royal Society   <div class=\"key-takeaways\"><ul>\\n'; description: research center in Bangalore, India"
+  },
+  {
+   "name": "Niti Aayog",
+   "aliases": [
+    "NITI Aayog",
+    "Niti Aayog",
+    "Rāshtriya Bhārat Parivartan Sansthā",
+    "Rāṣṭrīya Bhārat Parivartan Sansthā"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q18704255",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "No Indian University in Global Top 100 as NITI Aayog Urges Research-Led Teaching   <div class=\"key-takeaways\"><ul>\n<li>No Indian institution sits in the overall top 100 of the QS World University Rankings 2027: IIT Delhi leads India at 118th, followed by IIT Bombay at 134th and IIT Madras at 170th.</li>\n<li>NITI Aayog member Gobardhan Das told PTI on Sunday, December 6, that India must reshape its",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'No Indian University in Global Top 100 as NITI Aayog Urges Research-Led Teaching   <div class=\"key-takeaways\"><ul>\\n<li>No Indian institution sits in the overall top 100 of the QS World University Rank'; description: Policy Commission of Government of India"
+  },
+  {
+   "name": "QS World University Rankings",
+   "aliases": [
+    "QS World University Rankings"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1790510",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "No Indian University in Global Top 100 as NITI Aayog Urges Research-Led Teaching   <div class=\"key-takeaways\"><ul>\n<li>No Indian institution sits in the overall top 100 of the QS World University Rankings 2027: IIT Delhi leads India at 118th, followed by IIT Bombay at 134th and IIT Madras at 170th.</li>\n<li>NITI Aayog member Gobardhan Das told PTI on Sunday, December 6, that India must reshape its",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'No Indian University in Global Top 100 as NITI Aayog Urges Research-Led Teaching   <div class=\"key-takeaways\"><ul>\\n<li>No Indian institution sits in the overall top 100 of the QS World University Rank'; description: university rankings published annually by Quacquarelli Symonds"
+  },
+  {
+   "name": "Buena Vista Road",
+   "aliases": [
+    "Buena Vista Road"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q114091157",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "FBI Raises Reward to $25,000 in 2021 Killing of Columbus Businessman Amit Patel   <div class=\"key-takeaways\"><ul>\n<li>The FBI has raised its reward to up to $25,000 for information leading to the arrest and conviction of the two unidentified suspects in the 2021 killing of Columbus businessman Amit Patel.</li>\n<li>Patel was shot on December 6, 2021, outside a bank at 4505 Buena Vista Road in Colum",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'FBI Raises Reward to $25,000 in 2021 Killing of Columbus Businessman Amit Patel   <div class=\"key-takeaways\"><ul>\\n<li>The FBI has raised its reward to up to $25,000 for information leading to the arre'; description: street in Heidelberg, Baden-Württemberg, Germany"
+  },
+  {
+   "name": "Columbus",
+   "aliases": [
+    "Columbus",
+    "Columbus, Georgia",
+    "Columbus, GA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q239870",
+   "p18_file": "Downtown Columbus, Georgia skyline.jpg",
+   "p18_quality": 4032,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "FBI Raises Reward to $25,000 in 2021 Killing of Columbus Businessman Amit Patel   <div class=\"key-takeaways\"><ul>\n<li>The FBI has raised its reward to up to $25,000 for information leading to the arrest and conviction of the two unidentified suspects in the 2021 killing of Columbus businessman Amit Patel.</li>\n<li>Patel was shot on December 6, 2021, outside a bank at 4505 Buena Vista Road in Colum",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'FBI Raises Reward to $25,000 in 2021 Killing of Columbus Businessman Amit Patel   <div class=\"key-takeaways\"><ul>\\n<li>The FBI has raised its reward to up to $25,000 for information leading to the arre'; description: consolidated city-county in Muscogee County, Georgia, United States"
+  },
+  {
+   "name": "Julie Kitcher",
+   "aliases": [
+    "Julie Kitcher"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q115793425",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Airbus's Kitcher: India Has 'All the Ingredients' to Lead Global Green Jet Fuel   <div class=\"key-takeaways\"><ul>\n<li>Airbus chief sustainability officer Julie Kitcher says India has the refining expertise, feedstock and ethanol industry to become a sustainable aviation fuel (SAF) producer \"not just for India, but globally.\"</li>\n<li>SAF currently costs three to five times more than conventional j",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Airbus\\'s Kitcher: India Has \\'All the Ingredients\\' to Lead Global Green Jet Fuel   <div class=\"key-takeaways\"><ul>\\n<li>Airbus chief sustainability officer Julie Kitcher says India has the refining expe'; description: Executive Vice-President, Communications and Corporate Affairs, Airbus, France"
+  },
+  {
+   "name": "Sikhs for Justice",
+   "aliases": [
+    "Sikhs for Justice"
+   ],
+   "type": "org",
+   "wikidata_qid": "Q85801151",
+   "p18_file": "Thousands-Sikhs-protest-in-London.jpg",
+   "p18_quality": 608,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Carney Likely to Join Modi at Toronto Diaspora Rally, Sources Say   <div class=\"key-takeaways\"><ul>\n<li>Canadian Prime Minister Mark Carney is likely to attend Prime Minister Narendra Modi's diaspora rally in Toronto on Friday, December 11, two sources told Reuters; Carney's office declined to comment and said itinerary details will come later.</li>\n<li>Modi visits Toronto on December 11 and Ottaw",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Carney Likely to Join Modi at Toronto Diaspora Rally, Sources Say   <div class=\"key-takeaways\"><ul>\\n<li>Canadian Prime Minister Mark Carney is likely to attend Prime Minister Narendra Modi\\'s diaspora '; description: US-based Sikh separatist terrorist group"
+  },
+  {
+   "name": "Toronto",
+   "aliases": [
+    "Toronto",
+    "City of Toronto",
+    "The Six",
+    "T-O",
+    "The 416",
+    "Hogtown",
+    "Toronto, Ontario",
+    "Toronto, ON",
+    "Toronto, Canada"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q172",
+   "p18_file": "Sunset Toronto Skyline Panorama Crop from Snake Island.jpg",
+   "p18_quality": 6759,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Carney Likely to Join Modi at Toronto Diaspora Rally, Sources Say   <div class=\"key-takeaways\"><ul>\n<li>Canadian Prime Minister Mark Carney is likely to attend Prime Minister Narendra Modi's diaspora rally in Toronto on Friday, December 11, two sources told Reuters; Carney's office declined to comment and said itinerary details will come later.</li>\n<li>Modi visits Toronto on December 11 and Ottaw",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Carney Likely to Join Modi at Toronto Diaspora Rally, Sources Say   <div class=\"key-takeaways\"><ul>\\n<li>Canadian Prime Minister Mark Carney is likely to attend Prime Minister Narendra Modi\\'s diaspora '; description: capital and largest city of the province of Ontario, Canada"
+  },
+  {
+   "name": "Bank of America",
+   "aliases": [
+    "Bank of America",
+    "Bank of America Corporation",
+    "BoA",
+    "BofA",
+    "BANK OF AMERICA CORPORATION"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q487907",
+   "p18_file": "Bank of America Corporate Center Charlotte, North Carolina.jpg",
+   "p18_quality": 2041,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Kaku Nakhate, Who Led Bank of America in India for About 15 Years, Dies at 59   Kaku Nakhate, who led Bank of America in India for about 15 years, died at 59 in Mumbai. \n  \n Kaku Nakhate, who led Bank of America's India operations for about 15 years, died in Mumbai on Sunday, December 6. She was 59. \n Reports citing sources said she died due to medical reasons; no specific cause has been made publ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Kaku Nakhate, Who Led Bank of America in India for About 15 Years, Dies at 59   Kaku Nakhate, who led Bank of America in India for about 15 years, died at 59 in Mumbai. \\n  \\n Kaku Nakhate, who led Bank'; description: American multinational banking and financial services corporation"
+  },
+  {
+   "name": "Jai Moondra",
+   "aliases": [
+    "Jai Moondra"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q140374834",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "India-Born Jai Moondra Takes Record 6 for 26 as Ireland Level Namibia Series   Jai Moondra took 6 for 26, setting a new ODI record for Ireland bowlers.    Ireland beat Namibia by 130 runs in the fourth ODI in Windhoek, scoring 298 for 8 and bowling the hosts out for 168 in 41 overs.  India-born seamer Jai Moondra took 6 for 26, the best ODI figures by an Ireland bowler, passing Josh Little's 6 for",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'India-Born Jai Moondra Takes Record 6 for 26 as Ireland Level Namibia Series   Jai Moondra took 6 for 26, setting a new ODI record for Ireland bowlers.    Ireland beat Namibia by 130 runs in the fourt'; description: Irish cricketer"
+  },
+  {
+   "name": "Tim Tector",
+   "aliases": [
+    "Tim Tector"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q87254976",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India-Born Jai Moondra Takes Record 6 for 26 as Ireland Level Namibia Series   Jai Moondra took 6 for 26, setting a new ODI record for Ireland bowlers.    Ireland beat Namibia by 130 runs in the fourth ODI in Windhoek, scoring 298 for 8 and bowling the hosts out for 168 in 41 overs.  India-born seamer Jai Moondra took 6 for 26, the best ODI figures by an Ireland bowler, passing Josh Little's 6 for",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'India-Born Jai Moondra Takes Record 6 for 26 as Ireland Level Namibia Series   Jai Moondra took 6 for 26, setting a new ODI record for Ireland bowlers.    Ireland beat Namibia by 130 runs in the fourt'; description: Irish cricketer"
+  },
+  {
+   "name": "Curtis Campher",
+   "aliases": [
+    "Curtis Campher"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q87255031",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India-Born Jai Moondra Takes Record 6 for 26 as Ireland Level Namibia Series   Ireland won by 130 runs, leveling the series at 2-2.    Ireland beat Namibia by 130 runs in the fourth ODI in Windhoek, scoring 298 for 8 and bowling the hosts out for 168 in 41 overs.  India-born seamer Jai Moondra took 6 for 26, the best ODI figures by an Ireland bowler, passing Josh Little's 6 for 36 against Zimbabwe",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'India-Born Jai Moondra Takes Record 6 for 26 as Ireland Level Namibia Series   Ireland won by 130 runs, leveling the series at 2-2.    Ireland beat Namibia by 130 runs in the fourth ODI in Windhoek, s'; description: South African cricketer"
+  },
+  {
+   "name": "The Straits Times",
+   "aliases": [
+    "Straits Times",
+    "The Straits Times",
+    "straitstimes.com/",
+    "Straits Times annual"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q498921",
+   "p18_file": "Mahathir out of top Umno body (The Straits Times, 1969-07-13).jpg",
+   "p18_quality": 1000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Woman Fined S$2,500 for Molesting Singapore Nightclub Server   Sonik Archana Susheel fined S$2,500 for molestation in Singapore.    Sonik Archana Susheel, 32, an Indian national, pleaded guilty to one count of molestation and was fined S$2,500 on October 29 in Singapore.  The victim, 20, a nightclub server whose identity is protected by a gag order, said she was fired after the March incide",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian Woman Fined S$2,500 for Molesting Singapore Nightclub Server   Sonik Archana Susheel fined S$2,500 for molestation in Singapore.    Sonik Archana Susheel, 32, an Indian national, pleaded guilty'; description: Singapore newspaper"
+  },
+  {
+   "name": "United Liberation Front of Assam",
+   "aliases": [
+    "ULFA",
+    "United Liberation Front of Assam"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1111176",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Assam Minister's ULFA Remarks Spark Row, Sarma Issues Clarification   Assam Minister Daimary faced backlash for praising ULFA during a public event.    Assam minister Biswajit Daimary faced criticism after remarks in Tinsukia appeared to praise ULFA, the United Liberation Front of Asom.  Chief Minister Himanta Biswa Sarma clarified on Thursday that Daimary meant the pro-talks faction led by Anup C",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: \"Assam Minister's ULFA Remarks Spark Row, Sarma Issues Clarification   Assam Minister Daimary faced backlash for praising ULFA during a public event.    Assam minister Biswajit Daimary faced criticism \"; description: Rebel organisation operating in state of Assam, India"
+  },
+  {
+   "name": "J.P. Morgan Asset Management",
+   "aliases": [
+    "J.P. Morgan Asset Management"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6104286",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Wall Street Goes 23/5: US Stocks Now Trade Nearly Around the Clock   \n<div class=\"key-takeaways\"><ul>\n<li>Five US exchanges, including Nasdaq and NYSE Arca, began overnight trading on Sunday, December 6, extending US equity trading to 23 hours a day, five days a week.</li>\n<li>The new overnight session runs from 9 p.m. to 4 a.m. ET; regular market hours of 9:30 a.m. to 4 p.m. ET are unchanged, and",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Wall Street Goes 23/5: US Stocks Now Trade Nearly Around the Clock   \\n<div class=\"key-takeaways\"><ul>\\n<li>Five US exchanges, including Nasdaq and NYSE Arca, began overnight trading on Sunday, December'; description: asset management division of JPMorgan"
+  },
+  {
+   "name": "governance",
+   "aliases": [
+    "Governance",
+    "governance",
+    "governed"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1553864",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Snowflake CEO: Governance, Not Models, Will Be the AI Moat as Agents Scale   \n<div class=\"key-takeaways\"><ul>\n<li>Snowflake CEO Sridhar Ramaswamy says governance — not access to AI models — will be the real moat for enterprises as autonomous agents scale.</li>\n<li>With model capabilities commoditising and the gap between open-source and frontier systems narrowing, he argues proprietary model acces",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Snowflake CEO: Governance, Not Models, Will Be the AI Moat as Agents Scale   \\n<div class=\"key-takeaways\"><ul>\\n<li>Snowflake CEO Sridhar Ramaswamy says governance — not access to AI models — will be th'; description: all of the processes of governing, whether undertaken by a government, market or network, whether over a family, tribe, formal or informal organization or territory and whether through the laws, norms, power or language of an organized society"
+  },
+  {
+   "name": "disqualification",
+   "aliases": [
+    "Disqualification",
+    "disqualification",
+    "DSQ",
+    "DQ",
+    "DQed",
+    "disqualified",
+    "sports disqualification"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1229261",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Moitra Asks How MPs Facing Disqualification Could Vote on Delimitation   \n<div class=\"key-takeaways\"><ul>\n<li>Trinamool Congress MP Mahua Moitra has asked how 20 Lok Sabha MPs facing disqualification proceedings could vote on the delimitation constitutional amendment on December 1, when, in her words, 27 lakh voters pending SIR adjudication could not vote in the West Bengal assembly elections.</li",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Moitra Asks How MPs Facing Disqualification Could Vote on Delimitation   \\n<div class=\"key-takeaways\"><ul>\\n<li>Trinamool Congress MP Mahua Moitra has asked how 20 Lok Sabha MPs facing disqualification '; description: removal of a participant's eligibility in a sporting contest for violating the rules"
+  },
+  {
+   "name": "biosafety level 4",
+   "aliases": [
+    "Biosafety Level-",
+    "biosafety level 4",
+    "P4",
+    "P 4",
+    "P4 laboratory",
+    "BSL4",
+    "BSL 4",
+    "BSL-4"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q18396539",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Telangana Issues Nipah Alert After Illness Linked to Palm Toddy   <div class=\"key-takeaways\"><ul>\n<li>Telangana issued a Nipah virus prevention advisory on Sunday after a few people fell ill in Atmakur and Raikal villages of Jagtial district, with contaminated palm toddy the suspected source; the illnesses have not been laboratory-confirmed as Nipah.</li>\n<li>The advisory tells residents not to dr",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Telangana Issues Nipah Alert After Illness Linked to Palm Toddy   <div class=\"key-takeaways\"><ul>\\n<li>Telangana issued a Nipah virus prevention advisory on Sunday after a few people fell ill in Atmaku'; description: microbiology laboratory safety procedures to handle level-4 pathogens"
+  },
+  {
+   "name": "Kotak Securities",
+   "aliases": [
+    "Kotak Securities"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q6433849",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Four Banks Raise Repo-Linked Lending Rates by 50 Bps After RBI Hike   <div class=\"key-takeaways\"><ul>\n<li>Bank of Baroda, Bank of India, Indian Bank and Indian Overseas Bank raised their repo-linked lending rates by 50 basis points within hours of the RBI's December 4 decision, according to Kotak Securities.</li>\n<li>The RBI raised the repo rate by 50 bps to 6 per cent on December 4, with the Mone",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Four Banks Raise Repo-Linked Lending Rates by 50 Bps After RBI Hike   <div class=\"key-takeaways\"><ul>\\n<li>Bank of Baroda, Bank of India, Indian Bank and Indian Overseas Bank raised their repo-linked l'; description: subsidiary of Kotak Mahindra Bank"
+  },
+  {
+   "name": "Vinod Kambli",
+   "aliases": [
+    "Vinod Kambli"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q2723880",
+   "p18_file": "Vinod Kambli at Mumbai Marathon 2007 (7) (cropped).jpg",
+   "p18_quality": 225,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Vinod Kambli Responding Well to Treatment at Thane Hospital, Family Says   <div class=\"key-takeaways\"><ul>\n<li>Former India batter Vinod Kambli, 54, is being treated at Jupiter Hospital in Thane for neurological complications linked to a blood clot in his brain, diagnosed a few years ago.</li>\n<li>He is undergoing neurological physiotherapy, including robotic therapy, under Dr Amit Ramesh Dhumale,",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Vinod Kambli Responding Well to Treatment at Thane Hospital, Family Says   <div class=\"key-takeaways\"><ul>\\n<li>Former India batter Vinod Kambli, 54, is being treated at Jupiter Hospital in Thane for n'; description: Indian cricket player (born 1972)"
+  },
+  {
+   "name": "Mumbai Cricket Association",
+   "aliases": [
+    "Mumbai Cricket Association"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6935274",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Vinod Kambli Responding Well to Treatment at Thane Hospital, Family Says   <div class=\"key-takeaways\"><ul>\n<li>Former India batter Vinod Kambli, 54, is being treated at Jupiter Hospital in Thane for neurological complications linked to a blood clot in his brain, diagnosed a few years ago.</li>\n<li>He is undergoing neurological physiotherapy, including robotic therapy, under Dr Amit Ramesh Dhumale,",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Vinod Kambli Responding Well to Treatment at Thane Hospital, Family Says   <div class=\"key-takeaways\"><ul>\\n<li>Former India batter Vinod Kambli, 54, is being treated at Jupiter Hospital in Thane for n'; description: Cricket organization in Mumbai, India"
+  },
+  {
+   "name": "Israel Ministry of Economy and Industry",
+   "aliases": [
+    "Ministry of Commerce and Industry",
+    "Israel Ministry of Economy and Industry",
+    "Misrad HaKalkala",
+    "Ministry of Industry, Trade, and Tourism"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2091487",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Chhattisgarh Ships First 910 Kg of Organic Chamomile to Germany   <div class=\"key-takeaways\"><ul>\n<li>Chhattisgarh has exported organic-certified chamomile dried flowers to Germany for the first time: a 910 kg consignment flagged off from Raipur on December 4, 2026, destined for Hamburg.</li>\n<li>The shipment was facilitated by APEDA and is being undertaken by Raipur-based Sunflag Agrotech, an APE",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Chhattisgarh Ships First 910 Kg of Organic Chamomile to Germany   <div class=\"key-takeaways\"><ul>\\n<li>Chhattisgarh has exported organic-certified chamomile dried flowers to Germany for the first time:'; description: Israeli ministry"
+  },
+  {
+   "name": "Thane",
+   "aliases": [
+    "Thane",
+    "Thana",
+    "Thané",
+    "Thānā",
+    "Tana Mayambu",
+    "Kukin Tana",
+    "Kukin Tan"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q207749",
+   "p18_file": "View from 17 minutes' Yeoor walk (5676110302).jpg",
+   "p18_quality": 4000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Vinod Kambli Responding Well to Treatment at Thane Hospital, Family Says   <div class=\"key-takeaways\"><ul>\n<li>Former India batter Vinod Kambli, 54, is being treated at Jupiter Hospital in Thane for neurological complications linked to a blood clot in his brain, diagnosed a few years ago.</li>\n<li>He is undergoing neurological physiotherapy, including robotic therapy, under Dr Amit Ramesh Dhumale,",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Vinod Kambli Responding Well to Treatment at Thane Hospital, Family Says   <div class=\"key-takeaways\"><ul>\\n<li>Former India batter Vinod Kambli, 54, is being treated at Jupiter Hospital in Thane for n'; description: a city in Maharashtra, India"
+  },
+  {
+   "name": "Chhattisgarh",
+   "aliases": [
+    "Chhattisgarh",
+    "Chattisgarh",
+    "IN-CT",
+    "Chhatisgarh State",
+    "State of Chhattisgarh"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1168",
+   "p18_file": "Flora of Chaiturgarh forest hills Korba , Chhattisgarh.jpg",
+   "p18_quality": 4032,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Chhattisgarh Ships First 910 Kg of Organic Chamomile to Germany   <div class=\"key-takeaways\"><ul>\n<li>Chhattisgarh has exported organic-certified chamomile dried flowers to Germany for the first time: a 910 kg consignment flagged off from Raipur on December 4, 2026, destined for Hamburg.</li>\n<li>The shipment was facilitated by APEDA and is being undertaken by Raipur-based Sunflag Agrotech, an APE",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Chhattisgarh Ships First 910 Kg of Organic Chamomile to Germany   <div class=\"key-takeaways\"><ul>\\n<li>Chhattisgarh has exported organic-certified chamomile dried flowers to Germany for the first time:'; description: state in central India"
+  },
+  {
+   "name": "Germany",
+   "aliases": [
+    "Germany",
+    "Federal Republic of Germany",
+    "DE",
+    "DEU",
+    "FRG",
+    "BRD"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q183",
+   "p18_file": "Aerial view of Berlin (32881394137).jpg",
+   "p18_quality": 4026,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Chhattisgarh Ships First 910 Kg of Organic Chamomile to Germany   <div class=\"key-takeaways\"><ul>\n<li>Chhattisgarh has exported organic-certified chamomile dried flowers to Germany for the first time: a 910 kg consignment flagged off from Raipur on December 4, 2026, destined for Hamburg.</li>\n<li>The shipment was facilitated by APEDA and is being undertaken by Raipur-based Sunflag Agrotech, an APE",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Chhattisgarh Ships First 910 Kg of Organic Chamomile to Germany   <div class=\"key-takeaways\"><ul>\\n<li>Chhattisgarh has exported organic-certified chamomile dried flowers to Germany for the first time:'; description: country in Central Europe"
+  },
+  {
+   "name": "park",
+   "aliases": [
+    "Parks",
+    "park",
+    "recreational park",
+    "recreation park"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q22698",
+   "p18_file": "Brussels Cinquantenaire R04.jpg",
+   "p18_quality": 3988,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Telangana Unveils 13 Sector Policies and 51 Industrial Parks at Global Summit   <div class=\"key-takeaways\"><ul>\n<li>Telangana unveiled 13 sector-specific policies and launched 51 industrial parks on Monday at the Invest Telangana Global Summit 2026 in Bharat Future City, Hyderabad.</li>\n<li>Seven of the policies revise existing frameworks and six are new, covering areas from aerospace, drones and ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Telangana Unveils 13 Sector Policies and 51 Industrial Parks at Global Summit   <div class=\"key-takeaways\"><ul>\\n<li>Telangana unveiled 13 sector-specific policies and launched 51 industrial parks on M'; description: permanently dedicated recreation area, often open to the public and generally characterized by natural, historic, or landscape features"
+  },
+  {
+   "name": "Mahua Moitra",
+   "aliases": [
+    "Mahua Moitra"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q24572565",
+   "p18_file": "Mahua Moitra.jpg",
+   "p18_quality": 426,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Moitra Asks How MPs Facing Disqualification Could Vote on Delimitation   Mahua Moitra questioned 20 defected MPs voting on delimitation while 27 lakh voters remained disenfranchised. \n  \n Trinamool Congress MP Mahua Moitra has asked how 20 Lok Sabha MPs facing disqualification proceedings could vote on the delimitation constitutional amendment on December 1, when, in her words, 27 lakh voters pend",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Moitra Asks How MPs Facing Disqualification Could Vote on Delimitation   Mahua Moitra questioned 20 defected MPs voting on delimitation while 27 lakh voters remained disenfranchised. \\n  \\n Trinamool Co'; description: Indian politician"
+  },
+  {
+   "name": "Satish Dhawan Space Centre Second Launch Pad",
+   "aliases": [
+    "Second Launch Pad",
+    "Satish Dhawan Space Centre Second Launch Pad",
+    "SLP",
+    "SDSC-SLP",
+    "SDSC SLP"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7426281",
+   "p18_file": "Second Launch Pad.jpg",
+   "p18_quality": 450,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "ISRO's NVS-03 Launch Tonight Aims to Restore NavIC's Standalone Positioning   Only three of NavIC's seven satellites currently provide navigation services.    ISRO is scheduled to launch the NVS-03 navigation satellite aboard GSLV-F18 at 11:51 p.m. IST on October 30 from Sriharikota.  Only three of NavIC's planned seven satellites currently provide navigation services; four are the minimum for sta",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"ISRO's NVS-03 Launch Tonight Aims to Restore NavIC's Standalone Positioning   Only three of NavIC's seven satellites currently provide navigation services.    ISRO is scheduled to launch the NVS-03 na\"; description: launch pad in Satish Dhawan Space Centre, India"
+  },
+  {
+   "name": "The Astrophysical Journal",
+   "aliases": [
+    "Astrophysical Journal",
+    "The Astrophysical Journal",
+    "Astrophys. J.",
+    "Ap.J."
+   ],
+   "type": "other",
+   "wikidata_qid": "Q598789",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Indian-Led Team Finds First Galaxy Whose Black Hole Fired Jets Four Separate Times   First galaxy confirmed with a black hole firing jets four times.    A team led by Pavan Vijay Khadekar of IISER Pune has found the first known galaxy whose central black hole launched powerful jets in four separate episodes.  The galaxy, J023721.13-010528.5, shows four pairs of radio hotspots with spectral ages fr",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Indian-Led Team Finds First Galaxy Whose Black Hole Fired Jets Four Separate Times   First galaxy confirmed with a black hole firing jets four times.    A team led by Pavan Vijay Khadekar of IISER Pun'; description: scientific journal (0004-637X)"
+  },
+  {
+   "name": "Joshua Kutryk",
+   "aliases": [
+    "Joshua Kutryk"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q44059568",
+   "p18_file": "Josh Kutryk official portrait.jpg",
+   "p18_quality": 4800,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Anil Menon Completes NASA's 100th US Spacewalk, Installing Seventh ISS Solar Array   The spacewalk lasted 7 hours and 11 minutes.    NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk completed a 7-hour, 11-minute spacewalk on October 29, installing the seventh roll-out solar array on the International Space Station.  The excursion was the 100th US spacewalk conducted from the station'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Anil Menon Completes NASA's 100th US Spacewalk, Installing Seventh ISS Solar Array   The spacewalk lasted 7 hours and 11 minutes.    NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk comp\"; description: Canadian astronaut (born 1982)"
+  },
+  {
+   "name": "International Space Station",
+   "aliases": [
+    "International Space Station",
+    "NA1SS",
+    "Station Alpha"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q25271",
+   "p18_file": "The station pictured from the SpaceX Crew Dragon 5 (cropped).jpg",
+   "p18_quality": 6633,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Anil Menon Completes NASA's 100th US Spacewalk, Installing Seventh ISS Solar Array   The spacewalk lasted 7 hours and 11 minutes.    NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk completed a 7-hour, 11-minute spacewalk on October 29, installing the seventh roll-out solar array on the International Space Station.  The excursion was the 100th US spacewalk conducted from the station'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Anil Menon Completes NASA's 100th US Spacewalk, Installing Seventh ISS Solar Array   The spacewalk lasted 7 hours and 11 minutes.    NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk comp\"; description: modular space station in low Earth orbit"
+  },
+  {
+   "name": "compressed natural gas",
+   "aliases": [
+    "CNG",
+    "compressed natural gas"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q720050",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Delhi Traffic Police Announce Vehicle Entry Curbs Under Revised GRAP From November 1   Only BS-VI, CNG, electric vehicles allowed in Delhi from November 1.    From November 1, only BS-VI, CNG, electric and exempt-category vehicles may enter Delhi under the revised GRAP rules announced by Delhi Traffic Police on October 30.  Vehicles without a valid Pollution Under Control Certificate (PUCC) also f",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Delhi Traffic Police Announce Vehicle Entry Curbs Under Revised GRAP From November 1   Only BS-VI, CNG, electric vehicles allowed in Delhi from November 1.    From November 1, only BS-VI, CNG, electri'; description: CNG, fuel which can be used in place of gasoline, diesel fuel and propane/LPG"
+  },
+  {
+   "name": "Indian Coast Guard",
+   "aliases": [
+    "Indian Coast Guard",
+    "ICG",
+    "Bharatiya Tatrakshak",
+    "cg India",
+    "Coast Guard of India"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q356379",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Coast Guard Rescues All 20 Crew From Grounded Cargo Ship Off Andhra Coast   All 20 crew members of MV Sigma Pearl were rescued by the Indian Coast Guard.    The Indian Coast Guard rescued all 20 crew members from the Marshall Islands-flagged bulk carrier MV Sigma Pearl, which ran aground off Antarvedi on the Andhra Pradesh coast after Cyclone Arnab.  ICG Ship Sujay and a Coast Guard helicopter air",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Coast Guard Rescues All 20 Crew From Grounded Cargo Ship Off Andhra Coast   All 20 crew members of MV Sigma Pearl were rescued by the Indian Coast Guard.    The Indian Coast Guard rescued all 20 crew '; description: maritime security force of India"
+  },
+  {
+   "name": "Command & Conquer: Red Alert",
+   "aliases": [
+    "Red Alert",
+    "Command & Conquer: Red Alert",
+    "Command and Conquer: Red Alert",
+    "Command & Conquer: Red Alert – Retaliation",
+    "Command & Conquer Red Alert, Counterstrike and The Aftermath",
+    "1996 Command & Conquer: Red Alert",
+    "1996 Red Alert",
+    "Command & Conquer Red Alert™, Counterstrike™ and The Aftermath™"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q388225",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Bhutan Glacial Lake Burst Puts North Bengal on Red Alert, Thousands Moved   North Bengal issued a red alert; thousands evacuated to shelters.    Shintaphu Lake in Bhutan's Gasa district burst on Thursday evening, October 29, sending a glacial lake outburst flood down the Mo Chhu toward the Sankosh river in India.  North Bengal was put on red alert: about 4,000-5,000 people were moved to shelters i",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Bhutan Glacial Lake Burst Puts North Bengal on Red Alert, Thousands Moved   North Bengal issued a red alert; thousands evacuated to shelters.    Shintaphu Lake in Bhutan's Gasa district burst on Thurs\"; description: 1996 video game"
+  },
+  {
+   "name": "Mo Chhu",
+   "aliases": [
+    "Mo Chhu"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4298962",
+   "p18_file": "Mo Chhu.jpg",
+   "p18_quality": 1818,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bhutan Glacial Lake Burst Puts North Bengal on Red Alert, Thousands Moved   North Bengal issued a red alert; thousands evacuated to shelters.    Shintaphu Lake in Bhutan's Gasa district burst on Thursday evening, October 29, sending a glacial lake outburst flood down the Mo Chhu toward the Sankosh river in India.  North Bengal was put on red alert: about 4,000-5,000 people were moved to shelters i",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Bhutan Glacial Lake Burst Puts North Bengal on Red Alert, Thousands Moved   North Bengal issued a red alert; thousands evacuated to shelters.    Shintaphu Lake in Bhutan's Gasa district burst on Thurs\"; description: river in Bhutan"
+  },
+  {
+   "name": "Andy Jassy",
+   "aliases": [
+    "Andy Jassy",
+    "Andrew Jassy"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q41812531",
+   "p18_file": "Andy Jassy.jpg",
+   "p18_quality": 2462,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Amazon Misses on Earnings as AWS Grows 39% and Cash Flow Turns Negative   AWS revenue grew 39.3% to $45.98 billion, its fastest growth in five years.    Amazon's third-quarter earnings came in at $1.89 a share against $1.96 expected, with net sales up 12% to $201.94 billion, just below the $202.31 billion consensus.  AWS revenue rose 39.3% to $45.98 billion — its fastest growth in nearly five year",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Amazon Misses on Earnings as AWS Grows 39% and Cash Flow Turns Negative   AWS revenue grew 39.3% to $45.98 billion, its fastest growth in five years.    Amazon's third-quarter earnings came in at $1.8\"; description: American businessman"
+  },
+  {
+   "name": "South Asian Americans",
+   "aliases": [
+    "South Asian American",
+    "South Asian Americans",
+    "Desi Americans",
+    "Desi American"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q39086965",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Quarter of South Asian Trump Voters Plan Democratic Switch as Discrimination Concerns Rise   90% of South Asian American voters report experiencing discrimination.    Ninety percent of South Asian American registered voters in a new Indian American Impact poll say they have faced discrimination or know someone who has, including 48 percent who experienced it personally.  One in four of the communi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Quarter of South Asian Trump Voters Plan Democratic Switch as Discrimination Concerns Rise   90% of South Asian American voters report experiencing discrimination.    Ninety percent of South Asian Ame'; description: Americans of South Asian ancestry"
+  },
+  {
+   "name": "Indian American Impact",
+   "aliases": [
+    "Indian American Impact"
+   ],
+   "type": "org",
+   "wikidata_qid": "Q131845804",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Quarter of South Asian Trump Voters Plan Democratic Switch as Discrimination Concerns Rise   90% of South Asian American voters report experiencing discrimination.    Ninety percent of South Asian American registered voters in a new Indian American Impact poll say they have faced discrimination or know someone who has, including 48 percent who experienced it personally.  One in four of the communi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Quarter of South Asian Trump Voters Plan Democratic Switch as Discrimination Concerns Rise   90% of South Asian American voters report experiencing discrimination.    Ninety percent of South Asian Ame'; description: "
+  },
+  {
+   "name": "Fortis Healthcare",
+   "aliases": [
+    "Fortis Healthcare"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q7810035",
+   "p18_file": "Fortis Hospital Noida - panoramio.jpg",
+   "p18_quality": 2592,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Fortis to Acquire Gleneagles India in Rs 2,182 Crore Share Swap; IHH to Infuse Rs 2,000 Crore   <div class=\"key-takeaways\"><ul>\n<li>Fortis Healthcare has agreed to acquire about 99.2 per cent of Gleneagles Healthcare India for about Rs 2,182 crore, in a non-cash share swap with its promoter Northern TK Venture (NTK), an indirect wholly owned subsidiary of IHH Healthcare.</li>\n<li>The deal values G",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Fortis to Acquire Gleneagles India in Rs 2,182 Crore Share Swap; IHH to Infuse Rs 2,000 Crore   <div class=\"key-takeaways\"><ul>\\n<li>Fortis Healthcare has agreed to acquire about 99.2 per cent of Glene'; description: chain of hospitals in India"
+  },
+  {
+   "name": "Bharat Forge",
+   "aliases": [
+    "Bharat Forge"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q4901117",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bharat Forge Consortium Wins Rs 15,000 Crore Race to Build India's Fifth-Generation Fighter Prototypes   <div class=\"key-takeaways\"><ul>\n<li>A Bharat Forge-led consortium with BEML and Data Patterns has been named the lowest bidder (L1) to build five prototypes of India's fifth-generation AMCA stealth fighter, a programme valued at about Rs 15,000 crore.</li>\n<li>Its commercial bid was at least 10",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bharat Forge Consortium Wins Rs 15,000 Crore Race to Build India\\'s Fifth-Generation Fighter Prototypes   <div class=\"key-takeaways\"><ul>\\n<li>A Bharat Forge-led consortium with BEML and Data Patterns h'; description: Indian stock company"
+  },
+  {
+   "name": "Brookings Institution",
+   "aliases": [
+    "Brookings Institution",
+    "Brookings",
+    "Brookings Institute"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q929154",
+   "p18_file": "Brookings Institute DC 2007.jpg",
+   "p18_quality": 1786,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "US Population May Shrink in 2026 for the First Time on Record, Brookings-AEI Analysis Projects   <div class=\"key-takeaways\"><ul>\n<li>A Brookings Institution and American Enterprise Institute analysis released December 1 projects US net migration of between -890,000 and -340,000 in 2026; at the midpoint of that range, the US population declines in 2026 — which would be the first fall since census r",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'US Population May Shrink in 2026 for the First Time on Record, Brookings-AEI Analysis Projects   <div class=\"key-takeaways\"><ul>\\n<li>A Brookings Institution and American Enterprise Institute analysis '; description: American think tank"
+  },
+  {
+   "name": "NDTV Indian of the Year",
+   "aliases": [
+    "NDTV Indian of the Year"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6953326",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Flydubai Hero Captain Smit Machchhar Named NDTV Indian of the Year 2026   \n<div class=\"key-takeaways\"><ul>\n<li>Captain Smit Machchhar, the flydubai pilot who survived a cockpit attack and helped save his aircraft in September, was named NDTV Indian of the Year 2026 at the awards ceremony in New Delhi on December 7.</li>\n<li>On September 30, commanding flydubai flight FZ1073 from Dubai to Tel Aviv,",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Flydubai Hero Captain Smit Machchhar Named NDTV Indian of the Year 2026   \\n<div class=\"key-takeaways\"><ul>\\n<li>Captain Smit Machchhar, the flydubai pilot who survived a cockpit attack and helped save '; description: "
+  },
+  {
+   "name": "Ben Gurion Airport",
+   "aliases": [
+    "Tel Aviv",
+    "Ben Gurion Airport",
+    "TLV",
+    "LLBG",
+    "Tel Aviv airport"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q181479",
+   "p18_file": "Ben-gurion-airport-terminal--september-2012.jpg",
+   "p18_quality": 4000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Flydubai Hero Captain Smit Machchhar Named NDTV Indian of the Year 2026   \n<div class=\"key-takeaways\"><ul>\n<li>Captain Smit Machchhar, the flydubai pilot who survived a cockpit attack and helped save his aircraft in September, was named NDTV Indian of the Year 2026 at the awards ceremony in New Delhi on December 7.</li>\n<li>On September 30, commanding flydubai flight FZ1073 from Dubai to Tel Aviv,",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Flydubai Hero Captain Smit Machchhar Named NDTV Indian of the Year 2026   \\n<div class=\"key-takeaways\"><ul>\\n<li>Captain Smit Machchhar, the flydubai pilot who survived a cockpit attack and helped save '; description: main international airport of Israel"
+  },
+  {
+   "name": "Rani Mukerji",
+   "aliases": [
+    "Rani Mukerji"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q485557",
+   "p18_file": "Rani Mukerji snapped at Hema Malini’s 75th birthday celebration (cropped)(2).jpg",
+   "p18_quality": 502,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Flydubai Hero Captain Smit Machchhar Named NDTV Indian of the Year 2026   \n<div class=\"key-takeaways\"><ul>\n<li>Captain Smit Machchhar, the flydubai pilot who survived a cockpit attack and helped save his aircraft in September, was named NDTV Indian of the Year 2026 at the awards ceremony in New Delhi on December 7.</li>\n<li>On September 30, commanding flydubai flight FZ1073 from Dubai to Tel Aviv,",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Flydubai Hero Captain Smit Machchhar Named NDTV Indian of the Year 2026   \\n<div class=\"key-takeaways\"><ul>\\n<li>Captain Smit Machchhar, the flydubai pilot who survived a cockpit attack and helped save '; description: Indian actress (born 1978)"
+  },
+  {
+   "name": "Outlook on the web",
+   "aliases": [
+    "Outlook Web Access",
+    "Outlook on the web",
+    "Outlook Web App",
+    "Exchange Web Connect"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1753743",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Microsoft Warns of Actively Exploited Exchange Zero-Day With No Patch Yet   \n<div class=\"key-takeaways\"><ul>\n<li>Microsoft disclosed on Sunday that attackers are exploiting a zero-day flaw, CVE-2026-145693 (CVSS 9.3), in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server.</li>\n<li>A specially crafted email opened in webmail can run malicious JavaScript inside the vi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Microsoft Warns of Actively Exploited Exchange Zero-Day With No Patch Yet   \\n<div class=\"key-takeaways\"><ul>\\n<li>Microsoft disclosed on Sunday that attackers are exploiting a zero-day flaw, CVE-2026-1'; description: Microsoft’s personal information manager web app"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [
+    "Internet Explorer",
+    "Internet Jumpstart Kit",
+    "Windows IE",
+    "MS IE"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1575",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Microsoft Warns of Actively Exploited Exchange Zero-Day With No Patch Yet   \n<div class=\"key-takeaways\"><ul>\n<li>Microsoft disclosed on Sunday that attackers are exploiting a zero-day flaw, CVE-2026-145693 (CVSS 9.3), in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server.</li>\n<li>A specially crafted email opened in webmail can run malicious JavaScript inside the vi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Microsoft Warns of Actively Exploited Exchange Zero-Day With No Patch Yet   \\n<div class=\"key-takeaways\"><ul>\\n<li>Microsoft disclosed on Sunday that attackers are exploiting a zero-day flaw, CVE-2026-1'; description: discontinued web browser by Microsoft"
+  },
+  {
+   "name": "Bangladesh Air Force",
+   "aliases": [
+    "Bangladesh Air Force",
+    "BAF"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2454639",
+   "p18_file": "1426 and 2435 Bangladesh Air Force F(T)-7MBs. (41514297692).jpg",
+   "p18_quality": 2500,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bangladesh Says Nine Suspected Indian Drones Entered Its Airspace, Forces on Highest Alert   \n<div class=\"key-takeaways\"><ul>\n<li>Bangladesh's military said on Monday that Air Force radar detected nine flying objects entering the country's airspace from the west and north-west along the Indian border between morning and noon on December 7.</li>\n<li>The Inter-Services Public Relations (ISPR) said a",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bangladesh Says Nine Suspected Indian Drones Entered Its Airspace, Forces on Highest Alert   \\n<div class=\"key-takeaways\"><ul>\\n<li>Bangladesh\\'s military said on Monday that Air Force radar detected nin'; description: air warfare branch of Bangladesh Armed Forces"
   }
  ]
 }

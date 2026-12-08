@@ -1,0 +1,35 @@
+{
+  "hook_line": "WALL STREET GOES 23/5: US STOCKS NOW TRADE NEARLY AROUND THE CLOCK",
+  "hook_stat": {
+    "big": "23/5",
+    "eyebrow": "BY THE NUMBERS",
+    "sub": "US equity trading hours after five exchanges added an overnight session"
+  },
+  "stats": [
+    {
+      "big": "5",
+      "label": "Exchanges that began overnight trading, including Nasdaq and NYSE Arca"
+    },
+    {
+      "big": "9 p.m.–4 a.m. ET",
+      "label": "The new overnight session; regular hours of 9:30 a.m. to 4 p.m. ET are unchanged"
+    },
+    {
+      "big": "0.8%",
+      "label": "Overnight share of overall trading in the April–June quarter, per J.P. Morgan Asset Management"
+    }
+  ],
+  "diaspora_bullets": [
+    "The overnight session runs 7:30 a.m. to 2:30 p.m. IST, inside Indian market hours",
+    "Investors in India can now trade US stocks during their own daytime on major exchanges"
+  ],
+  "key_entities": [
+    "Nasdaq",
+    "NYSE Arca",
+    "J.P. Morgan Asset Management"
+  ],
+  "news_summary": "Five US exchanges, including Nasdaq and NYSE Arca, began overnight trading on Sunday, December 6, extending US equity trading to 23 hours a day, five days a week.",
+  "payoff": "Overnight volume was just 0.8% of overall trading in the April–June quarter, and analysts warn of wider spreads and sharper price moves.",
+  "versus": "",
+  "story_mood": "practical"
+}

@@ -1998,5 +1998,16 @@
     "top_story_slug": "mt-desh-viraat-projectile-attack-fujairah-33-crew-safe",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-07T14:58:08.938960+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 07, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "us-f16-downed-incorrect-targeting-strait-of-hormuz-centcom",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]

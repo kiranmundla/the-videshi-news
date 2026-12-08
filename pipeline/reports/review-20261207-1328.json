@@ -1,0 +1,44 @@
+[
+  {
+    "id": "40084f68-de0e-473c-950d-d7bf8cb83bb4",
+    "headline": "Four Banks Raise Repo-Linked Lending Rates by 50 Bps After RBI Hike",
+    "slug": "banks-raise-repo-linked-lending-rates-50-bps-rbi-hike-emi",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Bank of Baroda, Bank of India, Indian Bank and Indian Overseas Bank raised their\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Bank of Baroda, Bank of India, Indian Bank and Indian Overseas Bank raised their\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "4a894b34-67e8-4b9e-a506-a73f6e87aec0",
+    "headline": "Vinod Kambli Responding Well to Treatment at Thane Hospital, Family Says",
+    "slug": "vinod-kambli-hospitalised-thane-responding-well-treatment",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The former India batter is undergoing neurological physiotherapy for complicatio\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "3380281b-5ac0-482f-b78c-1c1fc880b978",
+    "headline": "Chhattisgarh Ships First 910 Kg of Organic Chamomile to Germany",
+    "slug": "chhattisgarh-organic-chamomile-first-export-germany-910-kg",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Chhattisgarh's first consignment of 910 kg of organic-certified chamomile dried \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "ab70ab0c-c422-4634-a1ab-ef5ccf824c27",
+    "headline": "Telangana Unveils 13 Sector Policies and 51 Industrial Parks at Global Summit",
+    "slug": "telangana-unveils-13-policies-51-industrial-parks-global-summit",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The state unveiled 13 sector policies and launched 51 industrial parks on the su\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  }
+]

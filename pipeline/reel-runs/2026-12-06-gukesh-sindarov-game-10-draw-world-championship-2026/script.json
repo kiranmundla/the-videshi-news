@@ -1,0 +1,18 @@
+{
+  "hook_line": "SINDAROV SURVIVES GUKESH'S BEST GAME YET",
+  "hook_stat": {"big": "6-4", "eyebrow": "THE STAKES", "sub": "Sindarov leads Gukesh with four games remaining"},
+  "stats": [
+    {"big": "43 moves", "label": "Game 10 draw in Geneva"},
+    {"big": "25.a4", "label": "The one winning move Gukesh did not play"},
+    {"big": "1.5 points", "label": "Sindarov needs from the final four games to take the title"}
+  ],
+  "diaspora_bullets": [
+    "Gukesh needs 3 of the last 4 games to force tiebreaks",
+    "Game 11 is Monday, December 7 at 7:30 p.m. IST"
+  ],
+  "key_entities": ["Gukesh Dommaraju", "Javokhir Sindarov", "FIDE World Chess Championship", "Geneva"],
+  "news_summary": "Defending champion Gukesh Dommaraju produced his best game of the World Chess Championship, but Javokhir Sindarov defended to a 43-move draw in Game 10 in Geneva to keep his 6-4 lead.",
+  "payoff": "Sindarov needs 1.5 more points to take the title; Gukesh must score at least 3 of the last 4 to force tiebreaks.",
+  "versus": "",
+  "story_mood": "tense"
+}

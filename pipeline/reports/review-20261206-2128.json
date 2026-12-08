@@ -1,0 +1,40 @@
+[
+  {
+    "id": "6fae6519-3b8f-4f5d-9e76-a32bba44a34c",
+    "headline": "No Indian University in Global Top 100 as NITI Aayog Urges Research-Led Teaching",
+    "slug": "no-indian-university-global-top-100-niti-aayog-das",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "93a51787-a79f-47f4-a82b-43f1f404df37",
+    "headline": "Goyal Says India and US Close to Finalising First Tranche of Trade Pact",
+    "slug": "goyal-india-us-first-tranche-trade-pact-close",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "65dccca9-5002-48c8-86b1-c745ba6f0285",
+    "headline": "Supreme Court to Hear Challenge to Third-Country Deportations on December 9",
+    "slug": "supreme-court-third-country-deportations-arguments-december-9",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "952e218b-34fa-4053-bfde-e17c92417047",
+    "headline": "FBI Raises Reward to $25,000 in 2021 Killing of Columbus Businessman Amit Patel",
+    "slug": "fbi-reward-25000-amit-patel-columbus-killing",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

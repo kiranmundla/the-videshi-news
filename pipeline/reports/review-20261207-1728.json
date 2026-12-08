@@ -1,0 +1,58 @@
+[
+  {
+    "id": "eab64a19-dcb2-47b0-8e5c-e9819620915d",
+    "headline": "Mayan: Chapter-1 Review: Jayasurya Anchors an Ambitious Occult Mystery That Neve",
+    "slug": "mayan-chapter-1-review-roundup-critics",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "faa4307c-ea34-4384-8f18-d2fea3021039",
+    "headline": "Yeh Prem Mol Liya Review: A Progressive Idea Carried by Its Leads, Slowed by Its",
+    "slug": "yeh-prem-mol-liya-review-roundup-critics",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "4dd7d25d-9b1a-4191-9a85-a44bc143161e",
+    "headline": "Fortis to Acquire Gleneagles India in Rs 2,182 Crore Share Swap; IHH to Infuse R",
+    "slug": "fortis-acquire-gleneagles-india-ihh-infusion",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "f7dcbef1-e7ce-4866-80a2-17147bd50859",
+    "headline": "Bharat Forge Consortium Wins Rs 15,000 Crore Race to Build India's Fifth-Generat",
+    "slug": "bharat-forge-consortium-wins-amca-fighter-prototype-race",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'A Bharat Forge-led consortium has been selected to build five prototypes of the \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "13de2d5c-ffdb-40d9-9b5f-f1268793b8e1",
+    "headline": "India's Free 30-Day Tourist E-Visa Now Covers All 11 ASEAN Countries",
+    "slug": "india-free-30-day-e-visa-all-asean-countries",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "77af2b5a-9fec-4d67-a870-2856a935b40c",
+    "headline": "US Population May Shrink in 2026 for the First Time on Record, Brookings-AEI Ana",
+    "slug": "us-population-may-shrink-2026-brookings-aei-projection",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]

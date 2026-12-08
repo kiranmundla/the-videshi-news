@@ -1,0 +1,40 @@
+[
+  {
+    "id": "7ebed534-3314-4e26-8b0c-c495fe1f2439",
+    "headline": "US Says Its Own Aircraft Brought Down F-16 Near Strait of Hormuz",
+    "slug": "us-f16-downed-incorrect-targeting-strait-of-hormuz-centcom",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'US Central Command said a US F-16 was brought down near the strait on December 4\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "662842d2-0c86-4ac3-bce3-d69140715a15",
+    "headline": "Telangana Issues Nipah Alert After Illness Linked to Palm Toddy",
+    "slug": "telangana-nipah-virus-alert-jagtial-palm-toddy-advisory",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "d5503021-f216-4f42-81fb-85a0c9ae15c5",
+    "headline": "India's Chip Plants Are Producing, but Mostly at the Packaging End",
+    "slug": "india-semiconductor-plants-packaging-fab-dholera-challenge",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": null
+  },
+  {
+    "id": "0ecf3bab-a428-4169-a623-ec8e0a4428f2",
+    "headline": "Flipkart Asks RBI to Move Its Lending Licence to PhonePe",
+    "slug": "flipkart-rbi-nbfc-licence-transfer-phonepe",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  }
+]
