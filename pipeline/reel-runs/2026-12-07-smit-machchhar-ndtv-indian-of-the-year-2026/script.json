@@ -1,0 +1,36 @@
+{
+ "hook_line": "THE PILOT WHO SAVED HIS PLANE WINS INDIAN OF THE YEAR",
+ "hook_stat": {
+  "big": "172",
+  "eyebrow": "THE STAKES",
+  "sub": "Passengers on flight FZ1073, all saved on September 30"
+ },
+ "stats": [
+  {
+   "big": "172",
+   "label": "Passengers on flydubai flight FZ1073 from Dubai to Tel Aviv"
+  },
+  {
+   "big": "September 30",
+   "label": "Machchhar survived a cockpit axe attack and the plane landed safely in Tabuk"
+  },
+  {
+   "big": "17,000 feet",
+   "label": "The plane descended in under two minutes during the attack"
+  }
+ ],
+ "diaspora_bullets": [
+  "Dubai-based Indian pilot named NDTV Indian of the Year 2026 in New Delhi on December 7",
+  "Other winners included Ram Charan, Rani Mukerji and Abhishek Sharma"
+ ],
+ "key_entities": [
+  "Smit Machchhar",
+  "flydubai",
+  "NDTV Indian of the Year",
+  "New Delhi"
+ ],
+ "news_summary": "Captain Smit Machchhar, the Dubai-based flydubai pilot who survived a cockpit axe attack and saved flight FZ1073 in September, was named NDTV Indian of the Year 2026 at the awards ceremony in New Delhi on December 7.",
+ "payoff": "The NDTV title is the latest honour for Machchhar, after the UAE's First-Class Order of Zayed II and Israel's Presidential Award for Civilian Heroism.",
+ "versus": "",
+ "story_mood": "uplifting"
+}

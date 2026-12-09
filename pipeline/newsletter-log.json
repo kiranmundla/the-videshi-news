@@ -2009,5 +2009,16 @@
     "top_story_slug": "us-f16-downed-incorrect-targeting-strait-of-hormuz-centcom",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-08T14:58:07.874882+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 08, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "mayan-chapter-1-review-roundup-critics",
+    "quick_hit_count": 5,
+    "deadline_count": 1
   }
 ]

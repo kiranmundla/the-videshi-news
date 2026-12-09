@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "bharat-forge-consortium-wins-amca-fighter-prototype-race",
+  "name": "bharat-forge-consortium-wins-amca-fighter-prototype-race",
+  "script": "reel-runs/2026-12-08-bharat-forge-consortium-wins-amca-fighter-prototype-race/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

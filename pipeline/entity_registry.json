@@ -34927,6 +34927,501 @@
    "resolved_confidence": "medium",
    "resolved_context": "Bangladesh Says Nine Suspected Indian Drones Entered Its Airspace, Forces on Highest Alert   \n<div class=\"key-takeaways\"><ul>\n<li>Bangladesh's military said on Monday that Air Force radar detected nine flying objects entering the country's airspace from the west and north-west along the Indian border between morning and noon on December 7.</li>\n<li>The Inter-Services Public Relations (ISPR) said a",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bangladesh Says Nine Suspected Indian Drones Entered Its Airspace, Forces on Highest Alert   \\n<div class=\"key-takeaways\"><ul>\\n<li>Bangladesh\\'s military said on Monday that Air Force radar detected nin'; description: air warfare branch of Bangladesh Armed Forces"
+  },
+  {
+   "name": "male actor",
+   "aliases": [
+    "Male Actor",
+    "male actor",
+    "actor"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q112619615",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Three Indian American Women Behind Two Golden Globe-Nominated Series   <div class=\"key-takeaways\"><ul>\n<li>Three Indian American women are behind two of the television series nominated for the 2027 Golden Globes: actress Supriya Ganesh and executive producer Simran Baidwan on \"The Pitt,\" and writer and co-executive producer Dipika Guha on \"Bait.\"</li>\n<li>\"The Pitt,\" an English-language medical dr",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Three Indian American Women Behind Two Golden Globe-Nominated Series   <div class=\"key-takeaways\"><ul>\\n<li>Three Indian American women are behind two of the television series nominated for the 2027 Go'; description: specifically male actor"
+  },
+  {
+   "name": "Government of Maharashtra",
+   "aliases": [
+    "Government of Maharashtra",
+    "Maharashtra government"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5589241",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Cortex to Invest Over ₹60,000 Crore in Maharashtra AI Data Centres   <div class=\"key-takeaways\"><ul>\n<li>Cortex Datacenters, a TCG enterprise, has signed an MoU with the Maharashtra government for a proposed investment of over ₹60,000 crore in AI data centre campuses in the Mumbai Metropolitan Region and Pune.</li>\n<li>The planned campuses would deliver more than 510 MW of capacity and generate ap",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Cortex to Invest Over ₹60,000 Crore in Maharashtra AI Data Centres   <div class=\"key-takeaways\"><ul>\\n<li>Cortex Datacenters, a TCG enterprise, has signed an MoU with the Maharashtra government for a p'; description: Indian state government"
+  },
+  {
+   "name": "ISPR Bangladesh",
+   "aliases": [
+    "Inter-Services Public Relations",
+    "ISPR Bangladesh",
+    "ISPR"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5974475",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Bangladesh Says Nine Suspected Indian Drones Entered Its Airspace, Forces on Highest Alert   The Inter-Services Public Relations stated that countermeasures were taken, prompting the objects to leave airspace. \n  \n Bangladesh's military said on Monday that Air Force radar detected nine flying objects entering the country's airspace from the west and north-west along the Indian border between morni",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Bangladesh Says Nine Suspected Indian Drones Entered Its Airspace, Forces on Highest Alert   The Inter-Services Public Relations stated that countermeasures were taken, prompting the objects to leave '; description: Media wing of the Bangladesh Armed Forces"
+  },
+  {
+   "name": "Advanced Medium Combat Aircraft",
+   "aliases": [
+    "AMCA",
+    "Advanced Medium Combat Aircraft",
+    "ADA/HAL Advanced Medium Combat Aircraft",
+    "HAL AMCA",
+    "HAL Advanced Medium Combat Aircraft"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1451017",
+   "p18_file": "MediumCombatAircraft1.JPG",
+   "p18_quality": 3072,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Bharat Forge Consortium Wins Rs 15,000 Crore Race to Build India's Fifth-Generation Fighter Prototypes   A Bharat Forge consortium won the lowest bidder status for India's AMCA stealth fighter prototypes.   \n A Bharat Forge-led consortium with BEML and Data Patterns has been named the lowest bidder (L1) to build five prototypes of India's fifth-generation AMCA stealth fighter, a programme valued a",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: \"Bharat Forge Consortium Wins Rs 15,000 Crore Race to Build India's Fifth-Generation Fighter Prototypes   A Bharat Forge consortium won the lowest bidder status for India's AMCA stealth fighter prototy\"; description: fifth generation fighter jet of India"
+  },
+  {
+   "name": "IMO 9906685",
+   "aliases": [
+    "Grand Winner",
+    "IMO 9906685",
+    "Grand Winner 1"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q122983208",
+   "p18_file": "'Grand Winner 1' Miramar 2301 (53226243869).jpg",
+   "p18_quality": 4254,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian Startup Miraqules Wins SLINGSHOT 2026 Grand Prize in Singapore   Miraqules MedSolutions won the Grand Winner title at SLINGSHOT 2026 in Singapore, beating more than 5,000 startups (CNA).    Miraqules MedSolutions, an Indian medtech startup, has been named Grand Winner of SLINGSHOT 2026, Enterprise Singapore's global deep-tech pitching competition, at the Grand Finals held during SWITCH in S",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian Startup Miraqules Wins SLINGSHOT 2026 Grand Prize in Singapore   Miraqules MedSolutions won the Grand Winner title at SLINGSHOT 2026 in Singapore, beating more than 5,000 startups (CNA).    Mir'; description: chemical / oil products tanker"
+  },
+  {
+   "name": "2020 United States presidential election",
+   "aliases": [
+    "US Presidential Election",
+    "2020 United States presidential election",
+    "US presidential election 2020",
+    "2020 U.S. presidential election",
+    "United States presidential election, 2020",
+    "2020 US presidential election"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q22923830",
+   "p18_file": "Joe Biden and Donald Trump.jpg",
+   "p18_quality": 2799,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian National Convicted of Voting Illegally in 2024 US Presidential Election   Khalwinder Singh Bhengura convicted of voting illegally in the 2024 US election.    A federal jury convicted Indian national Khalwinder Singh Bhengura on October 27 of voting by an alien in a federal election and making a false claim of US citizenship to register to vote.  Bhengura became a lawful permanent resident o",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian National Convicted of Voting Illegally in 2024 US Presidential Election   Khalwinder Singh Bhengura convicted of voting illegally in the 2024 US election.    A federal jury convicted Indian nat'; description: 59th quadrennial U.S. presidential election"
+  },
+  {
+   "name": "treatment-resistant depression",
+   "aliases": [
+    "Treatment-Resistant Depression",
+    "treatment-resistant depression",
+    "treatment-refractory depression",
+    "TRD"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7836891",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Single-Dose Psychedelic Nasal Spray Eases Treatment-Resistant Depression in JAMA Trial   Single-dose mebufotenin nasal spray shows promise for treatment-resistant depression.    A single nasal-spray dose of mebufotenin, a short-acting psychedelic, significantly reduced symptoms in 193 adults with treatment-resistant depression, in a phase 2b trial published in JAMA on October 26.  At day 29, the 1",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Single-Dose Psychedelic Nasal Spray Eases Treatment-Resistant Depression in JAMA Trial   Single-dose mebufotenin nasal spray shows promise for treatment-resistant depression.    A single nasal-spray d'; description: medical condition"
+  },
+  {
+   "name": "Beckley Psytech",
+   "aliases": [
+    "Beckley Psytech"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q142170862",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Single-Dose Psychedelic Nasal Spray Eases Treatment-Resistant Depression in JAMA Trial   Single-dose mebufotenin nasal spray shows promise for treatment-resistant depression.    A single nasal-spray dose of mebufotenin, a short-acting psychedelic, significantly reduced symptoms in 193 adults with treatment-resistant depression, in a phase 2b trial published in JAMA on October 26.  At day 29, the 1",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Single-Dose Psychedelic Nasal Spray Eases Treatment-Resistant Depression in JAMA Trial   Single-dose mebufotenin nasal spray shows promise for treatment-resistant depression.    A single nasal-spray d'; description: British psychedelic medicine company; combined with atai Life Sciences into AtaiBeckley in 2025"
+  },
+  {
+   "name": "Constitution Bench",
+   "aliases": [
+    "Constitution Bench"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q16951114",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Supreme Court Issues Notice Challenging Appointments of CEC Gyanesh Kumar, Two Commissioners   <div class=\"key-takeaways\"><ul><li>The Supreme Court issued notice to the Union government, the Election Commission, Chief Election Commissioner Gyanesh Kumar and Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi on a plea challenging their appointments.</li><li>Petitioner Suri Payala, seeking ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Supreme Court Issues Notice Challenging Appointments of CEC Gyanesh Kumar, Two Commissioners   <div class=\"key-takeaways\"><ul><li>The Supreme Court issued notice to the Union government, the Election '; description: consist of at least five judges of the court which sit to decide any case “involving a substantial question of law as to the interpretation” of the Constitution of India"
+  },
+  {
+   "name": "Vivek Joshi",
+   "aliases": [
+    "Vivek Joshi"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q130668165",
+   "p18_file": "Vivek Joshi IAS CEC.jpg",
+   "p18_quality": 524,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Supreme Court Issues Notice Challenging Appointments of CEC Gyanesh Kumar, Two Commissioners   <div class=\"key-takeaways\"><ul><li>The Supreme Court issued notice to the Union government, the Election Commission, Chief Election Commissioner Gyanesh Kumar and Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi on a plea challenging their appointments.</li><li>Petitioner Suri Payala, seeking ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Supreme Court Issues Notice Challenging Appointments of CEC Gyanesh Kumar, Two Commissioners   <div class=\"key-takeaways\"><ul><li>The Supreme Court issued notice to the Union government, the Election '; description: personnel Secretary of India (born 1966)"
+  },
+  {
+   "name": "Series III",
+   "aliases": [
+    "Series III"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q113688675",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "RBI Sets ₹12,746 Redemption Price for SGB 2021-22 Series III   <div class=\"key-takeaways\"><ul>\n<li>The Reserve Bank of India has set the premature redemption price for Sovereign Gold Bond 2021-22 Series III at ₹12,746 per unit, for redemption due on December 8, 2026.</li>\n<li>The tranche was issued on June 8, 2021, at ₹4,889 per gram, according to the published issue-price record for the series.</",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'RBI Sets ₹12,746 Redemption Price for SGB 2021-22 Series III   <div class=\"key-takeaways\"><ul>\\n<li>The Reserve Bank of India has set the premature redemption price for Sovereign Gold Bond 2021-22 Seri'; description: series of Norwegian banknotes (1945–1955)"
+  },
+  {
+   "name": "Sovereign Gold Bond",
+   "aliases": [
+    "Sovereign Gold Bond",
+    "SGB"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q113574225",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "RBI Sets ₹12,746 Redemption Price for SGB 2021-22 Series III   <div class=\"key-takeaways\"><ul>\n<li>The Reserve Bank of India has set the premature redemption price for Sovereign Gold Bond 2021-22 Series III at ₹12,746 per unit, for redemption due on December 8, 2026.</li>\n<li>The tranche was issued on June 8, 2021, at ₹4,889 per gram, according to the published issue-price record for the series.</",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'RBI Sets ₹12,746 Redemption Price for SGB 2021-22 Series III   <div class=\"key-takeaways\"><ul>\\n<li>The Reserve Bank of India has set the premature redemption price for Sovereign Gold Bond 2021-22 Seri'; description: Indian government security linked to Gold"
+  },
+  {
+   "name": "shareholder",
+   "aliases": [
+    "Shareholder",
+    "shareholder",
+    "stockholder",
+    "stock holder"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q381136",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Nvidia Shareholder Sues Board Over Jensen Huang's Reinstatement as CEO   <div class=\"key-takeaways\"><ul><li>Shareholder Rob Jennis, as trustee of the Jennis Trust, filed a derivative lawsuit in Delaware's Court of Chancery alleging Nvidia's board breached its fiduciary duties by rehiring Jensen Huang as CEO.</li><li>Huang resigned on November 11 after revelations he had concealed a relationship wi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Nvidia Shareholder Sues Board Over Jensen Huang\\'s Reinstatement as CEO   <div class=\"key-takeaways\"><ul><li>Shareholder Rob Jennis, as trustee of the Jennis Trust, filed a derivative lawsuit in Delawa'; description: individual or organization that owns part of a corporation through shares of its stock"
+  },
+  {
+   "name": "Himachal Pradesh High Court",
+   "aliases": [
+    "Himachal Pradesh High Court"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2343572",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Family Pension Must Count in Compassionate Job Assessments, Supreme Court Rules   <div class=\"key-takeaways\"><ul><li>The Supreme Court ruled on December 2, 2026 that family pension and retirement benefits received by a deceased government employee's family must be counted when assessing eligibility for a compassionate appointment.</li><li>A bench of Justices Dipankar Datta and Sheel Nagu set aside",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Family Pension Must Count in Compassionate Job Assessments, Supreme Court Rules   <div class=\"key-takeaways\"><ul><li>The Supreme Court ruled on December 2, 2026 that family pension and retirement bene'; description: High Court for Indian state of Himachal Pradesh at Shimla"
+  },
+  {
+   "name": "Women's Premier League",
+   "aliases": [
+    "WPL",
+    "Women's Premier League",
+    "WPLT20"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q115877036",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "At 15, Uma Kashvi Becomes Youngest Player Ever Signed in WPL Auction   Uma Kashvi signed by Delhi Capitals for Rs 10 lakh at WPL 2027 auction.    Delhi Capitals signed Karnataka all-rounder Uma Kashvi for Rs 10 lakh at the WPL 2027 mini-auction in Kochi, at her base price with no competing bids.  At 15 years and 202 days, she is the youngest player ever to secure a Women's Premier League contract,",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'At 15, Uma Kashvi Becomes Youngest Player Ever Signed in WPL Auction   Uma Kashvi signed by Delhi Capitals for Rs 10 lakh at WPL 2027 auction.    Delhi Capitals signed Karnataka all-rounder Uma Kashvi'; description: professional cricket league in India"
+  },
+  {
+   "name": "Bangalore International Exhibition Centre",
+   "aliases": [
+    "Bangalore International Exhibition Centre",
+    "BIEC"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q131930571",
+   "p18_file": "5th Silver Show of India 2025, Bangalore International Exhibition Centre (178).jpg",
+   "p18_quality": 3264,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Bengaluru Tech Summit 2026 Puts 1,000 Startups in Front of Global Investors   Bengaluru Tech Summit 2026 runs from November 17-19 at the Bangalore International Exhibition Centre.    The 29th Bengaluru Tech Summit runs November 17-19 at the Bangalore International Exhibition Centre under the theme 'AI &amp; Beyond'.  Organisers expect more than 60,000 business visitors, 25,000 delegates, 1,800 exh",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Bengaluru Tech Summit 2026 Puts 1,000 Startups in Front of Global Investors   Bengaluru Tech Summit 2026 runs from November 17-19 at the Bangalore International Exhibition Centre.    The 29th Bengalur'; description: International Exhibition Centre in Bangalore, Karnataka, India"
+  },
+  {
+   "name": "Brand New Day",
+   "aliases": [
+    "Brand New Day"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q527554",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "PVR INOX Posts Record Quarter as India Box Office Crosses Rs 4,000 Crore   India's box office collections surpassed Rs 4,000 crore for the first time.    PVR INOX reported its highest-ever quarterly revenue of Rs 2,133 crore in Q2 FY27, up 17% year on year, with profit after tax up 111% to Rs 273.3 crore.  India's gross box office collections reached Rs 4,443 crore in the quarter, up 23% — the fir",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"PVR INOX Posts Record Quarter as India Box Office Crosses Rs 4,000 Crore   India's box office collections surpassed Rs 4,000 crore for the first time.    PVR INOX reported its highest-ever quarterly r\"; description: 1999 album by Sting"
+  },
+  {
+   "name": "World Stroke Day",
+   "aliases": [
+    "World Stroke Day"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q8036271",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Stroke Is Striking Younger Adults, and Every Minute of Delay Costs Brain   Stroke cases in adults under 45 have risen 40-50% over two to three decades.   \n Doctors marking World Stroke Day on October 29 warn stroke is rising fastest in adults under 45 — up 40-50% in younger people over two to three decades — and people under 45 now account for 20-30% of all stroke cases in India. \n About 1.9 milli",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Stroke Is Striking Younger Adults, and Every Minute of Delay Costs Brain   Stroke cases in adults under 45 have risen 40-50% over two to three decades.   \\n Doctors marking World Stroke Day on October '; description: on October 29 to raise awareness of the prevention and treatment of stroke"
+  },
+  {
+   "name": "Malavika Mohanan",
+   "aliases": [
+    "Malavika Mohanan"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q21070415",
+   "p18_file": "Malavika Mohanan snapped at the Grazia Indie Beauty Awards 2025.jpg",
+   "p18_quality": 472,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Malavika Mohanan's Banarasi Sari Puts Varanasi's Centuries-Old Kadwa Weaving in Focus   Malavika Mohanan's sari highlights Varanasi's kadwa weaving tradition.    Malavika Mohanan's Banarasi sari, reported by Vogue India and described by Mathrubhumi English as 18th-century-inspired with intricate kadwa weaving, has put Varanasi's handloom craft in the spotlight.  In kadwa weaving, each motif is wov",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Malavika Mohanan's Banarasi Sari Puts Varanasi's Centuries-Old Kadwa Weaving in Focus   Malavika Mohanan's sari highlights Varanasi's kadwa weaving tradition.    Malavika Mohanan's Banarasi sari, repo\"; description: Indian actress"
+  },
+  {
+   "name": "Vogue India",
+   "aliases": [
+    "Vogue India"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7939424",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Malavika Mohanan's Banarasi Sari Puts Varanasi's Centuries-Old Kadwa Weaving in Focus   Kadwa weaving creates intricate motifs with a clean reverse side.    Malavika Mohanan's Banarasi sari, reported by Vogue India and described by Mathrubhumi English as 18th-century-inspired with intricate kadwa weaving, has put Varanasi's handloom craft in the spotlight.  In kadwa weaving, each motif is woven se",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Malavika Mohanan's Banarasi Sari Puts Varanasi's Centuries-Old Kadwa Weaving in Focus   Kadwa weaving creates intricate motifs with a clean reverse side.    Malavika Mohanan's Banarasi sari, reported \"; description: Indian edition of fashion magazine Vogue"
+  },
+  {
+   "name": "designation of origin",
+   "aliases": [
+    "Geographical Indication",
+    "designation of origin",
+    "GI",
+    "geographical indications",
+    "designations of origin",
+    "denomination of origin",
+    "appellation of origin",
+    "appellations of origin",
+    "geographical indication"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q325668",
+   "p18_file": "European Union's Geographical Indications logos crop.png",
+   "p18_quality": 185,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Malavika Mohanan's Banarasi Sari Puts Varanasi's Centuries-Old Kadwa Weaving in Focus   Kadwa weaving creates intricate motifs with a clean reverse side.    Malavika Mohanan's Banarasi sari, reported by Vogue India and described by Mathrubhumi English as 18th-century-inspired with intricate kadwa weaving, has put Varanasi's handloom craft in the spotlight.  In kadwa weaving, each motif is woven se",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Malavika Mohanan's Banarasi Sari Puts Varanasi's Centuries-Old Kadwa Weaving in Focus   Kadwa weaving creates intricate motifs with a clean reverse side.    Malavika Mohanan's Banarasi sari, reported \"; description: name or sign used on certain products which corresponds to a specific geographical location or origin"
+  },
+  {
+   "name": "Dead Island",
+   "aliases": [
+    "Dead Island",
+    "DI"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1180815",
+   "p18_file": "Dead Island at the 2011 New York Comic Con (6254213788).jpg",
+   "p18_quality": 4288,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "PlayStation Plus November Games Add Dead Island 2 and Tomb Raider Remasters   November 2026 PlayStation Plus games include Dead Island 2 and Tomb Raider IV-VI Remastered.   \n Sony's PlayStation Plus monthly games for November 2026 are Dead Island 2, Tomb Raider IV-VI Remastered and Monster Train 2, available to all PS Plus tiers including Essential. \n Members can claim all three from Tuesday, Nove",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"PlayStation Plus November Games Add Dead Island 2 and Tomb Raider Remasters   November 2026 PlayStation Plus games include Dead Island 2 and Tomb Raider IV-VI Remastered.   \\n Sony's PlayStation Plus m\"; description: 2011 action role-playing survival horror video game"
+  },
+  {
+   "name": "PlayStation Plus",
+   "aliases": [
+    "PS Plus",
+    "PlayStation Plus",
+    "Sony PlayStation Plus",
+    "Sony PS Plus",
+    "PlayStation +",
+    "PlayStation+",
+    "PS +",
+    "PS+"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q15304599",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "PlayStation Plus November Games Add Dead Island 2 and Tomb Raider Remasters   Games available from November 3 to November 30 for all PS Plus tiers.   \n Sony's PlayStation Plus monthly games for November 2026 are Dead Island 2, Tomb Raider IV-VI Remastered and Monster Train 2, available to all PS Plus tiers including Essential. \n Members can claim all three from Tuesday, November 3 until Monday, No",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"PlayStation Plus November Games Add Dead Island 2 and Tomb Raider Remasters   Games available from November 3 to November 30 for all PS Plus tiers.   \\n Sony's PlayStation Plus monthly games for Novemb\"; description: premium subscription service offered by Sony as part of the PlayStation Network"
+  },
+  {
+   "name": "James Comey",
+   "aliases": [
+    "James Comey",
+    "Jim B. Comey",
+    "Jim Brien Comey Jr.",
+    "James B. Comey Jr."
+   ],
+   "type": "person",
+   "wikidata_qid": "Q167607",
+   "p18_file": "James Comey official portrait.jpg",
+   "p18_quality": 2400,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Justice Department Steps Up Cases Against Trump Foes Days Before Midterms   Justice Department escalates cases against Trump critics before November 3 midterms.   \n The Justice Department has opened or escalated cases against several Trump critics in the final weeks before the November 3 midterm elections, including a third prosecution of former FBI director James Comey. \n Federal agents searched ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Justice Department Steps Up Cases Against Trump Foes Days Before Midterms   Justice Department escalates cases against Trump critics before November 3 midterms.   \\n The Justice Department has opened o'; description: American lawyer and 7th director of the Federal Bureau of Investigation (born 1960)"
+  },
+  {
+   "name": "Hunter Biden",
+   "aliases": [
+    "Hunter Biden"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q5944264",
+   "p18_file": "Hunter Biden September 30, 2014.jpg",
+   "p18_quality": 234,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Justice Department Steps Up Cases Against Trump Foes Days Before Midterms   New prosecution against James Comey involves a decade-old leak of classified information.   \n The Justice Department has opened or escalated cases against several Trump critics in the final weeks before the November 3 midterm elections, including a third prosecution of former FBI director James Comey. \n Federal agents sear",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Justice Department Steps Up Cases Against Trump Foes Days Before Midterms   New prosecution against James Comey involves a decade-old leak of classified information.   \\n The Justice Department has ope'; description: American businessman and lobbyist (born 1970)"
   }
  ]
 }

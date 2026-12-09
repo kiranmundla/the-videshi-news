@@ -1,0 +1,259 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "smit-machchhar-ndtv-indian-of-the-year-2026",
+  "verdict": "fail",
+  "held_claims": [
+    "llm_layer_unavailable: unparseable LLM response: 'choices'"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "THE PILOT WHO SAVED HIS PLANE WINS INDIAN OF THE YEAR",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Captain Smit Machchhar, the Dubai-based flydubai pilot who survived a cockpit axe attack and saved flight FZ1073 in September, was named NDTV Indian of the Year 2026 at the awards ceremony in New Delhi on December 7.",
+      "numbers": [
+        7.0,
+        1073.0,
+        2026.0
+      ],
+      "entities": [
+        "Captain Smit Machchhar",
+        "NDTV Indian",
+        "New Delhi"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "172",
+      "numbers": [
+        172.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Passengers on flight FZ1073, all saved on September 30",
+      "numbers": [
+        30.0,
+        1073.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "THE STAKES",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "172",
+      "numbers": [
+        172.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Passengers on flydubai flight FZ1073 from Dubai to Tel Aviv",
+      "numbers": [
+        1073.0
+      ],
+      "entities": [
+        "Tel Aviv"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "September 30",
+      "numbers": [
+        30.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Machchhar survived a cockpit axe attack and the plane landed safely in Tabuk",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "17,000 feet",
+      "numbers": [
+        17000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "The plane descended in under two minutes during the attack",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Dubai-based Indian pilot named NDTV Indian of the Year 2026 in New Delhi on December 7",
+      "numbers": [
+        7.0,
+        2026.0
+      ],
+      "entities": [
+        "Dubai-based Indian",
+        "NDTV Indian",
+        "New Delhi"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026
+        ]
+      },
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Other winners included Ram Charan, Rani Mukerji and Abhishek Sharma",
+      "numbers": [],
+      "entities": [
+        "Ram Charan",
+        "Rani Mukerji",
+        "Abhishek Sharma"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The NDTV title is the latest honour for Machchhar, after the UAE's First-Class Order of Zayed II and Israel's Presidential Award for Civilian Heroism.",
+      "numbers": [],
+      "entities": [
+        "UAE's First-Class Order",
+        "Zayed II",
+        "Israel's Presidential Award",
+        "Civilian Heroism"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "verdicts": {
+        "deterministic": "pass"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "THE STAKES",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Smit Machchhar",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "flydubai",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "NDTV Indian of the Year",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "New Delhi",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": false,
+    "error": "unparseable LLM response: 'choices'",
+    "cost_usd": 0.0,
+    "rounds": 0,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

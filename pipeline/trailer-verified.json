@@ -39,5 +39,45 @@
   "media_type": "Movie",
   "release": "Dec 18, 2026",
   "screenplay": "Denis Villeneuve and Brian K. Vaughan"
+ },
+ "ourfault": {
+  "_verified": "Prime Video announcement Nov 27, 2026 (Cinema Express, Vital Thrills, PPC Land agree): premieres Jan 22, 2027 on Prime Video; directed by Chanya Button; Asha Banks and Matthew Broome return as Noah and Nick. The teaser description names the cast in its text but no parseable director/cast credit, so the brief held 17 attempts on director/cast credit (verified 2026-12-08).",
+  "director": "Chanya Button",
+  "cast": "Asha Banks, Matthew Broome",
+  "media_type": "Movie",
+  "release": "Jan 22, 2027"
+ },
+ "drishyam": {
+  "_verified": "Netflix premiere Nov 27, 2026 (Bollywood Hungama, Filmfare, Cinema Express and the Netflix listing agree); theatrical release Oct 2, 2026; directed by Abhishek Pathak. The trailer description says 'out now' but prints no date, so the brief held 17 attempts on release date. NOTE: the date is already past, so registering it lets the Nov 26 staleness gate drop the brief as stale on the next run instead of publishing a 'Trailer Out' piece for a film already streaming (verified 2026-12-08).",
+  "release": "Nov 27, 2026",
+  "director": "Abhishek Pathak",
+  "media_type": "Movie"
+ },
+ "starwars": {
+  "_verified": "Star Wars: Starfighter — in cinemas May 28, 2027; directed by Shawn Levy, written by Jonathan Tropper; Ryan Gosling as Kade Auberon with Matt Smith, Mia Goth, Aaron Pierre, Amy Adams and Flynn Gray (Wikipedia, People, TheWrap agree; teaser title itself states 'In Cinemas May 2027'). The teaser description prints no type, date or credits, so the brief held on all three (verified 2026-12-08).",
+  "media_type": "Movie",
+  "release": "May 28, 2027",
+  "director": "Shawn Levy",
+  "cast": "Ryan Gosling, Matt Smith, Mia Goth, Aaron Pierre, Amy Adams, Flynn Gray"
+ },
+ "thetake": {
+  "_verified": "Netflix heist thriller The Take — debuts Jan 15, 2027 on Netflix and in select theaters; directed by Fernando Meirelles, written by Simon Kinberg; Robert Pattinson, Denzel Washington and Daisy Edgar-Jones (Netflix Tudum announcement Dec 1, 2026, corroborated by Hypebeast, Particle, Pocket-lint). The teaser description states no release date, so the brief held on release date (verified 2026-12-08).",
+  "media_type": "Movie",
+  "release": "Jan 15, 2027",
+  "director": "Fernando Meirelles",
+  "cast": "Robert Pattinson, Denzel Washington, Daisy Edgar-Jones"
+ },
+ "voltron": {
+  "_verified": "Live-action Voltron — streams globally May 5, 2027 on Prime Video; directed by Rawson Marshall Thurber; Henry Cavill as King Alrin, Sterling K. Brown as Zarkon III, Rita Ora as Haggar, Daniel Quinn-Toye, Alba Baptista (Amazon MGM Studios press release Dec 1, 2026 via Decider, AWN, Engadget). The teaser description prints no type or credits, so the brief held on both (verified 2026-12-08).",
+  "media_type": "Movie",
+  "release": "May 5, 2027",
+  "director": "Rawson Marshall Thurber",
+  "cast": "Henry Cavill, Sterling K. Brown, Rita Ora, Daniel Quinn-Toye, Alba Baptista"
+ },
+ "theonepiece": {
+  "_verified": "THE ONE PIECE, WIT Studio's anime remake — premieres worldwide Feb 4, 2027 on Netflix, all 7 episodes at once; directed by Masashi Koizuka (Netflix announcement Dec 2-3, 2026 via Asia Daily, What's-on-Netflix, Animation Magazine). The trailer description prints no type or credits, so the brief held on both (verified 2026-12-08).",
+  "media_type": "Series",
+  "release": "Feb 4, 2027",
+  "director": "Masashi Koizuka"
  }
 }

@@ -1,0 +1,37 @@
+{
+ "hook_line": "INDIA ORDERS SEIZED SCOTCH RELEASED",
+ "hook_stat": {
+  "big": "80+",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Containers of bulk Scotch held at Indian ports, AFP reported"
+ },
+ "stats": [
+  {
+   "big": "75%",
+   "label": "Scotch import duty under CETA, cut from 150%"
+  },
+  {
+   "big": "4%",
+   "label": "Gain in Radico Khaitan and Tilaknagar Industries shares, Moneycontrol reported"
+  },
+  {
+   "big": "July 15, 2026",
+   "label": "Date CETA came into force, cutting Scotch whisky duties"
+  }
+ ],
+ "diaspora_bullets": [
+  "The release unblocks bulk Scotch used in Indian-made premium brands",
+  "The duty dispute is not settled: if importers lose, differential duty is recovered with interest"
+ ],
+ "key_entities": [
+  "CBIC",
+  "India-UK CETA",
+  "Radico Khaitan",
+  "Tilaknagar Industries",
+  "Scotch whisky"
+ ],
+ "news_summary": "India's Finance Ministry has directed customs to provisionally release bulk Scotch whisky held in a tariff-classification row under the India-UK CETA, return bank guarantees already taken, and assess future consignments on importers' declared classification while the investigation continues.",
+ "payoff": "The release unblocks stock and frees working capital, but a final classification ruling could still leave importers with a differential duty bill plus interest.",
+ "versus": "",
+ "story_mood": "practical"
+}

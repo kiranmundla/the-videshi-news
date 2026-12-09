@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "gukesh-beats-sindarov-game-11-world-championship-2026",
+  "name": "gukesh-beats-sindarov-game-11-world-championship-2026",
+  "script": "reel-runs/2026-12-07-gukesh-beats-sindarov-game-11-world-championship-2026/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}
