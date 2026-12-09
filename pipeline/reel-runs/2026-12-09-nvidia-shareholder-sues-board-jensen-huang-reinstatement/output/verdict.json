@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "nvidia-shareholder-sues-board-jensen-huang-reinstatement",
+  "name": "nvidia-shareholder-sues-board-jensen-huang-reinstatement",
+  "script": "reel-runs/2026-12-09-nvidia-shareholder-sues-board-jensen-huang-reinstatement/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

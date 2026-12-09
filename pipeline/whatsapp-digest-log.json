@@ -618,5 +618,15 @@
     "quick_hit_count": 5,
     "deadline_count": 1,
     "chars": 2207
+  },
+  {
+    "type": "whatsapp-digest",
+    "sent_at": "2026-12-09T15:12:59.386839+00:00Z",
+    "subject": "WhatsApp digest \u2014 Dec 09 (ready to paste)",
+    "sent_to": "editor@thevideshi.com",
+    "top_story_slug": "our-fault-london-teaser-out",
+    "quick_hit_count": 0,
+    "deadline_count": 1,
+    "chars": 318
   }
 ]

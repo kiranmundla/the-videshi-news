@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "snowflake-ceo-ramaswamy-governance-ai-moat-agents",
+  "name": "snowflake-ceo-ramaswamy-governance-ai-moat-agents",
+  "script": "reel-runs/2026-12-08-snowflake-ceo-ramaswamy-governance-ai-moat-agents/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

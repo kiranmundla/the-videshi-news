@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "chhattisgarh-organic-chamomile-first-export-germany-910-kg",
+  "name": "chhattisgarh-organic-chamomile-first-export-germany-910-kg",
+  "script": "reel-runs/2026-12-08-chhattisgarh-organic-chamomile-first-export-germany-910-kg/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}

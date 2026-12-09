@@ -1,0 +1,35 @@
+{
+ "hook_line": "RBI SETS SGB REDEMPTION PRICE",
+ "hook_stat": {
+  "big": "₹12,746",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Premature redemption price per unit for SGB 2021-22 Series III"
+ },
+ "stats": [
+  {
+   "big": "₹12,746",
+   "label": "Redemption price per unit, due December 8, 2026"
+  },
+  {
+   "big": "₹4,889",
+   "label": "Issue price per gram when the tranche was issued on June 8, 2021"
+  },
+  {
+   "big": "3",
+   "label": "Business days of gold closing prices averaged: December 3, 4 and 7, 2026"
+  }
+ ],
+ "diaspora_bullets": [
+  "Holders who applied by November 30, 2026 are due to be paid at this price",
+  "Price is based on IBJA closing prices for 999-purity gold"
+ ],
+ "key_entities": [
+  "Reserve Bank of India",
+  "Sovereign Gold Bond",
+  "IBJA"
+ ],
+ "news_summary": "The Reserve Bank of India has set the premature redemption price for Sovereign Gold Bond 2021-22 Series III at ₹12,746 per unit, for redemption due on December 8, 2026. The tranche was issued on June 8, 2021, at ₹4,889 per gram.",
+ "payoff": "Holders who applied in time are due to be paid at ₹12,746 per unit on December 8.",
+ "versus": "",
+ "story_mood": "practical"
+}

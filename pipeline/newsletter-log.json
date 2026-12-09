@@ -2020,5 +2020,16 @@
     "top_story_slug": "mayan-chapter-1-review-roundup-critics",
     "quick_hit_count": 5,
     "deadline_count": 1
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-09T14:58:11.639411+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 09, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "chor-nikal-ke-bhaga-2-yami-gautam-dhar-sunny-kaushal-trailer-out",
+    "quick_hit_count": 5,
+    "deadline_count": 1
   }
 ]
