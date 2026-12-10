@@ -1425,6 +1425,7 @@ def main():
         all_data["cadence"] = "weekly"
         all_data["indicative"] = True
 
+    metros_outcomes = {}  # route_key -> metros_attempt_outcome, this run
     all_cells = []  # every calendar cell this run, with route context
     for origin, dest, origin_metro, dest_metro in routes:
         if ABORTED:
@@ -1481,6 +1482,7 @@ def main():
                 len(months) * args.samples * len(duration_days), ABORTED)
             record_metros_attempt(route_key, calendar,
                                   today.isoformat(), outcome=outcome)
+            metros_outcomes[route_key] = outcome
 
     if CACHE_MODE:
         planned_per_route = len(months) * args.samples * len(duration_days)
@@ -1592,6 +1594,28 @@ def main():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     if (args.route or args.metros) and OUTPUT_FILE.exists():
         existing = json.loads(OUTPUT_FILE.read_text())
+        if args.metros:
+            # A route whose searches failed this run (outcome
+            # "attempted" — e.g. every search blocked before reaching
+            # the provider) produced an empty calendar that says
+            # nothing about its fares. Never let it overwrite the
+            # route's existing snapshot cells: the route stays due
+            # and its last verified fares, with their original fetch
+            # dates, stay on the site until a real search lands.
+            # (Genuine "no_fares" outcomes — every search answered,
+            # zero offers — still replace, as do fresh cells.)
+            for rk, outcome in metros_outcomes.items():
+                new_route = all_data["routes"].get(rk)
+                old_route = existing["routes"].get(rk)
+                if (outcome == "attempted" and new_route is not None
+                        and old_route is not None
+                        and not (new_route.get("calendar") or [])
+                        and (old_route.get("calendar") or [])):
+                    print(f"  🛡  {rk}: searches failed this run — "
+                          f"keeping existing snapshot cells "
+                          f"({len(old_route['calendar'])}) instead of "
+                          f"an empty calendar")
+                    del all_data["routes"][rk]
         existing["routes"].update(all_data["routes"])
         existing["generated_at"] = all_data["generated_at"]
         existing["as_of"] = all_data["as_of"]
