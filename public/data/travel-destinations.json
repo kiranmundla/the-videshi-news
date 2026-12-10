@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "current_month": 12,
   "current_year": 2026,
   "destination_count": 50,
@@ -3310,7 +3310,7 @@
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
         "weeks": null,
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "cadence": "daily"
       },
       "fares_by_origin": {
@@ -3322,7 +3322,7 @@
           "date_range": "Feb 23 \u2192 Mar 15",
           "duration_days": 20,
           "weeks": null,
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "cadence": "daily"
         }
       },
@@ -6099,33 +6099,34 @@
     "season_note": "The winter core (Oct\u2013Mar) suits most of India; Kashmir and the Himalayas run spring to autumn.",
     "cheapest_month": null,
     "fare_from": {
-      "price_min": 965,
-      "route": "SFO-DEL",
+      "price_min": 984,
+      "route": "SFO-BOM",
       "origin_metro": "Bay Area",
-      "dest_metro": "Delhi",
-      "date_range": "Feb 23 \u2192 Mar 15",
-      "duration_days": 20,
+      "dest_metro": "Mumbai",
+      "date_range": "Feb 23 \u2192 Mar 17",
+      "duration_days": 22,
       "as_of": "2026-12-09",
-      "cadence": "daily"
+      "cadence": "weekly",
+      "indicative": true
     },
     "fares_by_origin": {
-      "SFO": {
-        "price_min": 965,
-        "route": "SFO-DEL",
-        "origin_metro": "Bay Area",
-        "dest_metro": "Delhi",
-        "date_range": "Feb 23 \u2192 Mar 15",
-        "duration_days": 20,
-        "as_of": "2026-12-09",
+      "JFK": {
+        "price_min": 810,
+        "route": "JFK-BOM",
+        "origin_metro": "New York",
+        "dest_metro": "Mumbai",
+        "date_range": "Feb 9 \u2192 Mar 3",
+        "duration_days": 22,
+        "as_of": "2026-12-10",
         "cadence": "daily"
       },
-      "JFK": {
-        "price_min": 856,
-        "route": "JFK-HYD",
-        "origin_metro": "New York",
-        "dest_metro": "Hyderabad",
-        "date_range": "Jan 26 \u2192 Feb 15",
-        "duration_days": 20,
+      "SFO": {
+        "price_min": 984,
+        "route": "SFO-BOM",
+        "origin_metro": "Bay Area",
+        "dest_metro": "Mumbai",
+        "date_range": "Feb 23 \u2192 Mar 17",
+        "duration_days": 22,
         "as_of": "2026-12-09",
         "cadence": "weekly",
         "indicative": true
