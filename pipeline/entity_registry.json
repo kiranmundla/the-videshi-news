@@ -36265,6 +36265,163 @@
    "resolved_confidence": "medium",
    "resolved_context": "Dow, S&P and Nasdaq Rise as Oil Retreats and Tesla Jumps on Upgrade   Tesla shares jumped 6% after Barclays upgraded its rating.    U.S. stocks rose Monday, Oct. 26: by midday the Nasdaq was up 1.22% to 26,271, the S&amp;P 500 up 0.91% to 7,693 and the Dow up 0.31% to 52,379.  Tesla jumped about 6% intraday after Barclays upgraded the stock to overweight, with analyst Dan Levy raising his price ta",
    "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Dow, S&P and Nasdaq Rise as Oil Retreats and Tesla Jumps on Upgrade   Tesla shares jumped 6% after Barclays upgraded its rating.    U.S. stocks rose Monday, Oct. 26: by midday the Nasdaq was up 1.22% '; description: American actor and comedian"
+  },
+  {
+   "name": "Adobe",
+   "aliases": [
+    "Adobe",
+    "Adobe Systems",
+    "Adobe Systems, Inc.",
+    "Adobe Systems Software(Beijing)Co.,Ltd.",
+    "ADBE",
+    "ADOBE INC. (San Jose, CA)",
+    "adobe.com"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q11463",
+   "p18_file": "Adobe World Headquarters.jpg",
+   "p18_quality": 3072,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Adobe Earnings Beat Estimates on Record $6.87 Billion Revenue, but ARR Growth Misses Its Target   <div class=\"key-takeaways\"><ul><li>Adobe beat estimates narrowly: non-GAAP earnings of $6.38 per share against a $6.32 Zacks consensus, on record revenue of $6.87 billion, up 11% year over year.</li><li>Annualized recurring revenue exited the year at $28.10 billion, up 9.5% — short of the company's 10",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Adobe Earnings Beat Estimates on Record $6.87 Billion Revenue, but ARR Growth Misses Its Target   <div class=\"key-takeaways\"><ul><li>Adobe beat estimates narrowly: non-GAAP earnings of $6.38 per share'; description: American multinational computer software company"
+  },
+  {
+   "name": "semiconductor",
+   "aliases": [
+    "Semiconductor",
+    "semiconductor",
+    "semiconductor material",
+    "semiconductors"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q11456",
+   "p18_file": "Semiconductor outlines.jpg",
+   "p18_quality": 648,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Broadcom Earnings Beat Estimates as AI Semiconductor Revenue Surges 245% to $22.3 Billion   <div class=\"key-takeaways\"><ul><li>Broadcom beat estimates on both lines: non-GAAP earnings of $3.91 per share against a $3.82 Zacks consensus, and revenue of $35.44 billion, up 97% year over year and 1.7% ahead of consensus.</li><li>AI semiconductor revenue surged 245% year over year to $22.3 billion, and ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Broadcom Earnings Beat Estimates as AI Semiconductor Revenue Surges 245% to $22.3 Billion   <div class=\"key-takeaways\"><ul><li>Broadcom beat estimates on both lines: non-GAAP earnings of $3.91 per sha'; description: material that has electrical conductivity intermediate to that of a conductor and an insulator"
+  },
+  {
+   "name": "World Gold Council",
+   "aliases": [
+    "World Gold Council",
+    "WGC"
+   ],
+   "type": "org",
+   "wikidata_qid": "Q1391345",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Gold Retreats From Record Highs as Jewellers Bet on Diwali Demand   Gold prices have dropped nearly 20% from record highs in January.    Gold has retreated nearly 20% from its record of Rs 17,885 per gram on January 30, 2026, to Rs 14,315 per gram for 24-carat on October 22, according to the India Bullion and Jewellers Association.  Retail prices were still high in absolute terms — about Rs 1,43,4",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Gold Retreats From Record Highs as Jewellers Bet on Diwali Demand   Gold prices have dropped nearly 20% from record highs in January.    Gold has retreated nearly 20% from its record of Rs 17,885 per '; description: International trade association for the gold industry"
+  },
+  {
+   "name": "MakeMyTrip",
+   "aliases": [
+    "MakeMyTrip",
+    "MMT"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3630923",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "MakeMyTrip Returns to Profit as Domestic Travel Offsets Weak Rupee   MakeMyTrip reported a net profit of $1.8 million in Q2 FY27.    MakeMyTrip swung to a net profit of $1.8 million in Q2 FY27, for the quarter ended September 30, 2026, from a loss of $5.7 million a year earlier.  Revenue rose 2.5% to $235.2 million, but grew 11.2% in constant currency — the rupee fell about 10% against the dollar ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'MakeMyTrip Returns to Profit as Domestic Travel Offsets Weak Rupee   MakeMyTrip reported a net profit of $1.8 million in Q2 FY27.    MakeMyTrip swung to a net profit of $1.8 million in Q2 FY27, for th'; description: Indian online travel company"
+  },
+  {
+   "name": "Manoj Pahwa",
+   "aliases": [
+    "Manoj Pahwa"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q16201528",
+   "p18_file": "Manoj Pahwa image.jpg",
+   "p18_quality": 585,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Netflix Sets 'Dilwali Diwali' for November 5 With Mihir Ahuja, Manoj Pahwa   Netflix's 'Dilwali Diwali' premieres on November 5, 2026.    Netflix has announced 'Dilwali Diwali', a family drama starring Mihir Ahuja and Manoj Pahwa, premiering worldwide on the platform on 5 November 2026.  Mihir Ahuja plays Ansh Sikka, who returns home for Diwali after years working abroad, having bought his middle-",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Netflix Sets 'Dilwali Diwali' for November 5 With Mihir Ahuja, Manoj Pahwa   Netflix's 'Dilwali Diwali' premieres on November 5, 2026.    Netflix has announced 'Dilwali Diwali', a family drama starrin\"; description: Hindi film and television actor."
+  },
+  {
+   "name": "Mihir Ahuja",
+   "aliases": [
+    "Mihir Ahuja"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q125859970",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Netflix Sets 'Dilwali Diwali' for November 5 With Mihir Ahuja, Manoj Pahwa   Netflix's 'Dilwali Diwali' premieres on November 5, 2026.    Netflix has announced 'Dilwali Diwali', a family drama starring Mihir Ahuja and Manoj Pahwa, premiering worldwide on the platform on 5 November 2026.  Mihir Ahuja plays Ansh Sikka, who returns home for Diwali after years working abroad, having bought his middle-",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Netflix Sets 'Dilwali Diwali' for November 5 With Mihir Ahuja, Manoj Pahwa   Netflix's 'Dilwali Diwali' premieres on November 5, 2026.    Netflix has announced 'Dilwali Diwali', a family drama starrin\"; description: Indian actor"
+  },
+  {
+   "name": "Yami Gautam",
+   "aliases": [
+    "Yami Gautam",
+    "Yami",
+    "Yami Gautam Dhar"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q8048050",
+   "p18_file": "Yami Gautam at the premiere of Dhoom Dhaam (cropped).jpg",
+   "p18_quality": 471,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Karwa Chauth 2026: Bollywood Outfit Ideas From Alia Bhatt to Yami Gautam   Karwa Chauth 2026 is on October 29, with specific timings for puja and moonrise.    Karwa Chauth 2026 falls on Thursday, October 29 — in New Delhi the puja muhurat is 5:38–6:56 pm and moonrise is 8:17 pm, according to Drik Panchang timings reported by Vedantu; both vary by city.  The Bollywood shortlist spans Alia Bhatt's m",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Karwa Chauth 2026: Bollywood Outfit Ideas From Alia Bhatt to Yami Gautam   Karwa Chauth 2026 is on October 29, with specific timings for puja and moonrise.    Karwa Chauth 2026 falls on Thursday, Octo'; description: Indian actress"
+  },
+  {
+   "name": "Campus Reform",
+   "aliases": [
+    "Campus Reform"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q25094515",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian-American Student Says Campus Reform Dropped Him After Anti-Bigotry Vote   Vasant Bhatt claims Campus Reform terminated him after voting for a Democrat.    Vasant Bhatt, 21, a University of Houston political science student, says Campus Reform has terminated his role as a senior correspondent.  Bhatt says the move followed his public statement that he voted for Democrat James Talarico over R",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian-American Student Says Campus Reform Dropped Him After Anti-Bigotry Vote   Vasant Bhatt claims Campus Reform terminated him after voting for a Democrat.    Vasant Bhatt, 21, a University of Hous'; description: US conservative news website"
   }
  ]
 }
