@@ -79,5 +79,28 @@
   "media_type": "Series",
   "release": "Feb 4, 2027",
   "director": "Masashi Koizuka"
+ },
+ "emilyinparis": {
+  "_verified": "Emily in Paris final season (season 6) — Netflix series, all 10 episodes premiere Dec 24, 2026; Lily Collins returns as Emily with Ashley Park, Lucas Bravo, Philippine Leroy-Beaulieu (People, EW, Tatler agree; Netflix released the final trailer Dec 2, 2026). The official trailer description states the Dec 24 date but never calls it a series and names no cast, so the brief held on type + director/cast credit (verified 2026-12-11).",
+  "media_type": "Series",
+  "cast": "Lily Collins, Ashley Park, Lucas Bravo, Philippine Leroy-Beaulieu, Samuel Arnold, Bruno Gouery"
+ },
+ "voughtrising": {
+  "_verified": "Vought Rising — Prime Video series, The Boys 1950s-set prequel, premieres Mar 3, 2027; Jensen Ackles and Aya Cash lead, with Mason Dye, Will Hochman, KiKi Layne (Amazon MGM Studios press release Dec 5, 2026, corroborated by Variety/Hollywood Reporter coverage). The official trailer description states 'March 3' but never calls it a series and names no cast, so the brief held on type + director/cast credit (verified 2026-12-11).",
+  "media_type": "Series",
+  "cast": "Jensen Ackles, Aya Cash, Mason Dye, Will Hochman, KiKi Layne"
+ },
+ "jaanhaitumeri": {
+  "_verified": "Jaan Hai Tu Meri — theatrical film releasing Feb 14, 2027 (Valentine's Day); directed by Jagdeep Sidhu, produced by Dinesh Vijan for Maddock Films; Vedang Raina and Naomika Saran lead, with Jimmy Shergill (Filmfare, Bollywood Hungama, ANI, Hollywood Reporter India agree). The teaser description prints cast/director/producer and 'In Cinemas This Valentine's 2027' but never states the type or an exact date, so the brief held on type + release date (verified 2026-12-11).",
+  "media_type": "Movie",
+  "release": "Feb 14, 2027"
+ },
+ "marvelswolverine": {
+  "_verified": "Marvel's Wolverine — PS5 game released Sep 15, 2026 (Insomniac confirmed Feb 24, 2026; Wikipedia, Game Informer, Polygon, Kotaku agree). The held drop is a Dec 2026 game-update trailer, not a launch trailer. NOTE: the date is already past, so registering it lets the Nov 26 staleness gate drop the brief as stale on the next run instead of publishing a 'Trailer Out' piece for a game already out for three months (verified 2026-12-11).",
+  "release": "Sep 15, 2026"
+ },
+ "kolhapurkilling": {
+  "_verified": "Kolhapur Killing — Hindi political crime thriller web series, premiered Dec 1, 2026 on Hungama OTT; Aishwarya Sharma, Anuj Sachdeva, Hindavi Patil, Ankit Mohan (official YouTube title 'Releasing on 1st Dec 2026', Indian Broadcasting World, MediaBrief agree). NOTE: the date is already past, so registering it lets the Nov 26 staleness gate drop the brief as stale on the next run instead of publishing a 'Trailer Out' piece for a series already streaming (verified 2026-12-11).",
+  "release": "Dec 1, 2026"
  }
 }
