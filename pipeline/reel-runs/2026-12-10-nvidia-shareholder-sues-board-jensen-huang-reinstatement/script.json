@@ -1,0 +1,36 @@
+{
+ "hook_line": "NVIDIA SHAREHOLDER SUES BOARD OVER HUANG'S RETURN",
+ "hook_stat": {
+  "big": "$290 billion",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Share repurchase plan the suit says the board authorized last year while the stock was artificially inflated"
+ },
+ "stats": [
+  {
+   "big": "11 days",
+   "label": "Board restored Jensen Huang as CEO 11 days after his November 11 resignation"
+  },
+  {
+   "big": "40%",
+   "label": "Nvidia shares have fallen about 40% since October reports on the concealed relationship"
+  },
+  {
+   "big": "$80 billion",
+   "label": "Spent buying back shares at artificially inflated prices, the complaint alleges"
+  }
+ ],
+ "diaspora_bullets": [
+  "Any damages in a derivative suit are paid to Nvidia itself, not to individual shareholders",
+  "Nvidia also faces a proposed federal securities class action and investigations by the SEC and the Justice Department"
+ ],
+ "key_entities": [
+  "Nvidia",
+  "Jensen Huang",
+  "Rob Jennis",
+  "Megaspeed"
+ ],
+ "news_summary": "Shareholder Rob Jennis has sued Nvidia's board in Delaware, alleging directors breached their fiduciary duties by restoring Jensen Huang as CEO 11 days after his resignation, before the board's own investigation into his concealed relationship with a Megaspeed executive had finished.",
+ "payoff": "The suit seeks damages for Nvidia itself, including over the $290 billion repurchase plan it says was authorized while the stock was artificially inflated.",
+ "versus": "",
+ "story_mood": "dramatic"
+}

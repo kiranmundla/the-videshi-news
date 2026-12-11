@@ -2031,5 +2031,16 @@
     "top_story_slug": "chor-nikal-ke-bhaga-2-yami-gautam-dhar-sunny-kaushal-trailer-out",
     "quick_hit_count": 5,
     "deadline_count": 1
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-10T14:58:11.063642+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 10, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "call-me-bae-season-2-ananya-panday-trailer-out",
+    "quick_hit_count": 1,
+    "deadline_count": 1
   }
 ]

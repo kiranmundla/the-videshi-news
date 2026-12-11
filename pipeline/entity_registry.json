@@ -35623,6 +35623,648 @@
    "resolved_confidence": "high",
    "resolved_context": "L&T Wins Major Dhaka Metro Line 1 Systems Contracts in Bangladesh   Contracts cover track, electrical, signalling, and telecommunications.    Larsen &amp; Toubro's Transportation Infrastructure business has won major design-and-build orders for two systems packages of Dhaka Metro Line 1, awarded by Dhaka Mass Transit Company Limited.  Package CP09 covers track works and electrical systems, with Ja",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"L&T Wins Major Dhaka Metro Line 1 Systems Contracts in Bangladesh   Contracts cover track, electrical, signalling, and telecommunications.    Larsen &amp; Toubro's Transportation Infrastructure busine\"; description: governmental agency"
+  },
+  {
+   "name": "Spider-Man",
+   "aliases": [
+    "Spider-Man",
+    "Wallcrawler",
+    "Web-slinger",
+    "Spidey",
+    "The Human Spider",
+    "The Amazing Spider-Man",
+    "The Fantastic Spider-Man",
+    "Your Friendly Neighborhood Spider-Man",
+    "Spider Man",
+    "Spiderman",
+    "Peter Parker",
+    "Peter Benjamin Parker"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q79037",
+   "p18_file": "Madame Tussauds London - Spider-Man statue.jpg",
+   "p18_quality": 2816,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Spider-Man: Beyond the Spider-Verse - Trailer Out   Official trailer for Spider-Man: Beyond the Spider-Verse - — premieres Jun 18, 2027.    The trailer for  Spider-Man: Beyond the Spider-Verse -  dropped December 07, 2026.  New movie premiering Jun 18, 2027 on Sony Pictures.  You gotta make a choice. Or the choice makes you.    The makers of  Spider-Man: Beyond the Spider-Verse -  have released th",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Spider-Man: Beyond the Spider-Verse - Trailer Out   Official trailer for Spider-Man: Beyond the Spider-Verse - — premieres Jun 18, 2027.    The trailer for  Spider-Man: Beyond the Spider-Verse -  drop'; description: fictional character in Marvel Comics"
+  },
+  {
+   "name": "Spider-Verse",
+   "aliases": [
+    "Spider-Verse"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q99601314",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Spider-Man: Beyond the Spider-Verse - Trailer Out   Official trailer for Spider-Man: Beyond the Spider-Verse - — premieres Jun 18, 2027.    The trailer for  Spider-Man: Beyond the Spider-Verse -  dropped December 07, 2026.  New movie premiering Jun 18, 2027 on Sony Pictures.  You gotta make a choice. Or the choice makes you.    The makers of  Spider-Man: Beyond the Spider-Verse -  have released th",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Spider-Man: Beyond the Spider-Verse - Trailer Out   Official trailer for Spider-Man: Beyond the Spider-Verse - — premieres Jun 18, 2027.    The trailer for  Spider-Man: Beyond the Spider-Verse -  drop'; description: Spider-Man animated film franchise"
+  },
+  {
+   "name": "Ananya Panday",
+   "aliases": [
+    "Ananya Panday",
+    "Ananya",
+    "Ananya Pandey"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q58198484",
+   "p18_file": "Ananya Panday grace the premiere of Merry Christmas (cropped).png",
+   "p18_quality": 443,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Call Me Bae Season 2 – Ananya Panday Trailer Out   Official trailer for Call Me Bae Season 2 – Ananya Panday — premieres Dec 17, 2026.    The trailer for  Call Me Bae Season 2 – Ananya Panday  dropped December 07, 2026.  New series premiering Dec 17, 2026 on Prime Video India.  Prime Video India Presents    The makers of  Call Me Bae Season 2 – Ananya Panday  have released the official trailer, un",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Call Me Bae Season 2 – Ananya Panday Trailer Out   Official trailer for Call Me Bae Season 2 – Ananya Panday — premieres Dec 17, 2026.    The trailer for  Call Me Bae Season 2 – Ananya Panday  dropped'; description: Indian actress (1998-present)"
+  },
+  {
+   "name": "HCA Healthcare",
+   "aliases": [
+    "HCA",
+    "HCA Healthcare",
+    "Hospital Corporation of America"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q1630431",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "HCA Healthcare Q3 2026 Earnings Beat Estimates as Revenue Rises to $19.85 Billion   HCA Healthcare's Q3 earnings rose 3.7% to $7.22 per share, beating estimates.   \n HCA Healthcare's third-quarter adjusted earnings rose 3.7% year over year to $7.22 per share, beating consensus estimates of $6.66 to $6.74, while revenue rose 3.6% to $19.849 billion, ahead of estimates near $19.33 billion. \n Same-fa",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: \"HCA Healthcare Q3 2026 Earnings Beat Estimates as Revenue Rises to $19.85 Billion   HCA Healthcare's Q3 earnings rose 3.7% to $7.22 per share, beating estimates.   \\n HCA Healthcare's third-quarter adj\"; description: American healthcare facilities company"
+  },
+  {
+   "name": "dance floor",
+   "aliases": [
+    "Dance Floor",
+    "dance floor",
+    "dancefloor"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2393333",
+   "p18_file": "Kazantip, Popovka, Crimea, Dance floor by the sea.jpg",
+   "p18_quality": 4000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Nashville's DJ Neha Turns Diwali Into a Dance Floor for a Growing Community   Nashville has around 25,000 residents of Indian descent.    Roughly 25,000 people of Indian descent live in Nashville and surrounding areas including Franklin and Mt. Juliet, according to US Census Bureau estimates compiled by Neilsberg Research.  DJ Neha, a Nashville-based fusion specialist who started a decade ago, has",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Nashville's DJ Neha Turns Diwali Into a Dance Floor for a Growing Community   Nashville has around 25,000 residents of Indian descent.    Roughly 25,000 people of Indian descent live in Nashville and \"; description: type floor or space where couples can dance"
+  },
+  {
+   "name": "chronic renal insufficiency",
+   "aliases": [
+    "CKD",
+    "chronic renal insufficiency",
+    "chronic renal disease",
+    "CRD",
+    "chronic renal failure syndrome (disorder)",
+    "renal failure - chronic",
+    "chronic renal failure syndrome",
+    "kidney failure, chronic",
+    "CRF - Chronic Renal Failure",
+    "Chronic Renal Failure Disease",
+    "Chronic Renal Failure",
+    "Renal Insufficiency, Chronic",
+    "chronic kidney disease",
+    "impaired kidney function"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q736715",
+   "p18_file": "Uremic frost on forehead and scalp of young Afro-Caribbean male.jpg",
+   "p18_quality": 2592,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air Pollution Can Harm Your Kidneys Too, Nephrologists Warn   Air pollution increases the risk of chronic kidney disease (CKD) significantly.    Air pollution is linked not only to lung and heart disease but to chronic kidney disease (CKD), according to nephrologists and large cohort studies.  In a study of 2,482,737 US veterans, each 10 µg/m³ increase in PM2.5 was associated with a 27% higher ris",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air Pollution Can Harm Your Kidneys Too, Nephrologists Warn   Air pollution increases the risk of chronic kidney disease (CKD) significantly.    Air pollution is linked not only to lung and heart dise'; description: progressive loss in kidney function over a period of months or years"
+  },
+  {
+   "name": "Michigan Medicine",
+   "aliases": [
+    "Michigan Medicine",
+    "University of Michigan Health System",
+    "University Hospital in Ann Arbor",
+    "Ann Arbor University Hospital"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7895758",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air Pollution Can Harm Your Kidneys Too, Nephrologists Warn   Air pollution increases the risk of chronic kidney disease (CKD) significantly.    Air pollution is linked not only to lung and heart disease but to chronic kidney disease (CKD), according to nephrologists and large cohort studies.  In a study of 2,482,737 US veterans, each 10 µg/m³ increase in PM2.5 was associated with a 27% higher ris",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air Pollution Can Harm Your Kidneys Too, Nephrologists Warn   Air pollution increases the risk of chronic kidney disease (CKD) significantly.    Air pollution is linked not only to lung and heart dise'; description: medical center and school of the University of Michigan in Ann Arbor, MI"
+  },
+  {
+   "name": "superabsorbent polymer",
+   "aliases": [
+    "SAP",
+    "superabsorbent polymer",
+    "slush powder",
+    "super absorbent polymer",
+    "puperabsorbent polymers"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q631266",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Infosys Goes Live With Syngenta SAP Core for 10,000 Staff in 80 Countries   Infosys launched Syngenta's SAP S/4HANA platform for 10,000 employees in 80 countries.    Infosys has gone live with Crop Protection Core, Syngenta's global SAP S/4HANA platform for its Crop Protection business.  The single platform supports more than 10,000 employees across 80 countries and replaces multiple legacy ERP sy",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: \"Infosys Goes Live With Syngenta SAP Core for 10,000 Staff in 80 Countries   Infosys launched Syngenta's SAP S/4HANA platform for 10,000 employees in 80 countries.    Infosys has gone live with Crop Pr\"; description: polymers that can absorb and retain extremely large amounts of a liquid relative to their own mass"
+  },
+  {
+   "name": "Marshall Plan",
+   "aliases": [
+    "ERP",
+    "Marshall Plan",
+    "The marshal plan",
+    "Marshall Aid",
+    "Economic Cooperation Act of 1948",
+    "European Recovery Program",
+    "Organization for European Economic Recovery",
+    "Operation Rathole",
+    "Marshall aid plan",
+    "Marshall Paln",
+    "European recovery act",
+    "The Marshall Plan",
+    "European Recovery Programme",
+    "Marshal plan",
+    "Ministere de la Reconstruction",
+    "Foreign Assistance Act of 1948"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4576",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Infosys Goes Live With Syngenta SAP Core for 10,000 Staff in 80 Countries   The platform consolidates multiple ERP systems into a single digital core.    Infosys has gone live with Crop Protection Core, Syngenta's global SAP S/4HANA platform for its Crop Protection business.  The single platform supports more than 10,000 employees across 80 countries and replaces multiple legacy ERP systems.  It c",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Infosys Goes Live With Syngenta SAP Core for 10,000 Staff in 80 Countries   The platform consolidates multiple ERP systems into a single digital core.    Infosys has gone live with Crop Protection Cor'; description: American initiative for foreign aid to Western Europe following World War II"
+  },
+  {
+   "name": "plant protection",
+   "aliases": [
+    "Crop Protection",
+    "plant protection",
+    "protection of plants",
+    "protection of crops",
+    "crop protection"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1944497",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Infosys Goes Live With Syngenta SAP Core for 10,000 Staff in 80 Countries   The platform consolidates multiple ERP systems into a single digital core.    Infosys has gone live with Crop Protection Core, Syngenta's global SAP S/4HANA platform for its Crop Protection business.  The single platform supports more than 10,000 employees across 80 countries and replaces multiple legacy ERP systems.  It c",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Infosys Goes Live With Syngenta SAP Core for 10,000 Staff in 80 Countries   The platform consolidates multiple ERP systems into a single digital core.    Infosys has gone live with Crop Protection Cor'; description: encompasses the totality of efforts, damage and yield reductions in crops"
+  },
+  {
+   "name": "Meena Bazaar",
+   "aliases": [
+    "Meena Bazaar"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6807572",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "low",
+   "resolved_context": "Diwali 2026 in Dubai: Where to Shop, What to Buy and How Not to Overspend   Meena Bazaar is a key shopping destination for festive clothing and decorations.   \n Diwali falls on Sunday, November 8 in 2026, with Dhanteras on November 6 — the biggest gold-buying day, when the Deira Gold Souk and Meena Bazaar jewellers see their largest crowds. \n Meena Bazaar in Bur Dubai — Dubai's Little India since ",
+   "notes": "auto-resolved via wikidata-context (confidence low); context: 'Diwali 2026 in Dubai: Where to Shop, What to Buy and How Not to Overspend   Meena Bazaar is a key shopping destination for festive clothing and decorations.   \\n Diwali falls on Sunday, November 8 in 2'; description: bazaar located in Pakistan"
+  },
+  {
+   "name": "Bur Dubai",
+   "aliases": [
+    "Bur Dubai",
+    "Dubai/Bur Dubai"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q140673",
+   "p18_file": "Bur dubai waterfront.jpg",
+   "p18_quality": 3072,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Diwali 2026 in Dubai: Where to Shop, What to Buy and How Not to Overspend   Meena Bazaar is a key shopping destination for festive clothing and decorations.   \n Diwali falls on Sunday, November 8 in 2026, with Dhanteras on November 6 — the biggest gold-buying day, when the Deira Gold Souk and Meena Bazaar jewellers see their largest crowds. \n Meena Bazaar in Bur Dubai — Dubai's Little India since ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Diwali 2026 in Dubai: Where to Shop, What to Buy and How Not to Overspend   Meena Bazaar is a key shopping destination for festive clothing and decorations.   \\n Diwali falls on Sunday, November 8 in 2'; description: historic district in Dubai, United Arab Emirates"
+  },
+  {
+   "name": "Aviation Week & Space Technology",
+   "aliases": [
+    "Aviation Week",
+    "Aviation Week & Space Technology",
+    "AVIATION WEEK & SPACE TECHNOLOGY",
+    "AWST Network"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2642099",
+   "p18_file": "AVIATION WEEK MAGAZINE COVER - MAY 28 1979 - NARA - 17473066.jpg",
+   "p18_quality": 4870,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India and IndiGo Cut Europe Flights as Winter Capacity Falls 6.5% — and Foreign Carriers Take the Passengers   Air India cuts four European routes this winter, impacting nonstop services.   \n Air India is cutting four European routes in the winter schedule, including Delhi-Vienna (ending October 31) and its Birmingham services, and has already reduced Delhi-Paris, Delhi-Milan, Delhi-Zurich and",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India and IndiGo Cut Europe Flights as Winter Capacity Falls 6.5% — and Foreign Carriers Take the Passengers   Air India cuts four European routes this winter, impacting nonstop services.   \\n Air '; description: American magazine"
+  },
+  {
+   "name": "Microsoft Authenticator",
+   "aliases": [
+    "Microsoft Authenticator"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q115791119",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Microsoft Authenticator Flaw Let Rogue Android Apps Steal Work Account Tokens With No Permissions   Microsoft Authenticator flaw allowed unprivileged apps to steal work account tokens.   \n A flaw in Microsoft Authenticator for Android let an unprivileged app with zero permissions impersonate a Microsoft app such as Teams and receive that app's work-account tokens — no prompt, password or approval ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Microsoft Authenticator Flaw Let Rogue Android Apps Steal Work Account Tokens With No Permissions   Microsoft Authenticator flaw allowed unprivileged apps to steal work account tokens.   \\n A flaw in M'; description: password management software"
+  },
+  {
+   "name": "Google Play",
+   "aliases": [
+    "Google Play Store",
+    "Google Play",
+    "Android App Store",
+    "Play Store"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q79576",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Microsoft Authenticator Flaw Let Rogue Android Apps Steal Work Account Tokens With No Permissions   Microsoft Authenticator flaw allowed unprivileged apps to steal work account tokens.   \n A flaw in Microsoft Authenticator for Android let an unprivileged app with zero permissions impersonate a Microsoft app such as Teams and receive that app's work-account tokens — no prompt, password or approval ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Microsoft Authenticator Flaw Let Rogue Android Apps Steal Work Account Tokens With No Permissions   Microsoft Authenticator flaw allowed unprivileged apps to steal work account tokens.   \\n A flaw in M'; description: digital software distribution platform from Google"
+  },
+  {
+   "name": "Common Vulnerability Scoring System",
+   "aliases": [
+    "CVSS",
+    "Common Vulnerability Scoring System"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1024582",
+   "p18_file": "اصداري 2 و 3 من CVSS.png",
+   "p18_quality": 497,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Microsoft Authenticator Flaw Let Rogue Android Apps Steal Work Account Tokens With No Permissions   The vulnerability was rated CVSS 8.6 and patched on September 8.   \n A flaw in Microsoft Authenticator for Android let an unprivileged app with zero permissions impersonate a Microsoft app such as Teams and receive that app's work-account tokens — no prompt, password or approval needed. \n Microsoft ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Microsoft Authenticator Flaw Let Rogue Android Apps Steal Work Account Tokens With No Permissions   The vulnerability was rated CVSS 8.6 and patched on September 8.   \\n A flaw in Microsoft Authenticat'; description: standard for assessing computer system vulnerabilities"
+  },
+  {
+   "name": "Leeds Crown Court",
+   "aliases": [
+    "Leeds Crown Court"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6515952",
+   "p18_file": "BNP Race Hate Trial.jpg",
+   "p18_quality": 320,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Two Indian-Origin Men Jailed for Total of 28 Years Over Leeds Racing Crash That Killed Mother and Daughter   Two Indian-origin men sentenced to 28 years for fatal racing crash.   \n Jasskamal Riyat, 37, was sentenced to 16 years and Hardeep Bhachu, 29, to 12 years at Leeds Crown Court on Monday — 28 years in total — for causing death by dangerous driving. \n Justyna Hulboj, 27, and her daughter Lena",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Two Indian-Origin Men Jailed for Total of 28 Years Over Leeds Racing Crash That Killed Mother and Daughter   Two Indian-origin men sentenced to 28 years for fatal racing crash.   \\n Jasskamal Riyat, 37'; description: judicial building in Leeds, England"
+  },
+  {
+   "name": "Victor Yin",
+   "aliases": [
+    "Victor Yin"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q92431721",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Apple Promotes Indian-Origin Rajesh Ambati and Two Others to Engineering Vice President   Louie Sanguinetti and Derek Shaeffer also elevated to vice president roles.   \n Apple has promoted Indian-origin Rajesh Ambati, Louie Sanguinetti and Derek Shaeffer to vice president, Bloomberg's Mark Gurman reported; their work covers connectivity hardware and software. \n Display veterans Wei Chen and John Z",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Apple Promotes Indian-Origin Rajesh Ambati and Two Others to Engineering Vice President   Louie Sanguinetti and Derek Shaeffer also elevated to vice president roles.   \\n Apple has promoted Indian-orig'; description: researcher (ORCID 0000-0003-0104-0293)"
+  },
+  {
+   "name": "Pooja Meri Jaan",
+   "aliases": [
+    "Pooja Meri Jaan"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q141637018",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Gulati Hopes Rhea Chakraborty Feels Vindicated by 'Pooja Meri Jaan'   Pooja Meri Jaan released on ZEE5 on October 2 after four years of delays.   \n Director Navjot Gulati says his courtroom drama Pooja Meri Jaan, now streaming on ZEE5, drew directly from the media trial of Rhea Chakraborty after the death of Sushant Singh Rajput. \n Gulati says he wrote the film before Chakraborty's case but shaped",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Gulati Hopes Rhea Chakraborty Feels Vindicated by 'Pooja Meri Jaan'   Pooja Meri Jaan released on ZEE5 on October 2 after four years of delays.   \\n Director Navjot Gulati says his courtroom drama Pooj\"; description: 2026 Indian Hindi-language crime thriller film Navjot Gulati"
+  },
+  {
+   "name": "Z/z",
+   "aliases": [
+    "ZEE",
+    "Z/z",
+    "zed",
+    "zee",
+    "zad",
+    "Zulu",
+    "izard",
+    "izzard",
+    "zulu"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q9751",
+   "p18_file": "Latin alphabet Zz.svg",
+   "p18_quality": 110,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Gulati Hopes Rhea Chakraborty Feels Vindicated by 'Pooja Meri Jaan'   Pooja Meri Jaan released on ZEE5 on October 2 after four years of delays.   \n Director Navjot Gulati says his courtroom drama Pooja Meri Jaan, now streaming on ZEE5, drew directly from the media trial of Rhea Chakraborty after the death of Sushant Singh Rajput. \n Gulati says he wrote the film before Chakraborty's case but shaped",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Gulati Hopes Rhea Chakraborty Feels Vindicated by 'Pooja Meri Jaan'   Pooja Meri Jaan released on ZEE5 on October 2 after four years of delays.   \\n Director Navjot Gulati says his courtroom drama Pooj\"; description: 26th letter of the basic Latin alphabet"
+  },
+  {
+   "name": "Rhea Chakraborty",
+   "aliases": [
+    "Rhea Chakraborty"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7320290",
+   "p18_file": "Rhea Chakraborty, 6th Nykaa Femina Beauty Awards 2020 (11) (cropped).jpg",
+   "p18_quality": 219,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Gulati Hopes Rhea Chakraborty Feels Vindicated by 'Pooja Meri Jaan'   Pooja Meri Jaan released on ZEE5 on October 2 after four years of delays.   \n Director Navjot Gulati says his courtroom drama Pooja Meri Jaan, now streaming on ZEE5, drew directly from the media trial of Rhea Chakraborty after the death of Sushant Singh Rajput. \n Gulati says he wrote the film before Chakraborty's case but shaped",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Gulati Hopes Rhea Chakraborty Feels Vindicated by 'Pooja Meri Jaan'   Pooja Meri Jaan released on ZEE5 on October 2 after four years of delays.   \\n Director Navjot Gulati says his courtroom drama Pooj\"; description: Indian actress and former VJ"
+  },
+  {
+   "name": "Pradhan Mantri Kisan Samman Nidhi",
+   "aliases": [
+    "PM-Kisan",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "PMKISAN",
+    "PM Kisan"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q61866751",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "PM-Kisan's 24th Instalment of Rs 2,000 Reaches Farmers on October 30   24th PM-Kisan instalment of Rs 2,000 to be released on October 30, 2026.   \n The 24th PM-Kisan instalment of Rs 2,000 will be released on October 30, 2026, paid by direct benefit transfer into eligible farmers' bank accounts. \n Whether the money arrives depends on three checks on the official portal: eKYC completed, Aadhaar see",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"PM-Kisan's 24th Instalment of Rs 2,000 Reaches Farmers on October 30   24th PM-Kisan instalment of Rs 2,000 to be released on October 30, 2026.   \\n The 24th PM-Kisan instalment of Rs 2,000 will be rel\"; description: Govt of India scheme for farmers"
+  },
+  {
+   "name": "Farmers Corner",
+   "aliases": [
+    "Farmers Corner",
+    "Farmers Corner, New York",
+    "Farmers Corner, NY"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q122589341",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "PM-Kisan's 24th Instalment of Rs 2,000 Reaches Farmers on October 30   24th PM-Kisan instalment of Rs 2,000 to be released on October 30, 2026.   \n The 24th PM-Kisan instalment of Rs 2,000 will be released on October 30, 2026, paid by direct benefit transfer into eligible farmers' bank accounts. \n Whether the money arrives depends on three checks on the official portal: eKYC completed, Aadhaar see",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"PM-Kisan's 24th Instalment of Rs 2,000 Reaches Farmers on October 30   24th PM-Kisan instalment of Rs 2,000 to be released on October 30, 2026.   \\n The 24th PM-Kisan instalment of Rs 2,000 will be rel\"; description: populated place in Oswego County, New York, United States"
+  },
+  {
+   "name": "Abdoulaye Diallo",
+   "aliases": [
+    "Abdoulaye Diallo"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q178493",
+   "p18_file": "Stade rennais - Le Havre AC 20150708 41.JPG",
+   "p18_quality": 2770,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India Lose 1-6 to Senegal and Drop Into Tier C at FIFA U15 Festival   Abdoulaye Diallo scored four goals for Senegal.    India lost 1-6 to Senegal in their fifth and final Group K match in Baku on October 26, with Abdoulaye Diallo scoring four goals and Ronandev Aheibam scoring India's only goal in the 33rd minute.  Coupled with Cameroon's 2-0 win over Bahrain, the result left India third in Group",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India Lose 1-6 to Senegal and Drop Into Tier C at FIFA U15 Festival   Abdoulaye Diallo scored four goals for Senegal.    India lost 1-6 to Senegal in their fifth and final Group K match in Baku on Oct'; description: Senegalese and French footballer (born March 1992)"
+  },
+  {
+   "name": "World Diabetes Day",
+   "aliases": [
+    "World Diabetes Day"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q26466",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Revivo Clinic Launches Diabetes Remission Programme in Chennai, Screening First   Revivo Clinic launched a Type II Diabetes Remission Programme on October 26.    Revivo Clinic in Chennai launched its Type II Diabetes Remission Programme on October 26, ahead of World Diabetes Day on November 14, with enrolment only after a structured clinical evaluation.  The physician-led programme combines medica",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Revivo Clinic Launches Diabetes Remission Programme in Chennai, Screening First   Revivo Clinic launched a Type II Diabetes Remission Programme on October 26.    Revivo Clinic in Chennai launched its '; description: global awareness campaign on 14 November"
+  },
+  {
+   "name": "Hampden Township",
+   "aliases": [
+    "Hampden Township"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5646005",
+   "p18_file": "Johannes Eberly House.JPG",
+   "p18_quality": 3648,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Parivaar Express Brings Tiffins, Snacks and Pastries to Hampden Township   The restaurant specializes in tiffins, snacks, and pastries.    Parivaar Express opened on October 12 at 65 Gateway Drive in the Gateway Square Shopping Center in Hampden Township, Cumberland County.  Beyond chicken tikka masala and curries, the restaurant specializes in tiffins — packed lunches — and in afternoon snacks an",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Parivaar Express Brings Tiffins, Snacks and Pastries to Hampden Township   The restaurant specializes in tiffins, snacks, and pastries.    Parivaar Express opened on October 12 at 65 Gateway Drive in '; description: township in Cumberland County, Pennsylvania"
+  },
+  {
+   "name": "Blue Ash",
+   "aliases": [
+    "Blue Ash",
+    "Blue Ash, Ohio",
+    "Blue Ash, OH"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q885619",
+   "p18_file": "Blue Ash south of the airport.jpg",
+   "p18_quality": 2272,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian H-1B Worker Arrested in Ohio on Federal Child Pornography Charges   Vimalesh Prem Kumar, 39, arrested for child pornography charges in Ohio.    Vimalesh Prem Kumar, 39, of Blue Ash, Ohio, an Indian national in the United States on an H-1B work visa, was arrested by federal agents and appeared in federal court on October 21.  A federal criminal complaint alleges he viewed child pornography v",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian H-1B Worker Arrested in Ohio on Federal Child Pornography Charges   Vimalesh Prem Kumar, 39, arrested for child pornography charges in Ohio.    Vimalesh Prem Kumar, 39, of Blue Ash, Ohio, an In'; description: city in Hamilton County, Ohio, United States"
+  },
+  {
+   "name": "Dan Schulman",
+   "aliases": [
+    "Dan Schulman",
+    "Daniel Schulman",
+    "Daniel H. Schulman"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q5214356",
+   "p18_file": "Dan Schulman.jpg",
+   "p18_quality": 3000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Verizon Q3 2026 Earnings Beat Estimates as Phone Adds Hit Five-Year High; Guidance Raised   The carrier added 406,000 postpaid phone subscribers, its highest in five years.   \n Verizon's third-quarter adjusted earnings rose 8.3% year over year to $1.31 per share, beating the $1.27 consensus, while revenue rose 1.5% to $34.31 billion and missed the $34.81 billion estimate. \n The carrier added 406,0",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Verizon Q3 2026 Earnings Beat Estimates as Phone Adds Hit Five-Year High; Guidance Raised   The carrier added 406,000 postpaid phone subscribers, its highest in five years.   \\n Verizon's third-quarter\"; description: American businessperson, chief executive of Verizon and former president and CEO of PayPal"
+  },
+  {
+   "name": "Akola West Assembly constituency",
+   "aliases": [
+    "Andheri West",
+    "Akola West Assembly constituency"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4701519",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Maharashtra FDA Suspends Seven Mumbai Eateries Over Food Safety Violations   Seven Mumbai eateries suspended for food safety violations on October 23 and 24.    Maharashtra's FDA suspended licences or registrations of seven Mumbai eateries after inspections on October 23 and 24 found unhygienic kitchens, poor drainage and improper storage of vegetarian and non-vegetarian food.  The seven are Mumba",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Maharashtra FDA Suspends Seven Mumbai Eateries Over Food Safety Violations   Seven Mumbai eateries suspended for food safety violations on October 23 and 24.    Maharashtra's FDA suspended licences or\"; description: constituency of the Maharashtra legislative assembly in India"
+  },
+  {
+   "name": "The Motley Fool",
+   "aliases": [
+    "Motley Fool",
+    "The Motley Fool"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7752442",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Dow, S&P and Nasdaq Rise as Oil Retreats and Tesla Jumps on Upgrade   Tesla shares jumped 6% after Barclays upgraded its rating.    U.S. stocks rose Monday, Oct. 26: by midday the Nasdaq was up 1.22% to 26,271, the S&amp;P 500 up 0.91% to 7,693 and the Dow up 0.31% to 52,379.  Tesla jumped about 6% intraday after Barclays upgraded the stock to overweight, with analyst Dan Levy raising his price ta",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Dow, S&P and Nasdaq Rise as Oil Retreats and Tesla Jumps on Upgrade   Tesla shares jumped 6% after Barclays upgraded its rating.    U.S. stocks rose Monday, Oct. 26: by midday the Nasdaq was up 1.22% '; description: multimedia financial services company that provides financial advice"
+  },
+  {
+   "name": "Dan Levy",
+   "aliases": [
+    "Dan Levy",
+    "Daniel Levy"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q5213875",
+   "p18_file": "Dan Levy.jpg",
+   "p18_quality": 499,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Dow, S&P and Nasdaq Rise as Oil Retreats and Tesla Jumps on Upgrade   Tesla shares jumped 6% after Barclays upgraded its rating.    U.S. stocks rose Monday, Oct. 26: by midday the Nasdaq was up 1.22% to 26,271, the S&amp;P 500 up 0.91% to 7,693 and the Dow up 0.31% to 52,379.  Tesla jumped about 6% intraday after Barclays upgraded the stock to overweight, with analyst Dan Levy raising his price ta",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Dow, S&P and Nasdaq Rise as Oil Retreats and Tesla Jumps on Upgrade   Tesla shares jumped 6% after Barclays upgraded its rating.    U.S. stocks rose Monday, Oct. 26: by midday the Nasdaq was up 1.22% '; description: American actor and comedian"
   }
  ]
 }

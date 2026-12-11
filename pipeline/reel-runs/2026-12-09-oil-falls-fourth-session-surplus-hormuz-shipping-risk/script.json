@@ -1,0 +1,36 @@
+{
+ "hook_line": "OIL FALLS FOR A FOURTH SESSION",
+ "hook_stat": {
+  "big": "$89.34",
+  "eyebrow": "THE PRICE TAG",
+  "sub": "Brent crude per barrel — its lowest since November 24"
+ },
+ "stats": [
+  {
+   "big": "$81.01",
+   "label": "US West Texas Intermediate per barrel, its lowest since November 25"
+  },
+  {
+   "big": "55",
+   "label": "Cents Brent crude fell on the day, or 0.61%, to $89.34 a barrel"
+  },
+  {
+   "big": "3",
+   "label": "Tankers that exploded after colliding with naval mines in the Strait of Hormuz"
+  }
+ ],
+ "diaspora_bullets": [
+  "For India, one of the world's largest crude importers, sustained lower prices ease pressure on the import bill and on fuel costs",
+  "Analysts say the market stays fragile while Hormuz shipping remains at risk"
+ ],
+ "key_entities": [
+  "Brent crude",
+  "Strait of Hormuz",
+  "International Energy Agency",
+  "OPEC+"
+ ],
+ "news_summary": "Brent crude fell 55 cents, or 0.61%, to $89.34 a barrel, its lowest since November 24, as oil prices fell for a fourth straight session on signs of improving supply outweighing concern about disruptions to shipping in the Strait of Hormuz. The International Energy Agency expects the world market to return to a surplus this quarter.",
+ "payoff": "Sustained lower prices ease pressure on India's import bill and fuel costs, but the market stays fragile while Hormuz shipping remains at risk.",
+ "versus": "",
+ "story_mood": "practical"
+}
