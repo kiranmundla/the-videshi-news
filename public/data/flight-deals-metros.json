@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T13:26:10Z",
-  "as_of": "2026-12-10",
+  "generated_at": "2026-12-11T13:26:51Z",
+  "as_of": "2026-12-11",
   "market": "india-metros",
   "band": {
     "id": "in-3wk",
@@ -1634,8 +1634,89 @@
       "origin_metro": "Chicago",
       "dest_metro": "Mumbai",
       "band": "in-3wk",
-      "calendar": [],
-      "cheapest_overall": null
+      "calendar": [
+        {
+          "date_range": "2026-12-29 \u2192 2027-01-20",
+          "dep_date": "2026-12-29",
+          "ret_date": "2027-01-20",
+          "duration_days": 22,
+          "band": "in-3wk",
+          "price_min": 1903,
+          "price_max": 3683,
+          "cheapest_airline": "Air France",
+          "num_samples": 4,
+          "fetched_as_of": "2026-12-11",
+          "cache_samples": 0,
+          "year": 2026,
+          "month": 12,
+          "route": "ORD-BOM",
+          "origin_metro": "Chicago",
+          "dest_metro": "Mumbai",
+          "change_vs_prev": {
+            "prev_price_min": 1803,
+            "prev_as_of": "2026-11-23",
+            "delta": -100,
+            "delta_pct": -5.5,
+            "trailing_avg_price_min": 1845,
+            "delta_vs_trailing_avg": -58,
+            "delta_vs_trailing_avg_pct": -3.2
+          }
+        },
+        {
+          "date_range": "2027-01-26 \u2192 2027-02-15",
+          "dep_date": "2027-01-26",
+          "ret_date": "2027-02-15",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 986,
+          "price_max": 1422,
+          "cheapest_airline": "Qatar Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2026-12-11",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 1,
+          "route": "ORD-BOM",
+          "origin_metro": "Chicago",
+          "dest_metro": "Mumbai",
+          "change_vs_prev": {
+            "prev_price_min": 977,
+            "prev_as_of": "2026-11-23",
+            "delta": -9,
+            "delta_pct": -0.9,
+            "trailing_avg_price_min": 970,
+            "delta_vs_trailing_avg": -16,
+            "delta_vs_trailing_avg_pct": -1.7
+          }
+        },
+        {
+          "date_range": "2027-02-09 \u2192 2027-03-01",
+          "dep_date": "2027-02-09",
+          "ret_date": "2027-03-01",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 970,
+          "price_max": 1065,
+          "cheapest_airline": "Emirates",
+          "num_samples": 4,
+          "fetched_as_of": "2026-12-11",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 2,
+          "route": "ORD-BOM",
+          "origin_metro": "Chicago",
+          "dest_metro": "Mumbai",
+          "cheapest_month": true
+        }
+      ],
+      "cheapest_overall": {
+        "year": 2027,
+        "month": 2,
+        "band": "in-3wk",
+        "duration_days": 20,
+        "price_min": 970,
+        "date_range": "2027-02-09 \u2192 2027-03-01"
+      }
     },
     "ORD-BLR": {
       "origin": "ORD",
@@ -1645,43 +1726,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-11-25 \u2192 2026-12-15",
-          "dep_date": "2026-11-25",
-          "ret_date": "2026-12-15",
+          "date_range": "2026-12-29 \u2192 2027-01-18",
+          "dep_date": "2026-12-29",
+          "ret_date": "2027-01-18",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1466,
-          "price_max": 1772,
-          "cheapest_airline": "Emirates",
-          "num_samples": 4,
-          "fetched_as_of": "2026-11-23",
-          "cache_samples": 0,
-          "year": 2026,
-          "month": 11,
-          "route": "ORD-BLR",
-          "origin_metro": "Chicago",
-          "dest_metro": "Bengaluru",
-          "change_vs_prev": {
-            "prev_price_min": 1501,
-            "prev_as_of": "2026-11-15",
-            "delta": 35,
-            "delta_pct": 2.3,
-            "trailing_avg_price_min": 1205,
-            "delta_vs_trailing_avg": -261,
-            "delta_vs_trailing_avg_pct": -21.6
-          }
-        },
-        {
-          "date_range": "2026-12-08 \u2192 2026-12-28",
-          "dep_date": "2026-12-08",
-          "ret_date": "2026-12-28",
-          "duration_days": 20,
-          "band": "in-3wk",
-          "price_min": 1817,
-          "price_max": 2407,
+          "price_min": 1703,
+          "price_max": 4024,
           "cheapest_airline": "Etihad Airways",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-23",
+          "fetched_as_of": "2026-12-11",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -1689,13 +1743,13 @@
           "origin_metro": "Chicago",
           "dest_metro": "Bengaluru",
           "change_vs_prev": {
-            "prev_price_min": 1642,
-            "prev_as_of": "2026-11-15",
-            "delta": -175,
-            "delta_pct": -10.7,
-            "trailing_avg_price_min": 1732,
-            "delta_vs_trailing_avg": -85,
-            "delta_vs_trailing_avg_pct": -4.9
+            "prev_price_min": 1817,
+            "prev_as_of": "2026-11-23",
+            "delta": 114,
+            "delta_pct": 6.3,
+            "trailing_avg_price_min": 1746,
+            "delta_vs_trailing_avg": 43,
+            "delta_vs_trailing_avg_pct": 2.5
           }
         },
         {
@@ -1704,11 +1758,11 @@
           "ret_date": "2027-02-15",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 997,
-          "price_max": 1391,
+          "price_min": 963,
+          "price_max": 1251,
           "cheapest_airline": "Qatar Airways",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-23",
+          "fetched_as_of": "2026-12-11",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
@@ -1717,14 +1771,32 @@
           "dest_metro": "Bengaluru",
           "cheapest_month": true,
           "change_vs_prev": {
-            "prev_price_min": 1013,
-            "prev_as_of": "2026-11-15",
-            "delta": 16,
-            "delta_pct": 1.6,
+            "prev_price_min": 997,
+            "prev_as_of": "2026-11-23",
+            "delta": 34,
+            "delta_pct": 3.4,
             "trailing_avg_price_min": 1000,
-            "delta_vs_trailing_avg": 3,
-            "delta_vs_trailing_avg_pct": 0.3
+            "delta_vs_trailing_avg": 36,
+            "delta_vs_trailing_avg_pct": 3.7
           }
+        },
+        {
+          "date_range": "2027-02-09 \u2192 2027-03-01",
+          "dep_date": "2027-02-09",
+          "ret_date": "2027-03-01",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 963,
+          "price_max": 1104,
+          "cheapest_airline": "Qatar Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2026-12-11",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 2,
+          "route": "ORD-BLR",
+          "origin_metro": "Chicago",
+          "dest_metro": "Bengaluru"
         }
       ],
       "cheapest_overall": {
@@ -1732,7 +1804,7 @@
         "month": 1,
         "band": "in-3wk",
         "duration_days": 20,
-        "price_min": 997,
+        "price_min": 963,
         "date_range": "2027-01-26 \u2192 2027-02-15"
       }
     },
@@ -3251,36 +3323,20 @@
   },
   "biggest_drops": [
     {
-      "route": "EWR-HYD",
-      "origin_metro": "New York",
-      "dest_metro": "Hyderabad",
+      "route": "ORD-BLR",
+      "origin_metro": "Chicago",
+      "dest_metro": "Bengaluru",
       "year": 2026,
       "month": 12,
       "band": "in-3wk",
-      "duration_days": 22,
-      "date_range": "2026-12-29 \u2192 2027-01-20",
-      "was": 5110,
-      "now": 1737,
-      "drop_abs": 3373,
-      "drop_pct": 66.0,
-      "baseline_as_of": "2026-11-22",
-      "cheapest_airline": "Air India"
-    },
-    {
-      "route": "EWR-HYD",
-      "origin_metro": "New York",
-      "dest_metro": "Hyderabad",
-      "year": 2027,
-      "month": 1,
-      "band": "in-3wk",
-      "duration_days": 22,
-      "date_range": "2027-01-26 \u2192 2027-02-17",
-      "was": 1164,
-      "now": 1008,
-      "drop_abs": 156,
-      "drop_pct": 13.4,
-      "baseline_as_of": "2026-11-14",
-      "cheapest_airline": "Air India"
+      "duration_days": 20,
+      "date_range": "2026-12-29 \u2192 2027-01-18",
+      "was": 1817,
+      "now": 1703,
+      "drop_abs": 114,
+      "drop_pct": 6.3,
+      "baseline_as_of": "2026-11-23",
+      "cheapest_airline": "Etihad Airways"
     }
   ],
   "festival_seasons": [
@@ -3381,5 +3437,5 @@
   "cadence": "weekly",
   "indicative": true,
   "fetched_as_of_oldest": "2026-11-23",
-  "fetched_as_of_newest": "2026-12-10"
+  "fetched_as_of_newest": "2026-12-11"
 }
