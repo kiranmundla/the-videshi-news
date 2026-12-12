@@ -1,6 +1,6 @@
 {
   "editorial_intro": "Spider-Man just dethroned The Force Awakens — $944.5M domestic, the all-time North American record — while Resident Evil took the weekend with a $60M franchise-best opening. In Indian cinema, the weekend's real story is survival: Mandaadi crossed ₹100 Cr worldwide and flattened Sardar 2, Hanuman Ansh hit ₹272 Cr India on 151x its ₹2 Cr budget, and Mirzapur: The Movie is now Pankaj Tripathi's most profitable film ever. Bollywood's Friday newcomers struggled — Vibe's ₹7.45 Cr opening beat Daayra's ₹5.63 Cr, but neither found the audience it needed — and all eyes are on Sept 24, when Nani's The Paradise arrives with record US advance sales.",
-  "generated_at": "2026-11-30T17:03:36Z",
+  "generated_at": "2026-12-07T16:59:54Z",
   "movies": [
     {
       "cast": [
@@ -143,70 +143,6 @@
       ],
       "fandango_url": "https://www.fandango.com/vibe-2026-247384/movie-overview",
       "review_slug": "vibe-review-roundup-critics",
-      "poster_width": 283,
-      "poster_height": 354
-    },
-    {
-      "title": "Dorothy",
-      "slug": "dorothy-2026",
-      "release_date": "2026-09-25",
-      "status": "now_playing",
-      "language": "Tamil",
-      "director": "Karthik Subbaraj",
-      "cast": [
-        "Keerthy Suresh",
-        "Sananth",
-        "Rishikanth"
-      ],
-      "genre": "",
-      "is_indian": true,
-      "year": 2026,
-      "ticket_url": "https://www.google.com/search?q=Dorothy%20showtimes%20near%20me",
-      "why_watch": "Dorothy is a Tamil film directed by Karthik Subbaraj, starring Keerthy Suresh, Sananth.",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/22/Dorothy_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "trailer_url": "https://www.youtube.com/watch?v=cCbiVWgEW1w",
-      "cast_details": [
-        {
-          "name": "Keerthy Suresh",
-          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Keerthy_Suresh_at_Bhola_Shankar_pre_release_event_%282%29_%28cropped%29.jpg/300px-Keerthy_Suresh_at_Bhola_Shankar_pre_release_event_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Sananth",
-          "photo_url": ""
-        },
-        {
-          "name": "Rishikanth",
-          "photo_url": ""
-        }
-      ],
-      "fandango_url": "https://www.fandango.com/dorothy-2026-247564/movie-overview",
-      "poster_width": 220,
-      "poster_height": 330
-    },
-    {
-      "title": "The Vvaan: Force of the Forrest",
-      "slug": "the-vvaan-force-of-the-forrest-2026",
-      "release_date": "2026-09-25",
-      "status": "now_playing",
-      "language": "Hindi",
-      "director": "Deepak Kumar Mishra",
-      "cast": [
-        "Sidharth Malhotra Tamannaah Bhatia Maniesh Paul Sunil Grover Shweta Tiwari Anup Soni"
-      ],
-      "genre": "",
-      "is_indian": true,
-      "year": 2026,
-      "ticket_url": "https://www.google.com/search?q=The%20Vvaan%3A%20Force%20of%20the%20Forrest%20showtimes%20near%20me",
-      "why_watch": "The Vvaan: Force of the Forrest is a Hindi film directed by Deepak Kumar Mishra, starring Sidharth Malhotra Tamannaah Bhatia Maniesh Paul Sunil Grover Shweta Tiwari Anup Soni.",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f1/The_Vvaan_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "trailer_url": "https://www.youtube.com/watch?v=ed6E9UFv7jQ",
-      "cast_details": [
-        {
-          "name": "Sidharth Malhotra Tamannaah Bhatia Maniesh Paul Sunil Grover Shweta Tiwari Anup Soni",
-          "photo_url": ""
-        }
-      ],
-      "fandango_url": "https://www.fandango.com/the-vvaan-force-of-the-forrest-247541/movie-overview",
       "poster_width": 283,
       "poster_height": 354
     },
@@ -703,7 +639,8 @@
           "photo_url": ""
         }
       ],
-      "fandango_url": "https://www.fandango.com/yeh-prem-mol-liya-248224/movie-overview"
+      "fandango_url": "https://www.fandango.com/yeh-prem-mol-liya-248224/movie-overview",
+      "review_slug": "yeh-prem-mol-liya-review-roundup-critics"
     },
     {
       "title": "Mayan: Chapter-1",
@@ -741,7 +678,9 @@
       ],
       "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Mayan%2C_Chapter_1.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "poster_width": 273,
-      "poster_height": 365
+      "poster_height": 365,
+      "fandango_url": "https://www.fandango.com/mayan-chapter-1-2026-248759/movie-overview",
+      "review_slug": "mayan-chapter-1-review-roundup-critics"
     },
     {
       "title": "Maatrubhumi: May War Rest in Peace",
@@ -769,7 +708,8 @@
           "name": "Salman Khan Chitrangada Singh",
           "photo_url": ""
         }
-      ]
+      ],
+      "fandango_url": "https://www.fandango.com/maatrubhumi-may-war-rest-in-peace-248550/movie-overview"
     },
     {
       "title": "King",
@@ -800,5 +740,5 @@
       "poster_height": 354
     }
   ],
-  "week_of": "Nov 30 – Dec 06, 2026"
+  "week_of": "Dec 07 – Dec 13, 2026"
 }
