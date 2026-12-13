@@ -1,0 +1,35 @@
+{
+  "hook_line": "BROADCOM'S AI CHIP SALES EXPLODE",
+  "hook_stat": {
+    "big": "245%",
+    "eyebrow": "BY THE NUMBERS",
+    "sub": "AI semiconductor revenue surged to $22.3 billion"
+  },
+  "stats": [
+    {
+      "big": "$35.44B",
+      "label": "Quarterly revenue, up 97% year over year"
+    },
+    {
+      "big": "$3.91",
+      "label": "Non-GAAP earnings per share, beating the $3.82 consensus"
+    },
+    {
+      "big": "270%",
+      "label": "Custom AI accelerator (XPU) revenue growth"
+    }
+  ],
+  "diaspora_bullets": [
+    "Quarterly dividend rose 11% to $0.72 per share",
+    "Shares rose about 4% in after-hours trading"
+  ],
+  "key_entities": [
+    "Broadcom",
+    "Hock Tan",
+    "VMware"
+  ],
+  "news_summary": "Broadcom beat estimates as AI semiconductor revenue surged 245% year over year to $22.3 billion and total revenue nearly doubled to $35.44 billion.",
+  "payoff": "Broadcom raised its fiscal 2027 AI revenue outlook to $125 billion.",
+  "versus": "",
+  "story_mood": "tense"
+}

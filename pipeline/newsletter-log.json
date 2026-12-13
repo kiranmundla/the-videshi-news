@@ -2042,5 +2042,27 @@
     "top_story_slug": "call-me-bae-season-2-ananya-panday-trailer-out",
     "quick_hit_count": 1,
     "deadline_count": 1
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-11T14:58:12.034571+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 11, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "adobe-earnings-beat-record-revenue-arr-growth-misses-target",
+    "quick_hit_count": 1,
+    "deadline_count": 1
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-12T14:58:19.783108+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 12, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "costco-earnings-beat-estimates-revenue-q1-fiscal-2027",
+    "quick_hit_count": 3,
+    "deadline_count": 1
   }
 ]

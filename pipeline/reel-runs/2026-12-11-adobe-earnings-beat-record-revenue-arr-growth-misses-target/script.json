@@ -1,0 +1,34 @@
+{
+ "hook_line": "ADOBE POSTS RECORD REVENUE, MISSES ITS ARR TARGET",
+ "hook_stat": {
+  "big": "$6.87 billion",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Record fourth-quarter revenue, up 11% year over year"
+ },
+ "stats": [
+  {
+   "big": "9.5%",
+   "label": "ARR growth to $28.10 billion \u2014 short of Adobe's 10.2% target"
+  },
+  {
+   "big": "$450 million",
+   "label": "AI-first revenue in fiscal 2026, up more than 200%"
+  },
+  {
+   "big": "$6.38",
+   "label": "Non-GAAP earnings per share, against a $6.32 consensus"
+  }
+ ],
+ "diaspora_bullets": [
+  "It was Adobe's first earnings release under President and CEO Anil Chakravarthy",
+  "Fiscal 2027 revenue target is $27.90 to $28.10 billion"
+ ],
+ "key_entities": [
+  "Adobe",
+  "Anil Chakravarthy"
+ ],
+ "news_summary": "Adobe reported record fourth-quarter revenue of $6.87 billion, up 11% year over year, and beat earnings estimates, but annualized recurring revenue growth of 9.5% missed the company's own 10.2% target.",
+ "payoff": "Adobe expects ending ARR to grow only about 3% in fiscal 2027, a much slower subscription outlook.",
+ "versus": "",
+ "story_mood": "tense"
+}

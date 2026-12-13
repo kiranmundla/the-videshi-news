@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "adobe-earnings-beat-record-revenue-arr-growth-misses-target",
+  "name": "adobe-earnings-beat-record-revenue-arr-growth-misses-target",
+  "script": "reel-runs/2026-12-10-adobe-earnings-beat-record-revenue-arr-growth-misses-target/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "llm_layer_unavailable: unparseable LLM response: 'choices'"
+    ],
+    "llm_cost_usd": 0.0
+  }
+}
