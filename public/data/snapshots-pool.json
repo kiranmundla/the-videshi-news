@@ -120,13 +120,6 @@
     "added_date": "2026-05-01"
   },
   {
-    "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/mumbai-gateway-of-india-10587328.jpg",
-    "label": "Low-angle view of the Gateway of India showcasing intricate architectural design in Mumbai. · 📷 Thé Aditya  Jadhav",
-    "source": "pexels",
-    "added_date": "2026-05-27",
-    "pexels_id": 10587328
-  },
-  {
     "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/jaipur-hawa-mahal-palace-19867647.jpg",
     "label": "Capture of the iconic Hawa Mahal facade, showcasing intricate architecture in Jaipur, India. · 📷 vijesh vijayan",
     "source": "pexels",
@@ -258,5 +251,12 @@
     "source": "pexels",
     "added_date": "2026-12-07",
     "pexels_id": 17870116
+  },
+  {
+    "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/ganesh-chaturthi-procession-40415810.jpg",
+    "label": "A vibrant Ganesh idol procession during Ganesh Visarjan in Mumbai, India, showcasing cultural richness. · 📷 Vinay Mayekar",
+    "source": "pexels",
+    "added_date": "2026-12-14",
+    "pexels_id": 40415810
   }
 ]
