@@ -337,5 +337,27 @@ dequeue_film(held2, "donganaakoduku")
 check("queue: dequeue by the real key removes the phantom entry",
       held2 == {})
 
+# 2026-12-14: the per-run cap counted work-list position, so the six
+# oldest incomplete holds consumed every slot each run and a ready
+# brief behind them (Chor Nikal Ke Bhaga 2, releasing in 3 days) could
+# never publish. The cap must count published articles only: replay
+# the main loop's deferral decision over that exact outcome sequence.
+run_cap_reached = _ns["run_cap_reached"]
+outcomes = ["held"] * 6 + ["published"] + ["held"] * 7
+written = 0
+attempted_keys = []
+for i, outcome in enumerate(outcomes):
+    if run_cap_reached(written):
+        break
+    attempted_keys.append(i)
+    if outcome == "published":
+        written += 1
+check("cap: holds do not consume publish slots (ready brief at "
+      "position 7 still attempted)", attempted_keys == list(range(14))
+      and written == 1)
+check("cap: reached only at MAX published",
+      not run_cap_reached(_ns["MAX_ARTICLES_PER_RUN"] - 1)
+      and run_cap_reached(_ns["MAX_ARTICLES_PER_RUN"]))
+
 print(f"\n{total - fails}/{total} pass")
 sys.exit(1 if fails else 0)

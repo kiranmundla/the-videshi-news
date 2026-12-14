@@ -41,6 +41,17 @@ WRITE = "--write" in sys.argv
 LOOKBACK_DAYS_FIRST_RUN = 3
 MAX_ARTICLES_PER_RUN = 6
 
+
+def run_cap_reached(articles_written):
+    """The per-run cap limits articles PUBLISHED, not briefs attempted.
+
+    2026-12-14: the cap counted work-list position, and held retries go
+    first — so the six oldest incomplete holds consumed every slot on
+    every run and card-complete briefs behind them (Chor Nikal Ke
+    Bhaga 2, releasing Dec 17) could never publish before going stale.
+    A hold/skip/stale outcome must not consume a publish slot."""
+    return articles_written >= MAX_ARTICLES_PER_RUN
+
 _TITLE_RE = re.compile(r"trailer|teaser", re.IGNORECASE)
 # 2026-10-07: added trailer-launch event coverage block. SVF uploaded 9 "Grand
 # Trailer Launch" videos (interviews/audience reactions at the launch event, Bengali
@@ -1607,13 +1618,17 @@ def main():
         retried = 0
         now = datetime.now(timezone.utc)
         now_iso = now.isoformat()
-        for idx, (key, drops) in enumerate(work):
+        attempted = 0
+        for key, drops in work:
             old_qk, old_entry = _held_entry_for(held_queue, key)
             if old_qk and old_qk != key:
                 held_queue.pop(old_qk, None)
-            if idx >= MAX_ARTICLES_PER_RUN:
-                # Beyond this run's cap: stay queued for the next run
+            if run_cap_reached(articles_written):
+                # Publish cap reached: stay queued for the next run
                 # instead of being discarded (drops are already 'seen').
+                # Holds attempted earlier this run did not consume slots
+                # (see run_cap_reached), so a ready brief behind a wall
+                # of incomplete holds still publishes.
                 queue_hold(held_queue, key, drops,
                            (old_entry or {}).get("last_missing")
                            or ["deferred: run article cap"],
@@ -1624,6 +1639,7 @@ def main():
                 continue
             if old_entry is not None:
                 retried += 1
+            attempted += 1
             outcome, art = attempt_brief(key, drops, channels_by_name,
                                          published_briefs,
                                          mod.process_article)
@@ -1655,7 +1671,7 @@ def main():
                                first_held_at=first_held, attempts=attempts)
                     held_count += 1
         save_held(held_queue)
-        print(f"Brief articles inserted: {articles_written}/{min(len(work), MAX_ARTICLES_PER_RUN)}"
+        print(f"Brief articles inserted: {articles_written}/{attempted} attempted"
               f" | merged into existing: {merged_groups} | held (thin card): {held_count}"
               f" | stale dropped: {stale_count}"
               f" | retried from queue: {retried} | held expired: {expired}"
