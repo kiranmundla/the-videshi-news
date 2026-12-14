@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-07T16:59:54.092492+00:00",
- "week_of": "Dec 07 – Dec 13, 2026",
- "as_of": "2026-12-07",
+ "generated_at": "2026-12-14T17:02:37.931165+00:00",
+ "week_of": "Dec 14 – Dec 20, 2026",
+ "as_of": "2026-12-14",
  "films": [
   {
    "title": "Ramayana: Part 1",
    "language": "Hindi",
    "release_date": "2026-11-05",
-   "india_net_crore": 1072.45,
-   "worldwide_gross_crore": 1911.45,
+   "india_net_crore": 1093.65,
+   "worldwide_gross_crore": 1944.1,
    "budget_crore": null,
    "verdict": null,
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -18,8 +18,8 @@
      "url": "https://www.sacnilk.com/news/ramayana_part_1_2026_Box_Office_Collection_Day_Wise_Worldwide"
     },
     {
-     "name": "The Daily Jagran (reporting Sacnilk, Day 32)",
-     "url": "https://www.thedailyjagran.com/lite/entertainment/news/salman-khan-maatrubhumi-struggles-against-1-month-old-ramayana-ranbir-kapoor-film-earns-rs-8-crore-on-day-32-10338901"
+     "name": "Sacnilk (Day 39)",
+     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_39"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "worldwide_gross_crore": 589.65,
    "budget_crore": 110,
    "verdict": "All-Time Blockbuster",
-   "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d9/Drishyam-_The_Conclusion_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "poster_url": null,
    "sources": [
     {
      "name": "Sacnilk (day-wise)",
@@ -111,8 +111,8 @@
    "title": "Scene",
    "language": "Tamil",
    "release_date": "2026-11-06",
-   "india_net_crore": 155.36,
-   "worldwide_gross_crore": 270.01,
+   "india_net_crore": 155.52,
+   "worldwide_gross_crore": 270.18,
    "budget_crore": null,
    "verdict": null,
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Scene_%282026_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -120,6 +120,10 @@
     {
      "name": "Sacnilk",
      "url": "https://www.sacnilk.com/movie/Scene_2026"
+    },
+    {
+     "name": "Koimoi (closing collection)",
+     "url": "https://www.koimoi.com/box-office/scene-box-office-closing-collection-suriyas-tamil-entertainer-delivers-an-roi-of-63/"
     }
    ]
   },
@@ -176,6 +180,26 @@
    ]
   },
   {
+   "title": "Aakasamlo Oka Tara",
+   "language": "Telugu",
+   "release_date": "2026-11-20",
+   "india_net_crore": 52.18,
+   "worldwide_gross_crore": 81.18,
+   "budget_crore": 60,
+   "verdict": "Average",
+   "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "sources": [
+    {
+     "name": "Sacnilk (day-wise)",
+     "url": "https://www.sacnilk.com/news/Aakasamlo_Oka_Tara_2026_Box_Office_Collection_Day_Wise_Worldwide"
+    },
+    {
+     "name": "Sacnilk (Day 24)",
+     "url": "https://www.sacnilk.com/quicknews/Aakasamlo_Oka_Tara_2026_Box_Office_Collection_Day_24"
+    }
+   ]
+  },
+  {
    "title": "Ranabaali",
    "language": "Telugu",
    "release_date": "2026-10-16",
@@ -192,26 +216,6 @@
     {
      "name": "Koimoi (closing collection)",
      "url": "https://www.koimoi.com/box-office/ranabaali-box-office-closing-collection-vijay-deverakondas-film-recovers-less-than-50-of-its-budget/"
-    }
-   ]
-  },
-  {
-   "title": "Aakasamlo Oka Tara",
-   "language": "Telugu",
-   "release_date": "2026-11-20",
-   "india_net_crore": 47.6,
-   "worldwide_gross_crore": 73.79,
-   "budget_crore": 20,
-   "verdict": "Blockbuster",
-   "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "sources": [
-    {
-     "name": "Sacnilk (day-wise)",
-     "url": "https://www.sacnilk.com/news/Aakasamlo_Oka_Tara_2026_Box_Office_Collection_Day_Wise_Worldwide"
-    },
-    {
-     "name": "Box Office Index (Sacnilk-based, Day 17)",
-     "url": "https://boxofficeindex.co/film/aakasamlo-oka-tara-2026/"
     }
    ]
   },
@@ -236,38 +240,18 @@
    ]
   },
   {
-   "title": "Yeh Prem Mol Liya",
-   "language": "Hindi",
-   "release_date": "2026-11-27",
-   "india_net_crore": 22.0,
-   "worldwide_gross_crore": 39.19,
-   "budget_crore": 60,
-   "verdict": "Flop",
-   "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Yeh_Prem_Mol_Liya_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "sources": [
-    {
-     "name": "Sacnilk (day-wise)",
-     "url": "https://www.sacnilk.com/news/yeh_prem_mol_liya_2026_Box_Office_Collection_Day_Wise_Worldwide"
-    },
-    {
-     "name": "Sacnilk",
-     "url": "https://www.sacnilk.com/movie/yeh_prem_mol_liya_2026"
-    }
-   ]
-  },
-  {
    "title": "Mayan: Chapter-1",
    "language": "Malayalam",
    "release_date": "2026-12-03",
-   "india_net_crore": 15.35,
-   "worldwide_gross_crore": 35.85,
+   "india_net_crore": 29.85,
+   "worldwide_gross_crore": 60.97,
    "budget_crore": 20,
-   "verdict": "Hit",
+   "verdict": "Blockbuster",
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Mayan%2C_Chapter_1.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "sources": [
     {
-     "name": "Filmibeat (reporting Sacnilk, Day 4)",
-     "url": "https://www.filmibeat.com/malayalam/news/2026/mayan-box-office-collection-day-4-jayasurya-film-crosses-15-crore-india-net-nears-36-crore-worldwide-540429.html"
+     "name": "Filmibeat (reporting Sacnilk, Day 11)",
+     "url": "https://www.filmibeat.com/malayalam/news/2026/mayan-box-office-collection-day-11-jayasurya-film-crosses-60-crore-worldwide-india-net-nears-30-cr-541167.html"
     }
    ]
   },
@@ -275,19 +259,35 @@
    "title": "Maatrubhumi: May War Rest in Peace",
    "language": "Hindi",
    "release_date": "2026-12-04",
-   "india_net_crore": 21.5,
-   "worldwide_gross_crore": 34.63,
+   "india_net_crore": 33.4,
+   "worldwide_gross_crore": 51.86,
    "budget_crore": 125,
    "verdict": "Flop",
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Maatrubhumi_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "sources": [
     {
-     "name": "Koimoi",
-     "url": "https://www.koimoi.com/movie/maatrubhumi/"
+     "name": "Sacnilk (Day 10, as Battle of Galwan)",
+     "url": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_10"
     },
     {
-     "name": "Bollywood Bubble (reporting Sacnilk, Day 3)",
-     "url": "https://www.bollywoodbubble.com/entertainment/box-office-reports/maatrubhumi-box-office-day-3-salman-khan-war-drama-witnesses-growth-earns-over-rs-25-cr-during-opening-weekend/"
+     "name": "Hollywood Reporter India",
+     "url": "https://www.hollywoodreporterindia.com/features/insight/box-office-eetha-grosses-114-crore-worldwide-while-maatrubhumi-limps-past-50-crore"
+    }
+   ]
+  },
+  {
+   "title": "Yeh Prem Mol Liya",
+   "language": "Hindi",
+   "release_date": "2026-11-27",
+   "india_net_crore": 24.74,
+   "worldwide_gross_crore": 42.02,
+   "budget_crore": 60,
+   "verdict": "Flop",
+   "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Yeh_Prem_Mol_Liya_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "sources": [
+    {
+     "name": "Sacnilk (day-wise)",
+     "url": "https://www.sacnilk.com/news/yeh_prem_mol_liya_2026_Box_Office_Collection_Day_Wise_Worldwide"
     }
    ]
   },
@@ -316,7 +316,7 @@
    "language": "Tamil",
    "release_date": "2026-11-06",
    "india_net_crore": 21.57,
-   "worldwide_gross_crore": 25.42,
+   "worldwide_gross_crore": 24.85,
    "budget_crore": 100,
    "verdict": "Flop",
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/ef/Mookuthi_Amman_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -456,6 +456,26 @@
     {
      "name": "Bollywood Hungama",
      "url": "https://www.bollywoodhungama.com/movie/tu-hai-meri-kiran/box-office/"
+    }
+   ]
+  },
+  {
+   "title": "Ganesh: Dust to Stardust",
+   "language": "Hindi",
+   "release_date": "2026-12-11",
+   "india_net_crore": 0.4,
+   "worldwide_gross_crore": null,
+   "budget_crore": 20,
+   "verdict": null,
+   "poster_url": null,
+   "sources": [
+    {
+     "name": "Bollywood Hungama (opening weekend)",
+     "url": "https://www.bollywoodhungama.com/movie/ganesh-dust-to-stardust/box-office/"
+    },
+    {
+     "name": "FastRead (budget + collection)",
+     "url": "https://fastread.in/ganesh-dust-to-stardust-box-office-collection/"
     }
    ]
   }
