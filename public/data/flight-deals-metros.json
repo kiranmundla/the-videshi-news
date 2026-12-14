@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T13:26:30Z",
-  "as_of": "2026-12-13",
+  "generated_at": "2026-12-14T13:26:20Z",
+  "as_of": "2026-12-14",
   "market": "india-metros",
   "band": {
     "id": "in-3wk",
@@ -2086,43 +2086,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-11-26 \u2192 2026-12-18",
-          "dep_date": "2026-11-26",
-          "ret_date": "2026-12-18",
+          "date_range": "2026-12-30 \u2192 2027-01-21",
+          "dep_date": "2026-12-30",
+          "ret_date": "2027-01-21",
           "duration_days": 22,
           "band": "in-3wk",
-          "price_min": 1856,
-          "price_max": 2241,
-          "cheapest_airline": "KLM",
-          "num_samples": 2,
-          "fetched_as_of": "2026-11-24",
-          "cache_samples": 0,
-          "year": 2026,
-          "month": 11,
-          "route": "DFW-BOM",
-          "origin_metro": "Dallas",
-          "dest_metro": "Mumbai",
-          "change_vs_prev": {
-            "prev_price_min": 1593,
-            "prev_as_of": "2026-11-15",
-            "delta": -263,
-            "delta_pct": -16.5,
-            "trailing_avg_price_min": 1493,
-            "delta_vs_trailing_avg": -363,
-            "delta_vs_trailing_avg_pct": -24.3
-          }
-        },
-        {
-          "date_range": "2026-12-08 \u2192 2026-12-28",
-          "dep_date": "2026-12-08",
-          "ret_date": "2026-12-28",
-          "duration_days": 20,
-          "band": "in-3wk",
-          "price_min": 2375,
-          "price_max": 3060,
-          "cheapest_airline": "KLM",
+          "price_min": 1669,
+          "price_max": 3966,
+          "cheapest_airline": "Royal Jordanian",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-24",
+          "fetched_as_of": "2026-12-14",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -2130,26 +2103,26 @@
           "origin_metro": "Dallas",
           "dest_metro": "Mumbai",
           "change_vs_prev": {
-            "prev_price_min": 2281,
-            "prev_as_of": "2026-11-15",
-            "delta": -94,
-            "delta_pct": -4.1,
-            "trailing_avg_price_min": 2019,
-            "delta_vs_trailing_avg": -356,
-            "delta_vs_trailing_avg_pct": -17.6
+            "prev_price_min": 2375,
+            "prev_as_of": "2026-11-24",
+            "delta": 706,
+            "delta_pct": 29.7,
+            "trailing_avg_price_min": 2078,
+            "delta_vs_trailing_avg": 410,
+            "delta_vs_trailing_avg_pct": 19.7
           }
         },
         {
-          "date_range": "2027-01-12 \u2192 2027-02-01",
-          "dep_date": "2027-01-12",
-          "ret_date": "2027-02-01",
-          "duration_days": 20,
+          "date_range": "2027-01-26 \u2192 2027-02-17",
+          "dep_date": "2027-01-26",
+          "ret_date": "2027-02-17",
+          "duration_days": 22,
           "band": "in-3wk",
-          "price_min": 940,
-          "price_max": 1317,
-          "cheapest_airline": "Royal Jordanian",
+          "price_min": 974,
+          "price_max": 1515,
+          "cheapest_airline": "Qatar Airways",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-24",
+          "fetched_as_of": "2026-12-14",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
@@ -2159,22 +2132,40 @@
           "cheapest_month": true,
           "change_vs_prev": {
             "prev_price_min": 940,
-            "prev_as_of": "2026-11-15",
-            "delta": 0,
-            "delta_pct": 0.0,
-            "trailing_avg_price_min": 890,
-            "delta_vs_trailing_avg": -50,
-            "delta_vs_trailing_avg_pct": -5.6
+            "prev_as_of": "2026-11-24",
+            "delta": -34,
+            "delta_pct": -3.6,
+            "trailing_avg_price_min": 903,
+            "delta_vs_trailing_avg": -71,
+            "delta_vs_trailing_avg_pct": -7.9
           }
+        },
+        {
+          "date_range": "2027-02-23 \u2192 2027-03-17",
+          "dep_date": "2027-02-23",
+          "ret_date": "2027-03-17",
+          "duration_days": 22,
+          "band": "in-3wk",
+          "price_min": 977,
+          "price_max": 1271,
+          "cheapest_airline": "Qatar Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2026-12-14",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 2,
+          "route": "DFW-BOM",
+          "origin_metro": "Dallas",
+          "dest_metro": "Mumbai"
         }
       ],
       "cheapest_overall": {
         "year": 2027,
         "month": 1,
         "band": "in-3wk",
-        "duration_days": 20,
-        "price_min": 940,
-        "date_range": "2027-01-12 \u2192 2027-02-01"
+        "duration_days": 22,
+        "price_min": 974,
+        "date_range": "2027-01-26 \u2192 2027-02-17"
       }
     },
     "DFW-BLR": {
@@ -3312,7 +3303,24 @@
       }
     }
   },
-  "biggest_drops": [],
+  "biggest_drops": [
+    {
+      "route": "DFW-BOM",
+      "origin_metro": "Dallas",
+      "dest_metro": "Mumbai",
+      "year": 2026,
+      "month": 12,
+      "band": "in-3wk",
+      "duration_days": 22,
+      "date_range": "2026-12-30 \u2192 2027-01-21",
+      "was": 2375,
+      "now": 1669,
+      "drop_abs": 706,
+      "drop_pct": 29.7,
+      "baseline_as_of": "2026-11-24",
+      "cheapest_airline": "Royal Jordanian"
+    }
+  ],
   "festival_seasons": [
     {
       "id": "diwali-2026",
@@ -3410,6 +3418,6 @@
   },
   "cadence": "weekly",
   "indicative": true,
-  "fetched_as_of_oldest": "2026-11-24",
-  "fetched_as_of_newest": "2026-12-13"
+  "fetched_as_of_oldest": "2026-11-25",
+  "fetched_as_of_newest": "2026-12-14"
 }
