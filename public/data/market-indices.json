@@ -1,37 +1,37 @@
 {
-  "last_updated": "2026-12-14T12:35:05.547958+00:00",
+  "last_updated": "2026-12-15T00:35:10.249050+00:00",
   "indices": [
     {
       "symbol": "GOLD",
       "name": "Gold",
       "flag": "\u2728",
-      "value": 3719.4,
-      "change": -82.4,
-      "change_pct": -2.17
+      "value": 3698.9,
+      "change": -102.9,
+      "change_pct": -2.71
     },
     {
       "symbol": "SILVER",
       "name": "Silver",
       "flag": "\ud83e\ude99",
-      "value": 43.02,
-      "change": -2.44,
-      "change_pct": -5.37
+      "value": 42.18,
+      "change": -3.29,
+      "change_pct": -7.23
     },
     {
       "symbol": "USDINR",
       "name": "USD/INR",
       "flag": "\ud83d\udcb1",
       "value": 92.17,
-      "change": -0.56,
-      "change_pct": -0.6
+      "change": -0.37,
+      "change_pct": -0.4
     },
     {
       "symbol": "SENSEX",
       "name": "Sensex",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "value": 84602.55,
-      "change": 195.61,
-      "change_pct": 0.23
+      "value": 84350.42,
+      "change": -56.52,
+      "change_pct": -0.07
     },
     {
       "symbol": "NIFTY",
@@ -45,33 +45,33 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "value": 7066.17,
-      "change": -230.9,
-      "change_pct": -3.16
+      "value": 6984.58,
+      "change": -237.96,
+      "change_pct": -3.29
     },
     {
       "symbol": "NASDAQ",
       "name": "Nasdaq",
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "value": 23587.96,
-      "change": -598.82,
-      "change_pct": -2.48
+      "value": 23308.75,
+      "change": -517.29,
+      "change_pct": -2.17
     },
     {
       "symbol": "DJI",
       "name": "Dow Jones",
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "value": 48993.88,
-      "change": -1766.91,
-      "change_pct": -3.48
+      "value": 48499.55,
+      "change": -1921.06,
+      "change_pct": -3.81
     },
     {
       "symbol": "FTSE",
       "name": "FTSE 100",
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "value": 10786.31,
-      "change": -190.59,
-      "change_pct": -1.74
+      "value": 10757.71,
+      "change": -219.19,
+      "change_pct": -2.0
     }
   ]
 }
