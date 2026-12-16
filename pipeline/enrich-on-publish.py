@@ -471,12 +471,103 @@ def verify_tweet(tweet_id):
         return False
 
 
-def find_best_tweet(tweets, headline, body_500, min_score=5):
+def verify_tweet_details(tweet_id):
+    """Verify a tweet exists and return (text, handle) from verify-tweet.sh.
+
+    Output format: VALID|@handle|photos=N|videos=N|<tweet text, ~100 chars>.
+    Returns (None, None) when the tweet cannot be verified.
+    """
+    try:
+        result = subprocess.run(
+            ["bash", VERIFY_SCRIPT, str(tweet_id)],
+            capture_output=True, text=True, timeout=20,
+        )
+        out = result.stdout.strip()
+        if result.returncode != 0 or not out.startswith("VALID"):
+            return None, None
+        parts = out.split("|", 4)
+        handle = parts[1].lstrip("@") if len(parts) > 1 else ""
+        text = parts[4] if len(parts) > 4 else ""
+        return text, handle
+    except Exception:
+        return None, None
+
+
+# ─── X embed freshness (X-EMBED-RULES.md rule 4 / SOCIAL-EMBED-RULES.md rule 6) ──
+# "Recent posts only — within the last 7 days for news, 30 days for features."
+# The rules name food / travel / lifestyle as the feature desks; every other
+# embed-eligible category is news-paced and uses the 7-day window.
+NEWS_EMBED_MAX_AGE_DAYS = 7
+FEATURE_EMBED_MAX_AGE_DAYS = 30
+FEATURE_CATEGORIES = {"travel", "food", "lifestyle-health"}
+
+_TWITTER_EPOCH_MS = 1288834974657  # 2010-11-04T01:42:54.657Z
+
+
+def embed_max_age_days(category):
+    """Freshness window (days) the embed rules allow for an article category."""
+    if (category or "").lower() in FEATURE_CATEGORIES:
+        return FEATURE_EMBED_MAX_AGE_DAYS
+    return NEWS_EMBED_MAX_AGE_DAYS
+
+
+def tweet_created_at(tweet):
+    """Best-effort creation datetime for a tweet dict.
+
+    Uses the cached/API created_at when parseable; otherwise derives the
+    timestamp from the snowflake ID (valid for any real tweet ID, including
+    one recovered from the tweet URL). Returns an aware datetime, or None
+    when no date can be established.
+    """
+    tweet = tweet or {}
+    created_str = str(tweet.get("created_at") or "").strip()
+    if created_str:
+        try:
+            return datetime.strptime(created_str, "%a %b %d %H:%M:%S %z %Y")
+        except (ValueError, TypeError):
+            pass
+        try:
+            dt = datetime.fromisoformat(created_str.replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt
+        except (ValueError, TypeError):
+            pass
+    tid = str(tweet.get("id") or "")
+    if not tid.isdigit():
+        m = re.search(r'status/(\d+)', str(tweet.get("url") or ""))
+        tid = m.group(1) if m else ""
+    if tid.isdigit():
+        ts_ms = (int(tid) >> 22) + _TWITTER_EPOCH_MS
+        return datetime.fromtimestamp(ts_ms / 1000, tz=timezone.utc)
+    return None
+
+
+def tweet_is_fresh(tweet, category=None, now=None):
+    """True only if the tweet's age is provably within the rules window.
+
+    Undatable tweets fail closed — the embed rules prefer no embed over an
+    unverifiable one.
+    """
+    created = tweet_created_at(tweet)
+    if created is None:
+        return False
+    now = now or datetime.now(timezone.utc)
+    return (now - created) <= timedelta(days=embed_max_age_days(category))
+
+
+def find_best_tweet(tweets, headline, body_500, min_score=5, category=None):
     """Score tweets and return the best one above min_score, or None."""
     best_tweet = None
     best_score = 0
 
     for tweet in tweets:
+        # Freshness gate (X-EMBED-RULES.md rule 4 / SOCIAL-EMBED-RULES.md
+        # rule 6): news embeds must be ≤7 days old, features ≤30 days. The
+        # cache path historically never checked the tweet's date, so weeks-old
+        # posts from matched handles shipped as embeds.
+        if not tweet_is_fresh(tweet, category):
+            continue
         topic_score = score_tweet_relevance(tweet["text"], headline, body_500)
         # Require minimum topic relevance of 5 before considering authority/photo bonuses.
         # Scoring: entity name match (~1) + long-word bonus (+2) = ~3-4 baseline.
@@ -518,7 +609,8 @@ def enrich_x_from_cache(article, cache, registry):
             continue
 
         tweets = cached["posts"]
-        best, score = find_best_tweet(tweets, headline, body_500, min_score=5)
+        best, score = find_best_tweet(tweets, headline, body_500, min_score=5,
+                                      category=article.get("category"))
         if best:
             return best, {"source": "cache", "handle": handle, "name": m["name"], "score": score}
 
@@ -607,7 +699,8 @@ def enrich_x_from_handle_live(article, registry):
         if not tweets:
             continue
 
-        best, score = find_best_tweet(tweets, headline, body_500, min_score=5)
+        best, score = find_best_tweet(tweets, headline, body_500, min_score=5,
+                                      category=article.get("category"))
         if best:
             return best, {"source": "handle_live", "handle": handle, "name": m["name"], "score": score}
 
@@ -633,7 +726,8 @@ def enrich_x_from_search(article):
     # Filter low-authority
     tweets = [t for t in tweets if source_authority(t) >= 1]
 
-    best, score = find_best_tweet(tweets, headline, body_500, min_score=5)
+    best, score = find_best_tweet(tweets, headline, body_500, min_score=5,
+                                  category=article.get("category"))
     if best:
         return best, {"source": "search", "handle": best.get("handle", "?"), "score": score}
 
@@ -1844,7 +1938,8 @@ def has_embed(body, platform):
     return False
 
 
-def promote_inline_social_urls(body, existing_embeds):
+def promote_inline_social_urls(body, existing_embeds, headline="", category=None,
+                               body_text=""):
     """Fix 2 (2026-10-11): Promote bare social URLs pasted inline in the body
     to structured social_embeds.
 
@@ -1854,6 +1949,13 @@ def promote_inline_social_urls(body, existing_embeds):
       - youtube.com/watch?v=<id> and youtu.be/<id>
       - <youtube>VIDEO_ID</youtube> tags
     and registers them in social_embeds so the frontend can render them.
+
+    X URLs are gated (2026-12-15): a body URL is promoted only if it passes
+    the same checks as the automated embed path — the freshness window from
+    the embed rules (snowflake-derived date), existence via verify-tweet.sh,
+    and headline relevance at the find_best_tweet topic threshold. A URL that
+    fails stays as plain body text; the body itself is never edited here.
+    (Ungated promotion is how stale, off-topic tweets shipped as embeds.)
 
     Returns (new_embeds_list, count_added).
     """
@@ -1886,6 +1988,15 @@ def promote_inline_social_urls(body, existing_embeds):
         if f"x:{tid}" in seen:
             continue
         url = f"https://x.com/{user}/status/{tid}"
+        # Gate (2026-12-15): freshness → existence → relevance, same as the
+        # automated path. Any failure leaves the URL as plain body text.
+        if not tweet_is_fresh({"id": tid, "url": url}, category):
+            continue
+        vtext, _vhandle = verify_tweet_details(tid)
+        if vtext is None:
+            continue
+        if score_tweet_relevance(vtext, headline, body_text) < 5:
+            continue
         embeds.append({"type": "x", "url": url, "author": user})
         seen.add(f"x:{tid}")
         seen.add(url)
@@ -2268,7 +2379,9 @@ def main():
         # ── Fix 2 (2026-10-11): Promote inline social URLs to social_embeds ──
         # The writer pastes bare x.com/youtube.com URLs as dead text. Extract
         # them into structured embeds so the frontend can render them.
-        promoted_embeds, n_promoted = promote_inline_social_urls(new_body, new_embeds)
+        promoted_embeds, n_promoted = promote_inline_social_urls(
+            new_body, new_embeds, headline=headline, category=category,
+            body_text=(new_body or "")[:500])
         if n_promoted > 0:
             new_embeds = promoted_embeds
             changes.append(f"promoted {n_promoted} inline URL(s) to embeds")
