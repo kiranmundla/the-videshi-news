@@ -295,9 +295,11 @@ _MONTH_ALT = (r"jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|"
               r"jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|"
               r"oct(?:ober)?|nov(?:ember)?|dec(?:ember)?")
 _DATE_MF_RE = re.compile(
-    rf"(?i)\b({_MONTH_ALT})\s+(\d{{1,2}})(?:st|nd|rd|th)?\b")
+    rf"(?i)\b({_MONTH_ALT})\s+(\d{{1,2}})(?:st|nd|rd|th)?"
+    rf"(?:\s*,\s*|\s+)?((?:19|20)\d{{2}})?\b")
 _DATE_DF_RE = re.compile(
-    rf"(?i)\b(\d{{1,2}})(?:st|nd|rd|th)?\s+({_MONTH_ALT})\b")
+    rf"(?i)\b(\d{{1,2}})(?:st|nd|rd|th)?\s+({_MONTH_ALT})"
+    rf"(?:\s*,\s*|\s+)?((?:19|20)\d{{2}})?\b")
 
 
 def _is_teaser_announced_date(text, pos):
@@ -318,16 +320,21 @@ def _find_release_date(text):
 
     Accepts month-first ('November 5') and day-first ('23 October' —
     Netflix India's house style) dates, in text order, skipping any date
-    announced as the teaser/trailer's own drop date."""
+    announced as the teaser/trailer's own drop date. An explicit year in
+    the source ('December 17, 2027') is KEPT: dropping it let
+    resolve_release pin the next occurrence instead, shipping the Hunt
+    for Gollum brief (teaser Dec 2026, release Dec 17, 2027) as
+    premiering Dec 17, 2026."""
     cands = []
     for m in _DATE_MF_RE.finditer(text):
-        cands.append((m.start(), m.group(1), m.group(2)))
+        cands.append((m.start(), m.group(1), m.group(2), m.group(3)))
     for m in _DATE_DF_RE.finditer(text):
-        cands.append((m.start(), m.group(2), m.group(1)))
-    for pos, mon, day in sorted(cands):
+        cands.append((m.start(), m.group(2), m.group(1), m.group(3)))
+    for pos, mon, day, year in sorted(cands):
         if _is_teaser_announced_date(text, pos):
             continue
-        return f"{mon[:3].capitalize()} {day}"
+        base = f"{mon[:3].capitalize()} {day}"
+        return f"{base}, {year}" if year else base
     return None
 
 

@@ -50,6 +50,15 @@ check("release: None passes through",
       resolve_release(None, dt(2026, 10, 12)) is None)
 check("release: no ref date -> unchanged",
       resolve_release("Dec 2", None) == "Dec 2")
+_find_release_date = _ns["_find_release_date"]
+check("release: explicit future year kept (Hunt for Gollum case)",
+      _find_release_date("only in theaters on December 17, 2027")
+      == "Dec 17, 2027")
+check("release: explicit year kept day-first",
+      _find_release_date("internationally beginning 15 December 2027")
+      == "Dec 15, 2027")
+check("release: bare date stays bare for resolve_release",
+      _find_release_date("out 17 December, on Netflix") == "Dec 17")
 
 # ---------------------------------------------------------- film_key parity
 HOMBALE_TITLE = ("#418 Kannada Official Trailer - The Last Warning | "
