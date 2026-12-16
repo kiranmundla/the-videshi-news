@@ -168,6 +168,24 @@ def main():
               "claim against the sources.", file=sys.stderr)
         sys.exit(2)
 
+    # In-body source-link guarantee (content audit, 2026-12-15): a body
+    # with ZERO external links leaves the reader no path to the article's
+    # own reporting — the >=2 sources sat only in metadata. If the body
+    # has no external link, link the article's own gate-valid sources in
+    # the prose (natural anchors where the outlet is named) plus a
+    # compact Sources footer for the rest. Only real metadata sources
+    # are linked; nothing is invented. See pipeline/body_source_links.py.
+    import body_source_links
+    _linkable = source_gate.valid_sources(normalized_sources)
+    _new_body, _links_changed, _link_report = \
+        body_source_links.ensure_body_source_links(
+            article.get('body', ''), _linkable)
+    if _links_changed:
+        article['body'] = _new_body
+        print(f"   In-body source links added: "
+              f"anchored={_link_report['anchored']} "
+              f"footer={_link_report['footer']}")
+
     # Rung 0 intent (image rebuild, 2026-10-30): state what the
     # article's image must show, at insert, in the schema's intent
     # columns. Writer-supplied values win; derivation fills gaps.
