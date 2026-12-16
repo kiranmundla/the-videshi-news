@@ -1615,7 +1615,7 @@
       "season_note": "Cool season for the Nile valley; summers are fiercely hot.",
       "cheapest_month": null,
       "fare_from": {
-        "price_min": 642,
+        "price_min": 641,
         "route": "LAX-CAI",
         "origin_metro": "Los Angeles",
         "dest_metro": "Cairo",
@@ -1627,18 +1627,18 @@
       },
       "fares_by_origin": {
         "SFO": {
-          "price_min": 1120,
+          "price_min": 1060,
           "route": "SFO-CAI",
           "origin_metro": "Bay Area",
           "dest_metro": "Cairo",
-          "date_range": "Jan 12 \u2192 Jan 18",
+          "date_range": "Jan 26 \u2192 Feb 1",
           "duration_days": 6,
           "as_of": "2026-12-09",
           "cadence": "weekly",
           "indicative": true
         },
         "LAX": {
-          "price_min": 642,
+          "price_min": 641,
           "route": "LAX-CAI",
           "origin_metro": "Los Angeles",
           "dest_metro": "Cairo",
@@ -1649,12 +1649,12 @@
           "indicative": true
         },
         "JFK": {
-          "price_min": 826,
+          "price_min": 727,
           "route": "JFK-CAI",
           "origin_metro": "New York",
           "dest_metro": "Cairo",
-          "date_range": "Feb 23 \u2192 Mar 1",
-          "duration_days": 6,
+          "date_range": "Jan 12 \u2192 Jan 20",
+          "duration_days": 8,
           "as_of": "2026-12-09",
           "cadence": "weekly",
           "indicative": true
@@ -5632,7 +5632,7 @@
       "dest_metro": "Mumbai",
       "date_range": "Feb 23 \u2192 Mar 17",
       "duration_days": 22,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "cadence": "weekly",
       "indicative": true
     },
@@ -5644,7 +5644,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Feb 23 \u2192 Mar 17",
         "duration_days": 22,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5655,7 +5655,7 @@
         "dest_metro": "Bengaluru",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5666,7 +5666,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5687,7 +5687,7 @@
         "dest_metro": "Bengaluru",
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5698,7 +5698,7 @@
         "dest_metro": "Hyderabad",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5709,7 +5709,7 @@
         "dest_metro": "Hyderabad",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5720,7 +5720,7 @@
         "dest_metro": "Hyderabad",
         "date_range": "Jan 12 \u2192 Feb 3",
         "duration_days": 22,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5731,7 +5731,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5742,7 +5742,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 12 \u2192 Feb 3",
         "duration_days": 22,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "cadence": "weekly",
         "indicative": true
       }
@@ -5777,7 +5777,7 @@
           "id": "fare_drop",
           "points": 30,
           "max": 30,
-          "reason": "Fares down 24.4% on DFW-CCU ($3154 \u2192 $2383) vs 2026-11-25"
+          "reason": "Fares down 28.5% on ATL-HYD ($2078 \u2192 $1486) vs 2026-11-28"
         }
       ]
     },

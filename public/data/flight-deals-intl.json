@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:19:10Z",
+  "generated_at": "2026-12-16T14:22:52Z",
   "as_of": "2026-12-09",
   "market": "international",
   "band": {
@@ -56,16 +56,16 @@
       "band": "intl-1wk",
       "calendar": [
         {
-          "date_range": "2026-12-29 \u2192 2027-01-06",
-          "dep_date": "2026-12-29",
-          "ret_date": "2027-01-06",
+          "date_range": "2026-12-30 \u2192 2027-01-07",
+          "dep_date": "2026-12-30",
+          "ret_date": "2027-01-07",
           "duration_days": 8,
           "band": "intl-1wk",
-          "price_min": 1835,
-          "price_max": 2641,
+          "price_min": 1660,
+          "price_max": 2875,
           "cheapest_airline": "Air France",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -73,26 +73,26 @@
           "origin_metro": "Bay Area",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 1645,
-            "prev_as_of": "2026-12-02",
-            "delta": -190,
-            "delta_pct": -11.6,
-            "trailing_avg_price_min": 1153,
-            "delta_vs_trailing_avg": -682,
-            "delta_vs_trailing_avg_pct": -59.1
+            "prev_price_min": 1835,
+            "prev_as_of": "2026-12-09",
+            "delta": 175,
+            "delta_pct": 9.5,
+            "trailing_avg_price_min": 1239,
+            "delta_vs_trailing_avg": -421,
+            "delta_vs_trailing_avg_pct": -34.0
           }
         },
         {
-          "date_range": "2027-01-12 \u2192 2027-01-18",
-          "dep_date": "2027-01-12",
-          "ret_date": "2027-01-18",
+          "date_range": "2027-01-26 \u2192 2027-02-01",
+          "dep_date": "2027-01-26",
+          "ret_date": "2027-02-01",
           "duration_days": 6,
           "band": "intl-1wk",
-          "price_min": 1120,
-          "price_max": 1169,
+          "price_min": 1060,
+          "price_max": 1145,
           "cheapest_airline": "Delta Air Lines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
@@ -100,27 +100,27 @@
           "origin_metro": "Bay Area",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 1121,
-            "prev_as_of": "2026-12-02",
-            "delta": 1,
-            "delta_pct": 0.1,
-            "trailing_avg_price_min": 1094,
-            "delta_vs_trailing_avg": -26,
-            "delta_vs_trailing_avg_pct": -2.3
+            "prev_price_min": 1120,
+            "prev_as_of": "2026-12-09",
+            "delta": 60,
+            "delta_pct": 5.4,
+            "trailing_avg_price_min": 1098,
+            "delta_vs_trailing_avg": 38,
+            "delta_vs_trailing_avg_pct": 3.5
           },
           "cheapest_month": true
         },
         {
-          "date_range": "2027-02-09 \u2192 2027-02-17",
+          "date_range": "2027-02-09 \u2192 2027-02-15",
           "dep_date": "2027-02-09",
-          "ret_date": "2027-02-17",
-          "duration_days": 8,
+          "ret_date": "2027-02-15",
+          "duration_days": 6,
           "band": "intl-1wk",
-          "price_min": 1120,
-          "price_max": 1237,
+          "price_min": 1060,
+          "price_max": 1119,
           "cheapest_airline": "Delta Air Lines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
@@ -128,10 +128,13 @@
           "origin_metro": "Bay Area",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 1121,
-            "prev_as_of": "2026-12-02",
-            "delta": 1,
-            "delta_pct": 0.1
+            "prev_price_min": 1120,
+            "prev_as_of": "2026-12-09",
+            "delta": 60,
+            "delta_pct": 5.4,
+            "trailing_avg_price_min": 1091,
+            "delta_vs_trailing_avg": 31,
+            "delta_vs_trailing_avg_pct": 2.9
           }
         }
       ],
@@ -140,8 +143,8 @@
         "month": 1,
         "band": "intl-1wk",
         "duration_days": 6,
-        "price_min": 1120,
-        "date_range": "2027-01-12 \u2192 2027-01-18"
+        "price_min": 1060,
+        "date_range": "2027-01-26 \u2192 2027-02-01"
       },
       "destination_slug": "egypt"
     },
@@ -153,16 +156,16 @@
       "band": "intl-1wk",
       "calendar": [
         {
-          "date_range": "2026-12-29 \u2192 2027-01-06",
-          "dep_date": "2026-12-29",
-          "ret_date": "2027-01-06",
+          "date_range": "2026-12-30 \u2192 2027-01-07",
+          "dep_date": "2026-12-30",
+          "ret_date": "2027-01-07",
           "duration_days": 8,
           "band": "intl-1wk",
-          "price_min": 1739,
-          "price_max": 2388,
-          "cheapest_airline": "Air France",
+          "price_min": 1641,
+          "price_max": 2575,
+          "cheapest_airline": "Delta Air Lines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -170,13 +173,13 @@
           "origin_metro": "Los Angeles",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 1717,
-            "prev_as_of": "2026-12-02",
-            "delta": -22,
-            "delta_pct": -1.3,
-            "trailing_avg_price_min": 821,
-            "delta_vs_trailing_avg": -918,
-            "delta_vs_trailing_avg_pct": -111.9
+            "prev_price_min": 1739,
+            "prev_as_of": "2026-12-09",
+            "delta": 98,
+            "delta_pct": 5.6,
+            "trailing_avg_price_min": 952,
+            "delta_vs_trailing_avg": -689,
+            "delta_vs_trailing_avg_pct": -72.4
           }
         },
         {
@@ -185,11 +188,11 @@
           "ret_date": "2027-01-18",
           "duration_days": 6,
           "band": "intl-1wk",
-          "price_min": 642,
-          "price_max": 952,
+          "price_min": 641,
+          "price_max": 966,
           "cheapest_airline": "Royal Air Maroc",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
@@ -197,11 +200,11 @@
           "origin_metro": "Los Angeles",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 643,
-            "prev_as_of": "2026-12-02",
+            "prev_price_min": 642,
+            "prev_as_of": "2026-12-09",
             "delta": 1,
             "delta_pct": 0.2,
-            "trailing_avg_price_min": 647,
+            "trailing_avg_price_min": 646,
             "delta_vs_trailing_avg": 5,
             "delta_vs_trailing_avg_pct": 0.7
           },
@@ -213,11 +216,11 @@
           "ret_date": "2027-02-15",
           "duration_days": 6,
           "band": "intl-1wk",
-          "price_min": 642,
+          "price_min": 641,
           "price_max": 973,
           "cheapest_airline": "Royal Air Maroc",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
@@ -225,10 +228,13 @@
           "origin_metro": "Los Angeles",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 643,
-            "prev_as_of": "2026-12-02",
+            "prev_price_min": 642,
+            "prev_as_of": "2026-12-09",
             "delta": 1,
-            "delta_pct": 0.2
+            "delta_pct": 0.2,
+            "trailing_avg_price_min": 643,
+            "delta_vs_trailing_avg": 2,
+            "delta_vs_trailing_avg_pct": 0.3
           }
         }
       ],
@@ -237,7 +243,7 @@
         "month": 1,
         "band": "intl-1wk",
         "duration_days": 6,
-        "price_min": 642,
+        "price_min": 641,
         "date_range": "2027-01-12 \u2192 2027-01-18"
       },
       "destination_slug": "egypt"
@@ -250,16 +256,16 @@
       "band": "intl-1wk",
       "calendar": [
         {
-          "date_range": "2026-12-29 \u2192 2027-01-06",
-          "dep_date": "2026-12-29",
-          "ret_date": "2027-01-06",
+          "date_range": "2026-12-30 \u2192 2027-01-07",
+          "dep_date": "2026-12-30",
+          "ret_date": "2027-01-07",
           "duration_days": 8,
           "band": "intl-1wk",
-          "price_min": 1353,
-          "price_max": 2045,
-          "cheapest_airline": "KLM",
+          "price_min": 1473,
+          "price_max": 2320,
+          "cheapest_airline": "Gulf Air Bahrain",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -267,26 +273,26 @@
           "origin_metro": "New York",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 1478,
-            "prev_as_of": "2026-12-02",
-            "delta": 125,
-            "delta_pct": 8.5,
-            "trailing_avg_price_min": 835,
-            "delta_vs_trailing_avg": -518,
-            "delta_vs_trailing_avg_pct": -62.1
+            "prev_price_min": 1353,
+            "prev_as_of": "2026-12-09",
+            "delta": -120,
+            "delta_pct": -8.9,
+            "trailing_avg_price_min": 900,
+            "delta_vs_trailing_avg": -574,
+            "delta_vs_trailing_avg_pct": -63.8
           }
         },
         {
-          "date_range": "2027-01-12 \u2192 2027-01-18",
+          "date_range": "2027-01-12 \u2192 2027-01-20",
           "dep_date": "2027-01-12",
-          "ret_date": "2027-01-18",
-          "duration_days": 6,
+          "ret_date": "2027-01-20",
+          "duration_days": 8,
           "band": "intl-1wk",
-          "price_min": 834,
-          "price_max": 873,
+          "price_min": 727,
+          "price_max": 869,
           "cheapest_airline": "Delta Air Lines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
@@ -294,26 +300,27 @@
           "origin_metro": "New York",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 728,
-            "prev_as_of": "2026-12-02",
-            "delta": -106,
-            "delta_pct": -14.6,
-            "trailing_avg_price_min": 728,
-            "delta_vs_trailing_avg": -106,
-            "delta_vs_trailing_avg_pct": -14.6
-          }
+            "prev_price_min": 834,
+            "prev_as_of": "2026-12-09",
+            "delta": 107,
+            "delta_pct": 12.8,
+            "trailing_avg_price_min": 743,
+            "delta_vs_trailing_avg": 16,
+            "delta_vs_trailing_avg_pct": 2.2
+          },
+          "cheapest_month": true
         },
         {
-          "date_range": "2027-02-23 \u2192 2027-03-01",
-          "dep_date": "2027-02-23",
-          "ret_date": "2027-03-01",
-          "duration_days": 6,
+          "date_range": "2027-02-09 \u2192 2027-02-17",
+          "dep_date": "2027-02-09",
+          "ret_date": "2027-02-17",
+          "duration_days": 8,
           "band": "intl-1wk",
-          "price_min": 826,
-          "price_max": 907,
-          "cheapest_airline": "Royal Air Maroc",
+          "price_min": 727,
+          "price_max": 838,
+          "cheapest_airline": "Delta Air Lines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-09",
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
@@ -321,26 +328,61 @@
           "origin_metro": "New York",
           "dest_metro": "Cairo",
           "change_vs_prev": {
-            "prev_price_min": 728,
-            "prev_as_of": "2026-12-02",
-            "delta": -98,
-            "delta_pct": -13.5
-          },
-          "cheapest_month": true
+            "prev_price_min": 826,
+            "prev_as_of": "2026-12-09",
+            "delta": 99,
+            "delta_pct": 12.0,
+            "trailing_avg_price_min": 761,
+            "delta_vs_trailing_avg": 34,
+            "delta_vs_trailing_avg_pct": 4.4
+          }
         }
       ],
       "cheapest_overall": {
         "year": 2027,
-        "month": 2,
+        "month": 1,
         "band": "intl-1wk",
-        "duration_days": 6,
-        "price_min": 826,
-        "date_range": "2027-02-23 \u2192 2027-03-01"
+        "duration_days": 8,
+        "price_min": 727,
+        "date_range": "2027-01-12 \u2192 2027-01-20"
       },
       "destination_slug": "egypt"
     }
   },
-  "biggest_drops": [],
+  "biggest_drops": [
+    {
+      "route": "JFK-CAI",
+      "origin_metro": "New York",
+      "dest_metro": "Cairo",
+      "year": 2027,
+      "month": 1,
+      "band": "intl-1wk",
+      "duration_days": 8,
+      "date_range": "2027-01-12 \u2192 2027-01-20",
+      "was": 834,
+      "now": 727,
+      "drop_abs": 107,
+      "drop_pct": 12.8,
+      "baseline_as_of": "2026-12-09",
+      "cheapest_airline": "Delta Air Lines"
+    },
+    {
+      "route": "JFK-CAI",
+      "origin_metro": "New York",
+      "dest_metro": "Cairo",
+      "year": 2027,
+      "month": 2,
+      "band": "intl-1wk",
+      "duration_days": 8,
+      "date_range": "2027-02-09 \u2192 2027-02-17",
+      "was": 826,
+      "now": 727,
+      "drop_abs": 99,
+      "drop_pct": 12.0,
+      "baseline_as_of": "2026-12-09",
+      "cheapest_airline": "Delta Air Lines"
+    }
+  ],
   "festival_seasons": [],
   "spec": {
     "max_stops": 1,
@@ -353,5 +395,5 @@
   "cadence": "weekly",
   "indicative": true,
   "fetched_as_of_oldest": "2026-12-09",
-  "fetched_as_of_newest": "2026-12-09"
+  "fetched_as_of_newest": "2026-12-16"
 }
