@@ -1,0 +1,85 @@
+[
+  {
+    "id": "39ab5a31-9e8f-4b89-8d28-d594a38d31ec",
+    "headline": "Three Former Sequoia Investors Raise $335 Million for Mettle Capital",
+    "slug": "mettle-capital-335-million-fund-former-sequoia-partners",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The three former Peak XV partners raised a $335 million debut fund.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying when the fundraising was completed and when the founders left Peak XV to provide context for the rapid capital raise.",
+        "Include specific details about the types of companies Mettle Capital is looking to invest in, such as industry sectors or geographic focus, to give readers a clearer picture of their investment strategy.",
+        "Provide a brief background on the founders' previous successes or notable investments at Sequoia Capital to enhance credibility and context for their new venture."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet from Mettle Capital or the founders announcing the fundraise to provide real-time updates and engagement."
+      ]
+    }
+  },
+  {
+    "id": "8a964648-4755-465d-930c-edb30e06f354",
+    "headline": "Two Men Open Fire Outside Ekta Kapoor's Balaji Office in Mumbai",
+    "slug": "firing-outside-ekta-kapoor-balaji-office-bishnoi-claim-unverified",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the exact time of the incident in the lead paragraph. Instead of stating 'Tuesday evening, December 15,' it should read 'Tuesday evening, December 15, at approximately 8:10 p.m.' to provide immediate context.",
+        "Ensure consistency in reporting the number of shots fired. The article mentions conflicting reports of nine rounds and two rounds; this should be addressed by either confirming one of the figures with police sources or indicating that the investigation is ongoing and that the exact number is still being verified.",
+        "Provide more context regarding the potential implications of the shooting, such as whether this incident is part of a larger trend of violence in the entertainment industry or if there are known threats to Ekta Kapoor or Balaji Telefilms. This would help readers understand the significance of the event.",
+        "Add a direct quote from the All Indian Cine Workers Association regarding their request for police protection, as this would provide additional attribution and insight into the industry's response to the incident."
+      ],
+      "embed_opportunities": [
+        "Embed the official police statement or tweet regarding the incident to provide readers with direct access to verified information."
+      ]
+    }
+  },
+  {
+    "id": "8d469063-ad78-46f0-a917-3fcb809711f6",
+    "headline": "IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems",
+    "slug": "indigo-azure-outage-287-flights-cancelled-51264-passengers",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'IndiGo cancelled 287 flights on December 14 after a Microsoft Azure outage disru\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the exact time when IndiGo began cancelling flights and when the Azure outage was resolved. This will help readers understand the duration of the disruption.",
+        "Include a direct quote from a representative of IndiGo or the Ministry of Civil Aviation to add authority and context to the reported figures and actions taken.",
+        "Correct the inconsistency in passenger figures reported by the Civil Aviation Minister and the Ministry of Civil Aviation. Ensure that the article reflects the most accurate and up-to-date numbers to avoid confusion.",
+        "Provide a brief explanation of what passengers should do if they are affected by the cancellations, such as specific steps for checking their booking status or how to claim refunds."
+      ],
+      "embed_opportunities": [
+        "Embed the official Microsoft Azure incident update or tweet to provide readers with direct access to the source of the outage information."
+      ]
+    }
+  },
+  {
+    "id": "660eefed-3fa9-410e-99eb-1aaf107c07ab",
+    "headline": "Bengal Coal Mine Blast Toll Rises to 18 as Army Joins Rescue",
+    "slug": "bengal-coal-mine-blast-toll-18-army-rescue-50-trapped",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying when the explosion occurred and when the rescue efforts began. This will help readers understand the urgency and progression of the situation.",
+        "Provide specific numbers regarding the conditions inside the mine, such as the exact carbon monoxide levels and the permissible limits, to give readers a clearer picture of the dangers faced by rescuers.",
+        "Include quotes from officials or eyewitnesses to enhance the emotional impact and provide a more personal perspective on the tragedy.",
+        "Ensure that all sources are clearly attributed, particularly when referencing statements from officials or reports from news agencies, to enhance credibility."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet from the Indian Army or West Bengal government regarding their involvement in the rescue efforts to provide real-time updates."
+      ]
+    }
+  }
+]

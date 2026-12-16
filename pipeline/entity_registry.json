@@ -37671,6 +37671,252 @@
    "resolved_confidence": "medium",
    "resolved_context": "Who Is Manish Sharma? The Mumbai-Origin Accenture Veteran Who Has Returned to Lead Its $36.5 Billion Americas Business   <div class=\"key-takeaways\"><ul>\n<li>Manish Sharma, Accenture's Chief Strategy and Reinvention Services Officer, was appointed CEO of its Americas business on December 7, 2026, effective immediately — a return to a role he previously held in fiscal years 2024 and 2025, according ",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Who Is Manish Sharma? The Mumbai-Origin Accenture Veteran Who Has Returned to Lead Its $36.5 Billion Americas Business   <div class=\"key-takeaways\"><ul>\\n<li>Manish Sharma, Accenture\\'s Chief Strategy a'; description: American business executive and attorney"
+  },
+  {
+   "name": "SpringBoard",
+   "aliases": [
+    "Home Screen",
+    "SpringBoard"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1190015",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Claude Can Now Build Custom Home Screen Widgets for iPhone and Android   <div class=\"key-takeaways\"><ul>\n<li>Anthropic has launched a beta that lets Claude build custom Home Screen widgets for iPhone, iPad and Android from a plain-language request — no app to build or submit.</li>\n<li>The feature is open to Claude Pro, Max and Ultra subscribers on iOS 26.4 or later and Android 12 or later, and was",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Claude Can Now Build Custom Home Screen Widgets for iPhone and Android   <div class=\"key-takeaways\"><ul>\\n<li>Anthropic has launched a beta that lets Claude build custom Home Screen widgets for iPhone,'; description: built-in application that manages the home screen on iOS"
+  },
+  {
+   "name": "Ministry of Defense of the Russian Federation",
+   "aliases": [
+    "Russia's Defense Ministry",
+    "Ministry of Defense of the Russian Federation",
+    "MoD Russia",
+    "Russian Ministry of Defence",
+    "Russia’s Defense Ministry",
+    "Russian MoD",
+    "Russian Ministry of Defense"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1146492",
+   "p18_file": "Moscow Frunzenskaya Embankment at Pushkinsky Bridge 08-2016.jpg",
+   "p18_quality": 3708,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Trump Tells G20 Putin and Zelensky Should Meet, Unveils Three Holiday Ceasefires   <div class=\"key-takeaways\"><ul>\n<li>At the G20 summit in Miami, President Donald Trump said Presidents Vladimir Putin and Volodymyr Zelensky should meet and end the war: \"It takes two to tango. Both of them can end this war, and they should end this war.\"</li>\n<li>Russia's Defense Ministry announced three 48-hour ce",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Trump Tells G20 Putin and Zelensky Should Meet, Unveils Three Holiday Ceasefires   <div class=\"key-takeaways\"><ul>\\n<li>At the G20 summit in Miami, President Donald Trump said Presidents Vladimir Putin'; description: governing body of the Russian Armed Forces"
+  },
+  {
+   "name": "Sundar Pichai",
+   "aliases": [
+    "Sundar Pichai",
+    "Pichai Sundarajan",
+    "Pichai Sundararajan",
+    "Pichai",
+    "Sundara Pichai"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3503829",
+   "p18_file": "Sundar Pichai - 2023 (cropped).jpg",
+   "p18_quality": 959,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Modi Stands With Trump and Xi at G20 as India-US Trade Deal Nears Conclusion   <div class=\"key-takeaways\"><ul>\n<li>Prime Minister Narendra Modi joined US President Donald Trump, Chinese President Xi Jinping and other leaders for the traditional G20 family photo at Trump National Doral near Miami on Monday, opening the two-day summit.</li>\n<li>India and the United States announced that negotiations",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Modi Stands With Trump and Xi at G20 as India-US Trade Deal Nears Conclusion   <div class=\"key-takeaways\"><ul>\\n<li>Prime Minister Narendra Modi joined US President Donald Trump, Chinese President Xi J'; description: Indian-American business executive, CEO of Google LLC & Alphabet Inc."
+  },
+  {
+   "name": "action plan",
+   "aliases": [
+    "Action Plan",
+    "action plan",
+    "action program"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q422638",
+   "p18_file": "Asthma action plan-NHLBI.PNG",
+   "p18_quality": 952,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India, Australia and Canada Agree AI and Semiconductor Action Plan at First ACITI Summit   <div class=\"key-takeaways\"><ul>\n<li>India, Australia and Canada held the first ACITI Leaders' Summit in Miami on December 15, 2026, on the margins of the G20, and agreed a concrete action plan on AI, semiconductor design and innovation.</li>\n<li>Officials have been directed to finalise the Joint Action Plan ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'India, Australia and Canada Agree AI and Semiconductor Action Plan at First ACITI Summit   <div class=\"key-takeaways\"><ul>\\n<li>India, Australia and Canada held the first ACITI Leaders\\' Summit in Miami'; description: document describing the strategy, the steps, and the resources necessary to reach a goal"
+  },
+  {
+   "name": "software widget",
+   "aliases": [
+    "Widgets",
+    "software widget",
+    "widget engine",
+    "widget"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1068192",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Claude Can Now Build Custom Home Screen Widgets for iPhone and Android   <div class=\"key-takeaways\"><ul>\n<li>Anthropic has launched a beta that lets Claude build custom Home Screen widgets for iPhone, iPad and Android from a plain-language request — no app to build or submit.</li>\n<li>The feature is open to Claude Pro, Max and Ultra subscribers on iOS 26.4 or later and Android 12 or later, and was",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Claude Can Now Build Custom Home Screen Widgets for iPhone and Android   <div class=\"key-takeaways\"><ul>\\n<li>Anthropic has launched a beta that lets Claude build custom Home Screen widgets for iPhone,'; description: part of a larger software application which has a stand-alone UI and simplified features"
+  },
+  {
+   "name": "Android",
+   "aliases": [
+    "Android"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q94",
+   "p18_file": "Android Gingerbread Easter egg.jpg",
+   "p18_quality": 4032,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Claude Can Now Build Custom Home Screen Widgets for iPhone and Android   <div class=\"key-takeaways\"><ul>\n<li>Anthropic has launched a beta that lets Claude build custom Home Screen widgets for iPhone, iPad and Android from a plain-language request — no app to build or submit.</li>\n<li>The feature is open to Claude Pro, Max and Ultra subscribers on iOS 26.4 or later and Android 12 or later, and was",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Claude Can Now Build Custom Home Screen Widgets for iPhone and Android   <div class=\"key-takeaways\"><ul>\\n<li>Anthropic has launched a beta that lets Claude build custom Home Screen widgets for iPhone,'; description: operating system created by Google for use on mobile devices"
+  },
+  {
+   "name": "Ashish K Agrawal",
+   "aliases": [
+    "Ashish Agrawal",
+    "Ashish K Agrawal"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q57562371",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Three Former Sequoia Investors Raise $335 Million for Mettle Capital   <div class=\"key-takeaways\"><ul><li>Three former Sequoia Capital India and Peak XV partners — Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma — have raised a $335 million debut fund for their new firm, Mettle Capital.</li><li>Mettle plans to back about 20 companies, with initial checks of $5 million to $30 million in rounds fr",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Three Former Sequoia Investors Raise $335 Million for Mettle Capital   <div class=\"key-takeaways\"><ul><li>Three former Sequoia Capital India and Peak XV partners — Ashish Agrawal, Ishaan Mittal and Te'; description: researcher ORCID ID = 0000-0002-8503-751X"
+  },
+  {
+   "name": "Balaji Telefilms",
+   "aliases": [
+    "Balaji Telefilms"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q4849853",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Two Men Open Fire Outside Ekta Kapoor's Balaji Office in Mumbai   <div class=\"key-takeaways\"><ul><li>Two men on a red motorcycle opened fire outside Balaji Telefilms' office in Andheri West, Mumbai, on Tuesday evening, December 15, and no one was injured.</li><li>Deputy Commissioner of Police Purushottam Karad confirmed the firing, in the Amboli police station area, and said an investigation is un",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Two Men Open Fire Outside Ekta Kapoor\\'s Balaji Office in Mumbai   <div class=\"key-takeaways\"><ul><li>Two men on a red motorcycle opened fire outside Balaji Telefilms\\' office in Andheri West, Mumbai, o'; description: Indian company which produces soap operas, reality TV, comedy, game shows, entertainment and factual programming"
+  },
+  {
+   "name": "Ekta Kapoor",
+   "aliases": [
+    "Ekta Kapoor",
+    "Queen of Indian Television",
+    "The Queen of Indian Television",
+    "Czarina of Television",
+    "Czarina of Indian Television",
+    "Content Queen",
+    "Content Czarina"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3630005",
+   "p18_file": "Ekta Kapoor in 2025.jpg",
+   "p18_quality": 2560,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Two Men Open Fire Outside Ekta Kapoor's Balaji Office in Mumbai   <div class=\"key-takeaways\"><ul><li>Two men on a red motorcycle opened fire outside Balaji Telefilms' office in Andheri West, Mumbai, on Tuesday evening, December 15, and no one was injured.</li><li>Deputy Commissioner of Police Purushottam Karad confirmed the firing, in the Amboli police station area, and said an investigation is un",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Two Men Open Fire Outside Ekta Kapoor\\'s Balaji Office in Mumbai   <div class=\"key-takeaways\"><ul><li>Two men on a red motorcycle opened fire outside Balaji Telefilms\\' office in Andheri West, Mumbai, o'; description: Indian film/TV producer, director (born 1975)"
+  },
+  {
+   "name": "Azure",
+   "aliases": [
+    "Microsoft Azure",
+    "Azure",
+    "Windows Azure",
+    "Azure Services Plattform",
+    "Windows Azure Platform",
+    "Azul"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q725967",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems A Microsoft Azure Storage failure disrupted IndiGo's reservations and check-in on December 14, affecting 51,264 passengers, the Civil Aviation Ministry said. A Microsoft Azure Storage failure disrupted IndiGo's reservations and check-in on December 14, affecting 51,264 passengers, the Civil Aviation Ministry said. INDIGO CANCELLE",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems A Microsoft Azure Storage failure disrupted IndiGo's reservations and check-in on December 14, affecting 51,264 passengers, the Civ\"; description: cloud computing platform operated by Microsoft"
+  },
+  {
+   "name": "Ministry of Civil Aviation",
+   "aliases": [
+    "Ministry of Civil Aviation",
+    "Ministry of Civil Aviation of Government of India"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q15650503",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems A Microsoft Azure Storage failure disrupted IndiGo's reservations and check-in on December 14, affecting 51,264 passengers, the Civil Aviation Ministry said. A Microsoft Azure Storage failure disrupted IndiGo's reservations and check-in on December 14, affecting 51,264 passengers, the Civil Aviation Ministry said. INDIGO CANCELLE",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems A Microsoft Azure Storage failure disrupted IndiGo's reservations and check-in on December 14, affecting 51,264 passengers, the Civ\"; description: Indian government ministry"
+  },
+  {
+   "name": "Sequoia Capital",
+   "aliases": [
+    "Sequoia",
+    "Sequoia Capital"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q1852025",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Three Former Sequoia Investors Raise $335 Million for Mettle Capital   <div class=\"key-takeaways\"><ul><li>Three former Sequoia Capital India and Peak XV partners — Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma — have raised a $335 million debut fund for their new firm, Mettle Capital.</li><li>Mettle plans to back about 20 companies, with initial checks of $5 million to $30 million in rounds fr",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Three Former Sequoia Investors Raise $335 Million for Mettle Capital   <div class=\"key-takeaways\"><ul><li>Three former Sequoia Capital India and Peak XV partners — Ashish Agrawal, Ishaan Mittal and Te'; description: U.S. venture capital firm"
   }
  ]
 }

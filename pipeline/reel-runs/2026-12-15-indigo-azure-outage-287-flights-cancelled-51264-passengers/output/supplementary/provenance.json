@@ -1,0 +1,123 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "indigo-azure-outage-287-flights-cancelled-51264-passengers",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "IndiGo",
+    "Microsoft Azure",
+    "Ministry of Civil Aviation",
+    "Azure",
+    "Systems",
+    "IndiGo Cancelled"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Systems' named 'language', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'IndiGo Cancelled' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:IndiGo Airbus A320-200 Spijkers-2.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1057110)",
+      "verdict": "rejected",
+      "reason": "license: GFDL \u2014 not CC / public domain"
+    },
+    {
+      "candidate": "File:Flight 2.jpg",
+      "route": "identity \u2014 depicts (P180=Q1057110)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Gate2CIALDomesticIndigo.jpg",
+      "route": "identity \u2014 depicts (P180=Q1057110)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Gate2domesticterminal.jpg",
+      "route": "identity \u2014 depicts (P180=Q1057110)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Hamburg-Finkenwerder Airport IndiGo Airbus A321-251NX VT-IBQ (DSC03746).jpg",
+      "route": "identity \u2014 depicts (P180=Q1057110)",
+      "verdict": "USED (news)",
+      "reason": "6443x3626, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:INDIGO BOARDING PASS.jpg",
+      "route": "identity \u2014 depicts (P180=Q1057110)",
+      "verdict": "USED (diaspora)",
+      "reason": "3224x1832, CC0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Ministry of Civil Aviation.png",
+      "route": "identity \u2014 depicts (P180=Q15650503)",
+      "verdict": "rejected",
+      "reason": "resolution: 1095x326 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ministry of Civil Aviation India.svg",
+      "route": "identity \u2014 depicts (P180=Q15650503)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "hamburg-finkenwerder-airport-indigo-airbus-a",
+      "path": "hamburg-finkenwerder-airport-indigo-airbus-a.jpg",
+      "size": [
+        6443,
+        3626
+      ],
+      "role": "establishing",
+      "subject": "Der f\u00fcr die Fluggesellschaft IndiGo bestimmte Airbus A321-251NX mit dem Kennzeichen VT-IBQ und dem Testkennzeichen D-AZXS rollt f\u00fcr einen Testflug zur Startbahn 05 des Flugplatzes Hamburg-Finkenwerder. Das Flugzeug wurde vom 15.06.2023 auf ",
+      "route": "identity \u2014 depicts (P180=Q1057110)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg-Finkenwerder_Airport_IndiGo_Airbus_A321-251NX_VT-IBQ_(DSC03746).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hamburg-Finkenwerder_Airport_IndiGo_Airbus_A321-251NX_VT-IBQ_%28DSC03746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "MarcelX42",
+      "entity": "IndiGo",
+      "entity_type": "other",
+      "entity_aliases": [
+        "IndiGo"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "indigo-boarding-pass",
+      "path": "indigo-boarding-pass.jpg",
+      "size": [
+        3224,
+        1832
+      ],
+      "role": "establishing",
+      "subject": "Indigo boarding pass on a flight from Kochi to Goa",
+      "route": "identity \u2014 depicts (P180=Q1057110)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:INDIGO_BOARDING_PASS.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/INDIGO_BOARDING_PASS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "artist": "4-RAZOR 01",
+      "entity": "IndiGo",
+      "entity_type": "other",
+      "entity_aliases": [
+        "IndiGo"
+      ]
+    }
+  ]
+}

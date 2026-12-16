@@ -1,0 +1,143 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "indigo-azure-outage-287-flights-cancelled-51264-passengers",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems",
+        "numbers": [
+          287.0
+        ],
+        "entities": [
+          "IndiGo Cancelled",
+          "Flights After Azure Outage Hit Check-In Systems"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states IndiGo cancelled 287 flights due to the outage.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "A Microsoft Azure Storage failure disrupted IndiGo's reservations and check-in on December 14, affecting 51,264 passengers, the Civil Aviation Ministry said.",
+        "numbers": [
+          14.0,
+          51264.0
+        ],
+        "entities": [
+          "Microsoft Azure Storage",
+          "Civil Aviation Ministry"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the Azure failure on December 14 affected 51,264 passengers.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "IndiGo cancelled 287 of 2,253 scheduled flights by 1 p.m., affecting 51,264 passengers",
+        "numbers": [
+          1.0,
+          287.0,
+          2253.0,
+          51264.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article provides these exact figures for cancellations and scheduled flights.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "31,134 passengers were rebooked on alternative flights and 3,497 opted for refunds",
+        "numbers": [
+          3497.0,
+          31134.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states these exact numbers for rebooked passengers and refunds.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "Microsoft traced the disruption to its Azure Storage infrastructure, with indications of memory corruption contributing to the failures",
+        "numbers": [],
+        "entities": [
+          "Azure Storage"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article mentions Microsoft traced the disruption to Azure Storage and memory corruption.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems",
+        "numbers": [
+          287.0
+        ],
+        "entities": [
+          "IndiGo Cancelled",
+          "Flights After Azure Outage Hit Check-In Systems"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states IndiGo cancelled 287 flights due to the outage.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.00043,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

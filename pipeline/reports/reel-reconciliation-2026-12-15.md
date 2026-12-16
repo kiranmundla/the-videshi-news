@@ -1,14 +1,14 @@
 # Reel reconciliation — The Videshi (YouTube @the.videshi)
 
-Generated: 2026-12-15T17:10:27+00:00 · Tool: `pipeline/reel_reconcile.py` (read-only; nothing was changed on YouTube or in the database)
+Generated: 2026-12-15T23:14:54+00:00 · Tool: `pipeline/reel_reconcile.py` (read-only; nothing was changed on YouTube or in the database)
 
 ## Counts
 
-- Channel uploads (actual, via API): **291**
-- prebuilt_reels rows: 224 (194 with a yt_video_id)
+- Channel uploads (actual, via API): **292**
+- prebuilt_reels rows: 225 (195 with a yt_video_id)
 - Legacy youtube-log.json entries: 205
-- Phase 2 publish-log entries: 107
-- **In sync** (channel video backed by a DB/publish-log record): **173**
+- Phase 2 publish-log entries: 108
+- **In sync** (channel video backed by a DB/publish-log record): **174**
 - Unknown — legacy-logged only: 101
 - Unknown — no record anywhere: 17
 - Ghost DB rows (yt_video_id not on channel): 16
@@ -292,7 +292,7 @@ _None._
 - row `9cc51a36-a469-4ddf-96b3-3570fdcc497a` · slug infosys-doj-investigation-h1b-classifications-disclosure · yt_video_id `sVryrh31poY` · on channel: no
 - row `3c385175-84c2-48c0-afec-378bee1ba1d6` · slug ambani-adds-6-3-billion-reliance-shares-jump-record-profit · yt_video_id `B45MLVEFtk4` · on channel: no
 
-## (d) In sync (173)
+## (d) In sync (174)
 
 - `JK4WlKchwm8` · public · 2026-06-11 · India's Retail Investors Just Blinked. Equity Fund Inflows Crashed 40% in May. #Shorts [prebuilt_reels:4baf43f8-9ffb-4f73-bcb9-1897ed9da505]
 - `5rPRXIxjDVc` · public · 2026-06-17 · Three Indian Seafarers Are Dead Off Oman. India's Invisible Diaspora Just Became a Diploma #Shorts [prebuilt_reels:a6848d3d-0ebf-4353-81ac-7a0d7139d0ee]
@@ -467,4 +467,5 @@ _None._
 - `v_6UvpkPRIc` · public · 2026-11-24 · GalaxEye Awards Bellatrix Aerospace Propulsion Contract for Its Next 30 Satellites #Shorts #TechNews [prebuilt_reels:0b5f34e4-43c2-46a2-bd3b-e17728fc2539]
 - `vouinnEnjaA` · public · 2026-11-25 · Sarvam Launches Dictate API for English and 22 Indian Languages at ₹0.50 a Minute #Shorts #TechNews [prebuilt_reels:6d21e7f2-111f-475a-9c8d-688caf704ac2]
 - `MZwQztvMr2U` · public · 2026-11-25 · Immigration Court Memo Cuts Key Filing Deadlines to 10 Days #Shorts #Immigration [prebuilt_reels:e1f3d7b6-08ad-4d48-9284-68406cfab440]
+- `viWOufYYY1A` · public · 2026-12-15 · Rupee Hits Two-Week High as Foreign Inflows Blunt a Stronger Dollar #Shorts #Markets [prebuilt_reels:700cd407-db05-4877-ab63-78ec16d9e8b7]
 

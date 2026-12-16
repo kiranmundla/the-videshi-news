@@ -1,0 +1,99 @@
+[
+  {
+    "id": "29d5c0cb-c20a-416d-a3c7-ae471e5b4b84",
+    "headline": "Rupee Hits Two-Week High as Foreign Inflows Blunt a Stronger Dollar",
+    "slug": "rupee-two-week-high-foreign-inflows-dollar",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The rupee touched 92.0025 per dollar on Monday, its strongest level in two weeks\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the impact of the rupee's rise on everyday transactions, such as remittances or imports, by providing specific examples or figures to illustrate what this means for consumers and businesses.",
+        "Include a brief explanation of the significance of the dollar index rise and its broader implications for the Indian economy, as this context is essential for understanding the currency movements.",
+        "Ensure that all data points, such as the rupee's closing value and the dollar index, are consistently attributed to their sources to enhance credibility and accuracy."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet from a financial analyst or institution discussing the implications of the rupee's rise for the market."
+      ]
+    }
+  },
+  {
+    "id": "ba15e758-a974-4630-b1c7-d44ac0a4d8b5",
+    "headline": "Claude Can Now Build Custom Home Screen Widgets for iPhone and Android",
+    "slug": "claude-custom-widgets-iphone-android-anthropic",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the specific features and limitations of the widgets, such as the types of apps that are unsupported for connections, to provide readers with a better understanding of what they can and cannot do.",
+        "Include a direct quote from a representative of Anthropic or a relevant expert to enhance attribution and provide authoritative context to the announcement.",
+        "Add a brief section explaining the potential impact of this feature on user experience, particularly how it might change the way users interact with their devices or manage tasks.",
+        "Ensure that the date of the announcement is clearly stated in the context of the article, as it is currently mentioned but not emphasized, which could lead to confusion about the timeliness of the news."
+      ],
+      "embed_opportunities": [
+        "Embed the official announcement tweet from Anthropic to provide readers with direct access to the source of the information."
+      ]
+    }
+  },
+  {
+    "id": "84498908-e6be-41bf-afab-7558d5bb8cc8",
+    "headline": "Trump Tells G20 Putin and Zelensky Should Meet, Unveils Three Holiday Ceasefires",
+    "slug": "trump-g20-putin-zelensky-meet-holiday-ceasefires",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the timeline for the ceasefires by explicitly stating the starting and ending times in both Moscow time and UTC to avoid confusion for international readers.",
+        "Provide a direct quote from the Russian Defense Ministry regarding the ceasefires to enhance attribution and credibility.",
+        "Include context about the significance of the prisoner exchange, such as the historical context or previous exchanges, to give readers a better understanding of its importance.",
+        "Add a brief explanation of the implications of Trump's comments on the potential for peace talks, particularly how they might influence future negotiations or international responses."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the official G20 account or a relevant news outlet summarizing Trump's statements to provide real-time updates and enhance credibility."
+      ]
+    }
+  },
+  {
+    "id": "2c5dc559-3128-4448-85e4-0aff628e4c4a",
+    "headline": "Modi Stands With Trump and Xi at G20 as India-US Trade Deal Nears Conclusion",
+    "slug": "modi-trump-xi-g20-family-photo-india-us-trade-deal",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the status of the trade agreement by specifying what 'substantially concluded' means in practical terms. Include any expected timelines for formal signing or implementation, as well as any immediate impacts on businesses or consumers.",
+        "Provide more context on the significance of the $500 billion trade target by 2030. What does this mean for current trade levels, and how does it compare to previous targets or agreements?",
+        "Include quotes or statements from the joint press conference or statements from Modi, Trump, or Goyal to enhance attribution and provide direct insights into their perspectives on the trade deal.",
+        "Ensure that the timeline of the G20 summit is clear by stating that it is taking place on December 14 and 15, 2023, rather than just mentioning the dates in the body."
+      ],
+      "embed_opportunities": [
+        "Embed the official G20 summit Twitter account or a relevant tweet from the event to provide real-time updates and visuals from the summit."
+      ]
+    }
+  },
+  {
+    "id": "edb57952-3e83-4fc1-9a89-2ef261882f06",
+    "headline": "Oracle Earnings Beat Estimates as Revenue Jumps 38% to $22.1 Billion on Surging ",
+    "slug": "oracle-earnings-beat-revenue-jumps-38-cloud-demand",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying the fiscal year for the reported quarter, as the article mentions 'the quarter ended November 30, 2026' which may confuse readers about the current date and reporting period.",
+        "Include a brief explanation or context regarding the significance of the 'remaining performance obligations' figure, as this metric may not be familiar to all readers and its implications for Oracle's future revenue could be important.",
+        "Add a comparison of Oracle's performance against its major competitors in the cloud space to provide context on how this earnings report fits into the broader market landscape."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Oracle's official account announcing the earnings results or a relevant statement from their earnings call to provide direct communication from the company."
+      ]
+    }
+  }
+]

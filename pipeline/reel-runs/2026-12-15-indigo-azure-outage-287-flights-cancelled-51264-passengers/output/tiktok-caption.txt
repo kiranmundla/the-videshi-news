@@ -1,0 +1,12 @@
+VIDEO: /home/hatch/workspace/the-videshi-news/pipeline/reel-runs/2026-12-15-indigo-azure-outage-287-flights-cancelled-51264-passengers/output/indigo-azure-outage-287-flights-cancelled-51264-passengers.mp4
+
+CAPTION:
+INDIGO CANCELLED 287 FLIGHTS AFTER AZURE OUTAGE HIT CHECK-IN SYSTEMS
+
+A Microsoft Azure Storage outage on December 14 disrupted IndiGo's reservation and check-in systems, forcing hundreds of cancellations. By the Ministry of Civil Aviation's count, IndiGo cancelled 287 of 2,253 scheduled flights by 1 p.m., affecting 51,264 passengers.
+
+Systems were restored and operations were stabilising after the outage, the ministry said.
+
+Full story: https://thevideshi.com/articles/indigo-azure-outage-287-flights-cancelled-51264-passengers
+
+#TheVideshi #IndiGo #MicrosoftAzure #Tech #IndianDiaspora

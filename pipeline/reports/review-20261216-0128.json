@@ -1,0 +1,85 @@
+[
+  {
+    "id": "b7346786-29dc-470b-889c-3438b18eed5c",
+    "headline": "Samsung and Intel Bring Nine Beginner AI Courses With Joint Certificates to Indi",
+    "slug": "samsung-intel-ai-courses-galaxy-book-india-certificates",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Samsung India and Intel India announced beginner AI micro-learning courses for G\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the fee structure mentioned in the article. The phrase 'no fee on the hub as of December 15, 2026' is confusing, as it implies a future date. Specify if the courses are currently free or if there are any potential fees in the future.",
+        "Provide more context about the significance of these courses. For example, explain how these courses fit into the larger trend of AI education in India or how they may impact job opportunities for learners.",
+        "Include a quote from a Samsung or Intel representative to add credibility and a human element to the announcement.",
+        "List the specific platforms or devices that are compatible with the AI Learning Hub to give readers a clearer understanding of accessibility."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Samsung or Intel announcing the launch of the AI Learning Hub to provide official context and engagement."
+      ]
+    }
+  },
+  {
+    "id": "7f20f7f6-a792-497b-aa86-5c268578ae57",
+    "headline": "Nine Kochi Medical Students Suspended After Hostel Assault Allegation; Seven Get",
+    "slug": "kochi-amrita-medical-students-suspended-assault-bail",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the date of the court's decision on bail and the timing of the police registration of the case against the complainant. This will help readers understand the sequence of events more clearly.",
+        "Include a quote from the police or legal representatives regarding the status of the investigation and any potential next steps for both the complainant and the accused. This would add depth and authority to the reporting.",
+        "Provide more context about the implications of the new anti-ragging bill passed by the Kerala Assembly, such as what changes it proposes and how it might affect students in the future. This would help readers understand the broader significance of the timing of the incident."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the Kerala Assembly or a relevant government official regarding the anti-ragging bill to provide immediate context for readers."
+      ]
+    }
+  },
+  {
+    "id": "1f2afdc3-3897-4b49-8e1b-0b0a80409286",
+    "headline": "India's Retail Inflation Rises to 6.17% in November as Food Inflation Hits 9.04%",
+    "slug": "india-retail-inflation-617-november-food-904",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying the date of the data release from the Ministry of Statistics and Programme Implementation to enhance timeliness and context.",
+        "Include a brief explanation of the implications of the RBI's recent rate hike for consumers and businesses, such as potential impacts on borrowing costs or spending power, to provide readers with actionable insights.",
+        "Add a comparison of the current inflation rates with historical data to give readers a better understanding of the trend and its significance.",
+        "Ensure that the article avoids repetitive phrases and consolidates information to improve clarity and flow, particularly in the sections discussing food inflation."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet or statement from the Reserve Bank of India regarding the recent repo rate hike to provide authoritative context."
+      ]
+    }
+  },
+  {
+    "id": "a90048ae-f4b3-4a73-af78-542d7697a9a4",
+    "headline": "India, Australia and Canada Agree AI and Semiconductor Action Plan at First ACIT",
+    "slug": "india-australia-canada-aciti-ai-semiconductor-action-plan-miami",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The three leaders agreed a concrete action plan on AI, semiconductor design and \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for the finalization of the Joint Action Plan for 2027. Providing specific dates or deadlines would enhance the completeness of the article.",
+        "Include more details on what the 'Talent and Innovation Corridor' entails. Readers would benefit from understanding how this initiative will function and its expected impact on collaboration between the three countries.",
+        "Add a quote or statement from officials other than Prime Minister Modi to provide a broader perspective on the agreement and its implications. This would improve attribution and depth.",
+        "Ensure that the article explicitly states the significance of the ACITI summit in the context of global technology trends, particularly in AI and semiconductors, to provide readers with a clearer understanding of its importance."
+      ],
+      "embed_opportunities": [
+        "Embed the official statement or tweet from India's Ministry of External Affairs regarding the summit and the agreements made."
+      ]
+    }
+  }
+]

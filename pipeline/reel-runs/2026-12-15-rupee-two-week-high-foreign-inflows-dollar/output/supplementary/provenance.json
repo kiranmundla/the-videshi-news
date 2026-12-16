@@ -1,0 +1,149 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "rupee-two-week-high-foreign-inflows-dollar",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Indian Rupee",
+    "Reserve Bank of India",
+    "Foreign",
+    "Stronger Dollar",
+    "Markets Finance",
+    "RBI"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Indian Rupee' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Foreign' named 'foreign policy', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Stronger Dollar' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "category label: 'Markets Finance' is this article's category name, not a picture subject"
+    },
+    {
+      "candidate": "File:2018 (\u20b91) Indian 1 Rupee Note, Jamshedpur, Jharkhand ( Ank Kumar, Infosys Limited ) 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q944085)",
+      "verdict": "USED (news)",
+      "reason": "2756x1815, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Indian New Coins Series.png",
+      "route": "identity \u2014 depicts (P180=Q944085)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:RBI Bhubaneswar.jpg",
+      "route": "identity \u2014 depicts (P180=Q944085)",
+      "verdict": "USED (diaspora)",
+      "reason": "3235x1740, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Raiffeisenzentrale-DSC 0603w.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q2127528)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Schweinbach (Engerwitzdorf) 2022-06-26) Gemeindeamt Engerwitzdorg und Raiffeisenbank.jpg",
+      "route": "identity \u2014 depicts (P180=Q2127528)",
+      "verdict": "USED (payoff)",
+      "reason": "4608x3456, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Schweinbach (Engerwitzdorf) 2022-06-26 Raiffeisenbank Gemeindeamt und Kulturhaus.jpg",
+      "route": "identity \u2014 depicts (P180=Q2127528)",
+      "verdict": "accepted",
+      "reason": "3840x1624, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "2018-1-indian-1-rupee-note-jamshedpur-jharkh",
+      "path": "2018-1-indian-1-rupee-note-jamshedpur-jharkh.jpg",
+      "size": [
+        2756,
+        1815
+      ],
+      "role": "establishing",
+      "subject": "2018 (\u20b91) Indian 1 Rupee Note in Jamshedpur, Jharkhand. The Indian 1-rupee note (\u20b91) (\u20b91 = 100 paise) is the smallest Indian banknote in circulation and the only one being issued by the Government of India, as all other banknotes in circula",
+      "route": "identity \u2014 depicts (P180=Q944085)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2018_(%E2%82%B91)_Indian_1_Rupee_Note,_Jamshedpur,_Jharkhand_(_Ank_Kumar,_Infosys_Limited_)_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/2018_%28%E2%82%B91%29_Indian_1_Rupee_Note%2C_Jamshedpur%2C_Jharkhand_%28_Ank_Kumar%2C_Infosys_Limited_%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Ank Kumar",
+      "entity": "Reserve Bank of India",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Reserve Bank of India"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "rbi-bhubaneswar",
+      "path": "rbi-bhubaneswar.jpg",
+      "size": [
+        3235,
+        1740
+      ],
+      "role": "interior",
+      "subject": "Reserve Bank of India Regional Office for Odisha State is located in Unit-3 of Bhubaneswar on Sachivalay Marg. Picture was taken by me on my smartphone.",
+      "route": "identity \u2014 depicts (P180=Q944085)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/RBI_Bhubaneswar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Subhrasingh",
+      "entity": "Reserve Bank of India",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Reserve Bank of India"
+      ]
+    },
+    {
+      "beat": "payoff",
+      "label": "schweinbach-engerwitzdorf-2022-06-26-gemeind",
+      "path": "schweinbach-engerwitzdorf-2022-06-26-gemeind.jpg",
+      "size": [
+        4608,
+        3456
+      ],
+      "role": "interior",
+      "subject": "Municipality office of Engerwitzdorf and Schweinbach branch of Raiffeisenbank",
+      "route": "identity \u2014 depicts (P180=Q2127528)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Schweinbach_(Engerwitzdorf)_2022-06-26)_Gemeindeamt_Engerwitzdorg_und_Raiffeisenbank.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Schweinbach_%28Engerwitzdorf%29_2022-06-26%29_Gemeindeamt_Engerwitzdorg_und_Raiffeisenbank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Milo\u0161 Hl\u00e1vka",
+      "entity": "RBI",
+      "entity_type": "other",
+      "entity_aliases": [
+        "RBI",
+        "Raiffeisen Bank International",
+        "Raiffeisen Bank International A.G.",
+        "Raiffeisen Bank",
+        "RaiffeisenBank",
+        "Raiffeisen"
+      ]
+    }
+  ]
+}

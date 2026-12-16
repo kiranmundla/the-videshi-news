@@ -1408,5 +1408,31 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "viWOufYYY1A",
+    "article_slug": "rupee-two-week-high-foreign-inflows-dollar",
+    "article_id": "29d5c0cb-c20a-416d-a3c7-ae471e5b4b84",
+    "title": "Rupee Hits Two-Week High as Foreign Inflows Blunt a Stronger Dollar #Shorts #Markets",
+    "privacy": "public",
+    "uploaded_at": "2026-12-15T23:13:37.423172+00:00",
+    "video_path": "reel-runs/2026-12-15-rupee-two-week-high-foreign-inflows-dollar/output/rupee-two-week-high-foreign-inflows-dollar.mp4",
+    "video_sha256": "ed054a4efe42bc1bfacfca8726ab032b0de6349e8b1b5fd344e2257c16678c91",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "HCi5IiwP3ZE",
+    "article_slug": "indigo-azure-outage-287-flights-cancelled-51264-passengers",
+    "article_id": "8d469063-ad78-46f0-a917-3fcb809711f6",
+    "title": "IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems #Shorts #TechNews",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T05:14:55.518404+00:00",
+    "video_path": "reel-runs/2026-12-15-indigo-azure-outage-287-flights-cancelled-51264-passengers/output/indigo-azure-outage-287-flights-cancelled-51264-passengers.mp4",
+    "video_sha256": "f4154921e56b2074075c1d3c2d3e4d2847039862401442554db2068781c0a033",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]

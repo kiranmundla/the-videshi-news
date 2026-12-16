@@ -1,0 +1,140 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "rupee-two-week-high-foreign-inflows-dollar",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Rupee Hits Two-Week High as Foreign Inflows Blunt a Stronger Dollar",
+        "numbers": [],
+        "entities": [
+          "Rupee Hits Two-Week High",
+          "Foreign Inflows Blunt",
+          "Stronger Dollar"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states the rupee hit a two-week high due to foreign inflows.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "The rupee closed at 92.18 per dollar on Monday, gaining against a rising dollar index as stock inflows, softer oil and India-US trade optimism lined up behind it.",
+        "numbers": [
+          92.18
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the rupee closed at 92.18 due to various supportive factors.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "The rupee closed at 92.18 per dollar on Monday, up 0.26% from Friday's 92.42 close, after touching 92.0025 \u2014 its strongest level in two weeks",
+        "numbers": [
+          0.26,
+          92.0025,
+          92.18,
+          92.42
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article provides exact figures for the rupee's closing and percentage change.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "Foreign institutional investors bought equities worth \u20b91,741.99 crore on Monday",
+        "numbers": [
+          1741.99,
+          17419900000.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states foreign institutional investors bought this amount on Monday.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "The dollar index rose 0.2% to 105.7, dragging Asian currencies down between 0.1% and 0.5% \u2014 the rupee was the outlier",
+        "numbers": [
+          0.1,
+          0.2,
+          0.5,
+          105.7
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article mentions the dollar index rise and its impact on Asian currencies.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Rupee Hits Two-Week High as Foreign Inflows Blunt a Stronger Dollar",
+        "numbers": [],
+        "entities": [
+          "Rupee Hits Two-Week High",
+          "Foreign Inflows Blunt",
+          "Stronger Dollar"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This claim is identical to the hook line, which is supported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000483,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

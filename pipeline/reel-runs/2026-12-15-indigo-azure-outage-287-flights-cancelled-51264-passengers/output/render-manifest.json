@@ -1,0 +1,403 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "indigo-azure-outage-287-flights-cancelled-51264-passengers",
+ "article_slug": "indigo-azure-outage-287-flights-cancelled-51264-passengers",
+ "article_id": "8d469063-ad78-46f0-a917-3fcb809711f6",
+ "category": "Technology",
+ "video": "reel-runs/2026-12-15-indigo-azure-outage-287-flights-cancelled-51264-passengers/output/indigo-azure-outage-287-flights-cancelled-51264-passengers.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://insight.tmcnet.com/public-objects/articles/indigo-cancels-287-flights-after-microsoft-azure-outage-2026-12-15.jpg",
+  "local_path": "reel-runs/2026-12-15-indigo-azure-outage-287-flights-cancelled-51264-passengers/output/hero.jpg",
+  "width": 1152,
+  "height": 864,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.424,0.399) damped=(0.462,0.450)",
+  "has_face": false,
+  "box_source": [
+   209,
+   198,
+   645,
+   345
+  ],
+  "box_bg": [
+   237,
+   299,
+   467,
+   250
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.466,
+   0.47
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   625
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 279,
+   "block_top": 1061,
+   "block_bottom": 1340,
+   "text_bbox": [
+    70,
+    1061,
+    930,
+    1340
+   ],
+   "texts": [
+    "Technology",
+    "INDIGO CANCELLED 287 FLIGHTS AFTER AZURE OUTAGE HIT CHECK-IN SYSTEMS"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.724,
+    "photo_px": [
+     1152,
+     864
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.7239583333333334,
+     "window": [
+      0,
+      0,
+      1152,
+      863
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.22x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 303,
+   "block_top": 1277,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1277,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "A Microsoft Azure Storage outage on December 14 disrupted IndiGo's reservation and check-in systems, forcing hundreds of cancellations. By the Ministry of Civil Aviation's count, IndiGo cancelled 287 of 2,253 scheduled flights by 1 p.m., affecting 51,264 passengers."
+   ],
+   "v7": {
+    "image_source": "extra:hamburg-finkenwerder-airport-indigo-airbus-a",
+    "track": "full-bleed",
+    "render_scale": 0.53,
+    "photo_px": [
+     6443,
+     3626
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.5295091009376723,
+     "window": [
+      2202,
+      0,
+      4241,
+      3626
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Der f\u00fcr die Fluggesellschaft IndiGo bestimmte Airbus A321-251NX mit dem Kennzeichen VT-IBQ und dem Testkennzeichen D-AZXS rollt f\u00fcr einen Testflug zur Startbahn 05 des Flugplatzes Hamburg-Finkenwerder. Das Flugzeug wurde vom 15.06.2023 auf ",
+     "route": "identity \u2014 depicts (P180=Q1057110)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg-Finkenwerder_Airport_IndiGo_Airbus_A321-251NX_VT-IBQ_(DSC03746).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hamburg-Finkenwerder_Airport_IndiGo_Airbus_A321-251NX_VT-IBQ_%28DSC03746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 4.0",
+     "artist": "MarcelX42"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 438,
+   "block_top": 981,
+   "block_bottom": 1419,
+   "text_bbox": [
+    70,
+    981,
+    930,
+    1419
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "287",
+    "Flights cancelled by 1 p.m., of 2,253 scheduled that day"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "backdrop",
+    "render_scale": 0.823,
+    "photo_px": [
+     1152,
+     864
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.8232971372161896,
+     "window": [
+      29,
+      26,
+      1042,
+      785
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.22x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 0.95,
+   "content_h": 711,
+   "block_top": 845,
+   "block_bottom": 1556,
+   "text_bbox": [
+    70,
+    845,
+    930,
+    1556
+   ],
+   "texts": [
+    "By The Numbers",
+    "51,264",
+    "Passengers affected by the cancellations",
+    "31,134",
+    "Passengers rebooked on alternative flights",
+    "3,497",
+    "Passengers who opted for refunds"
+   ],
+   "v7": {
+    "image_source": "hero-win:left",
+    "track": "backdrop",
+    "render_scale": 0.906,
+    "photo_px": [
+     1152,
+     864
+    ],
+    "region": "left",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.9055374592833876,
+     "window": [
+      0,
+      60,
+      921,
+      750
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.22x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 477,
+   "block_top": 962,
+   "block_bottom": 1439,
+   "text_bbox": [
+    70,
+    962,
+    930,
+    1439
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "51,264 passengers were affected across domestic and international routes",
+    "If your IndiGo flight was cancelled, check your booking status with the airline before travelling to the airport"
+   ],
+   "v7": {
+    "image_source": "extra:indigo-boarding-pass",
+    "track": "backdrop",
+    "render_scale": 0.341,
+    "photo_px": [
+     3224,
+     1832
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.34124386252045824,
+     "window": [
+      394,
+      1,
+      2838,
+      1832
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.05x \u2014 demoted to backdrop (never upscale)",
+    "provenance": {
+     "subject": "Indigo boarding pass on a flight from Kochi to Goa",
+     "route": "identity \u2014 depicts (P180=Q1057110)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:INDIGO_BOARDING_PASS.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/INDIGO_BOARDING_PASS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC0",
+     "artist": "4-RAZOR 01"
+    }
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 385,
+   "block_top": 667,
+   "block_bottom": 1052,
+   "text_bbox": [
+    70,
+    667,
+    930,
+    1052
+   ],
+   "texts": [
+    "The Takeaway",
+    "Systems were restored and operations were stabilising after the outage, the ministry said.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/pixabay-breaking-full.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 130.6,
+ "mp4_bytes": 12631260
+}

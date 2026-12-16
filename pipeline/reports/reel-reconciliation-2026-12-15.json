@@ -1,11 +1,11 @@
 {
   "counts": {
-    "channel_videos": 291,
-    "db_rows": 224,
-    "db_rows_with_yt_id": 194,
+    "channel_videos": 292,
+    "db_rows": 225,
+    "db_rows_with_yt_id": 195,
     "legacy_log_entries": 205,
-    "publish_log_entries": 107,
-    "in_sync": 173,
+    "publish_log_entries": 108,
+    "in_sync": 174,
     "unknown_legacy_logged": 101,
     "unknown_no_record": 17,
     "ghost_db_rows": 16,
@@ -1224,6 +1224,13 @@
       "privacy": "public",
       "video_id": "MZwQztvMr2U",
       "record": "prebuilt_reels:e1f3d7b6-08ad-4d48-9284-68406cfab440"
+    },
+    {
+      "title": "Rupee Hits Two-Week High as Foreign Inflows Blunt a Stronger Dollar #Shorts #Markets",
+      "published_at": "2026-12-15T23:13:59Z",
+      "privacy": "public",
+      "video_id": "viWOufYYY1A",
+      "record": "prebuilt_reels:700cd407-db05-4877-ab63-78ec16d9e8b7"
     }
   ],
   "unknown_legacy_logged": [
@@ -4233,5 +4240,5 @@
     }
   ],
   "phase2_uploads_now_public": [],
-  "generated_at": "2026-12-15T17:10:27+00:00"
+  "generated_at": "2026-12-15T23:14:54+00:00"
 }

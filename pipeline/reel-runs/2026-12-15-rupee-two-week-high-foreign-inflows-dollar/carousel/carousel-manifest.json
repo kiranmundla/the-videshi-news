@@ -1,0 +1,33 @@
+{
+  "photo": {
+    "url": null,
+    "width": 1200,
+    "height": 628
+  },
+  "face": {
+    "method": "focal-heuristic (no face detected); anchor raw=(0.854,0.301) damped=(0.677,0.400)",
+    "has_face": false,
+    "box_source": [
+      476,
+      113,
+      672,
+      251
+    ]
+  },
+  "cover": {
+    "face_box_card": [
+      -181.8,
+      242.9,
+      1444.6,
+      539.6
+    ],
+    "headline_size": 86,
+    "headline_lines": 4
+  },
+  "facts": {
+    "facts_bottom": 1199
+  },
+  "end": {
+    "headline_size": 60
+  }
+}
