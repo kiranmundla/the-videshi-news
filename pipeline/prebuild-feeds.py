@@ -1148,6 +1148,17 @@ def main():
         print(f"  ⚠ Removed {len(events) - len(deduped)} cross-source duplicate events")
     events = deduped
 
+    # Past events never ship in the full feed (2026-12-15 audit: 101
+    # past-dated events sat in events.json). "Today" is the audience's
+    # day (America/Los_Angeles), the same definition events-homepage.json
+    # uses below — per-event detail JSONs and the homepage strip derive
+    # from this same list, so the paths can't diverge.
+    today_str = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
+    upcoming_events = [e for e in events if (e.get("date") or "") >= today_str]
+    if len(upcoming_events) < len(events):
+        print(f"  ⚠ Dropped {len(events) - len(upcoming_events)} past-dated events (< {today_str})")
+    events = upcoming_events
+
     # Diaspora relevance tier (Kiran, 2026-10-14): geo result lists (Events
     # near-me / ZIP mode, Your Hub weekend) rank diaspora relevance first
     # and generic last — ranking only, never a filter; everything still
@@ -1285,7 +1296,7 @@ def main():
     # weekly audit: 26 events dated today missing from the strip file built
     # 17:17 PT). Pacific is the latest mainland US day boundary, so no US
     # reader loses today's events early.
-    today_str = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
+    # (today_str is defined in the events section above — same LA "today".)
     upcoming = [e for e in events if e.get("date", "") >= today_str]
     slim_fields = ("id", "title", "date", "time", "venue_name", "city", "state", "category", "latitude", "longitude", "slug")
     slim_events = [{k: e.get(k) for k in slim_fields if e.get(k) is not None} for e in upcoming]
@@ -1317,6 +1328,15 @@ def main():
     print("  Building classifieds.json...")
     classifieds = fetch_table(url, key, "classifieds", order="created_at.desc",
                               filters={"status": "eq.active"})
+    # Expired listings age out at build time, forever (2026-12-15 audit:
+    # all 44 live listings had expires_at in the past yet showed active).
+    # A listing with no expires_at never ages out.
+    _now_iso = datetime.now(timezone.utc).isoformat()
+    _unexpired = [c for c in classifieds
+                  if not c.get("expires_at") or c["expires_at"] >= _now_iso]
+    if len(_unexpired) < len(classifieds):
+        print(f"  ⚠ Dropped {len(classifieds) - len(_unexpired)} expired classifieds at build time")
+    classifieds = _unexpired
     classifieds_path = DATA_DIR / "classifieds.json"
     classifieds_path.write_text(json.dumps(classifieds, ensure_ascii=False, separators=(",", ":")))
     print(f"  ✓ classifieds.json ({len(classifieds)} classifieds)")

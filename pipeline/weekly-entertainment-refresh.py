@@ -75,6 +75,46 @@ def find_current_week_figures(pipe_dir, monday):
     return best[1] if best else None
 
 
+NEUTRAL_THEATER_INTRO = (
+    "What's playing in North American theaters this week — new releases "
+    "and holdovers, with trailers, cast and box-office context."
+)
+
+_MONTH_NUM = {name: i + 1 for i, name in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun",
+     "jul", "aug", "sep", "oct", "nov", "dec"])}
+_MONTH_RE = re.compile(
+    r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
+    r"Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|"
+    r"Dec(?:ember)?)\s+(\d{1,2})\b", re.I)
+
+
+def stale_intro_dates(intro, today):
+    """Named calendar dates in the theater intro whose closest occurrence
+    is more than a week in the past. The intro is hand-written editorial
+    copy and this roll used to ship it forward untouched — a 'Sept 24'
+    preview line stayed live into December (2026-12-15 audit). A named
+    date is read as its occurrence closest to today, so a December intro
+    previewing a January release is fine, while a September date still
+    being previewed in December is stale."""
+    stale = []
+    for m in _MONTH_RE.finditer(intro or ""):
+        month = _MONTH_NUM[m.group(1)[:3].lower()]
+        day = int(m.group(2))
+        occurrences = []
+        for year in (today.year - 1, today.year, today.year + 1):
+            try:
+                occurrences.append(datetime(year, month, day).date())
+            except ValueError:
+                pass
+        if not occurrences:
+            continue
+        closest = min(occurrences, key=lambda d: abs((d - today).days))
+        if closest < today and (today - closest).days > 7:
+            stale.append(m.group(0))
+    return stale
+
+
 def boxoffice_freshness_problem(data, week_label, monday):
     """None if boxoffice.json is fresh for the current week, else a string
     naming the problem. Fresh = week_of is the current Mon–Sun label AND
@@ -104,6 +144,14 @@ def main():
     tp = DATA / "now-in-theaters.json"
     d = json.loads(tp.read_text())
     d["week_of"] = week
+    # The intro is hand-written and never regenerated; never roll the
+    # week label forward over an intro that previews a date now past.
+    stale = stale_intro_dates(d.get("editorial_intro", ""),
+                              datetime.now(timezone.utc).date())
+    if stale:
+        print(f"!! THEATER INTRO STALE: names past dates {stale} — "
+              f"replacing with the neutral intro", file=sys.stderr)
+        d["editorial_intro"] = NEUTRAL_THEATER_INTRO
     d["generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     tp.write_text(json.dumps(d, indent=2, ensure_ascii=False))
     print(f"Theaters week_of -> {week}")
