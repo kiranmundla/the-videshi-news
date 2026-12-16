@@ -304,7 +304,13 @@ def to_renderable_cards(cards):
     'Journey Time Reduction' comparison were invisible to readers).
     Cards of an unknown kind are dropped: an invisible card is
     worse than none, because run reports count it as enrichment
-    readers never receive."""
+    readers never receive.
+
+    NOTE (defect #57): stat_grid/comparison land on price_compare
+    here only because it is the one table shape ArticlePage renders;
+    the polish flow must run guard_price_compare_cards() on this
+    output before persisting, so stat/highlight tables that do not
+    genuinely compare prices are retyped to checklist."""
     out = []
     for card in cards:
         if not isinstance(card, dict):
@@ -357,6 +363,93 @@ def to_renderable_cards(cards):
                             "items": citems})
         # unknown polish kinds: dropped (see docstring)
     return out
+
+
+# ── price_compare guard (defect #57) ────────────────────────────
+# to_renderable_cards maps polish stat_grid/comparison cards onto
+# the only table shape ArticlePage renders — type "price_compare" —
+# but that type is reserved for genuine price comparisons: named
+# products/providers/services priced side by side (PriceCompareTable
+# docstring; V3-WRITER-INSTRUCTIONS §3e6, "cost comparisons only").
+# A stat/highlight Item/Value table persisted as price_compare
+# renders with money framing (💰 header, best-deal highlight row)
+# over content that is not prices at all — earnings metrics, match
+# scores, ceasefire schedules. The renderable home for stat/highlight
+# label+value content is "checklist" (items of {text, note}) — the
+# same type highlights cards already convert to. This guard runs on
+# the renderable cards in the polish flow: a price_compare card
+# stays only when its value cells actually carry prices AND the
+# card is structured like a comparison (>=3 columns, or a
+# price-cued title); anything else is retyped to checklist with
+# title, labels and values preserved verbatim.
+
+_PRICE_VALUE_RE = re.compile(
+    r"(\$\s?\d|₹\s?\d|\bRs\.?\s?\d|\bUSD\s?\d|\bINR\s?\d|\bAED\s?\d"
+    r"|\bDhs\s?\d|€\s?\d|£\s?\d"
+    r"|\d[\d,]*(\.\d+)?\s?/\s?(month|mo|year|yr|day|night|ticket|person|hour)\b"
+    r"|\bper\s+(month|year|day|night|ticket|person|hour)\b"
+    r"|^\s*free\s*$)", re.IGNORECASE)
+# Bare "rate(s)" is deliberately NOT a cue: repo rates, vaccination
+# rates and tariff rates are statistics, not prices.
+_PRICE_TITLE_RE = re.compile(
+    r"\b(price|pricing|fares?|fees?|costs?|charges?)\b", re.IGNORECASE)
+
+
+def is_genuine_price_compare(card):
+    """Deterministic test: does this renderable card actually
+    compare prices? Requires price values in at least half the
+    non-label cells, plus either a multi-option layout (>=3
+    columns) or a title that announces a price card."""
+    rows = [r for r in (card.get("rows") or []) if isinstance(r, list)]
+    if not rows:
+        return False
+    cells = [str(c) for r in rows for c in r[1:]]
+    if not cells:
+        return False
+    priced = sum(1 for c in cells if _PRICE_VALUE_RE.search(c))
+    if priced * 2 < len(cells):
+        return False
+    ncols = max(len(card.get("headers") or []),
+                max(len(r) for r in rows))
+    if ncols >= 3:
+        return True
+    return bool(_PRICE_TITLE_RE.search(str(card.get("title") or "")))
+
+
+def price_compare_to_checklist(card):
+    """Retype a stat/highlight table as a checklist card, preserving
+    the title and every label/value verbatim (label -> text, the
+    remaining cells joined into note)."""
+    items = []
+    for row in card.get("rows") or []:
+        if not isinstance(row, list) or not row:
+            continue
+        item = {"text": str(row[0])}
+        vals = [str(c) for c in row[1:] if str(c) != ""]
+        if vals:
+            item["note"] = " · ".join(vals)
+        items.append(item)
+    out = {"type": "checklist", "title": card.get("title") or "",
+           "items": items}
+    if card.get("source_note"):
+        out["source_note"] = card["source_note"]
+    return out
+
+
+def guard_price_compare_cards(cards):
+    """Retype renderable price_compare cards that are really
+    stat/highlight tables. Returns (kept_cards, retyped_titles)."""
+    kept, retyped = [], []
+    for card in cards:
+        if (isinstance(card, dict) and card.get("type") == "price_compare"
+                and not is_genuine_price_compare(card)):
+            conv = price_compare_to_checklist(card)
+            if conv["items"]:
+                kept.append(conv)
+                retyped.append(card.get("title") or "?")
+                continue
+        kept.append(card)
+    return kept, retyped
 
 
 PROMPT = """You are a senior news editor and data journalist at The Videshi, an Indian diaspora news site. Do THREE things in ONE response:
@@ -557,6 +650,15 @@ def apply_polish(article, result, dry_run=False):
             # Convert to the type-keyed shapes ArticlePage renders;
             # card_type-keyed cards are invisible to readers.
             valid = to_renderable_cards(valid)
+            # price_compare guard (defect #57): stat/highlight tables
+            # converted above must not persist as price_compare
+            # unless they genuinely compare prices — retype to
+            # checklist (see guard_price_compare_cards).
+            valid, pc_retyped = guard_price_compare_cards(valid)
+            for t in pc_retyped:
+                print(f"     ⚠ price_compare guard retyped: {t!r} -> checklist")
+            if pc_retyped:
+                changes.append(f"price_compare guard retyped {len(pc_retyped)}")
         if valid or keep:
             updates["data_cards"] = keep + valid
             changes.append(f"{len(valid)} cards ({', '.join(c.get('type', '?') for c in valid)})"
