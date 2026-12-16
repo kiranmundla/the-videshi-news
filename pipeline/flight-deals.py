@@ -195,6 +195,14 @@ METROS_ROUTES = [(o, d, om, dm)
 METROS_SLICE_SIZE = 6      # routes per daily slice (~72 searches)
 METROS_REFRESH_DAYS = 7    # weekly rhythm: data staleness / no-fare rest
 
+# Blank-beats-stale for the weekly international snapshot: a fare whose
+# offers were fetched more than this many days before the run is dropped
+# from flight-deals-intl.json, never relabelled as fresh (Kiran's ruling
+# for the metros file, 2026-12-02; extended to intl 2026-12-15 after the
+# Dec 9 snapshot claimed as_of Dec 9 over fares fetched weeks earlier —
+# see apply_intl_freshness).
+INTL_MAX_FARE_AGE_DAYS = 14
+
 DATA_DIR = Path.home() / "workspace" / "the-videshi-news" / "public" / "data"
 STATE_DIR = Path.home() / "workspace" / "the-videshi-news" / "pipeline" / ".state"
 OUTPUT_FILE = DATA_DIR / "flight-deals.json"
@@ -1201,6 +1209,61 @@ def flag_cheapest(calendar):
     }
 
 
+def apply_intl_freshness(data, today):
+    """Blank-beats-stale + honest labelling for the intl snapshot.
+
+    Applied at write time to every intl emit (full run or single-route
+    merge): cells whose offers were fetched more than
+    INTL_MAX_FARE_AGE_DAYS before `today` are dropped — never kept
+    under a fresher label — and a route left with no surviving cells
+    is excluded entirely. The file's as_of then becomes the OLDEST
+    fetched_as_of among the fares it actually contains, and the
+    fetched_as_of_oldest/newest window is recomputed over those same
+    surviving cells (a single-route merge must not bump as_of to the
+    run date while older routes ride along, nor leave a stale window
+    behind). Drops pointing at excluded routes are removed.
+
+    Mutates `data`; returns (data, kept_routes, dropped_routes,
+    dropped_cells). When nothing survives, as_of is None and the
+    fetched window fields are removed — an empty file with no date
+    claim, which the frontend renders as "no fares yet"."""
+    cutoff = (today - timedelta(days=INTL_MAX_FARE_AGE_DAYS)).isoformat()
+    kept_routes, dropped_routes, dropped_cells = [], [], 0
+    surviving_dates = []
+    for rk in list((data.get("routes") or {}).keys()):
+        route = data["routes"][rk]
+        fresh = []
+        for cell in route.get("calendar") or []:
+            fetched = cell.get("fetched_as_of")
+            if fetched and fetched >= cutoff:
+                fresh.append(cell)
+                surviving_dates.append(fetched)
+            else:
+                dropped_cells += 1
+        if fresh:
+            for cell in fresh:
+                cell.pop("cheapest_month", None)
+            route["calendar"] = fresh
+            route["cheapest_overall"] = flag_cheapest(fresh)
+            kept_routes.append(rk)
+        else:
+            del data["routes"][rk]
+            dropped_routes.append(rk)
+    live = set(data.get("routes") or {})
+    data["biggest_drops"] = [d for d in data.get("biggest_drops") or []
+                             if d.get("route") in live]
+    if surviving_dates:
+        surviving_dates.sort()
+        data["fetched_as_of_oldest"] = surviving_dates[0]
+        data["fetched_as_of_newest"] = surviving_dates[-1]
+        data["as_of"] = surviving_dates[0]
+    else:
+        data.pop("fetched_as_of_oldest", None)
+        data.pop("fetched_as_of_newest", None)
+        data["as_of"] = None
+    return data, kept_routes, dropped_routes, dropped_cells
+
+
 # ── Main ─────────────────────────────────────────────────────────────
 
 def resolve_routes(args):
@@ -1522,7 +1585,9 @@ def main():
     # Fetch window of the prices in this snapshot. as_of stays the run
     # date (existing convention); these two fields expose the true
     # oldest/newest price fetch so a snapshot partly served from cache
-    # never claims all its prices were fetched on as_of.
+    # never claims all its prices were fetched on as_of. (Intl writes
+    # are the exception: apply_intl_freshness re-derives as_of and this
+    # window from the surviving cells at write time.)
     fetched_dates = sorted(c["fetched_as_of"] for c in all_cells
                            if c.get("fetched_as_of"))
     if fetched_dates:
@@ -1640,6 +1705,17 @@ def main():
                 existing["fetched_as_of_oldest"] = merged_dates[0]
                 existing["fetched_as_of_newest"] = merged_dates[-1]
         all_data = existing
+
+    if args.intl:
+        # Blank-beats-stale + honest as_of for the weekly intl file,
+        # applied to the final (possibly merged) snapshot: stale fares
+        # are excluded, never relabelled, and as_of becomes the oldest
+        # fetch among the fares the file actually contains.
+        all_data, kept_r, dropped_r, dropped_c = apply_intl_freshness(
+            all_data, today)
+        print(f"  🧹 Intl freshness (≤{INTL_MAX_FARE_AGE_DAYS}d): kept "
+              f"{len(kept_r)} routes, dropped {len(dropped_r)} stale "
+              f"routes ({dropped_c} cells); as_of = {all_data.get('as_of')}")
 
     OUTPUT_FILE.write_text(json.dumps(all_data, indent=2))
     print(f"✅ Wrote {OUTPUT_FILE}")
