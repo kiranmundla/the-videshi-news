@@ -201,8 +201,33 @@ def fetch_existing_updates(category, days):
         return []
 
 # ── GPT synthesis ────────────────────────────────────────────────────
+def _repair_json_escapes(text):
+    """Repair invalid backslash escapes GPT sometimes emits in JSON strings
+    (e.g. a \\u not followed by 4 hex digits, echoed from article body text).
+    Escapes the stray backslash so the literal text survives parsing."""
+    text = re.sub(r'\\u(?![0-9a-fA-F]{4})', r'\\\\u', text)
+    text = re.sub(r'\\(?!["\\/bfnrtu])', r'\\\\', text)
+    return text
+
+
+def parse_llm_json(content):
+    """Parse GPT JSON output tolerantly: strip code fences, strict parse,
+    then an escape-repaired parse. Raises JSONDecodeError if all fail."""
+    text = (content or "").strip()
+    if text.startswith("```"):
+        text = re.sub(r'^```(?:json)?\s*', '', text)
+        text = re.sub(r'\s*```$', '', text).strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return json.loads(_repair_json_escapes(text))
+
+
 def call_gpt(messages, temperature=0.2):
-    """Call GPT-4o-mini for synthesis."""
+    """Call GPT-4o-mini for synthesis. Retries once on unparseable output —
+    a single malformed response must not kill the run (2026-12-16: an
+    invalid \\u escape in the entertainment response aborted the whole
+    synthesis, starving every later category)."""
     body = json.dumps({
         "model": "gpt-4o-mini",
         "messages": messages,
@@ -211,16 +236,23 @@ def call_gpt(messages, temperature=0.2):
         "max_tokens": 2000,
     }).encode()
 
-    result = subprocess.run(
-        ["curl", "-s", "-X", "POST", "https://api.openai.com/v1/chat/completions",
-         "-H", f"Authorization: Bearer {OAI_KEY}",
-         "-H", "Content-Type: application/json",
-         "-d", body.decode()],
-        capture_output=True, text=True, timeout=60
-    )
-    resp = json.loads(result.stdout)
-    content = resp["choices"][0]["message"]["content"]
-    return json.loads(content)
+    last_err = None
+    for attempt in range(2):
+        result = subprocess.run(
+            ["curl", "-s", "-X", "POST", "https://api.openai.com/v1/chat/completions",
+             "-H", f"Authorization: Bearer {OAI_KEY}",
+             "-H", "Content-Type: application/json",
+             "-d", body.decode()],
+            capture_output=True, text=True, timeout=60
+        )
+        resp = json.loads(result.stdout)
+        content = resp["choices"][0]["message"]["content"]
+        try:
+            return parse_llm_json(content)
+        except json.JSONDecodeError as e:
+            last_err = e
+            print(f"  ⚠️ GPT returned unparseable JSON (attempt {attempt + 1}/2): {e}")
+    raise last_err
 
 def synthesize_category(category_key, articles, existing_headlines):
     """Use GPT to extract key updates from articles."""
@@ -333,81 +365,33 @@ def dedup_updates(updates, existing_headlines):
     return kept[:4]  # Hard cap at 4 per chunk
 
 # ── Main ─────────────────────────────────────────────────────────────
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--days", type=int, default=7, help="Look back N days")
-    parser.add_argument("--category", default=None, help="Single category key (e.g. immigration)")
-    parser.add_argument("--dry-run", action="store_true", help="Print but don't insert")
-    parser.add_argument("--backfill", type=int, default=0, help="Backfill N days (runs in weekly chunks)")
-    args = parser.parse_args()
+def process_category(cat_key, args):
+    """Process one category end to end; returns rows inserted.
+    Raises on failure — main() isolates the failure to this category."""
+    inserted_count = 0
+    config = CATEGORY_PROMPTS[cat_key]
+    cat_slug = config["slug"]
 
-    categories = [args.category] if args.category else list(CATEGORY_PROMPTS.keys())
+    if args.backfill > 0:
+        # Run in weekly chunks for backfill
+        for start_offset in range(0, args.backfill, 7):
+            end_offset = start_offset
+            chunk_days = min(7, args.backfill - start_offset)
+            since = datetime.now(timezone.utc) - timedelta(days=start_offset + chunk_days)
+            until = datetime.now(timezone.utc) - timedelta(days=start_offset)
+            print(f"\n[{cat_key}] Backfill chunk: {since.strftime('%Y-%m-%d')} to {until.strftime('%Y-%m-%d')}")
 
-    total_inserted = 0
+            articles = fetch_articles(cat_slug, start_offset + chunk_days)
+            # Filter to just this chunk
+            articles = [a for a in articles
+                       if a.get("published_at") and
+                       since.isoformat() <= a["published_at"] <= until.isoformat()]
 
-    for cat_key in categories:
-        config = CATEGORY_PROMPTS[cat_key]
-        cat_slug = config["slug"]
-
-        if args.backfill > 0:
-            # Run in weekly chunks for backfill
-            for start_offset in range(0, args.backfill, 7):
-                end_offset = start_offset
-                chunk_days = min(7, args.backfill - start_offset)
-                since = datetime.now(timezone.utc) - timedelta(days=start_offset + chunk_days)
-                until = datetime.now(timezone.utc) - timedelta(days=start_offset)
-                print(f"\n[{cat_key}] Backfill chunk: {since.strftime('%Y-%m-%d')} to {until.strftime('%Y-%m-%d')}")
-
-                articles = fetch_articles(cat_slug, start_offset + chunk_days)
-                # Filter to just this chunk
-                articles = [a for a in articles
-                           if a.get("published_at") and
-                           since.isoformat() <= a["published_at"] <= until.isoformat()]
-
-                if not articles:
-                    print(f"  No articles in this chunk")
-                    continue
-
-                existing = fetch_existing_updates(cat_key, start_offset + chunk_days)
-                print(f"  {len(articles)} articles, {len(existing)} existing updates")
-
-                result = synthesize_category(cat_key, articles, existing)
-                updates = result.get("updates", [])
-                print(f"  GPT extracted {len(updates)} updates")
-
-                # Dedup against existing + within batch
-                for u in updates:
-                    u["category"] = cat_key
-                updates = dedup_updates(updates, existing)
-                if len(updates) < len(result.get("updates", [])):
-                    print(f"  After dedup: {len(updates)} updates")
-
-                for u in updates:
-                    print(f"  {'🔴' if u['impact']=='high' else '🟡' if u['impact']=='medium' else '⚪'} {u['headline']}")
-                    print(f"    → {u.get('detail', '')}")
-                    print(f"    📰 {u.get('article_headline', '')[:60]}")
-
-                if not args.dry_run and updates:
-                    # Clean up for insert — remove non-column fields
-                    for u in updates:
-                        u.pop("article_headline_display", None)
-                        # Ensure related_articles is present (defaults to [])
-                        if "related_articles" not in u:
-                            u["related_articles"] = []
-                    updates = sanitize_updates(updates, articles)
-                    inserted = supa_post_rows("key_updates", updates)
-                    total_inserted += len(inserted)
-                    print(f"  ✅ Inserted {len(inserted)} updates")
-        else:
-            print(f"\n{'='*60}")
-            print(f"[{cat_key}] Scanning last {args.days} days of {cat_slug} articles...")
-
-            articles = fetch_articles(cat_slug, args.days)
             if not articles:
-                print(f"  No articles found")
+                print(f"  No articles in this chunk")
                 continue
 
-            existing = fetch_existing_updates(cat_key, args.days)
+            existing = fetch_existing_updates(cat_key, start_offset + chunk_days)
             print(f"  {len(articles)} articles, {len(existing)} existing updates")
 
             result = synthesize_category(cat_key, articles, existing)
@@ -430,15 +414,82 @@ def main():
                 # Clean up for insert — remove non-column fields
                 for u in updates:
                     u.pop("article_headline_display", None)
+                    # Ensure related_articles is present (defaults to [])
                     if "related_articles" not in u:
                         u["related_articles"] = []
                 updates = sanitize_updates(updates, articles)
                 inserted = supa_post_rows("key_updates", updates)
-                total_inserted += len(inserted)
+                inserted_count += len(inserted)
                 print(f"  ✅ Inserted {len(inserted)} updates")
+    else:
+        print(f"\n{'='*60}")
+        print(f"[{cat_key}] Scanning last {args.days} days of {cat_slug} articles...")
+
+        articles = fetch_articles(cat_slug, args.days)
+        if not articles:
+            print(f"  No articles found")
+            return inserted_count
+
+        existing = fetch_existing_updates(cat_key, args.days)
+        print(f"  {len(articles)} articles, {len(existing)} existing updates")
+
+        result = synthesize_category(cat_key, articles, existing)
+        updates = result.get("updates", [])
+        print(f"  GPT extracted {len(updates)} updates")
+
+        # Dedup against existing + within batch
+        for u in updates:
+            u["category"] = cat_key
+        updates = dedup_updates(updates, existing)
+        if len(updates) < len(result.get("updates", [])):
+            print(f"  After dedup: {len(updates)} updates")
+
+        for u in updates:
+            print(f"  {'🔴' if u['impact']=='high' else '🟡' if u['impact']=='medium' else '⚪'} {u['headline']}")
+            print(f"    → {u.get('detail', '')}")
+            print(f"    📰 {u.get('article_headline', '')[:60]}")
+
+        if not args.dry_run and updates:
+            # Clean up for insert — remove non-column fields
+            for u in updates:
+                u.pop("article_headline_display", None)
+                if "related_articles" not in u:
+                    u["related_articles"] = []
+            updates = sanitize_updates(updates, articles)
+            inserted = supa_post_rows("key_updates", updates)
+            inserted_count += len(inserted)
+            print(f"  ✅ Inserted {len(inserted)} updates")
+
+    return inserted_count
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--days", type=int, default=7, help="Look back N days")
+    parser.add_argument("--category", default=None, help="Single category key (e.g. immigration)")
+    parser.add_argument("--dry-run", action="store_true", help="Print but don't insert")
+    parser.add_argument("--backfill", type=int, default=0, help="Backfill N days (runs in weekly chunks)")
+    args = parser.parse_args()
+
+    categories = [args.category] if args.category else list(CATEGORY_PROMPTS.keys())
+
+    total_inserted = 0
+    failures = []
+    for cat_key in categories:
+        try:
+            total_inserted += process_category(cat_key, args)
+        except Exception as e:
+            # One bad category must not starve the rest of the run
+            # (2026-12-16: a malformed GPT response for entertainment
+            # aborted the run before sports/nri-world were processed).
+            failures.append(cat_key)
+            print(f"\n[{cat_key}] ❌ FAILED: {e!r} — continuing with next category")
 
     print(f"\n{'='*60}")
     print(f"Done. Total inserted: {total_inserted}")
+    if failures:
+        print(f"FAILED categories: {', '.join(failures)}")
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()
