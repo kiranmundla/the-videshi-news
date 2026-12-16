@@ -71,9 +71,22 @@ def fetch_x_handle(handle, hours=48, max_results=20):
     
     Uses /twitter/user/last_tweets (~15 credits) instead of /twitter/tweet/advanced_search
     (up to 300 credits). Same return format as before.
+
+    Return contract: a list on success ([] = the fetch worked and the
+    handle genuinely has no qualifying recent tweets), None on ANY error —
+    missing API key, curl failure, unparseable response, or an API error
+    payload. TwitterAPI.io credit exhaustion returns HTTP 402 with a JSON
+    {"status": "error", ...} body, which curl reports as success, so the
+    payload status is checked explicitly. Callers must treat None as
+    "unknown": never advance empty_streak, never overwrite cached posts.
+    (2026-12-15: the error paths used to return [], so ~37 consecutive
+    credit-failure runs advanced the streak on nearly every handle —
+    291/292 landed in the quiet tier and the first post-top-up refresh
+    nearly skipped the whole registry.)
     """
     if not TWITTERAPI_IO_KEY:
-        return []
+        print("  \u26a0 TWITTERAPI_IO_KEY not set \u2014 X fetch is an error, not an empty result")
+        return None
 
     try:
         result = subprocess.run(
@@ -86,13 +99,21 @@ def fetch_x_handle(handle, hours=48, max_results=20):
         )
         if result.returncode != 0:
             print(f"  \u26a0 curl error for @{handle}: {result.stderr[:120]}")
-            return []
+            return None
         data = json.loads(result.stdout)
     except Exception as e:
         print(f"  \u26a0 Error fetching @{handle}: {e}")
-        return []
+        return None
 
-    raw_tweets = data.get("data", {}).get("tweets", []) or data.get("tweets", [])
+    # API-level error (e.g. 402 credit exhaustion): curl exits 0 and the
+    # body parses as JSON, but it is an error payload, not a tweet list.
+    # Treating it as "no tweets" is what poisoned the streaks in Nov\u2013Dec
+    # 2026 \u2014 it must surface as an error (None), never as an empty list.
+    if not isinstance(data, dict) or data.get("status") not in (None, "success"):
+        print(f"  \u26a0 API error for @{handle}: {str(data)[:120]}")
+        return None
+
+    raw_tweets = (data.get("data") or {}).get("tweets", []) or data.get("tweets", [])
     if not raw_tweets:
         return []
 
