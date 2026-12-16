@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T13:26:19Z",
-  "as_of": "2026-12-15",
+  "generated_at": "2026-12-16T13:26:11Z",
+  "as_of": "2026-12-16",
   "market": "india-metros",
   "band": {
     "id": "in-3wk",
@@ -2818,16 +2818,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-12-08 \u2192 2026-12-28",
-          "dep_date": "2026-12-08",
-          "ret_date": "2026-12-28",
-          "duration_days": 20,
+          "date_range": "2026-12-30 \u2192 2027-01-21",
+          "dep_date": "2026-12-30",
+          "ret_date": "2027-01-21",
+          "duration_days": 22,
           "band": "in-3wk",
-          "price_min": 2078,
-          "price_max": 5281,
+          "price_min": 1486,
+          "price_max": 3828,
           "cheapest_airline": "Etihad Airways",
-          "num_samples": 3,
-          "fetched_as_of": "2026-11-28",
+          "num_samples": 4,
+          "fetched_as_of": "2026-12-16",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -2836,13 +2836,13 @@
           "dest_metro": "Hyderabad",
           "cheapest_month": true,
           "change_vs_prev": {
-            "prev_price_min": 2378,
-            "prev_as_of": "2026-11-17",
-            "delta": 300,
-            "delta_pct": 12.6,
-            "trailing_avg_price_min": 2094,
-            "delta_vs_trailing_avg": 16,
-            "delta_vs_trailing_avg_pct": 0.8
+            "prev_price_min": 2078,
+            "prev_as_of": "2026-11-28",
+            "delta": 592,
+            "delta_pct": 28.5,
+            "trailing_avg_price_min": 2092,
+            "delta_vs_trailing_avg": 606,
+            "delta_vs_trailing_avg_pct": 29.0
           }
         }
       ],
@@ -2850,9 +2850,9 @@
         "year": 2026,
         "month": 12,
         "band": "in-3wk",
-        "duration_days": 20,
-        "price_min": 2078,
-        "date_range": "2026-12-08 \u2192 2026-12-28"
+        "duration_days": 22,
+        "price_min": 1486,
+        "date_range": "2026-12-30 \u2192 2027-01-21"
       }
     },
     "ATL-CCU": {
@@ -3323,36 +3323,20 @@
   },
   "biggest_drops": [
     {
-      "route": "DFW-CCU",
-      "origin_metro": "Dallas",
-      "dest_metro": "Kolkata",
+      "route": "ATL-HYD",
+      "origin_metro": "Atlanta",
+      "dest_metro": "Hyderabad",
       "year": 2026,
       "month": 12,
       "band": "in-3wk",
       "duration_days": 22,
       "date_range": "2026-12-30 \u2192 2027-01-21",
-      "was": 3154,
-      "now": 2383,
-      "drop_abs": 771,
-      "drop_pct": 24.4,
-      "baseline_as_of": "2026-11-25",
-      "cheapest_airline": "Emirates"
-    },
-    {
-      "route": "IAD-BOM",
-      "origin_metro": "Washington DC",
-      "dest_metro": "Mumbai",
-      "year": 2026,
-      "month": 12,
-      "band": "in-3wk",
-      "duration_days": 20,
-      "date_range": "2026-12-30 \u2192 2027-01-19",
-      "was": 1690,
-      "now": 1517,
-      "drop_abs": 173,
-      "drop_pct": 10.2,
-      "baseline_as_of": "2026-11-25",
-      "cheapest_airline": "Air France"
+      "was": 2078,
+      "now": 1486,
+      "drop_abs": 592,
+      "drop_pct": 28.5,
+      "baseline_as_of": "2026-11-28",
+      "cheapest_airline": "Etihad Airways"
     }
   ],
   "festival_seasons": [
@@ -3453,5 +3437,5 @@
   "cadence": "weekly",
   "indicative": true,
   "fetched_as_of_oldest": "2026-11-26",
-  "fetched_as_of_newest": "2026-12-15"
+  "fetched_as_of_newest": "2026-12-16"
 }
