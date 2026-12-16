@@ -151,7 +151,18 @@ def main():
                                >= args.limit):
                 done = True
                 break
-            srcs = linkable_sources(row.get("sources"))
+            try:
+                srcs = linkable_sources(row.get("sources"))
+            except RecursionError:
+                # Legacy rows can carry multiply-JSON-encoded sources;
+                # source_gate.valid_sources unwraps one layer per recursion.
+                # Skip + log rather than kill the run (2026-12-15).
+                stats["skipped_no_sources"] += 1
+                log.append({"id": row["id"], "slug": row.get("slug"),
+                            "published_at": row.get("published_at"),
+                            "valid_sources": 0,
+                            "outcome": "skipped_pathological_sources_recursion"})
+                continue
             new_body, changed, rep = bsl.ensure_body_source_links(body, srcs)
             entry = {"id": row["id"], "slug": row.get("slug"),
                      "published_at": row.get("published_at"),
