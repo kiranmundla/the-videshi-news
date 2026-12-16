@@ -1,1206 +1,555 @@
 {
-  "_generated": "2026-09-21T10:02:30.090891+00:00",
-  "_description": "1 tweet per person, rotated each cron run. Pool refreshed every 12h.",
-  "_rotation": 57,
+  "_generated": "2026-12-16T01:25:13.292335+00:00",
+  "_description": "1 tweet per person, rotated each cron run. Pool refreshed every 12h. Only tweets <=14 days old, promos excluded; empty category = nothing fresh.",
+  "_rotation": 59,
   "categories": {
     "technology": [
       {
-        "tweet_url": "https://x.com/sundarpichai/status/2095184464800526655",
+        "tweet_url": "https://x.com/sundarpichai/status/2131077945620086944",
         "handle": "sundarpichai",
-        "tweet_id": "2095184464800526655",
+        "tweet_id": "2131077945620086944",
         "category": "technology",
         "article_slug": "",
-        "article_headline": "We\u2019re also introducing Gemini 3.8 Flash Cyber, our most capable cybersecurity model. It shows frontier-level performance in discovering vulnerabilities and patching them at scale, with Flash-level speed & pricing.\n\nThat includes achieving 86.2% on the important CyberGym industry benchmark, plus 47.2",
-        "published_at": "2026-09-02T16:17:57.000Z",
+        "article_headline": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini Transcribe 1 handle",
+        "published_at": "2026-12-10T17:25:50.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HROWMOeakAAL6If.png",
-          "https://pbs.twimg.com/media/HROWNntbkAAZmBW.png"
+          "https://pbs.twimg.com/media/HZMb-IDbIAENgP0.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/satyanadella/status/2099270157105537374",
+        "tweet_url": "https://x.com/satyanadella/status/2128913324612219128",
         "handle": "satyanadella",
-        "tweet_id": "2099270157105537374",
+        "tweet_id": "2128913324612219128",
         "category": "technology",
         "article_slug": "",
-        "article_headline": "Quincy, Washington shows what\u2019s possible when you build datacenters with communities, and grow together over time.",
-        "published_at": "2026-09-13T22:53:02.000Z",
+        "article_headline": "Copilot Fusion is now #1 on the @ArtificialAnlys Agent Index, delivering the highest quality of any coding agent tested, at up to 67% lower cost per task.",
+        "published_at": "2026-12-04T18:04:24.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/sama/status/2099352016988614852",
+        "tweet_url": "https://x.com/sama/status/2131870791688175710",
         "handle": "sama",
-        "tweet_id": "2099352016988614852",
+        "tweet_id": "2131870791688175710",
         "category": "technology",
         "article_slug": "",
-        "article_headline": "There are two ways AI progress could go very badly and that we must avoid.\n\nFirst, we could lose control of the future to AI. This is unacceptable; we are unapologetically on Team Humanity, and AI must always serve people. To ensure that, we need ways to ensure that alignment and safety techniques s",
-        "published_at": "2026-09-14T04:18:19.000Z",
+        "article_headline": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and\n\nit can even order you a lobster salad",
+        "published_at": "2026-12-12T21:56:19.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/elonmusk/status/2100447103927353423",
+        "tweet_url": "https://x.com/elonmusk/status/2132973758302548014",
         "handle": "elonmusk",
-        "tweet_id": "2100447103927353423",
+        "tweet_id": "2132973758302548014",
         "category": "technology",
         "article_slug": "",
-        "article_headline": "Starlink V5 terminal is in production",
-        "published_at": "2026-09-17T04:49:48.000Z",
+        "article_headline": "Hoping to start distributing @SpaceX shares to kids in America this week. \n\nMake sure to sign up your child as soon as possible!\n\nhttps://t.co/imnop8x2Mr",
+        "published_at": "2026-12-15T22:59:07.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/tim_cook/status/2097766713278525689",
+        "tweet_url": "https://x.com/tim_cook/status/2128956706797576596",
         "handle": "tim_cook",
-        "tweet_id": "2097766713278525689",
+        "tweet_id": "2128956706797576596",
         "category": "technology",
         "article_slug": "",
-        "article_headline": "From iPhone Duo, iPhone 18 Pro, and iPhone 18 Pro Max to Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5\u2026 here's a look at all of the latest announcements dropping today! #AppleEvent https://t.co/YvswtNEA7m",
-        "published_at": "2026-09-09T19:18:53.000Z",
-        "photos": []
-      },
-      {
-        "tweet_url": "https://x.com/NandanNilekani/status/2058937869746725316",
-        "handle": "NandanNilekani",
-        "tweet_id": "2058937869746725316",
-        "category": "technology",
-        "article_slug": "",
-        "article_headline": "Introducing the Samvardhan Biodiversity and Conservation Fellowship \u2014 a 12-month Fellowship co-curated by Rohini Nilekani Philanthropies and Dasra, and seed funded by @RNP_Foundation, built to support the next generation of conservation leaders across India, especially those from grassroots communit",
-        "published_at": "2026-05-25T15:46:56.000Z",
+        "article_headline": "We\u2019re proud to be TSMC Arizona\u2019s first and largest customer and we\u2019re thrilled to support their expansion as part of our\u00a0$600 billion commitment to America. This year alone, this facility will produce over 100 million cutting-edge chips for Apple products. https://t.co/oxrncGXzi7",
+        "published_at": "2026-12-04T20:56:47.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HJLREGoaUAAT2So.jpg"
+          "https://pbs.twimg.com/media/HYuS1kjbIAAnaVg.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/nikesharora/status/2099524085051187479",
+        "tweet_url": "https://x.com/nikesharora/status/2128436300399440330",
         "handle": "NikeshArora",
-        "tweet_id": "2099524085051187479",
+        "tweet_id": "2128436300399440330",
         "category": "technology",
         "article_slug": "",
-        "article_headline": "Lol. No bro. Was edited using it and realized it stamps it as AI - so not using any AI editors either.",
-        "published_at": "2026-09-14T15:42:03.000Z",
+        "article_headline": "Actually I think it's the AI guys. We are busy trying to protect. We aren't saying anything new, always been asking customers to platformize and modernize. Frontier models are creating the urgency.",
+        "published_at": "2026-12-03T10:28:53.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/ArvindKrishna/status/2057413327425286281",
+        "tweet_url": "https://x.com/ArvindKrishna/status/2129235864136126551",
         "handle": "ArvindKrishna",
-        "tweet_id": "2057413327425286281",
+        "tweet_id": "2129235864136126551",
         "category": "technology",
         "article_slug": "",
-        "article_headline": "With support from the @CommerceGov, @IBM today announced plans for Anderon, America\u2019s first purpose-built quantum chip foundry. Leveraging IBM\u2019s decades-long quantum leadership and strengths in wafer fabrication, the initiative will accelerate American quantum innovation and enable advanced quantum ",
-        "published_at": "2026-05-21T10:48:56.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HI1l6S_XgAAMC_E.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/ANI/status/2100465991964889588",
-        "handle": "ANI",
-        "tweet_id": "2100465991964889588",
-        "category": "technology",
-        "text": "Applied Materials Pledges $5 Billion as Modi Opens SEMICON India 2026",
-        "published_at": "2026-09-17T16:56:46.34288+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Infosys/status/2100258618582986943",
-        "handle": "Infosys",
-        "tweet_id": "2100258618582986943",
-        "category": "technology",
-        "text": "Infosys Opens 330,000-Square-Foot Indore Block for AI and Cloud Work",
-        "published_at": "2026-09-17T09:00:54.566293+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/upadhyay_harsh1/status/2098676122527683031",
-        "handle": "upadhyay_harsh1",
-        "tweet_id": "2098676122527683031",
-        "category": "technology",
-        "text": "Bengaluru Court Bars Way2News From Using AppsForBharat's Confidential Data",
-        "published_at": "2026-09-13T20:50:21.673682+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Ric_RTP/status/2099116806933713333",
-        "handle": "Ric_RTP",
-        "tweet_id": "2099116806933713333",
-        "category": "technology",
-        "text": "Anthropic's Amodei Proposes Three-Step Plan to Slow the Pace of AI",
-        "published_at": "2026-09-13T20:50:14.076064+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/peterspear1/status/2098544122512691664",
-        "handle": "peterspear1",
-        "tweet_id": "2098544122512691664",
-        "category": "technology",
-        "text": "After Anthropic Researcher's Extinction Warning, Congress Demands AI Safeguards",
-        "published_at": "2026-09-13T00:50:29.974122+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/business_today/status/2098031659203563654",
-        "handle": "business_today",
-        "tweet_id": "2098031659203563654",
-        "category": "technology",
-        "text": "Nilekani: Tokenisation's Time Has Come \u2014 And India Needs Public Chains",
-        "published_at": "2026-09-10T21:04:39.749693+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/EconomicTimes/status/2097606734013731226",
-        "handle": "EconomicTimes",
-        "tweet_id": "2097606734013731226",
-        "category": "technology",
-        "text": "PhonePe's Rahul Chari Charts AI Push for India's Next 300 Million Users",
-        "published_at": "2026-09-10T12:49:51+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/YourStoryCo/status/2097973021516399019",
-        "handle": "YourStoryCo",
-        "tweet_id": "2097973021516399019",
-        "category": "technology",
-        "text": "PhonePe Becomes First Indian App to Offer Visa's Full Tokenisation Suite",
-        "published_at": "2026-09-10T09:47:00+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/gaze_observer/status/2097929981955616960",
-        "handle": "gaze_observer",
-        "tweet_id": "2097929981955616960",
-        "category": "technology",
-        "text": "PhonePe Wins UAE Central Bank Licence for First-Ever Foreign Foray",
-        "published_at": "2026-09-10T09:45:00+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/CNBCTV18Live/status/2097644487128588405",
-        "handle": "CNBCTV18Live",
-        "tweet_id": "2097644487128588405",
-        "category": "technology",
-        "text": "Wipro, CrowdStrike Launch CISO Command Center for AI-Era Security",
-        "published_at": "2026-09-10T04:52:49+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/BCCI/status/2097333641810780368",
-        "handle": "BCCI",
-        "tweet_id": "2097333641810780368",
-        "category": "technology",
-        "text": "ChatGPT Joins BCCI as Associate Partner in \u20b9130-Crore Home Cricket Deal",
-        "published_at": "2026-09-09T13:02:52+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/PriyankKharge/status/2097589954121810391",
-        "handle": "PriyankKharge",
-        "tweet_id": "2097589954121810391",
-        "category": "technology",
-        "text": "GalaxEye Secures US Patent for Dual-Sensor Satellite Imaging in Boost for India's Space Ambitions",
-        "published_at": "2026-09-09T13:02:52+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Apacnewsnetwork/status/2097216727545426203",
-        "handle": "Apacnewsnetwork",
-        "tweet_id": "2097216727545426203",
-        "category": "technology",
-        "text": "Wipro Appoints Ujjwal Jyoti to Lead Global GCC Practice as AI-Era Demand Surges",
-        "published_at": "2026-09-08T09:02:00+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/isro/status/2096614804094099486",
-        "handle": "isro",
-        "tweet_id": "2096614804094099486",
-        "category": "technology",
-        "text": "ISRO Chief Dismisses Privatisation Fears After Employee Backlash Over Space Reforms",
-        "published_at": "2026-09-08T04:50:00+00:00"
+        "article_headline": "Thank you, @SaraEisen and @SquawkStreet.",
+        "published_at": "2026-12-05T15:26:03.000Z",
+        "photos": []
       }
     ],
     "sports": [
       {
-        "tweet_url": "https://x.com/imVkohli/status/2091050709248791002",
-        "handle": "imVkohli",
-        "tweet_id": "2091050709248791002",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "The Wrogn tribe is now live.\u00a0\nCome be a part of it -\u00a0https://t.co/3TyssALST0\n\u2028@StayWrogn https://t.co/5ANOjy7tAF",
-        "published_at": "2026-08-22T06:31:53.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HQTncOLbsAEOc6c.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/ImRo45/status/2082910677891703044",
-        "handle": "ImRo45",
-        "tweet_id": "2082910677891703044",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "We've shared the dressing room for so many years and I know how much hard work has gone into everything you've achieved. Your commitment and professionalism have always set you apart. \nCongratulations on a wonderful career. Best wishes! @ajinkyarahane88 https://t.co/r7eXb1yrUz",
-        "published_at": "2026-07-30T19:26:18.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HOf8N_easAAu2RJ.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/sachin_rt/status/2098046678880407894",
-        "handle": "sachin_rt",
-        "tweet_id": "2098046678880407894",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "A bat was never just a piece of equipment for me.\n\nI knew how I wanted it to feel in my hands, down to the smallest detail. So I\u2019d often bring out my carpentry kit and work on it myself, shaping and adjusting it until it felt right.\n\nI suppose that\u2019s why I remember those little moments so fondly. Th",
-        "published_at": "2026-09-10T13:51:22.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HR3CVF4acAEH_3A.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/SGanguly99/status/2074716657944297548",
+        "tweet_url": "https://x.com/SGanguly99/status/2132855575423951327",
         "handle": "SGanguly99",
-        "tweet_id": "2074716657944297548",
+        "tweet_id": "2132855575423951327",
         "category": "sports",
         "article_slug": "",
-        "article_headline": "The Best Gift Ever! Can\u2019t wait to see you play my cover drive! #RajkummarRao\n\n#Dada #DadaTheSouravGangulyStory #DadaFirstLook https://t.co/TqHsWn2Eg8",
-        "published_at": "2026-07-08T04:46:12.000Z",
+        "article_headline": "Congratulations to Jay shah on being elected as icc chairman .. heartiest congratulations from all of us at CAB @JayShah https://t.co/REdXglnuWv",
+        "published_at": "2026-12-15T15:09:30.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HMrfypKbsAA-orw.jpg"
+          "https://pbs.twimg.com/media/HZls1m4acAA8aC6.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/Neeraj_chopra1/status/2086004144511537236",
-        "handle": "Neeraj_chopra1",
-        "tweet_id": "2086004144511537236",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "Always a great feeling to see Indian athletes competing and winning at the International level, this one is little more special for me as a javelin thrower. Super proud of you Ashish on your Silver at the U-20 Worlds, this is just the start! \ud83d\ude80 \ud83c\uddee\ud83c\uddf3 https://t.co/pEWEEaB5FZ",
-        "published_at": "2026-08-08T08:18:38.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HPL5tbDbEAAU1wJ.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/Pvsindhu1/status/2100447825050137081",
+        "tweet_url": "https://x.com/Pvsindhu1/status/2132377001952518539",
         "handle": "Pvsindhu1",
-        "tweet_id": "2100447825050137081",
+        "tweet_id": "2132377001952518539",
         "category": "sports",
         "article_slug": "",
-        "article_headline": "I\u2019ve always loved writing. Sometimes, it\u2019s the easiest way to say what you feel. This year, Modi ji, I wanted your birthday tribute to come straight from the heart. \u2764\ufe0f\n\nI\u2019ve seen changes in Indian sport I could barely have imagined growing up. The support, the opportunities and the belief have meant",
-        "published_at": "2026-09-17T04:52:40.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HSZKJ1HacAA7k66.jpg"
-        ]
+        "article_headline": "Welcome to my beautiful India, Justin \ud83c\uddee\ud83c\uddf3 \n\nRead this with a big smile on my face. The chai you couldn't say no to, the head wobble you picked up without realising, the food negotiation you were never going to win (none of us ever have \ud83d\ude04) and the aunties asking your salary in the first ten minutes\u2026 t",
+        "published_at": "2026-12-14T07:27:49.000Z",
+        "photos": []
       },
       {
-        "tweet_url": "https://x.com/RishabhPant17/status/2090049337644699788",
-        "handle": "RishabhPant17",
-        "tweet_id": "2090049337644699788",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "Good win, well done everyone.\nAnd a special thank you to the ground staff of Galle who worked tirelessly through the rain, kept the field ready and made sure the game could go on. \ud83d\udc4f #RP17 https://t.co/q6EZJNZaYy",
-        "published_at": "2026-08-19T12:12:47.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HQFYxcCbAAAGy75.jpg",
-          "https://pbs.twimg.com/media/HQFYxb_bgAAbQ6-.jpg",
-          "https://pbs.twimg.com/media/HQFYxb7agAAJvTX.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/ShubmanGill/status/2083921167606522198",
-        "handle": "ShubmanGill",
-        "tweet_id": "2083921167606522198",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "Summer-Maxxing\u2708\ufe0f\ud83c\udf1e https://t.co/OO3RTMoh75",
-        "published_at": "2026-08-02T14:21:38.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HOuTGulagAEzvVB.jpg",
-          "https://pbs.twimg.com/media/HOuTGulbAAA1J93.jpg",
-          "https://pbs.twimg.com/media/HOuTGuhaAAAjmxU.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/realmanubhaker/status/2097690746258399568",
+        "tweet_url": "https://x.com/realmanubhaker/status/2131694944591151454",
         "handle": "realmanubhaker",
-        "tweet_id": "2097690746258399568",
+        "tweet_id": "2131694944591151454",
         "category": "sports",
         "article_slug": "",
-        "article_headline": "With a very heavy heart, I paid my respects to my grandmother. \nThe havan and last rituals will be held on 18th Sept. in Goria Village. \n Dadi ji, you will always remain in our hearts. \ud83e\udd0d\ud83d\ude4f\ud83c\udffb\n\nThe stories she told us, the lessons she taught us, and the love she gave us will continue to live on through ",
-        "published_at": "2026-09-09T14:17:01.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HRx-k56boAAVXrX.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/nikhat_zareen/status/2083476325080428872",
-        "handle": "nikhat_zareen",
-        "tweet_id": "2083476325080428872",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "You've earned this moment through years of sacrifice and hard work. Now go out there, fight with heart, trust your preparation and make the tricolour fly high.\nThe entire nation is behind you. Bring it home! \ud83d\udc99\ud83c\uddee\ud83c\uddf3\ud83d\udcaa\n#TeamIndia #CWG2026",
-        "published_at": "2026-08-01T08:53:59.000Z",
+        "article_headline": "Even the most beautiful creations of nature are not spared from criticism. So, be true to who you are, be unapologetically yourself, and never let the opinions of others dim your essence.\nPs- Such a beautiful morning run! \u2728 https://t.co/npCw8G0M3s",
+        "published_at": "2026-12-12T10:17:34.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/ajinkyarahane88/status/2076632660450197946",
+        "tweet_url": "https://x.com/ajinkyarahane88/status/2128121238652653890",
         "handle": "ajinkyarahane88",
-        "tweet_id": "2076632660450197946",
+        "tweet_id": "2128121238652653890",
         "category": "sports",
         "article_slug": "",
-        "article_headline": "Congratulations to the Indian women's team on a historic Test win at Lord's. \ud83c\uddee\ud83c\uddf3\n\nA memorable performance filled with character and determination. So many valuable contributions coming together to deliver a special team victory. @BCCIWomen https://t.co/W5GXWjmCEJ",
-        "published_at": "2026-07-13T11:39:42.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HNGuZVsaIAAPTvT.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/harbhajan_singh/status/2097614144312856846",
-        "handle": "harbhajan_singh",
-        "tweet_id": "2097614144312856846",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "\u0915\u0948\u092a\u094d\u091f\u0928 \u0935\u093f\u0915\u094d\u0930\u092e \u092c\u0924\u094d\u0930\u093e \u0915\u093e \u092c\u0932\u093f\u0926\u093e\u0928 \u0939\u093f\u0902\u0926\u0941\u0938\u094d\u0924\u093e\u0928 \u0915\u092d\u0940 \u0928\u0939\u0940\u0902 \u092d\u0942\u0932\u0947\u0917\u093e\u0964 \ud83c\uddee\ud83c\uddf3\n\n\u0909\u0928\u0915\u0940 \u0935\u0940\u0930\u0924\u093e, \u0938\u093e\u0939\u0938 \u0914\u0930 \u092e\u093e\u0924\u0943\u092d\u0942\u092e\u093f \u0915\u0947 \u0932\u093f\u090f \u0926\u093f\u092f\u093e \u0917\u092f\u093e \u0938\u0930\u094d\u0935\u094b\u091a\u094d\u091a \u092c\u0932\u093f\u0926\u093e\u0928 \u0939\u092e \u0938\u092d\u0940 \u0926\u0947\u0936\u0935\u093e\u0938\u093f\u092f\u094b\u0902 \u0915\u0947 \u0932\u093f\u090f \u0938\u0926\u0948\u0935 \u092a\u094d\u0930\u0947\u0930\u0923\u093e \u0930\u0939\u0947\u0917\u093e\u0964\n\n\u0906\u091c \u0915\u0947 \u0907\u0938 \u092a\u093e\u0935\u0928 \u0926\u093f\u0935\u0938 \u092a\u0930 \u0935\u0940\u0930 \u0938\u092a\u0942\u0924 \u0915\u0948\u092a\u094d\u091f\u0928 \u0935\u093f\u0915\u094d\u0930\u092e \u092c\u0924\u094d\u0930\u093e \u091c\u0940 \u0915\u094b \u0915\u094b\u091f\u093f-\u0915\u094b\u091f\u093f \u0928\u092e\u0928\u0964 \ud83d\ude4f\ud83c\uddee\ud83c\uddf3\n\n\u0909\u0928\u0915\u093e \u092c\u0932\u093f\u0926\u093e\u0928 \u0905\u092e\u0930 \u0939\u0948 \u0914\u0930 \u0939\u092e\u0947\u0936\u093e \u0939\u092e\u093e\u0930\u0940 \u0938\u094d\u092e\u0943\u0924\u093f\u092f\u094b\u0902 \u092e\u0947\u0902 \u091c\u0940\u0935\u093f\u0924 ",
-        "published_at": "2026-09-09T09:12:38.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HRw48cJboAAiApk.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/IrfanPathan/status/2097657035903082882",
-        "handle": "IrfanPathan",
-        "tweet_id": "2097657035903082882",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "Let\u2019s go back to 80s. Trend rukni Nahi chahiye. https://t.co/ZdFGByJpiu",
-        "published_at": "2026-09-09T12:03:04.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HRxf857agAA6xp4.jpg",
-          "https://pbs.twimg.com/media/HRxf85zbkAAzXVJ.jpg",
-          "https://pbs.twimg.com/media/HRxf852boAAhGdr.jpg",
-          "https://pbs.twimg.com/media/HRxf86GbAAAFaZV.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/MohammadKaif/status/2083251538777272400",
-        "handle": "MohammadKaif",
-        "tweet_id": "2083251538777272400",
-        "category": "sports",
-        "article_slug": "",
-        "article_headline": "Thank you. @ajinkyarahane88",
-        "published_at": "2026-07-31T18:00:46.000Z",
+        "article_headline": "The India vs New Zealand Test series gave us plenty to reflect on. I\u2019ve shared my thoughts on the series in my latest video on YouTube. Do watch!\n\nhttps://t.co/EFWrBqYtsY",
+        "published_at": "2026-12-02T13:36:56.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/BCCI/status/2100239440493052226",
-        "handle": "BCCI",
-        "tweet_id": "2100239440493052226",
+        "tweet_url": "https://x.com/harbhajan_singh/status/2131760366938161275",
+        "handle": "harbhajan_singh",
+        "tweet_id": "2131760366938161275",
         "category": "sports",
-        "text": "BCCI Names India ODI, T20I Squads for West Indies; Rohit Retains Place",
-        "published_at": "2026-09-17T09:02:14.782304+00:00"
+        "article_slug": "",
+        "article_headline": "Oye kiii dekh rehaaa \ud83d\ude02\ud83e\udd25\ud83d\ude05\ud83d\ude1d. The age of 14 to where we are today, our journey has been so much more than just friendship. It\u2019s been a lifetime of memories, shared moments, laughter, experiences and a bond that has stood the test of time. Some friendships become family, and ours is truly one of them.\n\n",
+        "published_at": "2026-12-12T14:37:32.000Z",
+        "photos": [
+          "https://pbs.twimg.com/media/HZWIwIwagAAw9Hq.jpg",
+          "https://pbs.twimg.com/media/HZWIwIzbkAACDju.jpg"
+        ]
       },
       {
-        "tweet_url": "https://x.com/anadoluagency/status/2100200527569310113",
-        "handle": "anadoluagency",
-        "tweet_id": "2100200527569310113",
+        "tweet_url": "https://x.com/IrfanPathan/status/2132680364313428060",
+        "handle": "IrfanPathan",
+        "tweet_id": "2132680364313428060",
         "category": "sports",
-        "text": "Messi to Get Buenos Aires Farewell in Final Argentina Appearance on Oct. 6",
-        "published_at": "2026-09-17T04:49:07.035644+00:00"
+        "article_slug": "",
+        "article_headline": "It was such a wonderful event for @HSBC new product. https://t.co/9qMa3QRe8q",
+        "published_at": "2026-12-15T03:33:16.000Z",
+        "photos": [
+          "https://pbs.twimg.com/media/HZjMo-iagAAvjJ0.jpg"
+        ]
       },
       {
-        "tweet_url": "https://x.com/WENewsEnglish/status/2099876004218990778",
-        "handle": "WENewsEnglish",
-        "tweet_id": "2099876004218990778",
+        "tweet_url": "https://x.com/MohammadKaif/status/2129209026844164421",
+        "handle": "MohammadKaif",
+        "tweet_id": "2129209026844164421",
         "category": "sports",
-        "text": "Cruise Ships and Container Huts: Asian Games 2026 Faces Bed Crunch Before Liftoff",
-        "published_at": "2026-09-15T20:55:08.314363+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/cricbuzz/status/2099856640472240609",
-        "handle": "cricbuzz",
-        "tweet_id": "2099856640472240609",
-        "category": "sports",
-        "text": "Varun Chakravarthy Ruled Out of Afghanistan T20Is With Side Strain",
-        "published_at": "2026-09-15T16:55:53.495897+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/ivyasaa/status/2099874322106216881",
-        "handle": "ivyasaa",
-        "tweet_id": "2099874322106216881",
-        "category": "sports",
-        "text": "Gukesh and Team India Stranded Five Hours Over Samarkand Hotel Chaos",
-        "published_at": "2026-09-15T16:55:37.507436+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/circleofcricket/status/2099146329905848682",
-        "handle": "circleofcricket",
-        "tweet_id": "2099146329905848682",
-        "category": "sports",
-        "text": "Gavaskar Slams Domestic Format: 'How Does a Team Learn to Take 20 Wickets?'",
-        "published_at": "2026-09-13T16:56:02.330334+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/IndiaToday/status/2099129234744922359",
-        "handle": "IndiaToday",
-        "tweet_id": "2099129234744922359",
-        "category": "sports",
-        "text": "Tanvi Patri, 15, Wins U17 Crown in All-Indian Final at Asia Junior Championships",
-        "published_at": "2026-09-13T16:52:54.240553+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Sportskeeda/status/2098455276118806659",
-        "handle": "Sportskeeda",
-        "tweet_id": "2098455276118806659",
-        "category": "sports",
-        "text": "Harleen Deol Joins Barbados Tridents for Remainder of WCPL 2026",
-        "published_at": "2026-09-13T04:51:06.547625+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/pavyg/status/2098380643067445684",
-        "handle": "pavyg",
-        "tweet_id": "2098380643067445684",
-        "category": "sports",
-        "text": "Rajeev Ram Retires After US Open Semifinal Loss, Ending Storied Doubles Career",
-        "published_at": "2026-09-13T04:50:49.346942+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/TheHockeyIndia/status/2098721567345922540",
-        "handle": "TheHockeyIndia",
-        "tweet_id": "2098721567345922540",
-        "category": "sports",
-        "text": "Anmol Ekka Double Fires India Into Fourth Straight Junior Asia Cup Final",
-        "published_at": "2026-09-12T12:50:27.734057+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/MeghUpdates/status/2097985546446635126",
-        "handle": "MeghUpdates",
-        "tweet_id": "2097985546446635126",
-        "category": "sports",
-        "text": "India Women's Spinners Bundle Pakistan Out for 55 in Asia Cup Rout",
-        "published_at": "2026-09-10T16:57:45+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/BCCIdomestic/status/2097577398082691499",
-        "handle": "BCCIdomestic",
-        "tweet_id": "2097577398082691499",
-        "category": "sports",
-        "text": "East Zone One Day From Duleep Trophy Glory as Kishan Shines Again",
-        "published_at": "2026-09-10T04:54:30+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Sentinel_Assam/status/2097674249389387884",
-        "handle": "Sentinel_Assam",
-        "tweet_id": "2097674249389387884",
-        "category": "sports",
-        "text": "Hardik Pandya Named in India A Squad for Australia A Home Series in Puducherry",
-        "published_at": "2026-09-09T13:02:52+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/gulf_news/status/2097183510301659456",
-        "handle": "gulf_news",
-        "tweet_id": "2097183510301659456",
-        "category": "sports",
-        "text": "From Post-Pregnancy Arthritis to CWG Bronze: Seema Kaliramna Eyes Asian Games Medal",
-        "published_at": "2026-09-08T16:54:43+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/CNNnews18/status/2097022571724300475",
-        "handle": "CNNnews18",
-        "tweet_id": "2097022571724300475",
-        "category": "sports",
-        "text": "Ashish Nehra Calls Gill and Pandya \"North Pole and South Pole\" as Captains",
-        "published_at": "2026-09-08T05:03:57+00:00"
+        "article_slug": "",
+        "article_headline": "Batting, Spin, Pace, Fielding all covered. A 3 member cricket team? https://t.co/CcRjQeWJP4",
+        "published_at": "2026-12-05T13:39:25.000Z",
+        "photos": [
+          "https://pbs.twimg.com/media/HYx4UgJbsAEHvRL.jpg"
+        ]
       }
     ],
     "news": [
       {
-        "tweet_url": "https://x.com/narendramodi/status/2100515495485288806",
+        "tweet_url": "https://x.com/narendramodi/status/2132880042468548965",
         "handle": "narendramodi",
-        "tweet_id": "2100515495485288806",
+        "tweet_id": "2132880042468548965",
         "category": "news",
         "article_slug": "",
-        "article_headline": "The energy at SEMICON India 2026 has to be seen to be believed! \n\nI feel very proud that India is expanding its efforts in a sector such as semiconductors. https://t.co/l5HBsR8E61",
-        "published_at": "2026-09-17T09:21:34.000Z",
+        "article_headline": "The Australia-Canada-India Technology and Innovation (ACITI) Partnership continues to gather momentum!\n\nHad an excellent meeting with Prime Ministers Anthony Albanese and Mark Carney on the sidelines of the G20 Summit in Miami.\n\nToday, we agreed on a concrete action plan to leverage our complementar",
+        "published_at": "2026-12-15T16:46:43.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSaG9rsaAAEUyY-.jpg",
-          "https://pbs.twimg.com/media/HSaHAt-bEAAH3VC.jpg",
-          "https://pbs.twimg.com/media/HSaHEpgboAA4PAa.jpg",
-          "https://pbs.twimg.com/media/HSaHMSXbIAAI62w.jpg"
+          "https://pbs.twimg.com/media/HZmC226bwAAGAWp.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/AmitShah/status/2100446900973453373",
+        "tweet_url": "https://x.com/AmitShah/status/2132856604760367183",
         "handle": "AmitShah",
-        "tweet_id": "2100446900973453373",
+        "tweet_id": "2132856604760367183",
         "category": "news",
         "article_slug": "",
-        "article_headline": "\u0917\u0941\u091c\u0930\u093e\u0924 \u0915\u0947 \u0935\u0921\u0928\u0917\u0930 \u092e\u0947\u0902 #SevaSankalpAbhiyan \u0915\u0947 \u0924\u0939\u0924 '\u090f\u0915 \u092d\u093e\u0930\u0924, \u0936\u094d\u0930\u0947\u0937\u094d\u0920 \u092d\u093e\u0930\u0924' \u0915\u093e \u0938\u0902\u0926\u0947\u0936 \u0926\u0947\u0928\u0947 \u0935\u093e\u0932\u0940 \u2018\u0935\u0921\u0928\u0917\u0930 \u0938\u0947 \u0935\u093e\u0930\u093e\u0923\u0938\u0940\u2019 \u092c\u093e\u0907\u0915 \u0930\u0948\u0932\u0940 \u0915\u0947 \u092b\u094d\u0932\u0948\u0917-\u0911\u092b \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0938\u0947 \u0932\u093e\u0907\u0935... https://t.co/gXBQiUli8c",
-        "published_at": "2026-09-17T04:49:00.000Z",
-        "photos": []
+        "article_headline": "\u092d\u093e\u091c\u092a\u093e \u0915\u094b \u0917\u093e\u0901\u0935-\u091a\u094c\u092a\u093e\u0932\u094b\u0902 \u0938\u0947 \u0932\u0947\u0915\u0930 \u0935\u093f\u0936\u094d\u0935 \u0915\u093e \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u0930\u093e\u091c\u0928\u0940\u0924\u093f\u0915 \u0926\u0932 \u092c\u0928\u093e\u0928\u0947 \u0914\u0930 \u0905\u0928\u0941\u0936\u093e\u0938\u0928, \u0915\u0930\u094d\u0924\u0935\u094d\u092f\u0928\u093f\u0937\u094d\u0920\u093e \u0935 \u0938\u092e\u0930\u094d\u092a\u0923 \u0915\u093e \u0906\u0926\u0930\u094d\u0936 \u0938\u094d\u0925\u093e\u092a\u093f\u0924 \u0915\u0930\u0928\u0947 \u0935\u093e\u0932\u0947 \u0915\u093e\u0930\u094d\u092f\u0915\u0930\u094d\u0924\u093e \u0939\u0940 \u0939\u092e\u093e\u0930\u0940 \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u0940 \u092a\u0942\u0901\u091c\u0940 \u0939\u0948\u0902\u0964\n\n\u0935\u093e\u0930\u093e\u0923\u0938\u0940 \u092e\u0947\u0902 \u0915\u093e\u0936\u0940 \u0915\u0947 \u0936\u0915\u094d\u0924\u093f \u0915\u0947\u0902\u0926\u094d\u0930 \u092f\u094b\u0926\u094d\u0927\u093e\u0913\u0902 \u0915\u093e \u0909\u0924\u094d\u0938\u093e\u0939 \u0914\u0930 \u0939\u0930 \u092c\u0942\u0925 \u092a\u0930 \u092d\u093e\u091c\u092a\u093e \u0915\u0940 \u0935\u093f\u091c\u092f \u0938\u0941\u0928\u093f\u0936\u094d\u091a\u093f\u0924 \u0915\u0930\u0928\u0947 \u0915\u093e \u0909\u0928\u0915\u093e \u0926\u0943\u0922\u093c \u0928\u093f\u0936\u094d\u091a\u092f \u092c\u0924\u093e \u0930\u0939\u093e \u0939\u0948 \u0915\u093f \u092f",
+        "published_at": "2026-12-15T15:13:35.000Z",
+        "photos": [
+          "https://pbs.twimg.com/media/HZltdFUaEAAS5ij.jpg",
+          "https://pbs.twimg.com/media/HZltfBka8AAZ8qs.jpg",
+          "https://pbs.twimg.com/media/HZlth_6aYAAqF3F.jpg",
+          "https://pbs.twimg.com/media/HZltjv5aYAAmptf.jpg",
+          "https://pbs.twimg.com/media/HZltl5aa8AAWqHG.jpg"
+        ]
       },
       {
-        "tweet_url": "https://x.com/RahulGandhi/status/2100153473803432302",
+        "tweet_url": "https://x.com/RahulGandhi/status/2132765037312057416",
         "handle": "RahulGandhi",
-        "tweet_id": "2100153473803432302",
+        "tweet_id": "2132765037312057416",
         "category": "news",
         "article_slug": "",
-        "article_headline": "Modi ji, roll back the UPI tax. Now. https://t.co/IIt46zMgCG",
-        "published_at": "2026-09-16T09:23:01.000Z",
+        "article_headline": "LIVE: Insaaf Rally | Phagwara, Punjab https://t.co/fcnibDkAqI",
+        "published_at": "2026-12-15T09:09:44.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/DrSJaishankar/status/2100466690379403341",
+        "tweet_url": "https://x.com/DrSJaishankar/status/2132619970420899954",
         "handle": "DrSJaishankar",
-        "tweet_id": "2100466690379403341",
+        "tweet_id": "2132619970420899954",
         "category": "news",
         "article_slug": "",
-        "article_headline": "Thank Finance Minister Bhutan Lyonpo @lekeydorji for the warm welcome in Thimphu. \n\n\ud83c\uddee\ud83c\uddf3 \ud83c\udde7\ud83c\uddf9 https://t.co/t8robkrSU0",
-        "published_at": "2026-09-17T06:07:38.000Z",
+        "article_headline": "A momentous day for India-US relations: the substantial conclusion of negotiations of the India-US bilateral trade agreement. It reflects the resilience of our economic partnership and our shared commitment to prosperity.\n\nFor India, this means: \n\n\u2705 New markets and wider access for our exporters. \n\u2705",
+        "published_at": "2026-12-14T23:33:17.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSZbUISakAAaWcn.jpg"
+          "https://pbs.twimg.com/media/HZiWj3yXgAE3hmF.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/nsitharaman/status/2100409239726633420",
+        "tweet_url": "https://x.com/nsitharaman/status/2131591532897861973",
         "handle": "nsitharaman",
-        "tweet_id": "2100409239726633420",
+        "tweet_id": "2131591532897861973",
         "category": "news",
         "article_slug": "",
-        "article_headline": "Greetings on your birthday, Hon. PM @narendramodi ji.\nIn these turbulent times, you are steering our country steady towards Vikasit Bharat. At every step, you have put the nation first. For every \u20b9 spent from the exchequer, you\u2019ve ensured that public good is served. \nI pray that you live a long and ",
-        "published_at": "2026-09-17T02:19:21.000Z",
+        "article_headline": "A tribute, so well written. So many untold stories of our soldiers! Many stood alone to defend our country. Civilians, risking their life, supporting the brave. Remarkable stories that need to be retold.",
+        "published_at": "2026-12-12T03:26:39.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/myogiadityanath/status/2100516845728219488",
+        "tweet_url": "https://x.com/myogiadityanath/status/2132834883131342911",
         "handle": "myogiadityanath",
-        "tweet_id": "2100516845728219488",
+        "tweet_id": "2132834883131342911",
         "category": "news",
         "article_slug": "",
-        "article_headline": "\u0906\u0926\u0930\u0923\u0940\u092f \u092a\u094d\u0930\u0927\u093e\u0928\u092e\u0902\u0924\u094d\u0930\u0940 \u0936\u094d\u0930\u0940 @narendramodi \u091c\u0940 \u0928\u0947 12 \u0935\u0930\u094d\u0937\u094b\u0902 \u092e\u0947\u0902 4 \u0915\u0930\u094b\u0921\u093c \u0932\u094b\u0917\u094b\u0902 \u0915\u094b \u0938\u093f\u0930 \u0922\u0915\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u090f\u0915-\u090f\u0915 \u0906\u0935\u093e\u0938 \u0909\u092a\u0932\u092c\u094d\u0927 \u0915\u0930\u0935\u093e\u092f\u093e... https://t.co/frLTXVYULg",
-        "published_at": "2026-09-17T09:26:56.000Z",
-        "photos": []
+        "article_headline": "\u0915\u092e\u0932 \u0915\u093e \u091a\u0941\u0928\u093e\u0935 \u091a\u093f\u0939\u094d\u0928 \u091c\u0940\u0924\u0924\u093e \u0939\u0948 \u0924\u094b \u0938\u092e\u0943\u0926\u094d\u0927\u093f \u0906\u0924\u0940 \u0939\u0948 \u0914\u0930 \u0928\u093e\u0930\u0940 \u0938\u094d\u0935\u093e\u0935\u0932\u0902\u092c\u0928 \u0915\u0940 \u092a\u094d\u0930\u0924\u0940\u0915 '\u0938\u0940\u090f\u092e \u0915\u092e\u0932 \u092f\u094b\u091c\u0928\u093e' \u091c\u0948\u0938\u0940 \u0938\u094d\u0915\u0940\u092e \u0939\u0930 \u0918\u0930 \u092e\u0947\u0902 \u0916\u0941\u0936\u0939\u093e\u0932\u0940 \u0932\u0947\u0915\u0930 \u0906\u0924\u0940 \u0939\u0948\u0964\n\n\u0926\u0947\u0936 \u0915\u0947 \u092f\u0936\u0938\u094d\u0935\u0940 \u092e\u093e\u0928\u0928\u0940\u092f \u0915\u0947\u0902\u0926\u094d\u0930\u0940\u092f \u0917\u0943\u0939 \u090f\u0935\u0902 \u0938\u0939\u0915\u093e\u0930\u093f\u0924\u093e \u092e\u0902\u0924\u094d\u0930\u0940 \u0936\u094d\u0930\u0940 @AmitShah \u091c\u0940 \u0915\u0947 \u0938\u093e\u0925 \u0906\u091c \u091c\u0928\u092a\u0926 \u0935\u093e\u0930\u093e\u0923\u0938\u0940 \u092e\u0947\u0902 \u0906\u092f\u094b\u091c\u093f\u0924 '\u0936\u0915\u094d\u0924\u093f \u0915\u0947\u0902\u0926\u094d\u0930 \u0938\u0902\u092f\u094b\u091c\u0915 \u0938\u092e\u094d\u092e\u0947\u0932\u0928' \u092e\u0947\u0902 \u0938\u092e\u094d\u092e\u093f\u0932\u093f\u0924 \u0939\u0941\u0906\u0964\n\n\u0907\u0938 \u0905\u0935\u0938\u0930 \u092a\u0930 ",
+        "published_at": "2026-12-15T13:47:16.000Z",
+        "photos": [
+          "https://pbs.twimg.com/media/HZlZqTQbMAIYzMT.jpg",
+          "https://pbs.twimg.com/media/HZlZrCBbIAAVWRp.jpg",
+          "https://pbs.twimg.com/media/HZlZrpIbMAA3anj.jpg",
+          "https://pbs.twimg.com/media/HZlZsRgagAAxDJg.jpg",
+          "https://pbs.twimg.com/media/HZlZs4UaEAACywh.jpg",
+          "https://pbs.twimg.com/media/HZlZthAbsAEqzQR.jpg",
+          "https://pbs.twimg.com/media/HZlZuM_a0AErX7n.jpg",
+          "https://pbs.twimg.com/media/HZlZu2LbAAA498J.jpg"
+        ]
       },
       {
-        "tweet_url": "https://x.com/ArvindKejriwal/status/2100447063083237821",
+        "tweet_url": "https://x.com/ArvindKejriwal/status/2132458118537994277",
         "handle": "ArvindKejriwal",
-        "tweet_id": "2100447063083237821",
+        "tweet_id": "2132458118537994277",
         "category": "news",
         "article_slug": "",
-        "article_headline": "So, this is how Modi ji won Delhi. By massively tampering with the voter lists. \n\nCongratulations Modi ji for killing Indian democracy\n\nHappy birthday\n\n@narendramodi https://t.co/hhbAU8xNxo",
-        "published_at": "2026-09-17T04:49:38.000Z",
+        "article_headline": "\u0906\u091c \u0905\u092e\u0943\u0924\u0938\u0930 \u092e\u0947\u0902 \u091c\u092f\u093e \u0915\u093f\u0936\u094b\u0930\u0940 \u091c\u0940 \u0915\u0947 \u092a\u094d\u0930\u0935\u091a\u0928 \u092e\u0947\u0902 \u0938\u092e\u094d\u092e\u093f\u0932\u093f\u0924 \u0939\u094b\u0928\u0947 \u0915\u093e \u0938\u094c\u092d\u093e\u0917\u094d\u092f \u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0939\u0941\u0906\u0964 \u0909\u0928\u094d\u0939\u0947\u0902 \u092e\u0947\u0930\u093e \u0915\u094b\u091f\u093f-\u0915\u094b\u091f\u093f \u0928\u092e\u0928 \ud83d\ude4f\n\n\u0938\u0928\u093e\u0924\u0928 \u0915\u0947 \u092e\u0942\u0932\u094d\u092f\u094b\u0902 \u0938\u0947 \u0939\u0940 \u092a\u094d\u0930\u0947\u0930\u0923\u093e \u0932\u0947\u0924\u0947 \u0939\u0941\u090f \u092a\u0902\u091c\u093e\u092c \u092e\u0947\u0902 \u0906\u092e \u0906\u0926\u092e\u0940 \u092a\u093e\u0930\u094d\u091f\u0940 \u0915\u0940 \u0938\u0930\u0915\u093e\u0930 \u0910\u0924\u093f\u0939\u093e\u0938\u093f\u0915 \u0915\u093e\u092e \u0915\u0930 \u0930\u0939\u0940 \u0939\u0948\u0964 \u091c\u093f\u0924\u0928\u093e \u0939\u092e\u093e\u0930\u0940 \u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0938\u0928\u093e\u0924\u0928 \u0915\u0947 \u0932\u093f\u090f \u0915\u093f\u092f\u093e \u0939\u0948, \u0909\u0924\u0928\u093e \u0926\u0942\u0938\u0930\u0940 \u0915\u093f\u0938\u0940 \u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0928\u0939\u0940\u0902 \u0915\u093f\u092f\u093e\u0964 \u092d\u0917\u0935\u093e\u0928 \u0915\u0947 \u0906\u0936\u0940\u0930\u094d",
+        "published_at": "2026-12-14T12:50:09.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSZJdVlWwAEdfr1.jpg"
+          "https://pbs.twimg.com/media/HZgDVxfasAARubd.jpg",
+          "https://pbs.twimg.com/media/HZgDVxSbAAA5f2R.jpg",
+          "https://pbs.twimg.com/media/HZgDVxQbQAAG83Z.jpg",
+          "https://pbs.twimg.com/media/HZgDVxbboAA-6oP.jpg",
+          "https://pbs.twimg.com/media/HZgDVxZaEAAyVf_.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/MamataOfficial/status/2096208111296192632",
+        "tweet_url": "https://x.com/MamataOfficial/status/2131413420243374163",
         "handle": "MamataOfficial",
-        "tweet_id": "2096208111296192632",
+        "tweet_id": "2131413420243374163",
         "category": "news",
         "article_slug": "",
-        "article_headline": "On the solemn occasion of Mother Teresa\u2019s death anniversary, I visited the Missionaries of Charity in Kolkata.\n\nI also met with Sr. Mary Joseph M.C., Superior General of the Missionaries of Charity.\n\nMother Teresa devoted her life to serving the most vulnerable, touching innumerable lives with compa",
-        "published_at": "2026-09-05T12:05:34.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HRc6KUDasAATpvv.jpg",
-          "https://pbs.twimg.com/media/HRc6KUDaUAEkAQv.jpg",
-          "https://pbs.twimg.com/media/HRc6KUGawAAECNl.jpg",
-          "https://pbs.twimg.com/media/HRc6KUGboAEZ-Cf.jpg"
-        ]
+        "article_headline": "The media speculation surrounding our relationship with Bakshi Da is not only baseless, but deeply hurtful and unfortunate.\n\nOur bond with him has never been about headlines, public appearances or political convenience. It has always been rooted in genuine affection, mutual respect and personal conc",
+        "published_at": "2026-12-11T15:38:53.000Z",
+        "photos": []
       },
       {
-        "tweet_url": "https://x.com/PMOIndia/status/2100478659970863151",
+        "tweet_url": "https://x.com/PMOIndia/status/2132322193153667201",
         "handle": "PMOIndia",
-        "tweet_id": "2100478659970863151",
+        "tweet_id": "2132322193153667201",
         "category": "news",
         "article_slug": "",
-        "article_headline": "Chief Scientist of @zoho, Shri @svembu writes that India's rapidly evolving deep-tech capability owes much to PM @narendramodi's vision and commitment. \n\nHe highlights how semiconductors, space, defence and AI are building capabilities and know-how, saying India is now choosing to do more of the dif",
-        "published_at": "2026-09-17T06:55:12.000Z",
+        "article_headline": "PM @narendramodi met @Apple's Executive Chairman Mr. @tim_cook and discussed the company's growing presence in India.\n\nTheir discussions focused on expanding manufacturing, boosting exports, skilling young people and creating new opportunities for innovation. https://t.co/wNlEuoFLC5",
+        "published_at": "2026-12-14T03:50:02.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSZmIOJaQAAyq10.jpg"
+          "https://pbs.twimg.com/media/HZeHtsPasAI6IAc.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/rashtrapatibhvn/status/2099883324676374889",
+        "tweet_url": "https://x.com/rashtrapatibhvn/status/2132812888582828525",
         "handle": "rashtrapatibhvn",
-        "tweet_id": "2099883324676374889",
+        "tweet_id": "2132812888582828525",
         "category": "news",
         "article_slug": "",
-        "article_headline": "President Droupadi Murmu witnessed a cultural programme at the Rashtrapati Bhavan Cultural Centre organised to celebrate Nuakhai, one of Odisha\u2019s important agrarian festivals. The programme featured classical and folk dance performances from Odisha, including Odissi, Ghumura, Dhemsa, Lanjia Saura an",
-        "published_at": "2026-09-15T15:29:33.000Z",
+        "article_headline": "A group of students from Kiphire, Nagaland called on President Droupadi Murmu at Rashtrapati Bhavan. They visited Rashtrapati Bhavan as part of the National Integration Tour. https://t.co/JD5kigLDS3",
+        "published_at": "2026-12-15T12:19:53.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSRItapa0AAdFnd.jpg",
-          "https://pbs.twimg.com/media/HSRIuKMaAAAtRbx.jpg",
-          "https://pbs.twimg.com/media/HSRIvA2aEAAnf0X.jpg",
-          "https://pbs.twimg.com/media/HSRIvzSaMAAwQhq.jpg"
+          "https://pbs.twimg.com/media/HZlF3TyaAAAcVCU.jpg",
+          "https://pbs.twimg.com/media/HZlF588awAA_2TT.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/JPNadda/status/2100406723500720545",
+        "tweet_url": "https://x.com/JPNadda/status/2132505335873347712",
         "handle": "JPNadda",
-        "tweet_id": "2100406723500720545",
+        "tweet_id": "2132505335873347712",
         "category": "news",
         "article_slug": "",
-        "article_headline": "\u0935\u093f\u0936\u094d\u0935 \u0915\u0947 \u0938\u092c\u0938\u0947 \u0932\u094b\u0915\u092a\u094d\u0930\u093f\u092f \u0930\u093e\u091c\u0928\u0947\u0924\u093e, \u0935\u093f\u0915\u0938\u093f\u0924 \u092d\u093e\u0930\u0924 \u0928\u093f\u0930\u094d\u092e\u093e\u0923 \u0915\u0947 \u0938\u0902\u0915\u0932\u094d\u092a\u0915\u0930\u094d\u0924\u093e, \u0915\u0930\u094b\u0921\u093c\u094b\u0902 \u092f\u0941\u0935\u093e\u0913\u0902 \u0915\u0947 \u092a\u094d\u0930\u0947\u0930\u0923\u093e\u0938\u094d\u0930\u094b\u0924, \u0926\u0947\u0936 \u0915\u0947 \u092f\u0936\u0938\u094d\u0935\u0940 \u092a\u094d\u0930\u0927\u093e\u0928\u092e\u0902\u0924\u094d\u0930\u0940 \u0906\u0926\u0930\u0923\u0940\u092f \u0936\u094d\u0930\u0940 @narendramodi \u091c\u0940 \u0915\u094b \u091c\u0928\u094d\u092e\u0926\u093f\u0928 \u0915\u0940 \u0939\u093e\u0930\u094d\u0926\u093f\u0915 \u092c\u0927\u093e\u0908 \u090f\u0935\u0902 \u0905\u0928\u0902\u0924 \u0936\u0941\u092d\u0915\u093e\u092e\u0928\u093e\u090f\u0901 \u0926\u0947\u0924\u093e \u0939\u0942\u0901\u0964\n\n\u0906\u092a\u0915\u0947 \u0928\u0947\u0924\u0943\u0924\u094d\u0935 \u092e\u0947\u0902 \u2018\u0935\u093f\u0915\u0938\u093f\u0924 \u092d\u093e\u0930\u0924\u2019 \u0915\u093e \u0938\u0902\u0915\u0932\u094d\u092a \u0906\u091c \u091c\u0928-\u0906\u0915\u093e\u0902\u0915\u094d\u0937\u093e \u092c\u0928 \u091a\u0941\u0915\u093e \u0939\u0948\u0964 \u0928\u092f\u093e \u092d\u093e\u0930\u0924 \u0935\u0948\u0936\u094d\u0935\u093f\u0915 \u092e",
-        "published_at": "2026-09-17T02:09:21.000Z",
+        "article_headline": "Visited AIIMS, Mangalagiri today and reviewed the progress and achievements of the institute, in the presence of Health Minister, Government of Andhra Pradesh Shri @satyakumar_y .\n\nCongratulated the leadership, faculty, doctors, healthcare professionals and staff for their exemplary dedication and y",
+        "published_at": "2026-12-14T15:57:46.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSYkxwUbEAAK_oO.jpg"
+          "https://pbs.twimg.com/media/HZguOA7boAArvwv.jpg",
+          "https://pbs.twimg.com/media/HZguOsMagAAz6y2.jpg",
+          "https://pbs.twimg.com/media/HZguPWgakAEG82d.jpg",
+          "https://pbs.twimg.com/media/HZguQECbMAAYDoP.jpg",
+          "https://pbs.twimg.com/media/HZguQwoaYAEvpP_.jpg",
+          "https://pbs.twimg.com/media/HZguRcsbgAAOwut.jpg",
+          "https://pbs.twimg.com/media/HZguSG2aEAA01wZ.jpg",
+          "https://pbs.twimg.com/media/HZguS4NaIAAmVrm.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/PiyushGoyal/status/2100512322376929406",
+        "tweet_url": "https://x.com/PiyushGoyal/status/2132800963186659516",
         "handle": "PiyushGoyal",
-        "tweet_id": "2100512322376929406",
+        "tweet_id": "2132800963186659516",
         "category": "news",
         "article_slug": "",
-        "article_headline": "\u092c\u094b\u0930\u0940\u0935\u0932\u0940 \u092e\u0947\u0902 \u091c\u0948\u0928 \u0938\u0902\u0918 \u0926\u094d\u0935\u093e\u0930\u093e \u0906\u092f\u094b\u091c\u093f\u0924 \u092a\u093e\u0930\u0923\u093e \u0938\u092e\u093e\u0930\u094b\u0939 \u092e\u0947\u0902 \u092d\u093e\u0908 @SanjayRUpadhyay \u091c\u0940 \u0915\u0947 \u0938\u093e\u0925 \u0938\u092d\u0940 \u0924\u092a\u0938\u094d\u0935\u093f\u092f\u094b\u0902 \u0938\u0947 \u092e\u093f\u0932\u0928\u0947 \u0914\u0930 \u0909\u0928\u0915\u0940 \u0924\u092a\u0938\u094d\u092f\u093e \u0915\u093e \u092a\u093e\u0930\u0923\u093e \u0915\u0930\u0935\u093e\u0928\u0947 \u0915\u093e \u0938\u094c\u092d\u093e\u0917\u094d\u092f \u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0939\u0941\u0906\u0964 https://t.co/8XfFztliR0",
-        "published_at": "2026-09-17T09:08:57.000Z",
+        "article_headline": "\u0935\u0940\u0930 \u092d\u0942\u092e\u093f \u0930\u093e\u091c\u0938\u094d\u0925\u093e\u0928 \u0915\u0947 \u092e\u093e\u0928\u0928\u0940\u092f \u092e\u0941\u0916\u094d\u092f\u092e\u0902\u0924\u094d\u0930\u0940 \u0936\u094d\u0930\u0940 @BhajanLalBJP \u091c\u0940 \u0915\u094b \u091c\u0928\u094d\u092e\u0926\u093f\u0928 \u0915\u0940 \u0939\u093e\u0930\u094d\u0926\u093f\u0915 \u0936\u0941\u092d\u0915\u093e\u092e\u0928\u093e\u090f\u0901\u0964\n\n\u091c\u0928\u0938\u0947\u0935\u093e \u0915\u0947 \u092a\u094d\u0930\u0924\u093f \u0906\u092a\u0915\u093e \u0938\u092e\u0930\u094d\u092a\u0923 \u0914\u0930 \u0930\u093e\u091c\u0938\u094d\u0925\u093e\u0928 \u0915\u094b \u0928\u0908 \u090a\u0901\u091a\u093e\u0907\u092f\u094b\u0902 \u0924\u0915 \u0932\u0947 \u091c\u093e\u0928\u0947 \u0915\u0947 \u0906\u092a\u0915\u0947 \u092a\u094d\u0930\u092f\u093e\u0938 \u0938\u0930\u093e\u0939\u0928\u0940\u092f \u0939\u0948\u0902\u0964 \u0936\u094d\u0930\u0940 \u092c\u093e\u0932\u093e\u091c\u0940 \u092e\u0939\u093e\u0930\u093e\u091c \u0906\u092a\u0915\u094b \u0909\u0924\u094d\u0924\u092e \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u090f\u0935\u0902 \u0926\u0940\u0930\u094d\u0918\u093e\u092f\u0941 \u092a\u094d\u0930\u0926\u093e\u0928 \u0915\u0930\u0947\u0902\u0964 https://t.co/7XcwCxiShK",
+        "published_at": "2026-12-15T11:32:29.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSaEz1CbgAAQbHg.jpg",
-          "https://pbs.twimg.com/media/HSaE0cGasAAeous.jpg"
+          "https://pbs.twimg.com/media/HZk7KuNasAANXA2.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/rajnathsingh/status/2100491862717202542",
+        "tweet_url": "https://x.com/rajnathsingh/status/2132779497913221375",
         "handle": "RajnathSingh",
-        "tweet_id": "2100491862717202542",
+        "tweet_id": "2132779497913221375",
         "category": "news",
         "article_slug": "",
-        "article_headline": "\u0915\u093e\u0936\u0940 \u0915\u0940 \u092a\u0935\u093f\u0924\u094d\u0930 \u092d\u0942\u092e\u093f \u092a\u0930 \u0938\u094d\u0925\u093f\u0924 \u0936\u094d\u0930\u0940 \u0915\u093e\u0936\u0940 \u0935\u093f\u0936\u094d\u0935\u0928\u093e\u0925 \u092e\u0902\u0926\u093f\u0930 \u092e\u0947\u0902 \u092a\u0942\u091c\u0928-\u0905\u0930\u094d\u091a\u0928 \u0915\u093e \u0938\u094c\u092d\u093e\u0917\u094d\u092f \u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0939\u0941\u0906\u0964 \u092e\u0939\u093e\u0926\u0947\u0935 \u0938\u0947 \u0939\u092e\u093e\u0930\u0947 \u092f\u0936\u0938\u094d\u0935\u0940 \u092a\u094d\u0930\u0927\u093e\u0928\u092e\u0902\u0924\u094d\u0930\u0940 \u0936\u094d\u0930\u0940 @narendramodi \u0915\u0947 \u0909\u0924\u094d\u0924\u092e \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u090f\u0935\u0902 \u0926\u0940\u0930\u094d\u0918\u093e\u092f\u0941 \u0939\u094b\u0928\u0947 \u0915\u0940 \u0915\u093e\u092e\u0928\u093e \u0915\u0940\u0964 \u0909\u0928\u0915\u0947 \u0928\u0947\u0924\u0943\u0924\u094d\u0935 \u092e\u0947\u0902 \u0935\u093f\u0915\u0938\u093f\u0924 \u092d\u093e\u0930\u0924 \u0915\u0947 \u0938\u0902\u0915\u0932\u094d\u092a \u0915\u094b \u0914\u0930 \u0905\u0927\u093f\u0915 \u092e\u091c\u093c\u092c\u0942\u0924\u0940 \u092e\u093f\u0932\u0947, \u092f\u0939\u0940 \u0908\u0936\u094d\u0935\u0930 \u0938\u0947 \u092a\u094d\u0930\u093e\u0930\u094d\u0925\u0928\u093e \u0939\u0948\u0964",
-        "published_at": "2026-09-17T07:47:39.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HSZw9u-a0AA2FuC.jpg",
-          "https://pbs.twimg.com/media/HSZx_mNaAAArZo-.jpg",
-          "https://pbs.twimg.com/media/HSZw9uubkAALuaf.jpg",
-          "https://pbs.twimg.com/media/HSZx_mXbMAAEUJk.jpg"
-        ]
+        "article_headline": "\u0928\u090f DPSUs \u092e\u0947\u0902 Modernisation \u0914\u0930 Operational Efficiency \u0915\u094b \u092c\u0922\u093c\u093e\u0935\u093e \u0926\u0947\u0928\u093e \u0939\u092e\u093e\u0930\u0940 \u092a\u094d\u0930\u093e\u0925\u092e\u093f\u0915\u0924\u093e \u0939\u0948\u0964 Financial Autonomy, Accountability, Capacity Expansion \u0914\u0930 Innovation \u0915\u0947 \u092e\u093e\u0927\u094d\u092f\u092e \u0938\u0947 \u0907\u0928 \u0938\u0902\u0938\u094d\u0925\u093e\u0928\u094b\u0902 \u0915\u094b \u0905\u0927\u093f\u0915 \u0938\u0915\u094d\u0937\u092e \u092c\u0928\u093e\u0928\u093e \u0939\u0948, \u0924\u093e\u0915\u093f \u0935\u0947 Armed Forces \u0915\u0940 \u092c\u0926\u0932\u0924\u0940 \u091c\u0930\u0942\u0930\u0924\u094b\u0902 \u0915\u094b \u092a\u094d\u0930\u092d\u093e\u0935\u0940 \u0922\u0902\u0917 \u0938\u0947 \u092a\u0942\u0930\u093e \u0915\u0930 \u0938\u0915\u0947\u0902\u0964 https://t.co/c6lvhENos",
+        "published_at": "2026-12-15T10:07:12.000Z",
+        "photos": []
       },
       {
-        "tweet_url": "https://x.com/ShashiTharoor/status/2099309845707157742",
+        "tweet_url": "https://x.com/ShashiTharoor/status/2132778627305771305",
         "handle": "ShashiTharoor",
-        "tweet_id": "2099309845707157742",
+        "tweet_id": "2132778627305771305",
         "category": "news",
         "article_slug": "",
-        "article_headline": "On this auspicious occasion of #GaneshChaturthi, as homes and hearts across our country and around the world light up with devotion, we welcome the beloved Lord of New Beginnings, Wisdom, and Harmony into our lives.\n\nVighnaharta, the remover of obstacles, reminds us that no hurdle is insurmountable ",
-        "published_at": "2026-09-14T01:30:45.000Z",
+        "article_headline": "Inaugurated and addressed the opening session of the #NalandaKeralamDialogue in Thiruvananthapuram Sunday morning. Spoke of culture and education, calling for ancient India\u2019s traditions of learning to be revived through establishing a world-class 21st century university. Took the opportunity to decr",
+        "published_at": "2026-12-15T10:03:44.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSI_LXhbMAA9WTN.jpg",
-          "https://pbs.twimg.com/media/HSI_LXibkAAyi44.jpg",
-          "https://pbs.twimg.com/media/HSI_LXfbUAA7qUb.jpg",
-          "https://pbs.twimg.com/media/HSI_LXhaIAAhPPf.jpg"
+          "https://pbs.twimg.com/media/HZkm2lybQAE-UeY.jpg",
+          "https://pbs.twimg.com/media/HZkm2lvbAAA0xcj.jpg",
+          "https://pbs.twimg.com/media/HZkm2ltaQAAANYS.jpg",
+          "https://pbs.twimg.com/media/HZkm2l0bMAAoAWZ.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/NitishKumar/status/2099692741810860151",
+        "tweet_url": "https://x.com/NitishKumar/status/2128094750356205633",
         "handle": "NitishKumar",
-        "tweet_id": "2099692741810860151",
+        "tweet_id": "2128094750356205633",
         "category": "news",
         "article_slug": "",
-        "article_headline": "\u092d\u093e\u0930\u0924 \u0930\u0924\u094d\u0928 \u090f\u092e\u0966 \u0935\u093f\u0936\u094d\u0935\u0947\u0936\u094d\u0935\u0930\u0948\u092f\u093e \u091c\u0940 \u0915\u0940 \u091c\u092f\u0902\u0924\u0940 \u092a\u0930 \u0909\u0928\u094d\u0939\u0947\u0902 \u0938\u093e\u0926\u0930 \u0928\u092e\u0928\u0964 \u0935\u093f\u0936\u094d\u0935\u0947\u0936\u094d\u0935\u0930\u0948\u092f\u093e \u091c\u0940 \u0915\u0940 \u0938\u094d\u092e\u0943\u0924\u093f \u092e\u0947\u0902 \u0905\u092d\u093f\u092f\u0902\u0924\u093e \u0926\u093f\u0935\u0938 \u092e\u0928\u093e\u092f\u093e \u091c\u093e\u0924\u093e \u0939\u0948\u0964 \u0938\u092d\u0940 \u0905\u092d\u093f\u092f\u0902\u0924\u093e\u0913\u0902 \u0915\u094b \u0905\u092d\u093f\u092f\u0902\u0924\u093e \u0926\u093f\u0935\u0938 \u092a\u0930 \u0939\u093e\u0930\u094d\u0926\u093f\u0915 \u0936\u0941\u092d\u0915\u093e\u092e\u0928\u093e\u090f\u0902\u0964\n\n#EngineersDay",
-        "published_at": "2026-09-15T02:52:14.000Z",
-        "photos": []
-      },
-      {
-        "tweet_url": "https://x.com/realDonaldTrump/status/2098610332432322827",
-        "handle": "realDonaldTrump",
-        "tweet_id": "2098610332432322827",
-        "category": "news",
-        "article_slug": "",
-        "article_headline": "https://t.co/cRbQslPNKU",
-        "published_at": "2026-09-12T03:11:08.000Z",
-        "photos": []
-      },
-      {
-        "tweet_url": "https://x.com/EricLDaugh/status/2100351691795112019",
-        "handle": "EricLDaugh",
-        "tweet_id": "2100351691795112019",
-        "category": "news",
-        "text": "House Passes Graham Russia Sanctions Bill 262-159, Putting India in 100% Tariff Crosshairs",
-        "published_at": "2026-09-17T16:58:04.640171+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/nicksortor/status/2100352589783040031",
-        "handle": "nicksortor",
-        "tweet_id": "2100352589783040031",
-        "category": "news",
-        "text": "India Warns US That New Tariffs Over Russian Oil Could Damage Ties",
-        "published_at": "2026-09-17T12:55:48.02462+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/OliLondonTV/status/2100077215933137065",
-        "handle": "OliLondonTV",
-        "tweet_id": "2100077215933137065",
-        "category": "news",
-        "text": "Finneas, Other Acts Quit Ed Sheeran Tour After Macklemore Ousted Over Palestine",
-        "published_at": "2026-09-17T09:02:56.718373+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/MarcNixon24/status/2100160000895426760",
-        "handle": "MarcNixon24",
-        "tweet_id": "2100160000895426760",
-        "category": "news",
-        "text": "Von der Leyen Pledges EU 'Counter-Hybrid Playbook,' Offers Canada Associate Membership",
-        "published_at": "2026-09-17T09:01:10.910115+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/PTI_News/status/2099791170591134002",
-        "handle": "PTI_News",
-        "tweet_id": "2099791170591134002",
-        "category": "news",
-        "text": "Air India Board Convenes in Mumbai as New CEO Gebremariam Prepares to Take Charge",
-        "published_at": "2026-09-16T00:58:46.931344+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/OwenGregorian/status/2099469039382696385",
-        "handle": "OwenGregorian",
-        "tweet_id": "2099469039382696385",
-        "category": "news",
-        "text": "Anthropic Says It Blocked Russian Bid to Build Killer Drone Swarm",
-        "published_at": "2026-09-15T16:55:42.59405+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Reuters/status/2099795410420105573",
-        "handle": "Reuters",
-        "tweet_id": "2099795410420105573",
-        "category": "news",
-        "text": "India's Consumer Regulator Escalates Apple Probe Over iOS 18 Warranty Terms",
-        "published_at": "2026-09-15T16:55:22.52991+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/DeccanHerald/status/2099896860865441861",
-        "handle": "DeccanHerald",
-        "tweet_id": "2099896860865441861",
-        "category": "news",
-        "text": "Odisha Rejects Premature Release of Dara Singh in Graham Staines Murder Case",
-        "published_at": "2026-09-15T16:55:17.375342+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/SpoxCHN_MaoNing/status/2099041723108483139",
-        "handle": "SpoxCHN_MaoNing",
-        "tweet_id": "2099041723108483139",
-        "category": "news",
-        "text": "Xi Pledges China Will Lead AI, Tech Cooperation Push for BRICS",
-        "published_at": "2026-09-14T12:57:52.397006+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/NalinisKitchen/status/2099005483365621939",
-        "handle": "NalinisKitchen",
-        "tweet_id": "2099005483365621939",
-        "category": "news",
-        "text": "Stalked for Months, Reported Again and Again: Indian-Origin Woman Shot Dead in Sacramento",
-        "published_at": "2026-09-14T04:46:36.321204+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/livemint/status/2099125993567056343",
-        "handle": "livemint",
-        "tweet_id": "2099125993567056343",
-        "category": "news",
-        "text": "India and China Can Build a Multipolar World, Says Economist Jeffrey Sachs",
-        "published_at": "2026-09-13T20:47:15.085022+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/yegwave/status/2098908680229916778",
-        "handle": "yegwave",
-        "tweet_id": "2098908680229916778",
-        "category": "news",
-        "text": "Indian-Origin Surrey Landlady Arrested After Tenant's Viral Harassment Videos",
-        "published_at": "2026-09-13T12:46:02.552049+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/DeccanChronicle/status/2098978455094468984",
-        "handle": "DeccanChronicle",
-        "tweet_id": "2098978455094468984",
-        "category": "news",
-        "text": "Indian-Origin Woman Charged With Two First-Degree Murders in California Killings",
-        "published_at": "2026-09-13T04:51:00.524008+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/ZelenskyyUa/status/2098382025665176000",
-        "handle": "ZelenskyyUa",
-        "tweet_id": "2098382025665176000",
-        "category": "news",
-        "text": "Russian drones kill 2 at Ukraine-Moldova border crossing; Zelenskyy demands global action",
-        "published_at": "2026-09-11T09:28:35.02854+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/gaze_observer/status/2098282840324755618",
-        "handle": "gaze_observer",
-        "tweet_id": "2098282840324755618",
-        "category": "news",
-        "text": "'More or less' finalised: commerce secretary says India-US trade deal nears signing",
-        "published_at": "2026-09-11T09:28:35.02854+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Sputnik_India/status/2097927436151189937",
-        "handle": "Sputnik_India",
-        "tweet_id": "2097927436151189937",
-        "category": "news",
-        "text": "India, Russia Expand Talks on Building 105 Regional Aircraft Ahead of BRICS",
-        "published_at": "2026-09-10T21:04:39.749693+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Outlookindia/status/2098011248038158474",
-        "handle": "Outlookindia",
-        "tweet_id": "2098011248038158474",
-        "category": "news",
-        "text": "India Hosts BRICS Summit as Iran War Divides the Bloc's Newest Members",
-        "published_at": "2026-09-10T17:02:28+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/TimesNow/status/2097386262479208795",
-        "handle": "TimesNow",
-        "tweet_id": "2097386262479208795",
-        "category": "news",
-        "text": "Abdullahs Stand for Full Vande Mataram as Congress Urges INDIA Bloc Allies to Follow Suit",
-        "published_at": "2026-09-09T13:02:52+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/firstpost/status/2097361824618328561",
-        "handle": "firstpost",
-        "tweet_id": "2097361824618328561",
-        "category": "news",
-        "text": "India Walks Fine Line on Dollar Dominance as BRICS Summit Eyes Cross-Border Payment Links",
-        "published_at": "2026-09-08T16:57:46+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/IndianExpress/status/2097232802345587041",
-        "handle": "IndianExpress",
-        "tweet_id": "2097232802345587041",
-        "category": "news",
-        "text": "Manipuri Musician Beaten to Death in Delhi, Reigniting Racial Violence Fears",
-        "published_at": "2026-09-08T16:55:44+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/ANI/status/2097319035268747554",
-        "handle": "ANI",
-        "tweet_id": "2097319035268747554",
-        "category": "news",
-        "text": "Modi Urges Global UPI Expansion as India Secures 'A' Sovereign Rating After 30 Years",
-        "published_at": "2026-09-08T16:54:23+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/AJEnglish/status/2097086256853459250",
-        "handle": "AJEnglish",
-        "tweet_id": "2097086256853459250",
-        "category": "news",
-        "text": "175-Year-Old West Bengal Temple Collapses Into Ganges as Erosion Breaches Barriers",
-        "published_at": "2026-09-08T12:58:12+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/SpokespersonMoD/status/2097007230407315665",
-        "handle": "SpokespersonMoD",
-        "tweet_id": "2097007230407315665",
-        "category": "news",
-        "text": "India Clears \u20b91.1 Lakh Crore Defence Acquisition With 98% Sourced From Domestic Industry",
-        "published_at": "2026-09-08T04:59:00+00:00"
+        "article_headline": "\u0906\u091c \u0928\u0908 \u0926\u093f\u0932\u094d\u0932\u0940 \u092e\u0947\u0902 \u0938\u0902\u0938\u0926 \u092d\u0935\u0928 \u0938\u094d\u0925\u093f\u0924 \u092a\u093e\u0930\u094d\u091f\u0940 \u0915\u093e\u0930\u094d\u092f\u093e\u0932\u092f \u092e\u0947\u0902 \u092e\u093e\u0928\u0928\u0940\u092f \u0938\u093e\u0902\u0938\u0926\u0917\u0923\u094b\u0902 \u0928\u0947 \u0936\u093f\u0937\u094d\u091f\u093e\u091a\u093e\u0930 \u092e\u0941\u0932\u093e\u0915\u093e\u0924 \u0915\u0940\u0964 https://t.co/ewqF0TuHVQ",
+        "published_at": "2026-12-02T11:51:41.000Z",
+        "photos": [
+          "https://pbs.twimg.com/media/HYiC1lSaMAA-Ow-.jpg",
+          "https://pbs.twimg.com/media/HYiC1hpbIAA4IrM.jpg",
+          "https://pbs.twimg.com/media/HYiC1k8bUAAVPie.jpg",
+          "https://pbs.twimg.com/media/HYiC1hkbEAAfHhM.jpg"
+        ]
       }
     ],
     "immigration": [
       {
-        "tweet_url": "https://x.com/WhiteHouse/status/2100345482770088210",
+        "tweet_url": "https://x.com/WhiteHouse/status/2132997040422490467",
         "handle": "WhiteHouse",
-        "tweet_id": "2100345482770088210",
+        "tweet_id": "2132997040422490467",
         "category": "immigration",
         "article_slug": "",
-        "article_headline": "Restoring Law and Order in America yields a safer nation for all \u2014 including those in major U.S. cities. https://t.co/JaIGQ5bQj4",
-        "published_at": "2026-09-16T22:06:00.000Z",
+        "article_headline": "In America\u2019s 250th year of independence, the Bill of Rights remains our shield against tyranny and a testament to the enduring wisdom of our Founding Fathers.\n\nThese sacred freedoms are the birthright of every American and by the grace of Almighty God and the vigilance of a proud Nation, our Bill of",
+        "published_at": "2026-12-16T00:31:38.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSXZch9XgAAo01i.jpg"
+          "https://pbs.twimg.com/media/HZntgMyXQAA860v.jpg"
         ]
-      },
-      {
-        "tweet_url": "https://x.com/marketsday/status/2100198580464370089",
-        "handle": "marketsday",
-        "tweet_id": "2100198580464370089",
-        "category": "immigration",
-        "text": "JD Vance: H-1B Visas Should Go to 'Actual Geniuses,' Not Cheap Foreign Labor",
-        "published_at": "2026-09-17T09:00:35.01335+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/SecRubio/status/2099968018272952511",
-        "handle": "SecRubio",
-        "tweet_id": "2099968018272952511",
-        "category": "immigration",
-        "text": "Rubio Announces Visa Curbs on South Africans Over Alleged Race-Based Discrimination",
-        "published_at": "2026-09-16T20:56:16.491575+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/96Stats/status/2098641224437465261",
-        "handle": "96Stats",
-        "tweet_id": "2098641224437465261",
-        "category": "immigration",
-        "text": "'Do We Want to Deport Foreign Doctors?' CEO Challenges H-1B Grace-Period Repeal",
-        "published_at": "2026-09-13T16:52:04.924967+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/anttsinc/status/2098037373661528322",
-        "handle": "anttsinc",
-        "tweet_id": "2098037373661528322",
-        "category": "immigration",
-        "text": "H-1B Extensions Now Carry $4,000 Biometric Fee as New US Rule Takes Effect",
-        "published_at": "2026-09-10T21:04:39.749693+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/adaderana/status/2098096331936207021",
-        "handle": "adaderana",
-        "tweet_id": "2098096331936207021",
-        "category": "immigration",
-        "text": "Trump Administration Moves to Scrap H-1B 60-Day Grace Period After Job Loss",
-        "published_at": "2026-09-10T17:02:28+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/moneycontrolcom/status/2097244801452347394",
-        "handle": "moneycontrolcom",
-        "tweet_id": "2097244801452347394",
-        "category": "immigration",
-        "text": "US Warns EB-1 Green Cards May Run Out for Indians Before September Ends",
-        "published_at": "2026-09-08T12:54:54+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/Gianl1974/status/2096659046820651185",
-        "handle": "Gianl1974",
-        "tweet_id": "2096659046820651185",
-        "category": "immigration",
-        "text": "Domestic Flights Carry New Risks for Visa Holders as ICE Expands Airport Enforcement",
-        "published_at": "2026-09-08T09:05:16+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/yespunjab/status/2097189621159637428",
-        "handle": "yespunjab",
-        "tweet_id": "2097189621159637428",
-        "category": "immigration",
-        "text": "Trump Backs Proposed $103,000 H-1B Fee in Labor Day Proclamation",
-        "published_at": "2026-09-08T09:05:16+00:00"
-      },
-      {
-        "tweet_url": "https://x.com/AymanMatNews/status/2096611556817568233",
-        "handle": "AymanMatNews",
-        "tweet_id": "2096611556817568233",
-        "category": "immigration",
-        "text": "Labor Department's H-1B Investigations Surge 48% as Project Firewall Targets Tech Employers",
-        "published_at": "2026-09-07T20:51:53+00:00"
       }
     ],
     "world-leaders": [
       {
-        "tweet_url": "https://x.com/VP/status/2099976662716657737",
+        "tweet_url": "https://x.com/VP/status/2132870122977067504",
         "handle": "VP",
-        "tweet_id": "2099976662716657737",
+        "tweet_id": "2132870122977067504",
         "category": "world-leaders",
         "article_slug": "",
-        "article_headline": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8 https://t.co/HLq9QPp4l0",
-        "published_at": "2026-09-15T21:40:26.000Z",
+        "article_headline": "FRAUD ACTION:\n\nTelemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme\n\nhttps://t.co/BdjjQLqVt4 https://t.co/XkBCwMKUCn",
+        "published_at": "2026-12-15T16:07:18.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSSdpP0XUAAhPf3.jpg"
+          "https://pbs.twimg.com/media/HZl5F13WsAAHHSu.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/10DowningStreet/status/2090493428115067052",
+        "tweet_url": "https://x.com/10DowningStreet/status/2128846742774845632",
         "handle": "10DowningStreet",
-        "tweet_id": "2090493428115067052",
+        "tweet_id": "2128846742774845632",
         "category": "world-leaders",
         "article_slug": "",
-        "article_headline": "Joint statement from the leaders of the United Kingdom, France, Germany, Italy, Netherlands, Norway and Canada. https://t.co/eoVzRYAwHV",
-        "published_at": "2026-08-20T17:37:27.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HQLqHAWXIAAfVAI.jpg"
-        ]
+        "article_headline": "This Chanukah, Jewish communities across the UK and around the world will come together with families and friends to celebrate the Festival of Lights.\n\nWishing all those marking it a joyful and peaceful Chanukah.\n\nChanukah Sameach. https://t.co/ErfuOSCtFm",
+        "published_at": "2026-12-04T13:39:50.000Z",
+        "photos": []
       },
       {
-        "tweet_url": "https://x.com/JustinTrudeau/status/2077135019185680595",
+        "tweet_url": "https://x.com/JustinTrudeau/status/2129750657079054798",
         "handle": "JustinTrudeau",
-        "tweet_id": "2077135019185680595",
+        "tweet_id": "2129750657079054798",
         "category": "world-leaders",
         "article_slug": "",
-        "article_headline": "This Bastille Day, I\u2019m reminded of the incredible bond between Canada and France, forged over years of partnership, unity, and friendship. \n\nLast year, I was honoured to be appointed Grand Officier of the Legion of Honour.\u00a0I\u2019d like to share my most heartfelt thanks to a dear friend, and a steadfast ",
-        "published_at": "2026-07-14T20:55:54.000Z",
+        "article_headline": "Ce 6 d\u00e9cembre, nous avons rendu hommage \u00e0 la m\u00e9moire des jeunes femmes assassin\u00e9es lors de la trag\u00e9die de Polytechnique. Nous n\u2019oublierons jamais leurs noms et poursuivrons nos efforts pour mettre fin \u00e0 toutes les formes de violence faite aux femmes.\n\nPhotos: Ville de Montr\u00e9al / Sylvain Legar\u00e9",
+        "published_at": "2026-12-07T01:31:40.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HNN3SdaW0AAfCuG.jpg"
+          "https://pbs.twimg.com/media/HY5kwYxXEAA0TqC.jpg",
+          "https://pbs.twimg.com/media/HY5kwY0WIAAQwtP.jpg",
+          "https://pbs.twimg.com/media/HY5kwYyWEAAHSL3.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/ZelenskyyUa/status/2100510325451731139",
+        "tweet_url": "https://x.com/ZelenskyyUa/status/2132854376297287690",
         "handle": "ZelenskyyUa",
-        "tweet_id": "2100510325451731139",
+        "tweet_id": "2132854376297287690",
         "category": "world-leaders",
         "article_slug": "",
-        "article_headline": "Of course, we very much want to build mil-tech cooperation between Ukraine and Japan. G2G, but also B2B, as now more than 70% of the defense industry in Ukraine is in the private sector. I think we can increase our trade turnover, especially if we focus on the defense-industrial base. \n\nI do know th",
-        "published_at": "2026-09-17T09:01:01.000Z",
+        "article_headline": "The first stage of a large-scale prisoner exchange. Five hundred of our defenders from various branches of Ukraine\u2019s Defense Forces are returning home.\n\nThe warriors defended Ukraine in the Donetsk, Kharkiv, Sumy, Zaporizhzhia, Luhansk, Kherson, Dnipro, and Kyiv sectors, and took part in the Kursk o",
+        "published_at": "2026-12-15T15:04:44.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSaCMeSWEAAGG5t.jpg"
+          "https://pbs.twimg.com/media/HZlrbbFXcAA_Lef.jpg",
+          "https://pbs.twimg.com/media/HZlrdb5WYAA4uPn.jpg",
+          "https://pbs.twimg.com/media/HZlreSDXkAAcaOA.jpg",
+          "https://pbs.twimg.com/media/HZlrfLpXkAEBuZb.jpg",
+          "https://pbs.twimg.com/media/HZlrgAcWEAAli5K.jpg",
+          "https://pbs.twimg.com/media/HZlrgpdXYAAtWFQ.jpg",
+          "https://pbs.twimg.com/media/HZlrhQ2XsAAnuD2.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/EmmanuelMacron/status/2099464819472511077",
+        "tweet_url": "https://x.com/EmmanuelMacron/status/2132516240073609402",
         "handle": "EmmanuelMacron",
-        "tweet_id": "2099464819472511077",
+        "tweet_id": "2132516240073609402",
         "category": "world-leaders",
         "article_slug": "",
-        "article_headline": "Aux c\u00f4t\u00e9s du Premier ministre irakien Ali Faleh Al-Zaidi, qui a choisi la France pour la premi\u00e8re \u00e9tape de sa tourn\u00e9e europ\u00e9enne. Un choix qui compte et montre que la France peut jouer un r\u00f4le d\u2019\u00e9quilibre.\n\nAgir pour la stabilit\u00e9 de la r\u00e9gion, c\u2019est d\u00e9fendre les int\u00e9r\u00eats des Fran\u00e7ais.\n\nS\u00e9curiser nos",
-        "published_at": "2026-09-14T11:46:33.000Z",
+        "article_headline": "\u00c0 Miami pour le G20.\n\nDans le prolongement de notre G7 d\u2019\u00c9vian, je viens r\u00e9affirmer nos priorit\u00e9s\u00a0: soutenir l\u2019Ukraine dont d\u00e9pend notre s\u00e9curit\u00e9, r\u00e9\u00e9quilibrer l\u2019\u00e9conomie mondiale pour une croissance forte, \u00e9quitable et durable, et faire de l\u2019intelligence artificielle un moteur de progr\u00e8s aux b\u00e9n\u00e9fi",
+        "published_at": "2026-12-14T16:41:06.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSLMHPoWAAIRu0y.jpg"
+          "https://pbs.twimg.com/media/HZg4MVDXIAEXtOY.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/BarackObama/status/2095615162476618143",
+        "tweet_url": "https://x.com/BarackObama/status/2131513031918284812",
         "handle": "BarackObama",
-        "tweet_id": "2095615162476618143",
+        "tweet_id": "2131513031918284812",
         "category": "world-leaders",
         "article_slug": "",
-        "article_headline": "Some people put their ideas out in the world and hope they catch on. Not Gloria Steinem.\n\nThrough her writing, her speeches, and her organizing, she demanded that the world pay attention to all the ways that women had been \u2014 and in some cases, still are \u2014 treated unfairly. And she helped awaken us t",
-        "published_at": "2026-09-03T20:49:24.000Z",
+        "article_headline": "At our @ObamaFoundation Democracy Forum, I talked about the importance of building trust. Because if there\u2019s a possibility of trust, there\u2019s a possibility of change. That\u2019s our path forward. And we can do it one city, one community, and one relationship at a time. https://t.co/xlzV5MdBz2",
+        "published_at": "2026-12-11T22:14:43.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HRUe4Vya8AAtrQS.jpg"
+          "https://pbs.twimg.com/media/HZSnC3yX0AIrQh_.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/MichelleObama/status/2084629193099288595",
-        "handle": "MichelleObama",
-        "tweet_id": "2084629193099288595",
-        "category": "world-leaders",
-        "article_slug": "",
-        "article_headline": "Happy birthday, @BarackObama! 65 never looked better. Every day, you make me a better person, and I\u2019m thankful for all the ways you show up for our family and our country. Love you. \u2764\ufe0f https://t.co/DpqVKJiqyz",
-        "published_at": "2026-08-04T13:15:04.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HO4WbLaWwAAYHVV.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/SecRubio/status/2098128425886077360",
+        "tweet_url": "https://x.com/SecRubio/status/2132139899302117471",
         "handle": "SecRubio",
-        "tweet_id": "2098128425886077360",
+        "tweet_id": "2132139899302117471",
         "category": "world-leaders",
         "article_slug": "",
-        "article_headline": "Met with President Keiko Fujimori in Lima to welcome Peru's entry into the Shield of the Americas and discuss security and investment cooperation for the shared economic prosperity of our countries. https://t.co/P3ZQ2s1UVy",
-        "published_at": "2026-09-10T19:16:12.000Z",
+        "article_headline": "A great dinner in honor of Uzbekistan President Mirziyoyev and marking Uzbekistan\u2019s first time participating in the G20. \n\nWe discussed expanding cooperation in civil nuclear energy, critical minerals, and new commercial opportunities to increase the shared prosperity of our two nations.",
+        "published_at": "2026-12-13T15:45:39.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HR4MqOdXcAcwn8M.jpg",
-          "https://pbs.twimg.com/media/HR4MqOqWYAQkEAp.jpg"
+          "https://pbs.twimg.com/media/HZbh7x4WcAA5A50.jpg"
         ]
       }
     ],
     "spirituality": [
       {
-        "tweet_url": "https://x.com/SadhguruJV/status/2100050691469476124",
+        "tweet_url": "https://x.com/SadhguruJV/status/2132665130819440694",
         "handle": "SadhguruJV",
-        "tweet_id": "2100050691469476124",
+        "tweet_id": "2132665130819440694",
         "category": "spirituality",
         "article_slug": "",
-        "article_headline": "For someone who listens to the wholeness of existence, everything is music. #SadhguruQuotes https://t.co/CWhuOpiqgx",
-        "published_at": "2026-09-16T02:34:36.000Z",
+        "article_headline": "If you are a little sensitive to life, you will realize you are your biggest issue. #SadhguruQuotes https://t.co/PYMWGcONnc",
+        "published_at": "2026-12-15T02:32:44.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSTg-JyaMAABDJk.jpg"
+          "https://pbs.twimg.com/media/HZi_oWXaQAAcbON.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/DeepakChopra/status/2099512780097290594",
+        "tweet_url": "https://x.com/DeepakChopra/status/2132464896499765616",
         "handle": "DeepakChopra",
-        "tweet_id": "2099512780097290594",
+        "tweet_id": "2132464896499765616",
         "category": "spirituality",
         "article_slug": "",
-        "article_headline": "In this article, I reflect on the way the mind turns time into a place, the private timelines we live by, the awareness that has been with you at every age, and how noticing that presence can open a little more space around the story of where you have been and where you are going. I invite you to ex",
-        "published_at": "2026-09-14T14:57:08.000Z",
+        "article_headline": "https://t.co/B8iW38peNO",
+        "published_at": "2026-12-14T13:17:05.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSL3mVjXIAI7D8w.jpg"
+          "https://pbs.twimg.com/media/HZgJhUGWYAAmAgA.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/bkshivani/status/2099291790092509452",
+        "tweet_url": "https://x.com/bkshivani/status/2131203229623128422",
         "handle": "BKShivani",
-        "tweet_id": "2099291790092509452",
+        "tweet_id": "2131203229623128422",
         "category": "spirituality",
         "article_slug": "",
-        "article_headline": "https://t.co/NrvSsvvTta",
-        "published_at": "2026-09-14T00:19:00.000Z",
+        "article_headline": "https://t.co/iP4s0ZDkFj",
+        "published_at": "2026-12-11T01:43:40.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSIuuhnaEAAAF12.jpg"
+          "https://pbs.twimg.com/media/HZOOCY8boAEqt0z.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/SriMspeaks/status/2094266672056357189",
+        "tweet_url": "https://x.com/SriMspeaks/status/2129779151909626061",
         "handle": "SriMSpeaks",
-        "tweet_id": "2094266672056357189",
+        "tweet_id": "2129779151909626061",
         "category": "spirituality",
         "article_slug": "",
-        "article_headline": "Ego means your identity, You! Even the greatest of Yogis have some ego, otherwise, they cannot function. The very functioning of the mind is the ego, which is, \u201cI am watching!\u201d There is an \u201cI\u201d; that is the ego. There is nothing bad or good about it.\nSo, when you watch yourself, watch with the unders",
-        "published_at": "2026-08-31T03:30:58.000Z",
+        "article_headline": "Practise dhyana or a meditation technique to develop the steadiness of mind needed to fix your attention on your inner self, your Divine Self. If you find it difficult to concentrate or practise yoga, devote yourself wholeheartedly to service. Recognise the divinity in every human being. At the very",
+        "published_at": "2026-12-07T03:24:53.000Z",
         "photos": []
       },
       {
-        "tweet_url": "https://x.com/Amritanandamayi/status/2089704744482939330",
-        "handle": "Amritanandamayi",
-        "tweet_id": "2089704744482939330",
-        "category": "spirituality",
-        "article_slug": "",
-        "article_headline": "The youth, our nation\u2019s future, are the flowers that should spread the fragrance. But even while they are still buds, they are being eaten away by worms and falling off without blossoming.\nhttps://t.co/as7f8Zku8o\n#antiDrug \n#nashaMukt\n#DrugFreeIndia https://t.co/ZZQuNmtQZu",
-        "published_at": "2026-08-18T13:23:30.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HQAfYPUagAAvssT.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/EckhartTolle/status/1983997083448439129",
-        "handle": "EckhartTolle",
-        "tweet_id": "1983997083448439129",
-        "category": "spirituality",
-        "article_slug": "",
-        "article_headline": "\u201cMost humans are never fully present in the now, because unconsciously they believe that the next moment must be more important than this one. But then you miss your whole life, which is never not now.\u201d - Eckhart Tolle https://t.co/d5Clj6SWdh",
-        "published_at": "2025-10-30T20:39:00.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/G4L6VPeWgAA4eC0.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/ByronKatie/status/1677690257398018048",
-        "handle": "ByronKatie",
-        "tweet_id": "1677690257398018048",
-        "category": "spirituality",
-        "article_slug": "",
-        "article_headline": "Love is the power. xoxo bk \ud83d\udc9e\n\nJoin me live every M, T, W from 9-10 am PT: https://t.co/FIIYj26ivN.\n\n#theworkofbyronkatie #byronkatie #love #selflove #selfwork #healingjourney #compassion #gratitude #spreadlove https://t.co/zBHn8X8fRJ",
-        "published_at": "2023-07-08T14:45:01.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/F0haZc4X0AED1ay.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/RupertSpira/status/2099468210932228602",
+        "tweet_url": "https://x.com/RupertSpira/status/2132113315405111619",
         "handle": "RupertSpira",
-        "tweet_id": "2099468210932228602",
+        "tweet_id": "2132113315405111619",
         "category": "spirituality",
         "article_slug": "",
-        "article_headline": "https://t.co/h7mr7dnRI9",
-        "published_at": "2026-09-14T12:00:02.000Z",
+        "article_headline": "https://t.co/Mr77Ivl30t",
+        "published_at": "2026-12-13T14:00:01.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HRzHC2KXAAEe1X0.jpg"
+          "https://pbs.twimg.com/media/HX6ZmCRWIAAvj6O.jpg"
         ]
       },
       {
-        "tweet_url": "https://x.com/DandapaniLLC/status/2099876941717286921",
-        "handle": "DandapaniLLC",
-        "tweet_id": "2099876941717286921",
-        "category": "spirituality",
-        "article_slug": "",
-        "article_headline": "https://t.co/yRM6nEJExN",
-        "published_at": "2026-09-15T15:04:11.000Z",
-        "photos": [
-          "https://pbs.twimg.com/media/HSRC8wOXQAAL-g3.jpg"
-        ]
-      },
-      {
-        "tweet_url": "https://x.com/jayshetty/status/2098409997797314971",
+        "tweet_url": "https://x.com/jayshetty/status/2130891557553230160",
         "handle": "JayShetty",
-        "tweet_id": "2098409997797314971",
+        "tweet_id": "2130891557553230160",
         "category": "spirituality",
         "article_slug": "",
-        "article_headline": "Send this to your real ones \u2764\ufe0f https://t.co/AiWYPG1hAU",
-        "published_at": "2026-09-11T13:55:04.000Z",
-        "photos": []
-      },
-      {
-        "tweet_url": "https://x.com/OSHO/status/2015464517367439371",
-        "handle": "Osho",
-        "tweet_id": "2015464517367439371",
-        "category": "spirituality",
-        "article_slug": "",
-        "article_headline": "\ud83d\udcc5 8 weeks. 1 hour per week. Online &amp; live.\nhttps://t.co/VVuT6sE37i \n\nEver feel like joy should come naturally\u2026 but somehow it doesn\u2019t?\n\n\ud83d\udcac \u201cIf joy is a natural, ordinary human experience \u2014 what am I doing that prevents it from happening?\u201d \u2013 Amrito\n\n#OSHO #Joy #Meditation https://t.co/Bsm70INorA",
-        "published_at": "2026-01-25T16:39:21.000Z",
-        "photos": []
-      },
-      {
-        "tweet_url": "https://x.com/BrahmaKumaris/status/2100165382611099694",
-        "handle": "brahmakumaris",
-        "tweet_id": "2100165382611099694",
-        "category": "spirituality",
-        "article_slug": "",
-        "article_headline": "Fear doesn\u2019t disappear because life becomes easier. It fades when we stop believing we have to face life alone.\n\nEvery time you remember God, you remind yourself that there is a Power greater than every problem, wiser than every confusion, and stronger than every fear. Remembrance may not change the",
-        "published_at": "2026-09-16T10:10:21.000Z",
+        "article_headline": "Do you hit an afternoon slump at almost the exact same time every day?\n\nNeuroscientist Andrew Huberman explains what happens in your body when you wake up and what\u2019s behind that midday dip.\nHe walks through how he uses light, movement and rest at different points in the day.\n\nSpotify https://t.co/GD",
+        "published_at": "2026-12-10T05:05:12.000Z",
         "photos": [
-          "https://pbs.twimg.com/media/HSVJRxWa4AACuC9.jpg"
+          "https://pbs.twimg.com/media/HZJylAzXEAEupOo.jpg"
+        ]
+      },
+      {
+        "tweet_url": "https://x.com/BrahmaKumaris/status/2131626582884425882",
+        "handle": "brahmakumaris",
+        "tweet_id": "2131626582884425882",
+        "category": "spirituality",
+        "article_slug": "",
+        "article_headline": "We spend so much of our lives collecting things, achievements, possessions and recognition, believing they will make us feel complete. But the more we accumulate outside, the more we realise that true fulfilment comes from within.\n\nOur real wealth is the purity of our thoughts, the peace in our mind",
+        "published_at": "2026-12-12T05:45:55.000Z",
+        "photos": [
+          "https://pbs.twimg.com/media/HZUPD3ua0AAiq76.jpg"
         ]
       }
     ]
