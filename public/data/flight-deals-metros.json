@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T13:26:11Z",
-  "as_of": "2026-12-16",
+  "generated_at": "2026-12-17T13:26:30Z",
+  "as_of": "2026-12-17",
   "market": "india-metros",
   "band": {
     "id": "in-3wk",
@@ -2458,16 +2458,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-12-08 \u2192 2026-12-28",
-          "dep_date": "2026-12-08",
-          "ret_date": "2026-12-28",
+          "date_range": "2026-12-30 \u2192 2027-01-19",
+          "dep_date": "2026-12-30",
+          "ret_date": "2027-01-19",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1646,
-          "price_max": 2749,
+          "price_min": 1680,
+          "price_max": 2851,
           "cheapest_airline": "Etihad Airways",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-26",
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -2475,26 +2475,26 @@
           "origin_metro": "Washington DC",
           "dest_metro": "Hyderabad",
           "change_vs_prev": {
-            "prev_price_min": 1632,
-            "prev_as_of": "2026-11-16",
-            "delta": -14,
-            "delta_pct": -0.9,
-            "trailing_avg_price_min": 1535,
-            "delta_vs_trailing_avg": -111,
-            "delta_vs_trailing_avg_pct": -7.2
+            "prev_price_min": 1646,
+            "prev_as_of": "2026-11-26",
+            "delta": -34,
+            "delta_pct": -2.1,
+            "trailing_avg_price_min": 1554,
+            "delta_vs_trailing_avg": -126,
+            "delta_vs_trailing_avg_pct": -8.1
           }
         },
         {
-          "date_range": "2027-01-12 \u2192 2027-02-03",
-          "dep_date": "2027-01-12",
-          "ret_date": "2027-02-03",
-          "duration_days": 22,
+          "date_range": "2027-01-26 \u2192 2027-02-15",
+          "dep_date": "2027-01-26",
+          "ret_date": "2027-02-15",
+          "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 850,
-          "price_max": 1049,
-          "cheapest_airline": "Etihad Airways",
+          "price_min": 946,
+          "price_max": 1397,
+          "cheapest_airline": "Emirates",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-26",
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
@@ -2503,13 +2503,13 @@
           "dest_metro": "Hyderabad",
           "cheapest_month": true,
           "change_vs_prev": {
-            "prev_price_min": 875,
-            "prev_as_of": "2026-11-16",
-            "delta": 25,
-            "delta_pct": 2.9,
-            "trailing_avg_price_min": 878,
-            "delta_vs_trailing_avg": 28,
-            "delta_vs_trailing_avg_pct": 3.2
+            "prev_price_min": 850,
+            "prev_as_of": "2026-11-26",
+            "delta": -96,
+            "delta_pct": -11.3,
+            "trailing_avg_price_min": 871,
+            "delta_vs_trailing_avg": -75,
+            "delta_vs_trailing_avg_pct": -8.6
           }
         },
         {
@@ -2518,26 +2518,32 @@
           "ret_date": "2027-03-01",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 850,
-          "price_max": 961,
-          "cheapest_airline": "Etihad Airways",
+          "price_min": 946,
+          "price_max": 1124,
+          "cheapest_airline": "Emirates",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-26",
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
           "route": "IAD-HYD",
           "origin_metro": "Washington DC",
-          "dest_metro": "Hyderabad"
+          "dest_metro": "Hyderabad",
+          "change_vs_prev": {
+            "prev_price_min": 850,
+            "prev_as_of": "2026-11-26",
+            "delta": -96,
+            "delta_pct": -11.3
+          }
         }
       ],
       "cheapest_overall": {
         "year": 2027,
         "month": 1,
         "band": "in-3wk",
-        "duration_days": 22,
-        "price_min": 850,
-        "date_range": "2027-01-12 \u2192 2027-02-03"
+        "duration_days": 20,
+        "price_min": 946,
+        "date_range": "2027-01-26 \u2192 2027-02-15"
       }
     },
     "IAD-CCU": {
@@ -2548,16 +2554,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-12-08 \u2192 2026-12-28",
-          "dep_date": "2026-12-08",
-          "ret_date": "2026-12-28",
+          "date_range": "2026-12-30 \u2192 2027-01-19",
+          "dep_date": "2026-12-30",
+          "ret_date": "2027-01-19",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1924,
-          "price_max": 2507,
+          "price_min": 1805,
+          "price_max": 3164,
           "cheapest_airline": "Etihad Airways",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-27",
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -2565,13 +2571,13 @@
           "origin_metro": "Washington DC",
           "dest_metro": "Kolkata",
           "change_vs_prev": {
-            "prev_price_min": 1835,
-            "prev_as_of": "2026-11-16",
-            "delta": -89,
-            "delta_pct": -4.9,
-            "trailing_avg_price_min": 1713,
-            "delta_vs_trailing_avg": -211,
-            "delta_vs_trailing_avg_pct": -12.3
+            "prev_price_min": 1924,
+            "prev_as_of": "2026-11-27",
+            "delta": 119,
+            "delta_pct": 6.2,
+            "trailing_avg_price_min": 1748,
+            "delta_vs_trailing_avg": -57,
+            "delta_vs_trailing_avg_pct": -3.3
           }
         },
         {
@@ -2580,11 +2586,11 @@
           "ret_date": "2027-02-15",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1034,
-          "price_max": 1415,
-          "cheapest_airline": "Etihad Airways",
+          "price_min": 1049,
+          "price_max": 1446,
+          "cheapest_airline": "Emirates",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-27",
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
@@ -2593,13 +2599,13 @@
           "dest_metro": "Kolkata",
           "cheapest_month": true,
           "change_vs_prev": {
-            "prev_price_min": 1048,
-            "prev_as_of": "2026-11-16",
-            "delta": 14,
-            "delta_pct": 1.3,
-            "trailing_avg_price_min": 1048,
-            "delta_vs_trailing_avg": 14,
-            "delta_vs_trailing_avg_pct": 1.3
+            "prev_price_min": 1034,
+            "prev_as_of": "2026-11-27",
+            "delta": -15,
+            "delta_pct": -1.5,
+            "trailing_avg_price_min": 1044,
+            "delta_vs_trailing_avg": -4,
+            "delta_vs_trailing_avg_pct": -0.4
           }
         },
         {
@@ -2608,17 +2614,23 @@
           "ret_date": "2027-03-01",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1034,
-          "price_max": 1101,
-          "cheapest_airline": "Etihad Airways",
+          "price_min": 1049,
+          "price_max": 1084,
+          "cheapest_airline": "Emirates",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-27",
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
           "route": "IAD-CCU",
           "origin_metro": "Washington DC",
-          "dest_metro": "Kolkata"
+          "dest_metro": "Kolkata",
+          "change_vs_prev": {
+            "prev_price_min": 1034,
+            "prev_as_of": "2026-11-27",
+            "delta": -15,
+            "delta_pct": -1.5
+          }
         }
       ],
       "cheapest_overall": {
@@ -2626,7 +2638,7 @@
         "month": 1,
         "band": "in-3wk",
         "duration_days": 20,
-        "price_min": 1034,
+        "price_min": 1049,
         "date_range": "2027-01-26 \u2192 2027-02-15"
       }
     },
@@ -2638,16 +2650,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-12-24 \u2192 2027-01-15",
-          "dep_date": "2026-12-24",
-          "ret_date": "2027-01-15",
-          "duration_days": 22,
+          "date_range": "2026-12-30 \u2192 2027-01-19",
+          "dep_date": "2026-12-30",
+          "ret_date": "2027-01-19",
+          "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1915,
-          "price_max": 2476,
+          "price_min": 1638,
+          "price_max": 2667,
           "cheapest_airline": "KLM",
           "num_samples": 4,
-          "fetched_as_of": "2026-11-27",
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -2655,41 +2667,40 @@
           "origin_metro": "Atlanta",
           "dest_metro": "Mumbai",
           "change_vs_prev": {
-            "prev_price_min": 1812,
-            "prev_as_of": "2026-11-17",
-            "delta": -103,
-            "delta_pct": -5.7,
-            "trailing_avg_price_min": 1897,
-            "delta_vs_trailing_avg": -18,
-            "delta_vs_trailing_avg_pct": -1.0
+            "prev_price_min": 1915,
+            "prev_as_of": "2026-11-27",
+            "delta": 277,
+            "delta_pct": 14.5,
+            "trailing_avg_price_min": 1900,
+            "delta_vs_trailing_avg": 262,
+            "delta_vs_trailing_avg_pct": 13.8
           }
         },
         {
-          "date_range": "2027-01-26 \u2192 2027-02-17",
+          "date_range": "2027-01-26 \u2192 2027-02-15",
           "dep_date": "2027-01-26",
-          "ret_date": "2027-02-17",
-          "duration_days": 22,
+          "ret_date": "2027-02-15",
+          "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 989,
-          "price_max": 1404,
-          "cheapest_airline": "KLM",
-          "num_samples": 4,
-          "fetched_as_of": "2026-11-27",
+          "price_min": 1094,
+          "price_max": 1412,
+          "cheapest_airline": "Delta Air Lines",
+          "num_samples": 2,
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
           "route": "ATL-BOM",
           "origin_metro": "Atlanta",
           "dest_metro": "Mumbai",
-          "cheapest_month": true,
           "change_vs_prev": {
-            "prev_price_min": 1045,
-            "prev_as_of": "2026-11-17",
-            "delta": 56,
-            "delta_pct": 5.4,
-            "trailing_avg_price_min": 1113,
-            "delta_vs_trailing_avg": 124,
-            "delta_vs_trailing_avg_pct": 11.1
+            "prev_price_min": 989,
+            "prev_as_of": "2026-11-27",
+            "delta": -105,
+            "delta_pct": -10.6,
+            "trailing_avg_price_min": 1082,
+            "delta_vs_trailing_avg": -12,
+            "delta_vs_trailing_avg_pct": -1.1
           }
         },
         {
@@ -2698,26 +2709,33 @@
           "ret_date": "2027-03-01",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1042,
-          "price_max": 1042,
+          "price_min": 1069,
+          "price_max": 1069,
           "cheapest_airline": "Delta Air Lines",
           "num_samples": 1,
-          "fetched_as_of": "2026-11-27",
+          "fetched_as_of": "2026-12-17",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
           "route": "ATL-BOM",
           "origin_metro": "Atlanta",
-          "dest_metro": "Mumbai"
+          "dest_metro": "Mumbai",
+          "cheapest_month": true,
+          "change_vs_prev": {
+            "prev_price_min": 1042,
+            "prev_as_of": "2026-11-27",
+            "delta": -27,
+            "delta_pct": -2.6
+          }
         }
       ],
       "cheapest_overall": {
         "year": 2027,
-        "month": 1,
+        "month": 2,
         "band": "in-3wk",
-        "duration_days": 22,
-        "price_min": 989,
-        "date_range": "2027-01-26 \u2192 2027-02-17"
+        "duration_days": 20,
+        "price_min": 1069,
+        "date_range": "2027-02-09 \u2192 2027-03-01"
       }
     },
     "ATL-BLR": {
@@ -3323,19 +3341,35 @@
   },
   "biggest_drops": [
     {
-      "route": "ATL-HYD",
+      "route": "ATL-BOM",
       "origin_metro": "Atlanta",
-      "dest_metro": "Hyderabad",
+      "dest_metro": "Mumbai",
       "year": 2026,
       "month": 12,
       "band": "in-3wk",
-      "duration_days": 22,
-      "date_range": "2026-12-30 \u2192 2027-01-21",
-      "was": 2078,
-      "now": 1486,
-      "drop_abs": 592,
-      "drop_pct": 28.5,
-      "baseline_as_of": "2026-11-28",
+      "duration_days": 20,
+      "date_range": "2026-12-30 \u2192 2027-01-19",
+      "was": 1915,
+      "now": 1638,
+      "drop_abs": 277,
+      "drop_pct": 14.5,
+      "baseline_as_of": "2026-11-27",
+      "cheapest_airline": "KLM"
+    },
+    {
+      "route": "IAD-CCU",
+      "origin_metro": "Washington DC",
+      "dest_metro": "Kolkata",
+      "year": 2026,
+      "month": 12,
+      "band": "in-3wk",
+      "duration_days": 20,
+      "date_range": "2026-12-30 \u2192 2027-01-19",
+      "was": 1924,
+      "now": 1805,
+      "drop_abs": 119,
+      "drop_pct": 6.2,
+      "baseline_as_of": "2026-11-27",
       "cheapest_airline": "Etihad Airways"
     }
   ],
@@ -3436,6 +3470,6 @@
   },
   "cadence": "weekly",
   "indicative": true,
-  "fetched_as_of_oldest": "2026-11-26",
-  "fetched_as_of_newest": "2026-12-16"
+  "fetched_as_of_oldest": "2026-11-27",
+  "fetched_as_of_newest": "2026-12-17"
 }
