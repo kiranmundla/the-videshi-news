@@ -16,6 +16,7 @@ import SectionRule from "@/components/SectionRule";
 import MovieRatingsCard from "@/components/MovieRatingsCard";
 import MatchScorecard from "@/components/MatchScorecard";
 import KeyDatesBox from "@/components/KeyDatesBox";
+import ReaderImpactBox from "@/components/ReaderImpactBox";
 import HowToBox from "@/components/HowToBox";
 import ChecklistCard from "@/components/ChecklistCard";
 import PriceCompareTable from "@/components/PriceCompareTable";
@@ -491,12 +492,31 @@ export default function ArticlePage() {
     setArticle(undefined);
     setRelated([]);
 
+    // Related rail: prefer the subject-matched list baked into the
+    // static article JSON by prebuild-feeds (related_coverage
+    // .qualifies); fall back to the runtime category+recency query
+    // only when the article carries no baked list or it is empty.
+    let bakedRelated: Article[] | null = null;
+    const loadRelated = async (a: Article) => {
+      if (a.related_articles && a.related_articles.length > 0) {
+        bakedRelated = a.related_articles;
+        if (!cancelled) setRelated(a.related_articles);
+        return;
+      }
+      try {
+        const rel = await getRelatedArticles(a.slug, a.category, 3);
+        // Don't let a late fallback overwrite a baked list that
+        // arrived from the static JSON in the meantime.
+        if (!cancelled && !bakedRelated) setRelated(rel);
+      } catch {}
+    };
+
     // Fallback: original Supabase fetch
     const fetchFromSupabase = async () => {
       const a = await getArticleBySlug(slug);
       if (cancelled) return;
       setArticle(a ?? null);
-      if (a) setRelated(await getRelatedArticles(a.slug, a.category, 3));
+      if (a) await loadRelated(a);
       window.scrollTo(0, 0);
     };
 
@@ -510,10 +530,7 @@ export default function ArticlePage() {
         if (cancelled || shown) return;
         shown = true;
         setArticle(a);
-        try {
-          const rel = await getRelatedArticles(a.slug, a.category, 3);
-          if (!cancelled) setRelated(rel);
-        } catch {}
+        await loadRelated(a);
         window.scrollTo(0, 0);
       })
       .catch(() => {});
@@ -526,10 +543,7 @@ export default function ArticlePage() {
       }
       shown = true;
       setArticle(a);
-      try {
-        const rel = await getRelatedArticles(a.slug, a.category, 3);
-        if (!cancelled) setRelated(rel);
-      } catch {}
+      await loadRelated(a);
       window.scrollTo(0, 0);
     }).catch(() => {});
 
@@ -957,6 +971,15 @@ export default function ArticlePage() {
             );
           })()}
         </div>
+
+        {/* Reader-impact box: renders the article's diaspora_angle.
+            Skipped for legacy block-format bodies — their parser
+            already renders an nri_angle block inline. */}
+        {!tryParseBlocks(article.body) && (
+          <div className="max-w-4xl mx-auto">
+            <ReaderImpactBox text={article.nri_angle} />
+          </div>
+        )}
 
         {article.sources && article.sources.length > 0 && (() => {
           const getDomain = (url: string) => {

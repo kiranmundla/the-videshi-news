@@ -147,7 +147,8 @@ P2_COLS = (
     "is_featured,published_at,event_at,created_at,sources,diaspora_angle,tags,"
     "image_url,image_attribution,image_caption,gallery_images,social_embeds,score_total,"
     "newsworthiness,diaspora_impact,prominence,article_type,"
-    "google_cluster_size,signal_count,focal_x,focal_y,llm_score,data_cards"
+    "google_cluster_size,signal_count,focal_x,focal_y,llm_score,data_cards,"
+    "topic_id,image_entities"
 )
 # Lightweight version without body (for homepage/category feeds where body is stripped anyway)
 P2_COLS_NO_BODY = (
@@ -155,7 +156,8 @@ P2_COLS_NO_BODY = (
     "is_featured,published_at,event_at,created_at,sources,diaspora_angle,tags,"
     "image_url,image_attribution,image_caption,gallery_images,social_embeds,score_total,"
     "newsworthiness,diaspora_impact,prominence,article_type,"
-    "google_cluster_size,signal_count,focal_x,focal_y,llm_score,data_cards"
+    "google_cluster_size,signal_count,focal_x,focal_y,llm_score,data_cards,"
+    "topic_id,image_entities"
 )
 
 # Homepage section config (mirrors Index.tsx constants)
@@ -473,6 +475,185 @@ def article_without_body(a: dict) -> dict:
     out = {k: v for k, v in a.items() if k != "body"}
     out.pop("embed_captions", None)  # only the article page renders embeds
     out["reading_time"] = reading_time
+    return out
+
+
+# ── Subject-based related articles (baked into article JSONs) ────────
+# The ArticlePage bottom "Read More" rail used to be fed at runtime by
+# getRelatedArticles() = same category + recency only, while the strict
+# subject/intent relevance filter (related_coverage.qualifies) was only
+# applied to the in-body block baked at insert time — a split brain
+# (enrichment audit 2026-12-16, §4). Fix: run the SAME selection the
+# insert-time path runs (related_coverage.find_related's candidate
+# gathering + ranking + qualifies() filter, thresholds untouched) at
+# feed-build time over the already-fetched article pool, and bake the
+# surviving articles into each article JSON as `related_articles`
+# (same stub shape as homepage-feed entries). The frontend renders the
+# baked list and falls back to the runtime category+recency query only
+# when the baked list is empty/missing (older JSONs not yet rebuilt).
+
+_RELATED_DAYS = 14        # candidate window, mirrors find_related(days=14)
+_RELATED_LIMIT = 3        # mirrors find_related(limit=3)
+_RELATED_EVAL_POOL = 12   # mirrors related_coverage._EVAL_POOL
+
+
+def _related_token_df(pool_rows: list[dict]):
+    """(df, n) headline-token document frequency over the last
+    _RELATED_DAYS of published headlines — the same table
+    related_coverage._token_df() builds from the DB, computed here
+    from the pool this run already fetched. Passed into qualifies()
+    via its df/df_n injection point."""
+    import related_coverage as rc
+    cutoff = (datetime.now(timezone.utc)
+              - timedelta(days=_RELATED_DAYS)).isoformat()
+    df: dict[str, int] = {}
+    n = 0
+    for r in pool_rows:
+        if (r.get("published_at") or "") >= cutoff:
+            n += 1
+            for t in rc.headline_tokens(r.get("headline")):
+                df[t] = df.get(t, 0) + 1
+    return df, n
+
+
+def compute_related_stubs(source_rows: list[dict], pool_rows: list[dict],
+                          full_by_id: dict, story_by_article: dict,
+                          articles_by_storyline: dict,
+                          stub_by_id: dict) -> dict:
+    """{source_article_id: [stub, ...]} — subject-matched related
+    articles for each source row, selected exactly as
+    related_coverage.find_related selects them (storyline > shared
+    tags > same category > recency ranking over a tag/category
+    candidate pool, then the qualifies() hard filter; fewer than the
+    limit — including zero — when fewer qualify, never backfilled).
+
+    source_rows: full DB rows (with body) for the articles being baked.
+    pool_rows: lightweight DB rows for ALL published articles.
+    full_by_id: id -> full DB row, used for shortlisted candidates when
+    available (the filter reads body-derived context); candidates not
+    present fall back to their lightweight pool row.
+    stub_by_id: id -> baked article stub (article_without_body shape).
+    """
+    import related_coverage as rc
+
+    since = (datetime.now(timezone.utc)
+             - timedelta(days=_RELATED_DAYS)).isoformat()
+    recent_pool = [r for r in pool_rows
+                   if (r.get("published_at") or "") >= since]
+    by_tag: dict[str, list[dict]] = {}
+    by_cat: dict[str, list[dict]] = {}
+    for r in recent_pool:  # pool arrives newest-first; order preserved
+        for t in (r.get("tags") or []):
+            if t:
+                by_tag.setdefault(t.lower(), []).append(r)
+        by_cat.setdefault(r.get("category") or "", []).append(r)
+
+    df, df_n = _related_token_df(pool_rows)
+
+    # Memoize the filter's per-article key extraction for this run.
+    # qualifies() re-derives _entity_keys/_strong_tokens for every pair
+    # it tests; both are pure functions of (article, df table), so
+    # caching them by article id changes speed only, never verdicts.
+    _orig_keys, _orig_strong = rc._entity_keys, rc._strong_tokens
+    _key_cache: dict[str, tuple] = {}
+    _strong_cache: dict[str, set] = {}
+
+    def _cached_keys(article, df=None, df_n=0):
+        k = article.get("id")
+        if k is None:
+            return _orig_keys(article, df=df, df_n=df_n)
+        if k not in _key_cache:
+            _key_cache[k] = _orig_keys(article, df=df, df_n=df_n)
+        return _key_cache[k]
+
+    def _cached_strong(article, df_, n):
+        k = article.get("id")
+        if k is None:
+            return _orig_strong(article, df_, n)
+        if k not in _strong_cache:
+            _strong_cache[k] = _orig_strong(article, df_, n)
+        return _strong_cache[k]
+
+    rc._entity_keys = _cached_keys
+    rc._strong_tokens = _cached_strong
+    try:
+        return _compute_related_stubs(source_rows, recent_pool, by_tag,
+                                      by_cat, full_by_id, story_by_article,
+                                      articles_by_storyline, stub_by_id,
+                                      df, df_n)
+    finally:
+        rc._entity_keys = _orig_keys
+        rc._strong_tokens = _orig_strong
+
+
+def _compute_related_stubs(source_rows: list[dict], recent_pool: list[dict],
+                           by_tag: dict, by_cat: dict, full_by_id: dict,
+                           story_by_article: dict,
+                           articles_by_storyline: dict, stub_by_id: dict,
+                           df, df_n) -> dict:
+    import related_coverage as rc
+
+    out: dict[str, list[dict]] = {}
+    for src in source_rows:
+        src_id = src.get("id")
+        if not src_id:
+            continue
+        category = src.get("category")
+        tags = [t for t in (src.get("tags") or []) if t]
+        tag_set = {t.lower() for t in tags}
+
+        my_storylines = story_by_article.get(src_id, set())
+        storyline_ids = set()
+        for sid in my_storylines:
+            storyline_ids |= articles_by_storyline.get(sid, set())
+        storyline_ids.discard(src_id)
+
+        # Candidate gathering — mirrors find_related steps 2+3.
+        candidates: dict[str, dict] = {}
+        for t in list(tag_set)[:6]:
+            for r in by_tag.get(t, [])[:10]:
+                if r["id"] != src_id:
+                    candidates[r["id"]] = r
+        for r in by_cat.get(category or "", [])[:30]:
+            if r["id"] != src_id:
+                candidates.setdefault(r["id"], r)
+        if not candidates:
+            out[src_id] = []
+            continue
+
+        # Ranking — mirrors find_related step 4 pre-filter scoring.
+        scored = []
+        for c in candidates.values():
+            score = 0
+            if c["id"] in storyline_ids:
+                score += 100
+            ctags = {(t or "").lower() for t in (c.get("tags") or [])}
+            score += 10 * len(tag_set & ctags)
+            if (c.get("category") or "") == (category or ""):
+                score += 5
+            scored.append((score, c.get("published_at") or "", c))
+        scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+
+        shortlist = [c for _, _, c in scored[:_RELATED_EVAL_POOL]]
+        seen_ids = {c["id"] for c in shortlist}
+        for _, _, c in scored[_RELATED_EVAL_POOL:]:
+            if c["id"] in storyline_ids and c["id"] not in seen_ids:
+                shortlist.append(c)
+                seen_ids.add(c["id"])
+
+        picked = []
+        for c in shortlist:
+            cand = full_by_id.get(c["id"], c)
+            ok, _route = rc.qualifies(
+                src, cand, df=df, df_n=df_n,
+                same_storyline=c["id"] in storyline_ids)
+            if ok:
+                stub = stub_by_id.get(c["id"])
+                if stub is not None:
+                    picked.append(stub)
+            if len(picked) >= _RELATED_LIMIT:
+                break
+        out[src_id] = picked
     return out
 
 
@@ -1032,14 +1213,48 @@ def main():
     stale_ids = select_stale_article_ids(fetch_article_stamps(url, key),
                                          ARTICLES_DIR, recent_ids)
     stale_n = 0
+    bake_raw = list(recent_raw)  # full DB rows behind recent_articles
     if stale_ids:
         print(f"  Fetching {len(stale_ids)} older articles edited since their JSON was written (or JSON missing)...")
         stale_rows = fetch_articles_by_ids(url, key, stale_ids)
         stale_articles = [map_row(r) for r in stale_rows]
         stale_n = len(stale_articles)
         recent_articles = recent_articles + stale_articles
+        bake_raw += stale_rows
 
     print(f"  Building article JSONs ({recent_n} recent + {stale_n} stale-updated)...")
+
+    # Bake subject-based related articles into each article JSON (see
+    # compute_related_stubs). Best-effort: on any failure the JSONs ship
+    # without the field and the frontend falls back to its runtime
+    # category+recency rail.
+    try:
+        story_rows = fetch_table(url, key, "storyline_articles",
+                                 order="article_id.asc",
+                                 select="article_id,storyline_id")
+        story_by_article: dict[str, set] = {}
+        articles_by_storyline: dict[str, set] = {}
+        for sr in story_rows:
+            aid, sid = sr.get("article_id"), sr.get("storyline_id")
+            if aid and sid:
+                story_by_article.setdefault(aid, set()).add(sid)
+                articles_by_storyline.setdefault(sid, set()).add(aid)
+        full_by_id = {r["id"]: r for r in bake_raw}
+        stub_by_id = {a["id"]: article_without_body(a) for a in articles}
+        related_map = compute_related_stubs(
+            bake_raw, raw_rows, full_by_id, story_by_article,
+            articles_by_storyline, stub_by_id)
+        n_rel = 0
+        for a in recent_articles:
+            rel = related_map.get(a["id"])
+            if rel is not None:
+                a["related_articles"] = rel
+                if rel:
+                    n_rel += 1
+        print(f"  ✓ related_articles baked "
+              f"({n_rel}/{len(recent_articles)} articles with >=1 subject-matched link)")
+    except Exception as e:
+        print(f"  WARN: related_articles bake failed: {e}")
 
     # Track all known slugs (from the full lightweight fetch) for stale cleanup
     all_slugs = set()

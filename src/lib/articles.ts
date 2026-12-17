@@ -40,6 +40,10 @@ export type Article = {
   reactions?: Record<string, number> | null;
   data_cards?: any[] | null;
   article_type?: string | null;
+  // Subject-matched related articles baked into the static article JSON
+  // by prebuild-feeds (related_coverage.qualifies). Absent on the
+  // Supabase mapRow path and on JSONs baked before the field existed.
+  related_articles?: Article[] | null;
 };
 
 type P2Row = {
