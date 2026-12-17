@@ -1,0 +1,35 @@
+{
+  "hook_line": "GOOGLE TO PAY RECORD $1 BILLION IN FTC SETTLEMENT OVER CHILDREN'S AI ACCESS",
+  "hook_stat": {
+    "big": "$1 billion",
+    "eyebrow": "THE PRICE TAG",
+    "sub": "Largest penalty ever obtained for a violation of the Children's Online Privacy Protection Rule"
+  },
+  "stats": [
+    {
+      "big": "Under 13",
+      "label": "Children who had Gemini and Gemini-powered search turned on by default without parental consent"
+    },
+    {
+      "big": "May 2025",
+      "label": "When the FTC complaint says Google pushed out the same version of Gemini it deployed to teens, without additional safeguards"
+    },
+    {
+      "big": "K-12",
+      "label": "School administrators will be able to choose a Search version without AI Overviews, AI Mode or Lens"
+    }
+  ],
+  "diaspora_bullets": [
+    "Parents can turn Gemini on and off and get a Search version for under-13s with no AI chatbot modes",
+    "Google must delete children's personal information collected through Gemini unless consent is obtained"
+  ],
+  "key_entities": [
+    "Google",
+    "Federal Trade Commission",
+    "Gemini"
+  ],
+  "news_summary": "Google will pay a record $1 billion to settle FTC charges that it turned its Gemini chatbot and Gemini-powered search on by default for children under 13 without parental consent.",
+  "payoff": "For parents, the settlement creates a specific right that did not exist before: a Search experience for a child under 13 with no AI chatbot mode, and a switch to turn Gemini off.",
+  "versus": "",
+  "story_mood": "tense"
+}

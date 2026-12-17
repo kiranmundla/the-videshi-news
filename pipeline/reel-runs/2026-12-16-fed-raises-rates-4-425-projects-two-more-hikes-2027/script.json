@@ -1,0 +1,34 @@
+{
+  "hook_line": "FED RAISES RATES TO 4%-4.25% AND PROJECTS TWO MORE HIKES IN 2027",
+  "hook_stat": {
+    "big": "4%-4.25%",
+    "eyebrow": "BY THE NUMBERS",
+    "sub": "New federal funds target range after a quarter-point hike on December 9"
+  },
+  "stats": [
+    {
+      "big": "12-0",
+      "label": "Unanimous FOMC vote for the December 9 increase"
+    },
+    {
+      "big": "4.6%",
+      "label": "Median expected funds rate by the end of 2027, up from 4.1% projected in September"
+    },
+    {
+      "big": "2.7%",
+      "label": "Forecast for core inflation in 2027, raised from 2.5% in September"
+    }
+  ],
+  "diaspora_bullets": [
+    "For borrowers, US loan and card rates stay higher for longer",
+    "The committee next meets on January 26-27, 2027"
+  ],
+  "key_entities": [
+    "Federal Reserve",
+    "Federal Open Market Committee"
+  ],
+  "news_summary": "The Federal Reserve raised its benchmark rate by a quarter point on December 9, 2026, to a target range of 4% to 4.25%, in a unanimous 12-0 vote, and officials now project two more quarter-point hikes in 2027.",
+  "payoff": "For borrowers, the practical effect is that US loan and card rates stay higher for longer.",
+  "versus": "",
+  "story_mood": "tense"
+}

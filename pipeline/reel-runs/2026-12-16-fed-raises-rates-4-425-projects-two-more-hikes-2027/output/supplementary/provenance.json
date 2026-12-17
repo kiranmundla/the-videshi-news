@@ -1,0 +1,112 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "fed-raises-rates-4-425-projects-two-more-hikes-2027",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Federal Reserve",
+    "Federal Open Market Committee",
+    "Markets Finance"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "category label: 'Markets Finance' is this article's category name, not a picture subject"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 04.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 05.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 06.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 07.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen 03.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester 01.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Janet Yellen 22.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "blocklist: this file is on the entity's corpus blocklist \u2014 proven wrong for 'Federal Reserve' in a prior run"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Janet Yellen 23.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "blocklist: this file is on the entity's corpus blocklist \u2014 proven wrong for 'Federal Reserve' in a prior run"
+    },
+    {
+      "candidate": "File:Federal Open Market Committee (FOMC) in Washington DC April 26-27, 2016.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q2289022)",
+      "verdict": "USED (news)",
+      "reason": "3000x2000, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "federal-open-market-committee-fomc-in-washin",
+      "path": "federal-open-market-committee-fomc-in-washin.jpg",
+      "size": [
+        3000,
+        2000
+      ],
+      "role": "establishing",
+      "subject": "Federal Open Market Committee (FOMC) participants gather at the Marriner S. Eccles Building in Washington, D.C., for a two-day meeting held on April 26-27, 2016.",
+      "route": "identity \u2014 Wikidata P18 (Q2289022)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Federal_Open_Market_Committee_(FOMC)_in_Washington_DC_April_26-27,_2016.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Federal_Open_Market_Committee_%28FOMC%29_in_Washington_DC_April_26-27%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "Federalreserve",
+      "entity": "Federal Open Market Committee",
+      "entity_type": "other",
+      "entity_aliases": [
+        "FOMC",
+        "Federal Open Market Committee"
+      ]
+    }
+  ]
+}

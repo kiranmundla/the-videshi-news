@@ -1,0 +1,64 @@
+[
+  {
+    "id": "fae49a61-10b1-42fd-81a2-d0b7b72b06ff",
+    "headline": "Indian Green Card Holder Charged With Smuggling Five People Into US",
+    "slug": "indian-national-hiteshkumar-patel-charged-smuggling-new-jersey",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the exact dates of the alleged smuggling incidents rather than using approximate terms like 'between January 2023 and March 2024.' This will provide readers with a clearer understanding of the timeframe involved.",
+        "Include more details about the charges against Patel, such as the specific penalties associated with each count of alien smuggling, to give readers a better understanding of the potential consequences he faces if convicted.",
+        "Provide context on the broader implications of this case, such as how it fits into current immigration enforcement trends or any recent changes in immigration policy that may relate to smuggling cases."
+      ],
+      "embed_opportunities": [
+        "Embed the official Justice Department press release regarding the indictment to provide readers with direct access to the source of the information."
+      ]
+    }
+  },
+  {
+    "id": "5a114f9c-1e0e-44e4-95fe-6ad0f5c5def6",
+    "headline": "Modi's Canada Visit Seals Trade Pact and 21 Agreements",
+    "slug": "modi-canada-visit-new-era-21-agreements-cepa",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline and specific details of the agreements made during the visit. For example, include what specific sectors the 21 agreements cover and any immediate actions or deadlines associated with them.",
+        "Provide context on the significance of the US$50 billion trade target. Explain what this means in terms of current trade volume and how this target compares to previous years.",
+        "Include quotes from both Prime Ministers to provide a more personal touch and insight into their perspectives on the agreements.",
+        "Mention any potential challenges or criticisms regarding the agreements or the visit, as this would provide a more balanced view of the situation."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet from the Prime Minister's Office announcing the agreements or a summary of the key points discussed during the visit."
+      ]
+    }
+  },
+  {
+    "id": "911a4221-9fbd-40b1-89c7-b8583ce05fbb",
+    "headline": "EU Leaders Ask India to Press Russia Toward Peace in Ukraine",
+    "slug": "eu-costa-kallas-india-press-russia-ukraine-peace",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the date of the meeting between EU leaders and Prime Minister Modi, as the article states 'Wednesday, December 16, 2026,' which is a future date and may confuse readers. Ensure the date is accurate and reflects the correct timeline.",
+        "Provide more context on the significance of the free trade agreement and maritime security pact signed on the same day. Explain how these agreements may impact India-EU relations and what specific benefits they entail for both parties.",
+        "Include quotes or statements from Prime Minister Modi or other Indian officials to balance the article and provide a more comprehensive view of India's stance on the situation in Ukraine.",
+        "Add a brief background on the ongoing conflict in Ukraine to give readers context about why the EU is urging India to take a more active role in peace efforts."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet or statement from the European Council or the European Commission regarding the meeting or the agreements signed, which would provide official context and enhance credibility."
+      ]
+    }
+  }
+]

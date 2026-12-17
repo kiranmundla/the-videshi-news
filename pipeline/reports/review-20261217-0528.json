@@ -1,0 +1,81 @@
+[
+  {
+    "id": "c1a0526c-fdc5-454c-a181-2a11a34f132b",
+    "headline": "BCCI Restores Jansen's \u20b97 Crore Fee to Punjab Kings' Auction Purse",
+    "slug": "bcci-restores-jansen-fee-punjab-kings-ipl-auction",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying the exact date of the IPL mini-auction instead of just mentioning 'Wednesday, December 16'\u2014this could be misleading if the article is published after that date.",
+        "Include a brief explanation of the implications of Jansen's retirement on the Punjab Kings' strategy for the auction, such as potential player targets or how they plan to utilize the additional funds.",
+        "Add a quote from a BCCI official or another franchise owner to provide a broader perspective on the decision to restore the fee, enhancing the article's completeness."
+      ],
+      "embed_opportunities": [
+        "Embed the official BCCI tweet announcing the restoration of the fee to provide readers with direct access to the source and enhance credibility."
+      ]
+    }
+  },
+  {
+    "id": "20af35ee-aae3-415b-91f3-418a267d8b5e",
+    "headline": "New Turtle Species From the End of the Dinosaur Era Identified in Karnataka",
+    "slug": "gokakelys-eos-turtle-fossil-karnataka",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of the discovery by specifying when the fossil was found and when the research team began their work, as this would provide context for the publication date of the study.",
+        "Include more details about the significance of Gokakelys eos in the context of paleontological research, such as its evolutionary implications or what it reveals about the ecosystem during the time it lived.",
+        "Correct the repetition of the sentence about the skull being 2.6 inches long, as it appears twice in the article. This will enhance clarity and reduce redundancy."
+      ],
+      "embed_opportunities": [
+        "Embed the official publication link to the Journal of Vertebrate Paleontology for readers who want to explore the research further."
+      ]
+    }
+  },
+  {
+    "id": "0eacc5f5-fbea-457e-9475-6d6bbca8659d",
+    "headline": "Apple Delays Watch AI Features That Summarise Nearby Conversations",
+    "slug": "apple-delays-watch-ai-siri-recap-live-rewind-privacy",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Provide a specific timeline for when Apple plans to address the concerns and potentially release the features. This could include a rough estimate of when users might expect updates or a public statement from Apple regarding the timeline.",
+        "Clarify the implications of the privacy concerns raised by legal experts. Include specific examples of what recording-consent laws entail and how they might affect the use of these features in different states.",
+        "Include a brief explanation of what the Secure Enclave architecture is and how it contributes to user privacy, as this may help readers understand the technical aspects and reassure them about the safety of their data.",
+        "Add a quote from a privacy advocate or legal expert to provide a more balanced view of the concerns surrounding these features, which would enhance the article's depth and credibility."
+      ],
+      "embed_opportunities": [
+        "Embed the official Apple statement regarding the delay and privacy concerns, if available, to provide readers with direct access to the company's communication."
+      ]
+    }
+  },
+  {
+    "id": "4ca91d97-5cc1-4fa6-b981-3a296bd44c4c",
+    "headline": "Air India's First A350-1000 Circles the Taj Mahal on Commemorative Flight",
+    "slug": "air-india-first-a350-1000-taj-mahal-commemorative-flight",
+    "category": "travel",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Air India\u2019s first Airbus A350-1000 circled the monument at 3,850 feet during its\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the date mentioned in the article; it states 'as of December 16, 2026,' which seems to be an error since the flight occurred on December 15, 2023. This could confuse readers about the timeline of events.",
+        "Include specific details about the aircraft's features or technology that make it noteworthy, such as fuel efficiency or passenger comfort, to provide readers with a clearer understanding of why this aircraft is significant.",
+        "Add a quote from Air India's CEO or another official to provide a personal touch and enhance the article's credibility and engagement."
+      ],
+      "embed_opportunities": [
+        "Embed the official Air India tweet announcing the flight to provide readers with direct access to the airline's communication and any additional visuals or information they may have shared."
+      ]
+    }
+  }
+]

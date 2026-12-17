@@ -1,0 +1,86 @@
+[
+  {
+    "id": "0714f19d-d302-4c89-9bbc-4dbcfbf1eee0",
+    "headline": "OpenAI Executives Discuss Late-February Filing for a Possible Spring IPO",
+    "slug": "openai-executives-discuss-february-filing-spring-ipo",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying the exact date in late February when the IPO filing might be made public, if available, to enhance timeliness and clarity.",
+        "Include a brief explanation of what a confidential IPO filing entails and its implications for investors, which would provide completeness and context for readers unfamiliar with the process.",
+        "Ensure that the attribution is consistent throughout the article; for instance, clarify which information comes from which source to avoid confusion, especially since multiple sources are cited."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet from OpenAI or a relevant financial news outlet discussing the potential IPO to provide readers with direct access to primary information."
+      ]
+    }
+  },
+  {
+    "id": "b02272e9-3ce7-4c2e-a18f-28ddf96cf33a",
+    "headline": "India Condemns Shelling of UN Post in Syria That Killed Nepali Peacekeepers",
+    "slug": "india-condemns-shelling-un-post-syria-nepali-peacekeepers-undof",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying the date of the attack as December 16, 2026, at the beginning of the article to avoid confusion, as the date is mentioned later in the text.",
+        "Include a direct quote from the UN Secretary-General Antonio Guterres regarding the incident to enhance attribution and provide authoritative context.",
+        "Add more details about the UN Security Council Resolution 2589 mentioned, such as its key provisions or implications for accountability, to provide readers with a clearer understanding of the call for investigation.",
+        "Ensure the article consistently uses the term 'Nepali' instead of 'Nepalese' for uniformity and accuracy, as 'Nepali' is the more commonly accepted term in contemporary usage."
+      ],
+      "embed_opportunities": [
+        "Embed the official UN statement or tweet regarding the incident to provide readers with direct access to authoritative information."
+      ]
+    }
+  },
+  {
+    "id": "0b88d5d7-bf16-4c19-bda8-4935221ab207",
+    "headline": "Three India-Backed Shorts Reach Oscars Shortlist as Features Miss Out",
+    "slug": "india-backed-shorts-oscars-99th-shortlist-we-were-here-dragon-letter-getar-hero",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying that the final nominations for the Oscars will be announced on January 21, 2027, and the ceremony will take place on March 14, 2027, to avoid confusion about the dates.",
+        "Provide more context about the significance of the Oscars for Indian cinema, especially regarding the absence of Indian films in the International Feature Film category, to enhance completeness.",
+        "Correct the phrasing in the section about Priyanka Chopra Jonas's Instagram post for clarity, ensuring it reads smoothly and accurately reflects her excitement about the shortlist."
+      ],
+      "embed_opportunities": [
+        "Embed the official Oscars Twitter announcement regarding the shortlist to provide readers with direct access to the source of the news."
+      ]
+    }
+  },
+  {
+    "id": "76ab7e17-814e-4dee-a9c3-206e5916a79e",
+    "headline": "Rohit Sharma's 179 Powers India to 96-Run Win, Series Level at 1-1",
+    "slug": "rohit-sharma-179-india-beat-sri-lanka-96-runs-second-odi",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image",
+      "Two embeds clustered within 200 chars of each other",
+      "Inline caption names venue 'WACA Ground' not supported by the image file name (2015_CWC_I_v_UAE_02-28_Sharma_%2801%29_%28cropped%29.JPG\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by explicitly stating the date of the match in the opening paragraph to enhance clarity for readers unfamiliar with the series schedule.",
+        "Provide more context on the significance of Rohit Sharma's performance, such as how it impacts his career statistics or the team's standing in the series, to give readers a deeper understanding of the match's importance.",
+        "Ensure that all statistics mentioned, such as the number of runs scored and partnerships, are consistently attributed to reliable sources, especially when referencing player performances, to enhance accuracy.",
+        "Reorganize the content to improve flow by grouping related information together, such as all details about Rohit Sharma's innings in one section and the Sri Lankan chase in another, to enhance readability."
+      ],
+      "embed_opportunities": [
+        "Embed a video highlight reel of Rohit Sharma's innings to provide visual context and engagement for readers."
+      ]
+    }
+  }
+]

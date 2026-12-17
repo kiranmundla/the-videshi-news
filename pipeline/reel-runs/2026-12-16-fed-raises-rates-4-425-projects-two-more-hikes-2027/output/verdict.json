@@ -1,0 +1,38 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "fed-raises-rates-4-425-projects-two-more-hikes-2027",
+  "name": "fed-raises-rates-4-425-projects-two-more-hikes-2027",
+  "script": "reel-runs/2026-12-16-fed-raises-rates-4-425-projects-two-more-hikes-2027/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.00072
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-16-fed-raises-rates-4-425-projects-two-more-hikes-2027/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "federal-open-market-committee-fomc-in-washin"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "no concept/policy signal \u2014 not a stock story"
+  },
+  "distinct_images": {
+    "usable": 2,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:federal-open-market-committee-fomc-in-washin"
+    ]
+  },
+  "detail": "only 2 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

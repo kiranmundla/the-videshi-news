@@ -38634,6 +38634,83 @@
    "p18_quality": 675,
    "resolved_context": "Manual officeholder entry (2026-12-16): Janet Yellen chaired the Federal Reserve 2014-2018 and was US Treasury Secretary 2021-2025. Her ASSA 2026 'Future of the Fed' panel photos (Commons structured-data depicts: Federal Reserve) were repeatedly placed as generic Federal Reserve illustrations on current Fed-policy articles and stripped (Dec 2026); the files are blocked for the Federal Reserve System entity.",
    "notes": "Former Fed Chair (2014-2018) and former Treasury Secretary. Not a current Fed official; her photos must not illustrate current Federal Reserve decisions."
+  },
+  {
+   "name": "Federal Trade Commission",
+   "aliases": [
+    "Federal Trade Commission",
+    "FTC",
+    "United States Federal Trade Commission"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q786713",
+   "p18_file": "FTC headquarters.jpg",
+   "p18_quality": 631,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Google to Pay Record $1 Billion in FTC Settlement Over Children's AI Access GOOGLE TO PAY RECORD $1 BILLION IN FTC SETTLEMENT OVER CHILDREN'S AI ACCESS Google will pay a record $1 billion to settle FTC charges that it turned its Gemini chatbot and Gemini-powered search on by default for children under 13 without parental consent. For parents, the settlement creates a specific right that did not ex",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Google to Pay Record $1 Billion in FTC Settlement Over Children's AI Access GOOGLE TO PAY RECORD $1 BILLION IN FTC SETTLEMENT OVER CHILDREN'S AI ACCESS Google will pay a record $1 billion to settle FT\"; description: United States federal government agency"
+  },
+  {
+   "name": "AI Mode",
+   "aliases": [
+    "AI Mode",
+    "Google AI Mode"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q135474941",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Google to Pay Record $1 Billion in FTC Settlement Over Children's AI Access GOOGLE TO PAY RECORD $1 BILLION IN FTC SETTLEMENT OVER CHILDREN'S AI ACCESS",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: \"Google to Pay Record $1 Billion in FTC Settlement Over Children's AI Access GOOGLE TO PAY RECORD $1 BILLION IN FTC SETTLEMENT OVER CHILDREN'S AI ACCESS\"; description: feature of Google Search"
+  },
+  {
+   "name": "Hiteshkumar Gaurishankar Patel",
+   "aliases": [
+    "Hiteshkumar Patel",
+    "Hiteshkumar Gaurishankar Patel"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q109462739",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian Green Card Holder Charged With Smuggling Five People Into US   <div class=\"key-takeaways\"><ul>\n<li>Hiteshkumar Patel, 55, an Indian national and US lawful permanent resident, was arrested and arraigned in the District of New Jersey on charges of conspiring to smuggle people into the United States, the Justice Department said on Wednesday, December 16, 2026.</li>\n<li>The indictment charges o",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian Green Card Holder Charged With Smuggling Five People Into US   <div class=\"key-takeaways\"><ul>\\n<li>Hiteshkumar Patel, 55, an Indian national and US lawful permanent resident, was arrested and a'; description: Indian businessperson (born 1985, child of Gaurishankar Dhulabhai Patel)"
+  },
+  {
+   "name": "Prime Minister’s Office",
+   "aliases": [
+    "Prime Minister's Office",
+    "Prime Minister’s Office"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1177502",
+   "p18_file": "Miniszterelnökség - 2015.01.26.JPG",
+   "p18_quality": 4320,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Modi's Canada Visit Seals Trade Pact and 21 Agreements   <div class=\"key-takeaways\"><ul>\n<li>Prime Minister Narendra Modi's official visit to Canada on December 11-12, 2026 — his second bilateral visit, eleven years after his first in 2015 — produced a package of 21 agreements, arrangements and initiatives, the Prime Minister's Office said.</li>\n<li>Modi and Canadian Prime Minister Mark Carney wel",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Modi\\'s Canada Visit Seals Trade Pact and 21 Agreements   <div class=\"key-takeaways\"><ul>\\n<li>Prime Minister Narendra Modi\\'s official visit to Canada on December 11-12, 2026 — his second bilateral visi'; description: Government building in Hungary"
   }
  ]
 }
