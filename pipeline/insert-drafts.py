@@ -8,6 +8,7 @@ import json, os, sys, glob, subprocess, datetime, re
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import source_gate  # ≥2-source publish gate (Kiran, 2026-10-14)
+import body_source_links  # in-body source-link guarantee (2026-12-15)
 
 DRAFT_DIR = os.path.expanduser("~/workspace/the-videshi-news/pipeline/.state/writer-drafts")
 SB = os.environ["SUPABASE_URL"].rstrip("/")
@@ -51,6 +52,20 @@ def main():
             print(f"🚫 HELD by ≥2-source gate: {payload['slug']} — {_gate_reason}")
             failed.append(payload["slug"])
             continue
+        # In-body source-link guarantee (content audit, 2026-12-15;
+        # this path added 2026-12-16) — same rule as
+        # v3-insert-article.py. Only the article's own gate-valid
+        # metadata sources are linked; nothing is invented. See
+        # pipeline/body_source_links.py.
+        _linkable = source_gate.valid_sources(payload.get("sources"))
+        _new_body, _links_changed, _link_report = \
+            body_source_links.ensure_body_source_links(
+                payload.get("body", ""), _linkable)
+        if _links_changed:
+            payload["body"] = _new_body
+            print(f"   In-body source links added: {payload['slug']} "
+                  f"anchored={_link_report['anchored']} "
+                  f"footer={_link_report['footer']}")
         # check existing slug
         ex = curl_json(f"{SB}/rest/v1/p2_articles?select=id&slug=eq.{payload['slug']}&limit=1")
         if ex:

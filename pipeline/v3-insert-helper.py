@@ -65,6 +65,22 @@ def insert_article(article_data):
             for _f in _content_failures:
                 print(f"   - {_f}")
             return None
+        # In-body source-link guarantee (content audit, 2026-12-15;
+        # this path added 2026-12-16) — same rule as
+        # v3-insert-article.py, and like the gates above it applies to
+        # non-drafts only. Only the article's own gate-valid metadata
+        # sources are linked; nothing is invented. See
+        # pipeline/body_source_links.py.
+        import body_source_links
+        _linkable = source_gate.valid_sources(article_data.get("sources"))
+        _new_body, _links_changed, _link_report = \
+            body_source_links.ensure_body_source_links(
+                article_data.get("body", ""), _linkable)
+        if _links_changed:
+            article_data["body"] = _new_body
+            print(f"   In-body source links added: "
+                  f"anchored={_link_report['anchored']} "
+                  f"footer={_link_report['footer']}")
     # Rung 0 intent (image rebuild, 2026-10-30) — same rule as
     # v3-insert-article.py; applies to drafts too (records only).
     # See image_ledger.py.

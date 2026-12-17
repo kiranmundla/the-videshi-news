@@ -727,6 +727,21 @@ def publish_article(article_data, movie_data):
         "rating_consensus": rating_consensus,
     }]
 
+    # In-body source-link guarantee (content audit, 2026-12-15; this
+    # path added 2026-12-16): same rule as v3-insert-article.py. The
+    # Ganesh review shipped with its >=2 sources only in metadata and
+    # zero links in the body, because this path never called the
+    # linker. `sources` above is already the gate-valid list; only
+    # those real sources are linked, nothing is invented. See
+    # pipeline/body_source_links.py.
+    import body_source_links
+    full_body, _links_changed, _link_report = \
+        body_source_links.ensure_body_source_links(full_body, sources)
+    if _links_changed:
+        print(f"    In-body source links added: "
+              f"anchored={_link_report['anchored']} "
+              f"footer={_link_report['footer']}")
+
     row = {
         "headline": headline,
         "slug": slug,

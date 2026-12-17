@@ -1588,6 +1588,24 @@ def _insert_brief(article: dict) -> bool:
         if _reason is not None:
             print(f"  🚫 _insert_brief refused '{article.get('slug')}': {_reason}")
             return False
+        # In-body source-link guarantee (content audit, 2026-12-15;
+        # this path added 2026-12-16): same rule as
+        # v3-insert-article.py. Brief bodies cite the item's verified
+        # sources in prose but never linked them, so published briefs
+        # shipped with zero in-body source links. Only the brief's own
+        # gate-valid metadata sources are linked; nothing is invented.
+        # See pipeline/body_source_links.py.
+        import body_source_links
+        _linkable = source_gate.valid_sources(article.get("sources"))
+        _new_body, _links_changed, _link_report = \
+            body_source_links.ensure_body_source_links(
+                article.get("body", ""), _linkable)
+        if _links_changed:
+            article["body"] = _new_body
+            print(f"  In-body source links added for "
+                  f"'{article.get('slug')}': "
+                  f"anchored={_link_report['anchored']} "
+                  f"footer={_link_report['footer']}")
     sb_url = os.environ["SUPABASE_URL"]
     sb_key = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
     r = subprocess.run(

@@ -35,6 +35,21 @@ def main():
             print(f"   - {_f}", file=sys.stderr)
         sys.exit(2)
 
+    # In-body source-link guarantee (content audit, 2026-12-15; this
+    # path added 2026-12-16) — same rule as v3-insert-article.py.
+    # Only the article's own gate-valid metadata sources are linked;
+    # nothing is invented. See pipeline/body_source_links.py.
+    import body_source_links
+    _linkable = source_gate.valid_sources(article.get('sources'))
+    _new_body, _links_changed, _link_report = \
+        body_source_links.ensure_body_source_links(
+            article.get('body', ''), _linkable)
+    if _links_changed:
+        article['body'] = _new_body
+        print(f"   In-body source links added: "
+              f"anchored={_link_report['anchored']} "
+              f"footer={_link_report['footer']}")
+
     # Rung 0 intent (image rebuild, 2026-10-30) — same rule as
     # v3-insert-article.py. Records only. See image_ledger.py.
     try:
