@@ -600,7 +600,9 @@
    "p18_quality": null,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "reserve bank of india building.jpg"
+   ],
    "notes": "primary topic by sitelinks (47 vs 0)"
   },
   {
@@ -38066,21 +38068,36 @@
    "name": "Wayne County",
    "aliases": [
     "Wayne County",
-    "Wayne County, Michigan",
-    "Wayne County, MI"
+    "Wayne County, Ohio",
+    "Wayne County, OH"
    ],
-   "type": "other",
-   "wikidata_qid": "Q195664",
-   "p18_file": "DEtroitRivericeflowscityview.jpg",
-   "p18_quality": 2576,
+   "type": "place",
+   "wikidata_qid": "Q403184",
+   "p18_file": "Wayne County Courthouse Wooster 052017.jpg",
+   "p18_quality": 4032,
    "has_local_instances": false,
    "official_domain": null,
-   "confusables": [],
-   "blocked_files": [],
-   "resolved_method": "wikidata-sitelinks",
-   "resolved_confidence": "medium",
-   "resolved_context": "Ohio Reports First Measles Death in Decades as US Cases Pass 7,800   <div class=\"key-takeaways\"><ul>\n<li>An unvaccinated 17-year-old in Wayne County, Ohio, has died of measles complications — the state's first measles-associated death in decades, announced by the Ohio Department of Health on Sunday.</li>\n<li>It is the 18th measles-associated death reported by US state health departments this year;",
-   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ohio Reports First Measles Death in Decades as US Cases Pass 7,800   <div class=\"key-takeaways\"><ul>\\n<li>An unvaccinated 17-year-old in Wayne County, Ohio, has died of measles complications — the stat'; description: county in Michigan, United States"
+   "context_hints": [
+    "ohio",
+    "wooster"
+   ],
+   "confusables": [
+    {
+     "name": "Wayne County, Michigan",
+     "qid_or_note": "Q195664",
+     "why": "Detroit's county — the most-sitelinked Wayne County; sitelink primacy resolved the bare name to it from an OHIO article (2026-12-16), poisoning this entry. Disambiguate by the article's own state context."
+    },
+    {
+     "name": "Wayne County, Georgia",
+     "qid_or_note": "Q491762",
+     "why": "County in Georgia (Jesup). A 1922 Georgia lynching-coverage file was placed in the Ohio measles article via the poisoned Michigan resolution."
+    }
+   ],
+   "blocked_files": [
+    "lily chin is comforted by relatives after a court hearing in detroit, april 30, 1983.jpg",
+    "news coverage of the lynching of william byrd in brentwood, wayne county, ga, 1922.jpg"
+   ],
+   "notes": "Hand-corrected 2026-12-17: the bare name was auto-resolved via wikidata-sitelinks to Wayne County, MICHIGAN (Q195664) from the Ohio measles article (its resolved_context was that article) and the poisoned entry then sourced a Detroit courtroom photo and a Georgia lynching-coverage photo into the Ohio story — both stripped by the reviewer 2026-12-16 and recorded in blocked_files via removal feedback. The bare name now anchors to Ohio (the diaspora-news context that produced it); Michigan and Georgia are separate entries adjudicated by context_hints."
   },
   {
    "name": "Enforcement Directorate",
@@ -38336,6 +38353,164 @@
    "resolved_confidence": "low",
    "resolved_context": "ED Searches 17 Essel Group Premises in ₹1,322 Crore Loan Fraud Probe ED SEARCHES 17 ESSEL PREMISES IN ₹1,322 CRORE LOAN FRAUD PROBE The Enforcement Directorate searched 17 premises linked to Essel Group promoter Subhash Chandra in Delhi and Mumbai on Wednesday in a money-laundering investigation into an alleged ₹1,322 crore loan fraud. The allegations have not been established in court, and the in",
    "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'ED Searches 17 Essel Group Premises in ₹1,322 Crore Loan Fraud Probe ED SEARCHES 17 ESSEL PREMISES IN ₹1,322 CRORE LOAN FRAUD PROBE The Enforcement Directorate searched 17 premises linked to Essel Gro'; description: Indian state owned housing finance company"
+  },
+  {
+   "name": "Golan Heights",
+   "aliases": [
+    "Golan Heights",
+    "Golan",
+    "Israeli Golan"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q83210",
+   "p18_file": "Brechat ram mt hermon.JPG",
+   "p18_quality": 852,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India Condemns Shelling of UN Post in Syria That Killed Nepali Peacekeepers   <div class=\"key-takeaways\"><ul>\n<li>India strongly condemned the December 16, 2026 attack on UN peacekeepers in southern Syria and paid tribute to the fallen Nepali 'Blue Helmets', the Ministry of External Affairs said.</li>\n<li>The UN first reported two Nepali peacekeepers killed and 12 wounded when an Israeli shell str",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India Condemns Shelling of UN Post in Syria That Killed Nepali Peacekeepers   <div class=\"key-takeaways\"><ul>\\n<li>India strongly condemned the December 16, 2026 attack on UN peacekeepers in southern S'; description: Syrian territory occupied by Israel, annexed in 1981"
+  },
+  {
+   "name": "We Were Here",
+   "aliases": [
+    "We Were Here"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3566942",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Three India-Backed Shorts Reach Oscars Shortlist as Features Miss Out   <div class=\"key-takeaways\"><ul>\n<li>Three India-backed films — We Were Here, The Dragon Letter and Getar Hero — are on the 15-film Live Action Short Film shortlist for the 99th Academy Awards, chosen from 230 qualifying films.</li>\n<li>No Indian film advanced in International Feature Film: India's official entry Gondhal (Marat",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Three India-Backed Shorts Reach Oscars Shortlist as Features Miss Out   <div class=\"key-takeaways\"><ul>\\n<li>Three India-backed films — We Were Here, The Dragon Letter and Getar Hero — are on the 15-fi'; description: 2011 film"
+  },
+  {
+   "name": "Academy Awards",
+   "aliases": [
+    "Academy Awards",
+    "The Oscars",
+    "Oscars"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q19020",
+   "p18_file": "Red carpet Academy Awards 2009.jpg",
+   "p18_quality": 3264,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Three India-Backed Shorts Reach Oscars Shortlist as Features Miss Out   <div class=\"key-takeaways\"><ul>\n<li>Three India-backed films — We Were Here, The Dragon Letter and Getar Hero — are on the 15-film Live Action Short Film shortlist for the 99th Academy Awards, chosen from 230 qualifying films.</li>\n<li>No Indian film advanced in International Feature Film: India's official entry Gondhal (Marat",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Three India-Backed Shorts Reach Oscars Shortlist as Features Miss Out   <div class=\"key-takeaways\"><ul>\\n<li>Three India-backed films — We Were Here, The Dragon Letter and Getar Hero — are on the 15-fi'; description: annual awards for cinematic achievements"
+  },
+  {
+   "name": "Dolby Theatre",
+   "aliases": [
+    "Dolby Theatre",
+    "Kodak Theatre",
+    "Hollywood and Highland Center theatre",
+    "Hollywood and Highland Center",
+    "Kodak Theater"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q180615",
+   "p18_file": "Dolby Theatre v2.jpg",
+   "p18_quality": 2000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Three India-Backed Shorts Reach Oscars Shortlist as Features Miss Out   <div class=\"key-takeaways\"><ul>\n<li>Three India-backed films — We Were Here, The Dragon Letter and Getar Hero — are on the 15-film Live Action Short Film shortlist for the 99th Academy Awards, chosen from 230 qualifying films.</li>\n<li>No Indian film advanced in International Feature Film: India's official entry Gondhal (Marat",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Three India-Backed Shorts Reach Oscars Shortlist as Features Miss Out   <div class=\"key-takeaways\"><ul>\\n<li>Three India-backed films — We Were Here, The Dragon Letter and Getar Hero — are on the 15-fi'; description: live entertainment theatre in Los Angeles, California, United States"
+  },
+  {
+   "name": "Wayne County, Michigan",
+   "aliases": [
+    "Wayne County",
+    "Wayne County, Michigan",
+    "Wayne County, MI"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q195664",
+   "p18_file": "DEtroitRivericeflowscityview.jpg",
+   "p18_quality": 2576,
+   "has_local_instances": false,
+   "official_domain": null,
+   "context_hints": [
+    "michigan",
+    "detroit"
+   ],
+   "confusables": [
+    {
+     "name": "Wayne County",
+     "qid_or_note": "Q403184",
+     "why": "County in Ohio (Wooster) — the bare-name anchor entry; see its notes for the 2026-12-16 poisoning."
+    },
+    {
+     "name": "Wayne County, Georgia",
+     "qid_or_note": "Q491762",
+     "why": "County in Georgia (Jesup)."
+    }
+   ],
+   "blocked_files": [],
+   "notes": "Split out 2026-12-17 from the poisoned bare 'Wayne County' entry (was Q195664 resolved from an Ohio article). Detroit's county."
+  },
+  {
+   "name": "Wayne County, Georgia",
+   "aliases": [
+    "Wayne County, Georgia",
+    "Wayne County, GA"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q491762",
+   "p18_file": "Wayne County Courthouse, Jesup, GA, US (07).jpg",
+   "p18_quality": 6000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "context_hints": [
+    "georgia",
+    "jesup"
+   ],
+   "confusables": [
+    {
+     "name": "Wayne County",
+     "qid_or_note": "Q403184",
+     "why": "County in Ohio (Wooster) — the bare-name anchor entry."
+    },
+    {
+     "name": "Wayne County, Michigan",
+     "qid_or_note": "Q195664",
+     "why": "Detroit's county — the most-sitelinked namesake."
+    }
+   ],
+   "blocked_files": [],
+   "notes": "Split out 2026-12-17 (Wayne County disambiguation)."
+  },
+  {
+   "name": "Biarritz",
+   "aliases": [
+    "Biarritz"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q132790",
+   "p18_file": "Biarritz-Plage.JPG",
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "notes": "Hand-verified 2026-12-17: commune in Pyrénées-Atlantiques, France (G7 2019 host). Added from the Nov 28 caption-splice corpus — build_caption's other-entity test resolves sentence names against this registry, and Biarritz was the introduced place in two of the four splices."
   }
  ]
 }

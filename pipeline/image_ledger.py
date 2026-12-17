@@ -3,11 +3,17 @@
 the intent + provenance ledger. Design:
 ~/workspace/research_notes/image-rebuild-2026-10-30/design.md §2.
 
-RECORDS ONLY. Nothing in this module changes a sourcing decision, a
-gate outcome, or any published value. Every public function is
-best-effort: a ledger failure must never break a producer, so callers
-wrap calls in try/except AND this module swallows its own errors
-(returning None / {} / False).
+RECORDS FIRST. The ledger itself changes no sourcing decision, gate
+outcome, or published value. One deliberate exception since
+2026-12-17: record_removal() fires removal feedback — the removed
+file's canonical key is appended to the placing entity's registry
+blocked_files (entity_resolve.add_blocked_file), which the identity
+evaluators already honor, so a stripped file is not re-placed for
+that entity; and article_picture_pass._source_inlines consults this
+ledger's removal records as a per-article excluded set. Every public
+function is best-effort: a ledger failure must never break a
+producer, so callers wrap calls in try/except AND this module
+swallows its own errors (returning None / {} / False).
 
 Two stores:
 
@@ -411,18 +417,61 @@ def record_provenance(article_id=None, slug=None, surface="hero",
         return None
 
 
+def _removal_feedback(record, entity=None):
+    """Removal feedback (2026-12-17): teach the entity registry
+    that a stripped file is wrong for the entity it was placed
+    for, by appending the file's canonical key to that entity's
+    blocked_files (entity_resolve.add_blocked_file — the
+    evaluators honor blocked_files on every identity route).
+    Without this write-back, removals were one-way: the reviewer
+    stripped a file and the next enrichment run re-placed it
+    (the Dec 2–4 Diwan-i-Khas loop; on Dec 16 the Equatex Zurich
+    office and the Avukana statue were each placed, stripped and
+    re-placed). The entity comes from the caller when known,
+    else from this article's own placement record for the same
+    file. Best-effort, like everything in this module: feedback
+    failure never propagates."""
+    try:
+        key = record.get("file_key")
+        if not key:
+            return False
+        ent = entity
+        if not ent:
+            for prev in reversed(read_ledger(
+                    article_id=record.get("article_id"),
+                    slug=record.get("slug"))):
+                if prev.get("action") == "placed" \
+                        and prev.get("file_key") == key \
+                        and prev.get("entity"):
+                    ent = prev["entity"]
+                    break
+        if not ent:
+            return False
+        import entity_resolve
+        return bool(entity_resolve.add_blocked_file(ent, key))
+    except Exception:
+        return False
+
+
 def record_removal(article_id=None, slug=None, surface="hero",
                    removed_url=None, producer=None, reason=None,
-                   source_route=None):
+                   source_route=None, entity=None):
     """A strip/removal event: the placement history stays in the
-    ledger; the removal becomes the article's current state."""
+    ledger; the removal becomes the article's current state.
+    Also fires removal feedback (see _removal_feedback): the
+    removed file's canonical key is written back to the entity
+    registry's blocked_files for the entity it was placed for,
+    so no producer re-places it for that entity."""
     if source_route is None and removed_url:
         source_route = route_for_url(removed_url)
-    return record_provenance(
+    rec = record_provenance(
         article_id=article_id, slug=slug, surface=surface,
         action="removed", producer=producer,
         source_route=source_route, image_url=removed_url,
         reason=reason)
+    if rec is not None:
+        _removal_feedback(rec, entity=entity)
+    return rec
 
 
 # ── CLI (reviewer strip path + manual fixes) ──────────────────────
@@ -440,6 +489,11 @@ def _main(argv):
     rm.add_argument("--slug", default=None)
     rm.add_argument("--reason", default=None)
     rm.add_argument("--producer", default="reviewer")
+    rm.add_argument("--entity", default=None,
+                    help="entity the removed file was placed for "
+                         "(drives the registry blocked_files "
+                         "write-back; inferred from the article's "
+                         "placement record when omitted)")
     pl = sub.add_parser("record-placement",
                         help="record a manual placement")
     pl.add_argument("--article-id", required=True)
@@ -457,7 +511,8 @@ def _main(argv):
                              slug=args.slug, surface=args.surface,
                              removed_url=args.removed_url,
                              producer=args.producer,
-                             reason=args.reason)
+                             reason=args.reason,
+                             entity=args.entity)
     else:
         rec = record_provenance(
             article_id=args.article_id, slug=args.slug,

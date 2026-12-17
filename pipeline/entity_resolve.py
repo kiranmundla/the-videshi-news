@@ -139,6 +139,109 @@ def _from_entry(entry, method, confidence):
     }
 
 
+# ── registry write-back ──────────────────────────────────────────
+def _write_registry(reg):
+    """Atomically replace the registry file with `reg` and refresh
+    the in-process cache. Temp file in the REGISTRY's directory,
+    not HERE: an atomic os.replace cannot cross filesystems (a
+    registry path outside the pipeline tree — as in tests — would
+    silently fail the write on a cross-device link)."""
+    global _registry_cache
+    fd, tmp = tempfile.mkstemp(
+        dir=os.path.dirname(os.path.abspath(REGISTRY_PATH)),
+        suffix=".tmp")
+    with os.fdopen(fd, "w") as f:
+        json.dump(reg, f, indent=1, ensure_ascii=False)
+    os.replace(tmp, REGISTRY_PATH)
+    _registry_cache = reg
+
+
+def add_blocked_file(entity_name, file_ref):
+    """Removal feedback (2026-12-17): append file_ref's canonical
+    key to blocked_files of every registry entry matching
+    entity_name (name or alias). Returns the number of entries
+    updated. This is the write side of the corpus blocklist the
+    evaluators already honor on every identity route: when the
+    reviewer (or a producer) strips a wrong image that had been
+    placed for an entity, the strip must teach the registry, or
+    the next run re-places the same file — the Dec 2–4
+    Diwan-i-Khas loop and the Dec 16 Equatex/Avukana re-placements
+    both ran on removals that were never written back. Best-effort
+    by doctrine: a blocklist write must never break a producer, so
+    any failure returns 0 silently."""
+    try:
+        key = file_key(file_ref)
+        if not key or not entity_name:
+            return 0
+        reg = load_registry()
+        changed = 0
+        for ent in _candidates(entity_name, reg):
+            blocked = ent.setdefault("blocked_files", [])
+            if key not in {file_key(b) for b in blocked}:
+                blocked.append(key)
+                changed += 1
+        if changed:
+            _write_registry(reg)
+        return changed
+    except Exception:
+        return 0
+
+
+# ── US-state contradiction (registry hygiene, 2026-12-17) ───────
+# Bare repeated US place names are the poisoning class: dozens of
+# states have a Wayne County, and sitelink primacy resolves the
+# bare name to the most-linked one (Michigan) regardless of the
+# article's state (Ohio). When the winner's own Wikidata
+# description is an administrative-geography description naming a
+# US state the article context never names — while the context
+# names a different one — the resolution contradicts its own
+# evidence and must neither be cached into the registry nor be
+# trusted by identity sourcing.
+_US_STATES = frozenset([
+    "alabama", "alaska", "arizona", "arkansas", "california",
+    "colorado", "connecticut", "delaware", "florida", "georgia",
+    "hawaii", "idaho", "illinois", "indiana", "iowa", "kansas",
+    "kentucky", "louisiana", "maine", "maryland",
+    "massachusetts", "michigan", "minnesota", "mississippi",
+    "missouri", "montana", "nebraska", "nevada",
+    "new hampshire", "new jersey", "new mexico", "new york",
+    "north carolina", "north dakota", "ohio", "oklahoma",
+    "oregon", "pennsylvania", "rhode island", "south carolina",
+    "south dakota", "tennessee", "texas", "utah", "vermont",
+    "virginia", "washington", "west virginia", "wisconsin",
+    "wyoming", "district of columbia",
+])
+_US_STATE_RE = re.compile(
+    r"\b(" + "|".join(re.escape(s) for s in
+                      sorted(_US_STATES, key=len, reverse=True))
+    + r")\b")
+_ADMIN_GEO_RE = re.compile(
+    r"\b(county|city|town|village|township|borough|parish)\b")
+
+
+def _us_states_in(text):
+    return set(_US_STATE_RE.findall((text or "").lower()))
+
+
+def _state_contradiction(description, context_text):
+    """The US state(s) a live winner's administrative-geography
+    description names that contradict the article context's
+    state(s) — non-empty only when the description is an admin
+    geography description ('county in Michigan, United States'),
+    the context names at least one US state, and the two sets are
+    disjoint. Conservative by construction: silence (either side
+    names no state) is not a contradiction."""
+    if not description or not _ADMIN_GEO_RE.search(
+            description.lower()):
+        return set()
+    desc_states = _us_states_in(description)
+    ctx_states = _us_states_in(context_text)
+    if desc_states and ctx_states and desc_states.isdisjoint(
+            ctx_states):
+        return desc_states
+    return set()
+
+
 # ── blocklist ────────────────────────────────────────────────────
 def entry_blocks(entry, file_ref):
     """True when file_ref (any surface form: File: title, original
@@ -392,6 +495,23 @@ def _resolve_live(name, context_text=""):
     winner, method, confidence = _adjudicate(hits, context_text, name)
     if not winner:
         return None
+    # STATE-CONTRADICTION ANNOTATION (2026-12-17): when the
+    # winner's own description contradicts the article context's
+    # US state (the bare-repeated-place-name class), downgrade to
+    # low confidence with an 'ambiguous' note — identity sourcing
+    # already fails closed on exactly that combination, and
+    # _cache_back refuses to persist such a winner at all.
+    contra = _state_contradiction(winner.get("description"),
+                                  context_text)
+    notes = ""
+    if contra:
+        confidence = "low"
+        notes = (f"ambiguous: winner's description names "
+                 f"{sorted(contra)} but the article context "
+                 f"names a different US state "
+                 f"({sorted(_us_states_in(context_text))}) — "
+                 "bare repeated place name; not trusted for "
+                 "identity sourcing (2026-12-17)")
     p18_width = None
     if winner.get("p18_file"):
         info = _commons_api({
@@ -417,7 +537,7 @@ def _resolve_live(name, context_text=""):
         "confidence": confidence,
         "confusables": [],
         "blocked_files": [],
-        "notes": "",
+        "notes": notes,
         "description": winner.get("description", ""),
         "sitelinks": winner.get("sitelinks", 0),
         "candidates": [{"qid": h["qid"], "sitelinks": h.get("sitelinks", 0),
@@ -456,6 +576,15 @@ def _cache_back(query_name, result, context_text=""):
         if not names_agree(query_name, result.get("name"),
                            result.get("aliases")):
             return False
+        # STATE-CONTRADICTION VETO (2026-12-17): a winner whose
+        # own administrative-geography description names a US
+        # state the article context contradicts (the Wayne
+        # County class — sitelink primacy picked Michigan for an
+        # Ohio article, and the cached entry then poisoned every
+        # later lookup) is never written into the registry.
+        if _state_contradiction(result.get("description"),
+                                context_text):
+            return False
         reg = load_registry()
         if _candidates(query_name, reg):
             return False
@@ -484,18 +613,7 @@ def _cache_back(query_name, result, context_text=""):
                      f"context: {(context_text or '')[:200]!r}; "
                      f"description: {result.get('description', '')}",
         })
-        # Temp file in the REGISTRY's directory, not HERE: an
-        # atomic os.replace cannot cross filesystems (a registry
-        # path outside the pipeline tree — as in tests — would
-        # silently fail the write on a cross-device link).
-        fd, tmp = tempfile.mkstemp(
-            dir=os.path.dirname(os.path.abspath(REGISTRY_PATH)),
-            suffix=".tmp")
-        with os.fdopen(fd, "w") as f:
-            json.dump(reg, f, indent=1, ensure_ascii=False)
-        os.replace(tmp, REGISTRY_PATH)
-        global _registry_cache
-        _registry_cache = reg
+        _write_registry(reg)
         return True
     except Exception:
         return False

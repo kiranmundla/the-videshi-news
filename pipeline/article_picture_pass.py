@@ -836,6 +836,121 @@ def _subject_position_ok(entity, title, desc):
             toks, first_sentence)
 
 
+def _phrase_only_in_final_segment(toks, text):
+    """True when the token phrase occurs in `text` ONLY inside
+    its final comma-segment — the trailing-adjunct form. A
+    description is a main clause plus comma adjuncts; a name
+    that appears solely in the last adjunct is a tag hung on
+    the end (classically a location: 'Avukana Buddha statue,
+    Sri Lanka.' — Sri Lanka is where the statue stands, not
+    what the file shows; '...witnesses in Poonakary, Sri Lanka
+    on 29 September 2014'). A name in any earlier segment, or
+    anywhere in a comma-free text, is not adjunct-only."""
+    if not toks or not text:
+        return False
+    segments = str(text).split(",")
+    if len(segments) < 2:
+        return False
+    found = False
+    for i, seg in enumerate(segments):
+        raw = re.findall(r"[a-z0-9]+", seg.lower())
+        if _phrase_span(toks, raw) is not None:
+            if i < len(segments) - 1:
+                return False
+            found = True
+    return found
+
+
+def _depicts_presents_subject(names, title, desc, cats):
+    """Subject-presentation test for depicts (P180) candidates
+    of EVERY entity type (2026-12-17, closing the residual
+    holes the Dec 16 reviewer strips exposed). A depicts
+    statement proves ASSOCIATION with the resolved item, not
+    that the file presents the entity as its subject — the
+    person arm learned this in November (a depicts file must
+    name the person), the place arm had its own test, and
+    companies/orgs had none, which is how an Equatex office
+    in Zurich (a depicts file of Infosys Q26989 whose own
+    evidence names Equatex and Zurich banks; 'Infosys' appears
+    only in a category, 'Infosys Zurich') landed as an Infosys
+    inline. A depicts file is accepted only when the file's
+    own evidence presents the entity (or a registry alias) as
+    a subject:
+
+      * the name phrase sits in subject position in the title
+        or the description's first sentence
+        (_subject_position_ok), AND is not confined to that
+        text's final comma-segment — a trailing location
+        adjunct does not present a subject, for any type
+        ('Avukana Buddha statue, Sri Lanka.'), or
+      * a Commons category IS the entity's name (the file is
+        filed under the entity's own subject category — a
+        modifier category like 'Infosys Zurich' does not
+        count).
+
+    The entity's own P18 is exempt by construction (it is not
+    a depicts candidate).
+
+    Position is judged on the RAW token stream: RES._tokens
+    strips stopwords, which would blind the check to the
+    governing preposition ('...eating a mollusc in an
+    irrigation canal in Uttar Pradesh' — the filtered stream
+    puts 'canal' before the name and the location adjunct
+    reads as subject position; the original stork arm used
+    raw findall tokens for exactly this reason)."""
+    preps = {"in", "at", "of", "near", "from", "inside",
+             "outside", "within", "into", "across", "around",
+             "behind", "beside", "by"}
+
+    def _raw_position_ok(toks, text, is_title):
+        stream = re.findall(r"[a-z0-9]+", (text or "").lower())
+        span = _phrase_span(toks, stream)
+        if span is None:
+            return False
+        if span == 0:
+            return True
+        if is_title:
+            tail = stream[span + len(toks):span + len(toks) + 2]
+            if any(re.fullmatch(r"(?:19|20)\d{2}", t)
+                   for t in tail):
+                return True
+        return stream[span - 1] not in preps
+
+    first_sentence = re.split(
+        r"(?<=[.!?])\s+", RES._strip_html(desc) or "",
+        maxsplit=1)[0]
+    cat_names = set()
+    for seg in re.split(r"[|;]", cats or ""):
+        seg = seg.strip().lower()
+        if seg.startswith("category:"):
+            seg = seg[len("category:"):]
+        if seg:
+            cat_names.add(seg)
+    for nm in names:
+        if not nm:
+            continue
+        toks = RES.entity_tokens(nm)
+        if not toks:
+            continue
+        if nm.strip().lower() in cat_names:
+            return True
+        # Qualification is PER TEXT: a text presents the
+        # subject when the name sits in subject position in
+        # it AND is not confined to its trailing adjunct.
+        # (Judged jointly, the genuine New Jersey pantry
+        # photo — title '...at a New Jersey food pantry',
+        # description '...in Newark, New Jersey.' — would
+        # fail on the description's adjunct even though the
+        # title presents the state as subject.)
+        for text, is_title in ((_title_core(title), True),
+                               (first_sentence, False)):
+            if _raw_position_ok(toks, text, is_title) \
+                    and not _phrase_only_in_final_segment(
+                        toks, text):
+                return True
+    return False
+
+
 def _depicted_person_name(title, entity):
     """When the file's title head is a portrait-style person
     name (2–4 capitalized words, optionally led by an honorific)
@@ -1459,6 +1574,101 @@ def _caption_content_words(sentence):
             if len(w) >= 4}
 
 
+def _sentence_introduces_other_entity(sentence, depicted_toks,
+                                      cand, article):
+    """True when a caption context sentence introduces a
+    resolved place/entity OTHER than the depicted subject —
+    the signature of the Nov 28 caption splices (a G7-summit
+    photo captioned with a sentence about the summit's
+    location, a beach photo captioned with a sentence about
+    a different city, a chip-plant photo captioned with a
+    sentence about a chip DESIGNER). 'Other' means: an entity
+    extracted from this same article whose name appears in
+    the sentence while sharing no token with the depicted
+    subject's tokens — excluding the article's own subjects
+    and co-subjects (a sentence naming the story's other
+    principal is this story's context, not a splice: the
+    Janakpur keeper sentence names Ayodhya, the train's
+    other terminus); or a capitalized phrase the entity
+    registry resolves to a non-person entity the story has
+    not established (the registry arm — Biarritz, Nvidia,
+    Hyderabad in the Nov 28 corpus; persons are excluded
+    because context sentences legitimately name people
+    associated with the subject); or a region name (US/India
+    state, country region) appearing in the sentence that
+    the depicted subject's own evidence does not name and
+    that is not a subject/co-subject either. The entity
+    lists are computed once per article and cached on the
+    article dict (extract_article_entities is pure local
+    text processing)."""
+    s_low = (sentence or "").lower()
+    if not s_low:
+        return False
+    cached = article.get("_caption_entity_names")
+    if cached is None:
+        try:
+            ents = extract_article_entities(article)
+            names = [e.get("name") for e in ents
+                     if e.get("name")]
+            subs, co = subject_and_cosubject_names(article,
+                                                   ents)
+            allowed = subs | co
+        except Exception:
+            names, allowed = [], set()
+        cached = (names, allowed)
+        try:
+            article["_caption_entity_names"] = cached
+        except Exception:
+            pass
+    names, allowed = cached
+    for nm in names:
+        if not nm or nm.lower() in allowed:
+            continue
+        if not _name_in_text(nm, s_low):
+            continue
+        nm_toks = {t for t in RES.entity_tokens(nm)
+                   if len(t) >= 4}
+        if nm_toks and nm_toks.isdisjoint(depicted_toks):
+            return True
+    subj_text = " ".join([cand.get("subject") or "",
+                          cand.get("title") or ""])
+    # Registry arm: a capitalized phrase in the sentence that
+    # the entity registry resolves to a non-person entity the
+    # story has not established is an introduced place/entity
+    # — the production form of the Nov 28 splices (the G7
+    # sentence's Biarritz, the chip sentence's Nvidia, the
+    # corridor sentence's Hyderabad). Persons are excluded:
+    # context sentences legitimately name people associated
+    # with the depicted subject (the Janakpur keeper sentence
+    # names Mata Sita). Phrases naming the depicted subject
+    # itself, or an established subject/co-subject, are not
+    # introductions.
+    subj_low = subj_text.lower()
+    for phrase in re.findall(
+            r"[A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+)*", sentence):
+        pl = phrase.lower()
+        if _name_in_text(phrase, subj_low):
+            continue
+        if any(_name_in_text(nm, pl) or _name_in_text(phrase, nm)
+               for nm in allowed):
+            continue
+        ptoks = {t for t in RES.entity_tokens(phrase)
+                 if len(t) >= 4}
+        if ptoks and ptoks <= depicted_toks:
+            continue
+        try:
+            reg_hits = ER._candidates(phrase)
+        except Exception:
+            reg_hits = []
+        if any(e.get("type") not in ("person", "language")
+               for e in reg_hits):
+            return True
+    new_regions = _regions_in(sentence) - _regions_in(subj_text)
+    if any(r.lower() not in allowed for r in new_regions):
+        return True
+    return False
+
+
 def build_caption(entity, cand, article):
     """Factual caption in the enricher's convention: what the
     image shows, then — only when one qualifies — one context
@@ -1473,7 +1683,19 @@ def build_caption(entity, cand, article):
     qualifies only when it (a) is not the article's lede and
     (b) names the DEPICTED subject itself (whole-word match on
     the file's own subject/title tokens). Otherwise the caption
-    is the subject sentence alone."""
+    is the subject sentence alone.
+
+    Strengthened 2026-12-17 (enrichment-audit item a — the
+    Nov 28 splice corpus: a G7 photo captioned with a Biarritz
+    sentence via the lone token 'summit', an Iraq article's
+    beach photo captioned with a Biarritz sentence via
+    'beach'): a SINGLE depicted-subject token is a weak claim
+    — common nouns like 'summit'/'beach'/'plant' match
+    sentences about other things. A context sentence now
+    needs a MULTI-token depicted-subject match, or a
+    single-token match in a sentence that introduces no other
+    resolved place/entity (_sentence_introduces_other_entity).
+    """
     subject = RES._strip_html(cand.get("subject") or "")
     subject = re.split(r"(?<=[.!?])\s+", subject)[0].strip()
     if not subject or len(subject) < 12 or len(subject) > 180 \
@@ -1501,17 +1723,30 @@ def build_caption(entity, cand, article):
     lede_words = _caption_content_words(sentences[0]) if sentences \
         else set()
     for s in sentences[1:]:  # never the lede / announcement
-        if 20 < len(s) < 250 and toks and any(
-                re.search(r"\b" + re.escape(t) + r"\b", s.lower())
-                for t in toks):
-            # Belt-and-braces: a near-duplicate of the lede is the
-            # lede, wherever it sits in the body.
-            s_words = _caption_content_words(s)
-            if lede_words and s_words and \
-                    len(s_words & lede_words) / len(s_words) >= 0.75:
-                continue
-            context = s
-            break
+        if not (20 < len(s) < 250) or not toks:
+            continue
+        s_low = s.lower()
+        matched = {t for t in toks
+                   if re.search(r"\b" + re.escape(t) + r"\b",
+                                s_low)}
+        if not matched:
+            continue
+        # Multi-token subject match qualifies outright; a
+        # single-token match qualifies only when the sentence
+        # introduces no other resolved place/entity (2026-12-17,
+        # audit item a — see the docstring).
+        if len(matched) == 1 and \
+                _sentence_introduces_other_entity(
+                    s, toks, cand, article):
+            continue
+        # Belt-and-braces: a near-duplicate of the lede is the
+        # lede, wherever it sits in the body.
+        s_words = _caption_content_words(s)
+        if lede_words and s_words and \
+                len(s_words & lede_words) / len(s_words) >= 0.75:
+            continue
+        context = s
+        break
     caption = subject if subject.endswith((".", "!", "?")) \
         else subject + "."
     if context and context.lower() not in caption.lower():
@@ -2534,56 +2769,60 @@ def _source_entity_images_identity(entity_rec, article, net,
         rows.append(row)
         if cand is None:
             continue
-        if is_place and "depicts (P180)" in route:
-            # Stork test, place arm (2026-11-14): a place's
-            # depicts set is its fauna, scenery and contents —
-            # association is not depiction. A depicts file may
-            # illustrate the place only when the file presents
-            # the place as its SUBJECT: the title names it
-            # (a photo OF it — 'Janak Chowk, Janakpur'), or the
-            # description names it outside a location adjunct
-            # (a constituent site: 'Kedarnath Temple, one of
-            # the Char Dham sites'). A phrase governed by 'in'
-            # is where the photo was taken, not what it shows
-            # ('…eating a mollusc in an irrigation canal in
-            # Uttar Pradesh'). The place's own P18 is exempt
-            # by construction.
-            _name_toks = {t for t in re.findall(
-                r"[a-z]+", (name + " " + (rname or "")).lower())
-                if len(t) >= 4}
-            _subject_hit = any(t in title.lower()
-                               for t in _name_toks)
-            if not _subject_hit:
-                _desc = ""
-                try:
-                    _desc = RES._strip_html(
-                        (page.get("imageinfo") or [{}])[0]
-                        .get("extmetadata", {})
-                        .get("ImageDescription", {})
-                        .get("value", "")) or ""
-                except Exception:
-                    _desc = ""
-                _stream = re.findall(r"[a-z0-9]+", _desc.lower())
-                for _phrase in {tuple(RES.entity_tokens(name)),
-                                tuple(RES.entity_tokens(
-                                    rname or ""))}:
-                    if not _phrase:
-                        continue
-                    _span = _phrase_span(list(_phrase), _stream)
-                    if _span is not None and (
-                            _span == 0
-                            or _stream[_span - 1] != "in"):
-                        _subject_hit = True
-                        break
-            if _name_toks and not _subject_hit:
+        if "depicts (P180)" in route:
+            # Subject-presentation gate for depicts files
+            # (stork test, place arm 2026-11-14; unified for
+            # ALL entity types 2026-12-17, enrichment-audit
+            # item b): a depicts statement proves ASSOCIATION
+            # with the resolved item, not that the file
+            # presents the entity as its subject — a place's
+            # depicts set is its fauna, scenery and contents;
+            # a company's depicts set includes tenants and
+            # namesakes' offices. The old place arm counted
+            # any title token or any description mention not
+            # governed by 'in' as subjecthood, and persons /
+            # companies / orgs had no arm at all — the Dec 16
+            # reviewer strips closed both holes the hard way:
+            # 'Avukana Buddha statue, Sri Lanka.' (the entity
+            # named only in a trailing location adjunct)
+            # placed in two Sri Lanka articles, and an Equatex
+            # office in Zurich ('Infosys' present only in a
+            # category) placed as an Infosys inline.
+            # _depicts_presents_subject requires the entity
+            # (or a registry alias) in subject position in the
+            # title or the description's first sentence, not
+            # confined to a trailing comma adjunct, or a
+            # Commons category that IS the entity. The
+            # entity's own P18 is exempt by construction.
+            _names = [name, rname] + list(
+                res.get("aliases") or [])
+            _desc_c = ""
+            _cats_c = ""
+            try:
+                _info0 = (page.get("imageinfo") or [{}])[0]
+                _desc_c = RES._strip_html(
+                    _info0.get("extmetadata", {})
+                    .get("ImageDescription", {})
+                    .get("value", "")) or ""
+                _cats_c = (_info0.get("extmetadata", {})
+                           .get("Categories", {})
+                           .get("value", "")) or ""
+            except Exception:
+                _desc_c, _cats_c = "", ""
+            if not _depicts_presents_subject(
+                    _names, title, _desc_c, _cats_c):
                 ledger("rejected",
-                       "stork test: depicts file of a place "
-                       "entity does not present the place as "
-                       "its subject — the title does not name "
-                       "it and the description names it only "
-                       "as a location; a place's depicts set "
-                       "is its fauna, scenery and contents, "
-                       "not the place itself",
+                       "subject-presentation test (stork "
+                       "test): depicts file does not present "
+                       "the entity as its subject — the "
+                       "entity is not in subject position in "
+                       "the title or the description's first "
+                       "sentence (a trailing location adjunct "
+                       "or a category-only mention is "
+                       "association, not depiction); a "
+                       "depicts set is the item's fauna, "
+                       "contents and tenants, not the item "
+                       "itself",
                        candidate=title, route=route)
                 continue
         if is_place:
@@ -2636,6 +2875,31 @@ def _place_file_names_place_as_subject(title, place_toks):
     return any(tok in head for tok in place_toks)
 
 
+def _removed_file_keys(article):
+    """Per-article excluded set (2026-12-17, enrichment-audit
+    item c): the canonical file keys of every image the
+    provenance ledger records as REMOVED from this article.
+    A file a reviewer (or a producer) stripped from an article
+    is never re-placed in that same article, whatever route
+    offers it again — the same-article half of removal
+    feedback (the cross-article half is the entity registry's
+    blocked_files, written by image_ledger.record_removal).
+    Best-effort: any ledger failure yields an empty set."""
+    keys = set()
+    try:
+        if not article.get("id") and not article.get("slug"):
+            return keys
+        import image_ledger
+        for r in image_ledger.read_ledger(
+                article_id=article.get("id"),
+                slug=article.get("slug")):
+            if r.get("action") == "removed" and r.get("file_key"):
+                keys.add(r["file_key"])
+    except Exception:
+        return set()
+    return keys
+
+
 def _source_inlines(article, entities, hint, net, want, seen_titles,
                     rec, log, hero_url=None, hero_pick=None,
                     exclude_urls=frozenset()):
@@ -2682,6 +2946,7 @@ def _source_inlines(article, entities, hint, net, want, seen_titles,
         hero_exact.add(hero_pick["file_url"])
         hero_exact.add(hero_pick["title"])
     used_keys, used_slugs = set(), set()
+    removed_keys = _removed_file_keys(article)
 
     def _note_used(text):
         if not text:
@@ -2757,6 +3022,21 @@ def _source_inlines(article, entities, hint, net, want, seen_titles,
         for c in cands:
             if c["file_url"] in hero_exact or \
                     c["title"] in hero_exact:
+                continue
+            if removed_keys and (
+                    _wikimedia_file_key(c.get("title"))
+                    in removed_keys
+                    or _wikimedia_file_key(c.get("file_url"))
+                    in removed_keys):
+                rec["ledger"].append(
+                    {"candidate": c["title"], "route": c["route"],
+                     "entity": c["entity"], "verdict": "rejected",
+                     "reason": "removal feedback: this file "
+                               "was removed from this article "
+                               "before (provenance ledger) — a "
+                               "stripped file is never re-placed "
+                               "in the article it was stripped "
+                               "from"})
                 continue
             if c["file_url"] in used_urls or \
                     _same_file((c["title"], c["file_url"]),
