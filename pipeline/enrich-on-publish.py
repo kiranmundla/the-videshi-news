@@ -342,6 +342,41 @@ def match_handles(headline, registry, platform):
     return matches
 
 
+# ─── Embed rejection ledger (2026-12-16) ──────────────────────────────────────
+# Structured per-article rejection reasons, appended as JSONL. Until now
+# every gate's verdict existed only as stdout lines in run logs, so
+# embed yield could not be analyzed per gate over time — the Dec 16
+# enrichment audit had to parse 45 run logs by hand to learn that the
+# Step 0.5 pass added 0 embeds in 45/45 runs. One row per article per
+# platform outcome: {ts, article_id, slug, category, platform, gate,
+# reason, detail}. Best-effort: a ledger failure never breaks
+# enrichment, and recording never changes any gate's decision.
+EMBED_REJECTION_LEDGER = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), ".state",
+    "embed-rejections.jsonl")
+
+
+def record_embed_rejection(article, platform, gate, reason, detail=None):
+    """Append one rejection row to the embed ledger. Never raises."""
+    try:
+        row = {
+            "ts": datetime.now(timezone.utc).isoformat(),
+            "article_id": article.get("id"),
+            "slug": article.get("slug"),
+            "category": article.get("category"),
+            "platform": platform,
+            "gate": gate,
+            "reason": reason,
+        }
+        if detail:
+            row["detail"] = detail
+        os.makedirs(os.path.dirname(EMBED_REJECTION_LEDGER), exist_ok=True)
+        with open(EMBED_REJECTION_LEDGER, "a") as f:
+            f.write(json.dumps(row) + "\n")
+    except Exception:
+        pass
+
+
 # ─── X enrichment ─────────────────────────────────────────────────────────────
 
 def score_tweet_relevance(tweet_text, headline, body_500):
@@ -556,10 +591,18 @@ def tweet_is_fresh(tweet, category=None, now=None):
     return (now - created) <= timedelta(days=embed_max_age_days(category))
 
 
-def find_best_tweet(tweets, headline, body_500, min_score=5, category=None):
-    """Score tweets and return the best one above min_score, or None."""
+def find_best_tweet(tweets, headline, body_500, min_score=5, category=None,
+                    diag=None):
+    """Score tweets and return the best one above min_score, or None.
+
+    `diag` (optional dict) is diagnostics ONLY — it never influences
+    scoring or gating. When supplied it is filled with per-gate counts
+    (candidates / stale / low_topic) so callers can record WHY a pool
+    produced no embed in the rejection ledger (2026-12-16)."""
     best_tweet = None
     best_score = 0
+    if diag is not None:
+        diag["candidates"] = diag.get("candidates", 0) + len(tweets)
 
     for tweet in tweets:
         # Freshness gate (X-EMBED-RULES.md rule 4 / SOCIAL-EMBED-RULES.md
@@ -567,6 +610,8 @@ def find_best_tweet(tweets, headline, body_500, min_score=5, category=None):
         # cache path historically never checked the tweet's date, so weeks-old
         # posts from matched handles shipped as embeds.
         if not tweet_is_fresh(tweet, category):
+            if diag is not None:
+                diag["stale"] = diag.get("stale", 0) + 1
             continue
         topic_score = score_tweet_relevance(tweet["text"], headline, body_500)
         # Require minimum topic relevance of 5 before considering authority/photo bonuses.
@@ -576,6 +621,8 @@ def find_best_tweet(tweets, headline, body_500, min_score=5, category=None):
         # This prevents high-authority accounts (NVIDIA, Google) from embedding
         # any random tweet just because they're verified with many followers.
         if topic_score < 5:
+            if diag is not None:
+                diag["low_topic"] = diag.get("low_topic", 0) + 1
             continue
         score = topic_score
         if tweet.get("photo_count", 0) > 0:
@@ -591,29 +638,41 @@ def find_best_tweet(tweets, headline, body_500, min_score=5, category=None):
     return best_tweet, best_score
 
 
-def enrich_x_from_cache(article, cache, registry):
-    """Try handle-based X enrichment from cache. Returns (tweet, source_info) or (None, None)."""
+def enrich_x_from_cache(article, cache, registry, diag=None):
+    """Try handle-based X enrichment from cache. Returns (tweet, source_info) or (None, None).
+
+    `diag` (optional) collects rejection diagnostics for the embed
+    ledger — see find_best_tweet. It never affects gating."""
     headline = article["headline"]
     body_500 = (article.get("body") or "")[:500]
 
     x_matches = match_handles(headline, registry, "x")
     if not x_matches:
+        if diag is not None:
+            diag["cache"] = "no registry handle match"
         return None, None
 
     x_cache = cache.get("x", {})
+    saw_posts = False
 
     for m in x_matches[:3]:
         handle = m["handle"]
         cached = x_cache.get(handle)
         if not cached or not cached.get("posts"):
             continue
+        saw_posts = True
 
         tweets = cached["posts"]
         best, score = find_best_tweet(tweets, headline, body_500, min_score=5,
-                                      category=article.get("category"))
+                                      category=article.get("category"),
+                                      diag=diag)
         if best:
             return best, {"source": "cache", "handle": handle, "name": m["name"], "score": score}
 
+    if diag is not None:
+        diag["cache"] = ("candidates rejected by freshness/relevance gates"
+                         if saw_posts else
+                         "matched handles have no cached posts")
     return None, None
 
 
@@ -682,28 +741,114 @@ def _fetch_handle_tweets_live(handle, max_results=10):
     return results
 
 
-def enrich_x_from_handle_live(article, registry):
+def enrich_x_from_handle_live(article, registry, diag=None):
     """Try per-handle X enrichment via cheap live API (~15 credits per handle).
     Called when cache misses but article has matched handles.
-    Returns (tweet, source_info) or (None, None)."""
+    Returns (tweet, source_info) or (None, None).
+
+    `diag` (optional) collects rejection diagnostics for the embed
+    ledger. It never affects gating."""
     headline = article["headline"]
     body_500 = (article.get("body") or "")[:500]
 
     x_matches = match_handles(headline, registry, "x")
     if not x_matches:
+        if diag is not None:
+            diag["live"] = "no registry handle match"
         return None, None
 
+    saw_tweets = False
     for m in x_matches[:3]:
         handle = m["handle"]
         tweets = _fetch_handle_tweets_live(handle, max_results=10)
         if not tweets:
             continue
+        saw_tweets = True
 
         best, score = find_best_tweet(tweets, headline, body_500, min_score=5,
-                                      category=article.get("category"))
+                                      category=article.get("category"),
+                                      diag=diag)
         if best:
             return best, {"source": "handle_live", "handle": handle, "name": m["name"], "score": score}
 
+    if diag is not None:
+        diag["live"] = ("candidates rejected by freshness/relevance gates"
+                        if saw_tweets else
+                        "live lookup returned no tweets for matched handles")
+    return None, None
+
+
+def enrich_x_from_official_allowlist(article, cache, registry, diag=None):
+    """Try X enrichment via official-video allowlist handles (2026-12-16).
+
+    Discovery widening ONLY. official_video_pass.official_x_candidates()
+    was built and unit-tested on 2026-10-22 for exactly this purpose
+    (see the allowlist's _x_handle_rule and the OVP module docstring),
+    but it was never wired into this flow — only the OVP module's own
+    dry-run CLI consumed it, for reporting. When an article maps to an
+    allowlist rights holder that carries an official X handle, that
+    handle becomes an additional candidate here, checked with the SAME
+    machinery and gates as registry handles: embed cache first, then
+    the per-handle live lookup, find_best_tweet (freshness fail-closed,
+    topic relevance >= 5 before any bonus), and verify_tweet in main().
+    No gate is added, removed, or loosened.
+
+    Returns (tweet, source_info) or (None, None). `diag` (optional)
+    collects rejection diagnostics for the embed ledger."""
+    headline = article["headline"]
+    body_500 = (article.get("body") or "")[:500]
+
+    try:
+        import official_video_pass as ovp
+        channels = ovp.load_official_channels()
+        registry_handles = [m["handle"] for m in
+                            match_handles(headline, registry, "x")]
+        candidates = ovp.official_x_candidates(
+            article, channels, registry_handles=registry_handles)
+    except Exception as e:
+        if diag is not None:
+            diag["official"] = f"candidate lookup error: {e}"
+        return None, None
+
+    if not candidates:
+        if diag is not None:
+            diag["official"] = ("no official-allowlist X candidate "
+                                "(no allowlist channel mapped, or the "
+                                "mapped channel carries no x_handle)")
+        return None, None
+
+    x_cache = cache.get("x", {})
+    saw_tweets = False
+    for cand in candidates[:3]:
+        handle = (cand.get("handle") or "").lower()
+        if not handle:
+            continue
+        tweets = []
+        source = None
+        cached = x_cache.get(handle)
+        if cached and cached.get("posts"):
+            tweets = cached["posts"]
+            source = "official_allowlist_cache"
+        else:
+            tweets = _fetch_handle_tweets_live(handle, max_results=10)
+            source = "official_allowlist_live"
+        if not tweets:
+            continue
+        saw_tweets = True
+
+        best, score = find_best_tweet(tweets, headline, body_500, min_score=5,
+                                      category=article.get("category"),
+                                      diag=diag)
+        if best:
+            return best, {"source": source, "handle": handle,
+                          "name": cand.get("name") or handle,
+                          "score": score}
+
+    if diag is not None:
+        diag["official"] = ("candidates rejected by freshness/relevance "
+                            "gates" if saw_tweets else
+                            "no tweets found for allowlist candidate "
+                            "handles (cache empty, live returned none)")
     return None, None
 
 
@@ -1808,7 +1953,10 @@ def enrich_youtube(article, registry):
                     entity_matches.append({"name": name, "category": category})
 
     if not entity_matches:
-        return None, None
+        # Reason surfaced for the embed rejection ledger (2026-12-16);
+        # callers that only use info on success are unaffected.
+        return None, {"reason": "no registry entity in headline",
+                      "entities": []}
 
     best_yt = None
     for entity in entity_matches[:2]:
@@ -1901,7 +2049,10 @@ def enrich_youtube(article, registry):
     if best_yt:
         return best_yt["url"], best_yt
 
-    return None, None
+    return None, {"reason": "candidates rejected by embed gates "
+                            "(authority/topicality/region/language — "
+                            "see run log)",
+                  "entities": [e["name"] for e in entity_matches[:2]]}
 
 
 # ─── Body insertion ──────────────────────────────────────────────────────────
@@ -2436,6 +2587,10 @@ def main():
                     print(f"     YT-trailer: roster trailer rejected — "
                           f"{rt.get('reason')} (search route blocked "
                           f"for this roster-film article)")
+                    record_embed_rejection(
+                        article, "youtube", "roster_trailer",
+                        rt.get("reason") or "roster trailer rejected",
+                        {"film_title": rt.get("film_title")})
             except Exception as e:
                 print(f"     YT-trailer: pass error (non-fatal): {e}")
 
@@ -2451,6 +2606,13 @@ def main():
                     print(f"     YT: {yt_url} — \"{info['title'][:50]}\" [score:{info['score']}→{yt_score}]")
                     pending_embeds.append((yt_score, "youtube", yt_url, f"YT({info['entity'][:20]})"))
                     report["yt_embeds"] += 1
+                else:
+                    _yt_info = info or {}
+                    record_embed_rejection(
+                        article, "youtube", "discovery/gates",
+                        _yt_info.get("reason",
+                                     "no YouTube embed produced"),
+                        {"entities": _yt_info.get("entities")})
         elif roster_trailer_done:
             print(f"     YT: roster trailer selected above")
         elif roster_film_blocked:
@@ -2480,22 +2642,39 @@ def main():
                     report["yt_embeds"] += 1
                 else:
                     print(f"     YT-official: {ov.get('status')}")
+                    record_embed_rejection(
+                        article, "youtube", "official_video",
+                        ov.get("status") or "not accepted",
+                        {"decisions": [
+                            {"channel": d.get("channel"),
+                             "reason": d.get("reason")}
+                            for d in (ov.get("decisions") or [])[:5]]})
             except Exception as e:
                 print(f"     YT-official: pass error (non-fatal): {e}")
 
         # ── X enrichment ──
         # Priority: 1) cache (free) → 2) per-handle live lookup (cheap, ~15 credits)
+        # → 3) official-allowlist handles (2026-12-16: official_x_candidates
+        # wired in — discovery widening only, identical gates).
         # Expensive topic search removed — cost/hit ratio was near zero.
         if not has_embed(body, "x"):
-            tweet, info = enrich_x_from_cache(article, cache, registry)
+            x_diag = {}
+            tweet, info = enrich_x_from_cache(article, cache, registry,
+                                              diag=x_diag)
             if tweet:
                 print(f"     X (cache): @{info['handle']} → {tweet['url'][:60]} [score:{info['score']}]")
             else:
-                tweet, info = enrich_x_from_handle_live(article, registry)
+                tweet, info = enrich_x_from_handle_live(article, registry,
+                                                        diag=x_diag)
                 if tweet:
                     print(f"     X (handle): @{info['handle']} → {tweet['url'][:60]} [score:{info['score']}]")
                 else:
-                    print(f"     X: no handle match — skipping (topic search disabled to save credits)")
+                    tweet, info = enrich_x_from_official_allowlist(
+                        article, cache, registry, diag=x_diag)
+                    if tweet:
+                        print(f"     X (official): @{info['handle']} → {tweet['url'][:60]} [score:{info['score']}]")
+                    else:
+                        print(f"     X: no embed — cache/live/official-allowlist paths exhausted (topic search disabled to save credits)")
 
             if tweet:
                 if verify_tweet(tweet["id"]):
@@ -2504,6 +2683,24 @@ def main():
                     report["x_embeds"] += 1
                 else:
                     print(f"     ⚠ Tweet verify failed")
+                    record_embed_rejection(
+                        article, "x", "verify",
+                        "verify_tweet failed (react-tweet render check)",
+                        {"handle": info.get("handle"),
+                         "tweet_id": tweet.get("id"),
+                         "source": info.get("source")})
+            else:
+                record_embed_rejection(
+                    article, "x",
+                    "freshness/relevance" if x_diag.get("candidates")
+                    else "discovery",
+                    "; ".join(f"{stage}: {x_diag[stage]}"
+                              for stage in ("cache", "live", "official")
+                              if x_diag.get(stage))
+                    or "no X embed produced",
+                    {"candidates": x_diag.get("candidates", 0),
+                     "stale": x_diag.get("stale", 0),
+                     "low_topic": x_diag.get("low_topic", 0)})
         else:
             print(f"     X: already has embed")
 
@@ -2531,6 +2728,15 @@ def main():
                 report["ig_embeds"] += 1
             else:
                 print("     IG: no verified, topical post found")
+                _ig_matches = match_handles(headline, registry, "instagram")
+                record_embed_rejection(
+                    article, "instagram", "discovery/gates",
+                    "no registry handle match (derived path also found "
+                    "no verified topical post)" if not _ig_matches else
+                    "no verified, topical post found (registry + "
+                    "derived paths)",
+                    {"handles_matched": [m["handle"]
+                                         for m in _ig_matches[:3]]})
         else:
             print("     IG: already has embed")
 
