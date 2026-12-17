@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "current_month": 12,
   "current_year": 2026,
   "destination_count": 50,
@@ -11,7 +11,6 @@
     "eligible_for_picks": "False = second-tier US destination deferred from curated picks/trending (Kiran 2026-10-14 tiering); the record and its guide remain in the full index."
   },
   "trending_now": [
-    "karnataka",
     "egypt",
     "tamil-nadu",
     "new-zealand",
@@ -30,6 +29,7 @@
     "kerala",
     "dubai",
     "abu-dhabi",
+    "karnataka",
     "rajasthan",
     "cancun",
     "oman",
@@ -62,7 +62,6 @@
   ],
   "best_by_month": {
     "1": [
-      "karnataka",
       "egypt",
       "tamil-nadu",
       "new-zealand",
@@ -80,6 +79,7 @@
       "dubai",
       "kerala",
       "cancun",
+      "karnataka",
       "rajasthan",
       "oman",
       "puerto-vallarta",
@@ -94,7 +94,6 @@
       "iceland"
     ],
     "2": [
-      "karnataka",
       "egypt",
       "tamil-nadu",
       "new-zealand",
@@ -113,6 +112,7 @@
       "dubai",
       "kerala",
       "cancun",
+      "karnataka",
       "rajasthan",
       "oman",
       "puerto-vallarta",
@@ -158,11 +158,11 @@
       "uttarakhand",
       "singapore",
       "iceland",
-      "karnataka",
       "tamil-nadu",
       "hawaii",
       "goa",
       "switzerland",
+      "karnataka",
       "banff",
       "kenya",
       "spain",
@@ -349,9 +349,9 @@
       "bali",
       "kashmir",
       "national-parks",
-      "karnataka",
       "egypt",
       "kerala",
+      "karnataka",
       "rajasthan",
       "oman",
       "cabo",
@@ -362,10 +362,10 @@
       "scandinavia"
     ],
     "10": [
-      "karnataka",
       "egypt",
       "hawaii",
       "kerala",
+      "karnataka",
       "rajasthan",
       "oman",
       "australia",
@@ -404,7 +404,6 @@
       "south-africa"
     ],
     "11": [
-      "karnataka",
       "egypt",
       "tamil-nadu",
       "hawaii",
@@ -417,6 +416,7 @@
       "abu-dhabi",
       "dubai",
       "kerala",
+      "karnataka",
       "rajasthan",
       "oman",
       "puerto-vallarta",
@@ -449,7 +449,6 @@
       "national-parks"
     ],
     "12": [
-      "karnataka",
       "egypt",
       "tamil-nadu",
       "new-zealand",
@@ -469,6 +468,7 @@
       "dubai",
       "kerala",
       "cancun",
+      "karnataka",
       "rajasthan",
       "oman",
       "puerto-vallarta",
@@ -2903,7 +2903,7 @@
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
         "weeks": null,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "cadence": "daily"
       },
       "fares_by_origin": {
@@ -2915,7 +2915,7 @@
           "date_range": "Feb 23 \u2192 Mar 15",
           "duration_days": 20,
           "weeks": null,
-          "as_of": "2026-12-16",
+          "as_of": "2026-12-17",
           "cadence": "daily"
         }
       },
@@ -2965,7 +2965,7 @@
       "trending": {
         "month": 12,
         "year": 2026,
-        "score": 72,
+        "score": 58,
         "max_score": 100,
         "components": [
           {
@@ -2982,9 +2982,9 @@
           },
           {
             "id": "fare_drop",
-            "points": 14,
+            "points": 0,
             "max": 20,
-            "reason": "Fares down 13.8% on SFO-BLR ($1785 \u2192 $1538) vs 2026-12-13"
+            "reason": "Fare route tracked, no notable drop right now"
           },
           {
             "id": "offpeak_value",
@@ -5626,23 +5626,64 @@
     "season_note": "The winter core (Oct\u2013Mar) suits most of India; Kashmir and the Himalayas run spring to autumn.",
     "cheapest_month": null,
     "fare_from": {
-      "price_min": 984,
-      "route": "SFO-BOM",
+      "price_min": 965,
+      "route": "SFO-DEL",
       "origin_metro": "Bay Area",
-      "dest_metro": "Mumbai",
-      "date_range": "Feb 23 \u2192 Mar 17",
-      "duration_days": 22,
-      "as_of": "2026-12-16",
-      "cadence": "weekly",
-      "indicative": true
+      "dest_metro": "Delhi",
+      "date_range": "Feb 23 \u2192 Mar 15",
+      "duration_days": 20,
+      "as_of": "2026-12-17",
+      "cadence": "daily"
     },
     "fares_by_origin": {
       "SFO": {
-        "price_min": 984,
-        "route": "SFO-BOM",
+        "price_min": 965,
+        "route": "SFO-DEL",
         "origin_metro": "Bay Area",
+        "dest_metro": "Delhi",
+        "date_range": "Feb 23 \u2192 Mar 15",
+        "duration_days": 20,
+        "as_of": "2026-12-17",
+        "cadence": "daily"
+      },
+      "JFK": {
+        "price_min": 812,
+        "route": "JFK-BOM",
+        "origin_metro": "New York",
         "dest_metro": "Mumbai",
+        "date_range": "Feb 23 \u2192 Mar 15",
+        "duration_days": 20,
+        "as_of": "2026-12-17",
+        "cadence": "daily"
+      },
+      "LAX": {
+        "price_min": 1022,
+        "route": "LAX-BLR",
+        "origin_metro": "Los Angeles",
+        "dest_metro": "Bengaluru",
         "date_range": "Feb 23 \u2192 Mar 17",
+        "duration_days": 22,
+        "as_of": "2026-12-16",
+        "cadence": "weekly",
+        "indicative": true
+      },
+      "SEA": {
+        "price_min": 1043,
+        "route": "SEA-BLR",
+        "origin_metro": "Seattle",
+        "dest_metro": "Bengaluru",
+        "date_range": "Feb 23 \u2192 Mar 15",
+        "duration_days": 20,
+        "as_of": "2026-12-16",
+        "cadence": "weekly",
+        "indicative": true
+      },
+      "EWR": {
+        "price_min": 1008,
+        "route": "EWR-HYD",
+        "origin_metro": "New York",
+        "dest_metro": "Hyderabad",
+        "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
         "as_of": "2026-12-16",
         "cadence": "weekly",
@@ -5664,49 +5705,6 @@
         "route": "DFW-BOM",
         "origin_metro": "Dallas",
         "dest_metro": "Mumbai",
-        "date_range": "Jan 26 \u2192 Feb 17",
-        "duration_days": 22,
-        "as_of": "2026-12-16",
-        "cadence": "weekly",
-        "indicative": true
-      },
-      "LAX": {
-        "price_min": 1022,
-        "route": "LAX-DEL",
-        "origin_metro": "Los Angeles",
-        "dest_metro": "Delhi",
-        "date_range": "Jan 26 \u2192 Feb 15",
-        "duration_days": 20,
-        "as_of": "2026-12-16",
-        "cadence": "daily"
-      },
-      "SEA": {
-        "price_min": 1043,
-        "route": "SEA-BLR",
-        "origin_metro": "Seattle",
-        "dest_metro": "Bengaluru",
-        "date_range": "Feb 23 \u2192 Mar 15",
-        "duration_days": 20,
-        "as_of": "2026-12-16",
-        "cadence": "weekly",
-        "indicative": true
-      },
-      "JFK": {
-        "price_min": 856,
-        "route": "JFK-HYD",
-        "origin_metro": "New York",
-        "dest_metro": "Hyderabad",
-        "date_range": "Jan 26 \u2192 Feb 15",
-        "duration_days": 20,
-        "as_of": "2026-12-16",
-        "cadence": "weekly",
-        "indicative": true
-      },
-      "EWR": {
-        "price_min": 1008,
-        "route": "EWR-HYD",
-        "origin_metro": "New York",
-        "dest_metro": "Hyderabad",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
         "as_of": "2026-12-16",
