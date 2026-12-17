@@ -1264,7 +1264,11 @@ def check_broken_article_links(fix=False):
                   # live-coverage card, PoliticalWire AOC/El-Sayed post, Freep
                   # AOC Michigan UP tour story) — pure bot-block/paywall codes,
                   # not broken links
-                  "cbo.gov", "barrons.com", "politicalwire.com", "freep.com")
+                  "cbo.gov", "barrons.com", "politicalwire.com", "freep.com",
+                  # 2026-12-16 19:00 health run: investopedia.com 402
+                  # (paywall code, same class as freep.com above) — the
+                  # article exists for readers, not a broken link
+                  "investopedia.com")
     # IP-blocked from this server (2026-10-17): hdfcsky.com returns 404 for
     # EVERY page from this egress — an IP-based block masquerading as 404,
     # provably-live pages included; ndtv.com returns 403 bot-block from this
@@ -1272,7 +1276,12 @@ def check_broken_article_links(fix=False):
     # nothing for these domains: still fetch, but classify failures as
     # "unverifiable — needs out-of-band check", never as broken, and keep
     # them out of the broken count/alert.
-    UNVERIFIABLE = ("hdfcsky.com", "ndtv.com")
+    # 2026-12-16 19:00 health run: ftc.gov and ec.europa.eu both 404 from
+    # this egress while the exact URLs fetched fine out-of-band the same
+    # evening (FTC Google $1B release; EC IP/26/2838 — its canonical
+    # /commission/presscorner/detail/en/ form even returns 200 from here,
+    # only the short /detail/en/ form 404s). Same 404-masquerade class.
+    UNVERIFIABLE = ("hdfcsky.com", "ndtv.com", "ftc.gov", "ec.europa.eu")
     # Recheck-once domains (2026-10-17): a single 4xx from these can be
     # transient — nutritioninsight.com 404'd once on 2026-10-17, then
     # returned 200 on repeat fetches. Retry once after a short delay
@@ -1310,18 +1319,23 @@ def check_broken_article_links(fix=False):
             try:
                 r = requests.get(url, headers={"User-Agent": "Mozilla/5.0"},
                                  timeout=8, allow_redirects=True)
-                if r.status_code == 406:
-                    # 406 = the server rejects THIS request signature
-                    # (ModSecurity-style), not the page. Retry once with a
+                if r.status_code >= 400:
+                    # A 4xx to the bare UA can be the server rejecting THIS
+                    # request signature, not the page. Retry once with a
                     # full browser UA before judging — left-horizons.com and
                     # sunvillasamachar.com 406'd the bare UA on 2026-10-17
-                    # while returning 200 to a real browser UA.
+                    # while returning 200 to a real browser UA; same class
+                    # 2026-12-16: techcrunch.com and regulations.gov 403'd
+                    # the bare UA and returned 200 to a browser UA+referer.
+                    # (Was 406-only; widened to any 4xx+ so each new
+                    # bot-blocked domain stops needing a BOTBLOCKED entry.)
                     time.sleep(1)
                     r = requests.get(
                         url,
                         headers={
                             "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
                             "Accept": "text/html,application/xhtml+xml",
+                            "Referer": "https://www.google.com/",
                         },
                         timeout=8, allow_redirects=True)
                 if r.status_code >= 400 and any(d in url for d in RETRY_ONCE):
