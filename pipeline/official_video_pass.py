@@ -82,15 +82,17 @@ RECENCY_AFTER_DAYS = 2     # ...or land just after publication
 # but the enricher hook calls official_video_for_article() per article
 # with no run concept — so the binding cap is a daily ledger on disk,
 # consulted before EVERY live search, whichever process is running.
-# Default 30 searches/day = 3,000 units, leaving headroom for the
+# Default 60 searches/day = 6,000 units (raised 30 -> 60 by Kiran,
+# 2026-12-16, as part of the content-enrichment program; the 30/day
+# cap was being spent by mid-day). Still leaves headroom for the
 # enrichers' own YouTube search and other consumers.
 SEARCH_BUDGET_PATH = os.path.join(
     STATE_DIR, "official-video-search-budget.json")
 try:
     DAILY_SEARCH_BUDGET = max(0, int(os.environ.get(
-        "VIDESHI_OVP_DAILY_SEARCH_BUDGET", "30")))
+        "VIDESHI_OVP_DAILY_SEARCH_BUDGET", "60")))
 except ValueError:
-    DAILY_SEARCH_BUDGET = 30
+    DAILY_SEARCH_BUDGET = 60
 
 
 class _SearchBudgetExhausted(Exception):
