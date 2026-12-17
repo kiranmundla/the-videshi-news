@@ -14110,7 +14110,11 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "jerome h. powell, federal reserve chair (cropped).jpg",
+    "assa 2026 - janet yellen 22.jpg",
+    "assa 2026 - janet yellen 23.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Gold Rebounds Above $4,100 Despite Strong US Payrolls, Ahead of Inflation Test Spot gold traded at $4,121.77 on Monday after Friday's 165,000-job payrolls surprise knocked it toward $4,033 — Tuesday's US CPI print now decides whether the rebound holds, with December hike odds near 80%. Spot gold traded at $4,121.77 on Monday after Friday's 165,000-job payrolls surprise knocked it toward $4,033 — T",
@@ -38511,6 +38515,125 @@
    "confusables": [],
    "blocked_files": [],
    "notes": "Hand-verified 2026-12-17: commune in Pyrénées-Atlantiques, France (G7 2019 host). Added from the Nov 28 caption-splice corpus — build_caption's other-entity test resolves sentence names against this registry, and Biarritz was the introduced place in two of the four splices."
+  },
+  {
+   "name": "University of Michigan",
+   "aliases": [
+    "University of Michigan",
+    "UMich",
+    "UM",
+    "U of Michigan",
+    "U of M",
+    "Univ of Michigan",
+    "U Michigan Ann Arbor",
+    "University of Michigan Ann Arbor",
+    "umich.edu",
+    "The University of Michigan",
+    "U-M",
+    "uofmichigan",
+    "umichigan",
+    "UMichigan",
+    "umich",
+    "University of Michigan-Ann Arbor",
+    "University of Michigan, Ann Arbor",
+    "University of Michigan–Ann Arbor",
+    "Univ. of Michigan"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q230492",
+   "p18_file": "AngellHall2010.JPG",
+   "p18_quality": 4288,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "New Turtle Species From the End of the Dinosaur Era Identified in Karnataka   <div class=\"key-takeaways\"><ul>\n<li>Scientists have described a new species of extinct side-necked turtle, Gokakelys eos, from a fossil skull found near Upparhatti village in Karnataka's Belagavi district.</li>\n<li>The turtle lived about 65 to 66 million years ago — right at the boundary where the dinosaurs died out — an",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'New Turtle Species From the End of the Dinosaur Era Identified in Karnataka   <div class=\"key-takeaways\"><ul>\\n<li>Scientists have described a new species of extinct side-necked turtle, Gokakelys eos, '; description: public research university in Ann Arbor, Michigan"
+  },
+  {
+   "name": "Taj Mahal",
+   "aliases": [
+    "Taj Mahal",
+    "Crown of the Palace",
+    "the Taj Mahal"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q9141",
+   "p18_file": "Taj Mahal (Edited).jpeg",
+   "p18_quality": 3840,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Air India's First A350-1000 Circles the Taj Mahal on Commemorative Flight   <div class=\"key-takeaways\"><ul>\n<li>Air India's first Airbus A350-1000, registered VT-JRP, circled the Taj Mahal at 3,850 feet during a special 90-minute commemorative flight from Delhi on December 15.</li>\n<li>A timelapse of the manoeuvre shared by Flightradar24 drew wide attention online, turning a fleet milestone into t",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Air India\\'s First A350-1000 Circles the Taj Mahal on Commemorative Flight   <div class=\"key-takeaways\"><ul>\\n<li>Air India\\'s first Airbus A350-1000, registered VT-JRP, circled the Taj Mahal at 3,850 fe'; description: marble mausoleum in Agra, India"
+  },
+  {
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "manual-officeholder",
+   "resolved_confidence": "high",
+   "name": "Kevin Warsh",
+   "aliases": [
+    "Kevin Warsh",
+    "Kevin M. Warsh",
+    "Kevin Maxwell Warsh",
+    "Federal Reserve Chair",
+    "Chair of the Federal Reserve",
+    "Fed Chair",
+    "Fed Chairman"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q6397725",
+   "p18_file": "Official portrait of Kevin M. Warsh (cropped)2.jpg",
+   "p18_quality": 2231,
+   "resolved_context": "Manual officeholder entry (2026-12-16): Kevin Warsh is the 17th Chair of the Federal Reserve, Senate-confirmed 2026-05-13, sworn in 2026-05-22; he chaired the Dec 9, 2026 FOMC press conference. The role aliases ('Federal Reserve Chair', 'Chair of the Federal Reserve', 'Fed Chair', 'Fed Chairman') map the OFFICE to its current holder so role-based sourcing resolves to Warsh, not to a predecessor.",
+   "notes": "CURRENT Chair of the Federal Reserve since 2026-05-22 (Q6397725; Wikipedia description: 'Chairman of the Federal Reserve since 2026'). P18 is his official Federal Reserve portrait (PD US Federal Reserve). Succeeds Jerome Powell."
+  },
+  {
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "manual-officeholder",
+   "resolved_confidence": "high",
+   "name": "Jerome Powell",
+   "aliases": [
+    "Jerome Powell",
+    "Jerome H. Powell",
+    "Jay Powell"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q6182718",
+   "p18_file": "Jerome H. Powell, Federal Reserve Chair.jpg",
+   "p18_quality": 1024,
+   "resolved_context": "Manual officeholder entry (2026-12-16): Jerome Powell chaired the Federal Reserve 2018-02-05 to 2026-05-22 and remains a member of the Board of Governors. He is a legitimate subject in his own right (speeches, testimony, governor stories) but is NOT the current chair.",
+   "notes": "FORMER Chair of the Federal Reserve (2018 to 2026-05-22), succeeded by Kevin Warsh; still a Fed governor. Never use his photo for the 'Federal Reserve Chair' role or for post-2026-05-22 FOMC decision coverage unless Powell himself is the subject."
+  },
+  {
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "manual-officeholder",
+   "resolved_confidence": "high",
+   "name": "Janet Yellen",
+   "aliases": [
+    "Janet Yellen",
+    "Janet L. Yellen"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q263725",
+   "p18_file": "Secretary Janet Yellen portrait (cropped).jpg",
+   "p18_quality": 675,
+   "resolved_context": "Manual officeholder entry (2026-12-16): Janet Yellen chaired the Federal Reserve 2014-2018 and was US Treasury Secretary 2021-2025. Her ASSA 2026 'Future of the Fed' panel photos (Commons structured-data depicts: Federal Reserve) were repeatedly placed as generic Federal Reserve illustrations on current Fed-policy articles and stripped (Dec 2026); the files are blocked for the Federal Reserve System entity.",
+   "notes": "Former Fed Chair (2014-2018) and former Treasury Secretary. Not a current Fed official; her photos must not illustrate current Federal Reserve decisions."
   }
  ]
 }
