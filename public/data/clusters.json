@@ -3471,7 +3471,11 @@
           "lon": -71.0037
         }
       ],
-      "block": [],
+      "block": [
+        "surrey",
+        "british columbia",
+        "\\bharrow\\b"
+      ],
       "context_guard": null,
       "source_ranks": [
         15
