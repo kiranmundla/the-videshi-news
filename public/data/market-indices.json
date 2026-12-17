@@ -1,53 +1,53 @@
 {
-  "last_updated": "2026-12-17T00:35:15.303051+00:00",
+  "last_updated": "2026-12-17T12:35:07.734942+00:00",
   "indices": [
     {
       "symbol": "GOLD",
       "name": "Gold",
       "flag": "\u2728",
-      "value": 3679.3,
-      "change": -64.4,
-      "change_pct": -1.72
+      "value": 3702.8,
+      "change": 13.2,
+      "change_pct": 0.36
     },
     {
       "symbol": "SILVER",
       "name": "Silver",
       "flag": "\ud83e\ude99",
-      "value": 42.62,
-      "change": -0.68,
-      "change_pct": -1.56
+      "value": 43.57,
+      "change": 1.84,
+      "change_pct": 4.41
     },
     {
       "symbol": "USDINR",
       "name": "USD/INR",
       "flag": "\ud83d\udcb1",
-      "value": 92.08,
-      "change": -0.67,
-      "change_pct": -0.72
+      "value": 92.09,
+      "change": -0.66,
+      "change_pct": -0.71
     },
     {
       "symbol": "SENSEX",
       "name": "Sensex",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "value": 83528.36,
-      "change": -311.41,
-      "change_pct": -0.37
+      "value": 83527.41,
+      "change": -1077.78,
+      "change_pct": -1.27
     },
     {
       "symbol": "NIFTY",
       "name": "Nifty 50",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "value": 25666.7,
-      "change": -52.75,
-      "change_pct": -0.21
+      "value": 25660.25,
+      "change": -261.55,
+      "change_pct": -1.01
     },
     {
       "symbol": "SPX",
       "name": "S&P 500",
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "value": 6893.46,
-      "change": -364.61,
-      "change_pct": -5.02
+      "value": 6974.08,
+      "change": -283.99,
+      "change_pct": -3.91
     },
     {
       "symbol": "NASDAQ",
@@ -69,9 +69,9 @@
       "symbol": "FTSE",
       "name": "FTSE 100",
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "value": 10496.61,
-      "change": -481.59,
-      "change_pct": -4.39
+      "value": 10576.38,
+      "change": -300.92,
+      "change_pct": -2.77
     }
   ]
 }
