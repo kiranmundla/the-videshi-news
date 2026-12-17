@@ -28,6 +28,10 @@ under a per-cluster and a global RSS budget; a cluster whose fetch
 phase doesn't complete keeps its RSS items from the previous output
 (carry-over), and an early own-articles write lands before the RSS
 phase — a slow or killed run degrades, it never vanishes (2026-10-15).
+The budgets are sized so a full run finishes inside the enricher's
+patience (~5 min worst case), and the cluster processing order
+rotates each run so carry-over doesn't starve the same tail clusters
+on every run (2026-12-17).
 
 Run: python3 -u pipeline/build-local-news.py [--no-rss]
 """
@@ -334,10 +338,23 @@ RSS_DELAY_S = 2
 # Budgets below bound the worst case: RSS phase <= GLOBAL_RSS_BUDGET_S,
 # any one cluster <= CLUSTER_RSS_BUDGET_S, any one fetch <=
 # FETCH_MAX_TIME_S end to end (curl --max-time, not per-op).
+# Retuned 2026-12-17: three enricher runs (Dec 16–17) killed this
+# script at ~6–10 min and logged it as an "RSS stall hang". Measured
+# on 2026-12-17, a complete run takes 602s (~35s article scan + ~9.5
+# min RSS) even when healthy, and the old budgets allowed ~16.5 min
+# worst case — far past the caller's patience, so the final write
+# never landed and no cluster got fresh RSS. No single fetch could
+# block (curl --max-time + subprocess timeout already bound each
+# one); the defect was the AGGREGATE budget. Budgets now bound the
+# whole run to ~scan + 270s + one in-flight fetch, the global budget
+# is enforced mid-cluster too (not just at cluster boundaries), and
+# main() rotates the cluster start order per run so the clusters
+# that carry over under the tighter global budget are not the same
+# tail clusters every time.
 FETCH_CONNECT_TIMEOUT_S = 10
 FETCH_MAX_TIME_S = 15
-CLUSTER_RSS_BUDGET_S = 90
-GLOBAL_RSS_BUDGET_S = 900
+CLUSTER_RSS_BUDGET_S = 60
+GLOBAL_RSS_BUDGET_S = 270
 
 STATE_NAMES = {
     "NY": "New York", "CA": "California", "IL": "Illinois", "TX": "Texas",
@@ -551,6 +568,7 @@ def main():
     matches: dict[str, list[dict]] = {c["label"]: [] for c in clusters}
 
     files = [f for f in os.listdir(ARTICLES_DIR) if f.endswith(".json")]
+    print(f"[local-news] scanning {len(files)} article files…", flush=True)
     scanned = 0
     for fn in files:
         try:
@@ -608,7 +626,15 @@ def main():
         )
 
         rss_started = time.monotonic()
-        for cluster, rx in compiled:
+        # Rotate the starting cluster each run (2026-12-17): under the
+        # global budget the tail of a fixed order carries over whenever
+        # the phase runs long; rotating the start by hour spreads the
+        # fresh slots across all clusters over a day of runs instead
+        # of starving the same tail clusters every time.
+        rot = (int(time.time()) // 3600) % len(compiled)
+        ordered = compiled[rot:] + compiled[:rot]
+        print(f"  [rss] cluster order rotated by {rot}", flush=True)
+        for cluster, rx in ordered:
             label = cluster["label"]
             if time.monotonic() - rss_started > GLOBAL_RSS_BUDGET_S:
                 print(
@@ -623,16 +649,22 @@ def main():
                 rss_items: list[dict] = []
                 seen_links: set = set()
                 budget_hit = False
+                budget_why = "cluster"
                 for qi, qcity in enumerate(cluster["query_cities"]):
                     if qi:
                         time.sleep(RSS_DELAY_S)
                     left = CLUSTER_RSS_BUDGET_S - (
                         time.monotonic() - cluster_started
                     )
-                    if left <= 2:
+                    global_left = GLOBAL_RSS_BUDGET_S - (
+                        time.monotonic() - rss_started
+                    )
+                    if left <= 2 or global_left <= 2:
                         budget_hit = True
+                        budget_why = "cluster" if left <= 2 else "global"
                         break
-                    mt = max(3, min(FETCH_MAX_TIME_S, int(left)))
+                    mt = max(3, min(FETCH_MAX_TIME_S, int(left),
+                                    int(global_left)))
                     for r in fetch_gnews_rss(
                         qcity, cluster=cluster, rx=rx, max_time=mt
                     ):
@@ -668,7 +700,11 @@ def main():
                     wide = fetch_gnews_rss(
                         cluster["anchor"], days=30, state=STATE_NAMES[state],
                         cluster=cluster, rx=rx,
-                        max_time=max(3, min(FETCH_MAX_TIME_S, int(left))),
+                        max_time=max(3, min(
+                            FETCH_MAX_TIME_S, int(left),
+                            int(GLOBAL_RSS_BUDGET_S
+                                - (time.monotonic() - rss_started)),
+                        )),
                     )
                     have_titles = own_titles | {r["title"].lower() for r in fresh}
                     for r in wide:
@@ -680,9 +716,13 @@ def main():
                             have_titles.add(tl)
                     print(f"  [rss] {label}: fallback wide+state added", flush=True)
                 if budget_hit:
+                    cap = (
+                        CLUSTER_RSS_BUDGET_S if budget_why == "cluster"
+                        else GLOBAL_RSS_BUDGET_S
+                    )
                     print(
-                        f"  [rss] {label}: cluster RSS budget "
-                        f"({CLUSTER_RSS_BUDGET_S}s) exhausted — previous "
+                        f"  [rss] {label}: {budget_why} RSS budget "
+                        f"({cap}s) exhausted — previous "
                         "RSS carried over",
                         flush=True,
                     )
