@@ -1,0 +1,1755 @@
+{
+ "mode": "apply",
+ "stats": {
+  "articles_scanned": 4646,
+  "articles_with_legacy": 2869,
+  "articles_skipped_recent30": 0,
+  "articles_failed": 0,
+  "articles_changed": 2869,
+  "articles_patched": 2869,
+  "articles_emptied": 3,
+  "string_encoded_rows": 0,
+  "none_fields_normalized": 0,
+  "hero_stat_rewritten": 1,
+  "timeline_items_dropped": 162,
+  "timeline_cards_dropped": 53,
+  "price_compare_retyped": 3986,
+  "input_by_kind": {
+   "stat_grid": 2585,
+   "comparison": 1518,
+   "timeline": 733,
+   "highlights": 624,
+   "hero_stat": 1
+  },
+  "converted_by_kind": {
+   "stat_grid": 2586,
+   "comparison": 1518,
+   "timeline": 680,
+   "highlights": 624
+  },
+  "converter_dropped_by_kind": {},
+  "output_by_type": {
+   "checklist": 4610,
+   "key_dates": 680,
+   "price_compare": 118
+  }
+ },
+ "examples": [
+  {
+   "id": "00028b06-0afb-46a4-8561-292972067a0c",
+   "slug": "court-orders-reopen-55000-green-card-lottery-dv2027",
+   "published_at": "2026-10-16T12:47:30.512032+00:00",
+   "before": [
+    {
+     "type": "key_dates",
+     "dates": [
+      {
+       "date": "2026-10-14",
+       "event": "Preliminary injunction issued in Red Eagle Law v. Rubio"
+      },
+      {
+       "date": "2026-10-18",
+       "event": "Registration must open under the court's order reported by Bloomberg Law"
+      },
+      {
+       "date": "2026-11-19",
+       "event": "Registration period end date in the reported order"
+      },
+      {
+       "date": "2027-09-30",
+       "event": "Last day DV-2027 visas can be issued"
+      }
+     ],
+     "title": "DV-2027 Court Timeline"
+    },
+    {
+     "items": [
+      {
+       "label": "Visas Available",
+       "value": "55,000"
+      },
+      {
+       "label": "Registration Opens",
+       "value": "October 18"
+      },
+      {
+       "label": "Registration Closes",
+       "value": "November 19"
+      }
+     ],
+     "card_type": "stat_grid",
+     "card_title": "Diversity Visa Lottery Details",
+     "placement_hint": "after_lead"
+    }
+   ],
+   "after": [
+    {
+     "type": "key_dates",
+     "dates": [
+      {
+       "date": "2026-10-14",
+       "event": "Preliminary injunction issued in Red Eagle Law v. Rubio"
+      },
+      {
+       "date": "2026-10-18",
+       "event": "Registration must open under the court's order reported by Bloomberg Law"
+      },
+      {
+       "date": "2026-11-19",
+       "event": "Registration period end date in the reported order"
+      },
+      {
+       "date": "2027-09-30",
+       "event": "Last day DV-2027 visas can be issued"
+      }
+     ],
+     "title": "DV-2027 Court Timeline"
+    },
+    {
+     "type": "checklist",
+     "title": "Diversity Visa Lottery Details",
+     "items": [
+      {
+       "text": "Visas Available",
+       "note": "55,000"
+      },
+      {
+       "text": "Registration Opens",
+       "note": "October 18"
+      },
+      {
+       "text": "Registration Closes",
+       "note": "November 19"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "001409ec-384d-4664-af18-05aa8be9a506",
+   "slug": "international-tiger-day-2026-six-best-tiger-reserves-india",
+   "published_at": "2026-07-25T20:44:26+00:00",
+   "before": [
+    {
+     "items": [
+      {
+       "label": "Estimated Wild Tigers",
+       "value": "3,100+"
+      },
+      {
+       "label": "Global Tiger Population",
+       "value": "70%"
+      },
+      {
+       "label": "Tiger Reserves in India",
+       "value": "50+"
+      }
+     ],
+     "card_type": "stat_grid",
+     "card_title": "Tiger Population Snapshot",
+     "placement_hint": "after_lead"
+    },
+    {
+     "items": [
+      {
+       "name": "Bandhavgarh National Park",
+       "value": "Highest tiger density",
+       "numeric_value": 1
+      },
+      {
+       "name": "Ranthambore National Park",
+       "value": "Famous for sightings",
+       "numeric_value": 2
+      },
+      {
+       "name": "Kanha National Park",
+       "value": "Inspired The Jungle Book",
+       "numeric_value": 3
+      },
+      {
+       "name": "Jim Corbett National Park",
+       "value": "India's oldest national park",
+       "numeric_value": 4
+      },
+      {
+       "name": "Tadoba Andhari Tiger Reserve",
+       "value": "Tiger Capital of India",
+       "numeric_value": 5
+      }
+     ],
+     "card_type": "comparison",
+     "card_title": "Top Tiger Reserves",
+     "placement_hint": "mid_article"
+    }
+   ],
+   "after": [
+    {
+     "type": "checklist",
+     "title": "Tiger Population Snapshot",
+     "items": [
+      {
+       "text": "Estimated Wild Tigers",
+       "note": "3,100+"
+      },
+      {
+       "text": "Global Tiger Population",
+       "note": "70%"
+      },
+      {
+       "text": "Tiger Reserves in India",
+       "note": "50+"
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "title": "Top Tiger Reserves",
+     "items": [
+      {
+       "text": "Bandhavgarh National Park",
+       "note": "Highest tiger density"
+      },
+      {
+       "text": "Ranthambore National Park",
+       "note": "Famous for sightings"
+      },
+      {
+       "text": "Kanha National Park",
+       "note": "Inspired The Jungle Book"
+      },
+      {
+       "text": "Jim Corbett National Park",
+       "note": "India's oldest national park"
+      },
+      {
+       "text": "Tadoba Andhari Tiger Reserve",
+       "note": "Tiger Capital of India"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "002cd477-cf65-43d3-9064-cc457b6cd12b",
+   "slug": "india-tops-global-sip-returns-74-percent-five-year-periods",
+   "published_at": "2026-10-05T16:56:33.837962+00:00",
+   "before": [
+    {
+     "items": [
+      {
+       "label": "SIP periods > 8%",
+       "value": "74%"
+      },
+      {
+       "label": "Average SIP returns",
+       "value": "13%"
+      },
+      {
+       "label": "Average lumpsum returns",
+       "value": "12%"
+      },
+      {
+       "label": "Recent five-year SIP returns",
+       "value": "4.5%"
+      }
+     ],
+     "card_type": "stat_grid",
+     "card_title": "SIP vs. Lumpsum Returns",
+     "placement_hint": "after_lead"
+    },
+    {
+     "items": [
+      {
+       "name": "India",
+       "value": "46%",
+       "numeric_value": 46
+      },
+      {
+       "name": "India",
+       "value": "-11%",
+       "numeric_value": -11
+      },
+      {
+       "name": "US",
+       "value": "19%",
+       "numeric_value": 19
+      },
+      {
+       "name": "US",
+       "value": "-23%",
+       "numeric_value": -23
+      }
+     ],
+     "card_type": "comparison",
+     "card_title": "Five-Year SIP Return Range",
+     "placement_hint": "mid_article"
+    }
+   ],
+   "after": [
+    {
+     "type": "checklist",
+     "title": "SIP vs. Lumpsum Returns",
+     "items": [
+      {
+       "text": "SIP periods > 8%",
+       "note": "74%"
+      },
+      {
+       "text": "Average SIP returns",
+       "note": "13%"
+      },
+      {
+       "text": "Average lumpsum returns",
+       "note": "12%"
+      },
+      {
+       "text": "Recent five-year SIP returns",
+       "note": "4.5%"
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "title": "Five-Year SIP Return Range",
+     "items": [
+      {
+       "text": "India",
+       "note": "46%"
+      },
+      {
+       "text": "India",
+       "note": "-11%"
+      },
+      {
+       "text": "US",
+       "note": "19%"
+      },
+      {
+       "text": "US",
+       "note": "-23%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "00528764-bfdc-4d4f-93c9-b1cf55500487",
+   "slug": "supreme-court-stays-cmrl-probe-against-pinarayi-vijayan-for-one-week",
+   "published_at": "2026-10-21T08:48:04.354316+00:00",
+   "before": [
+    {
+     "items": [
+      {
+       "label": "Alleged Payment",
+       "value": "Rs 2.78 crore"
+      },
+      {
+       "label": "FIR Stays",
+       "value": "1"
+      },
+      {
+       "label": "Investigation Paused",
+       "value": "1 week"
+      }
+     ],
+     "card_type": "stat_grid",
+     "card_title": "Key Allegation Amount",
+     "placement_hint": "after_lead"
+    }
+   ],
+   "after": [
+    {
+     "type": "checklist",
+     "title": "Key Allegation Amount",
+     "items": [
+      {
+       "text": "Alleged Payment",
+       "note": "Rs 2.78 crore"
+      },
+      {
+       "text": "FIR Stays",
+       "note": "1"
+      },
+      {
+       "text": "Investigation Paused",
+       "note": "1 week"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0060fb9d-ada3-494d-ac36-e52b6259d214",
+   "slug": "bombay-high-court-road-firecracker-ban-year-round-diwali",
+   "published_at": "2026-10-15T16:47:08.691934+00:00",
+   "before": [
+    {
+     "items": [
+      {
+       "label": "Year-Round Ban",
+       "value": "1"
+      },
+      {
+       "label": "Festivals Covered",
+       "value": "4"
+      },
+      {
+       "label": "Suo Motu Case",
+       "value": "1"
+      }
+     ],
+     "card_type": "stat_grid",
+     "card_title": "Firecracker Ban Overview",
+     "placement_hint": "after_lead"
+    },
+    {
+     "items": [
+      {
+       "date": "September 22",
+       "event": "Initial ban issued during Ganeshotsav"
+      },
+      {
+       "date": "October 15",
+       "event": "Bombay High Court extends ban year-round"
+      }
+     ],
+     "card_type": "timeline",
+     "card_title": "Timeline of Events",
+     "placement_hint": "mid_article"
+    }
+   ],
+   "after": [
+    {
+     "type": "checklist",
+     "title": "Firecracker Ban Overview",
+     "items": [
+      {
+       "text": "Year-Round Ban",
+       "note": "1"
+      },
+      {
+       "text": "Festivals Covered",
+       "note": "4"
+      },
+      {
+       "text": "Suo Motu Case",
+       "note": "1"
+      }
+     ]
+    },
+    {
+     "type": "key_dates",
+     "title": "Timeline of Events",
+     "dates": [
+      {
+       "date": "September 22",
+       "event": "Initial ban issued during Ganeshotsav"
+      },
+      {
+       "date": "October 15",
+       "event": "Bombay High Court extends ban year-round"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "log": [
+  {
+   "id": "01879e89-08b0-4dbd-b8aa-d806690c91d3",
+   "slug": "ddca-dpl-corruption-allegations-unverified",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"DDCA's Response Timeline\": 'September 22, 2023' (September 22, 2023)"
+  },
+  {
+   "id": "01879e89-08b0-4dbd-b8aa-d806690c91d3",
+   "slug": "ddca-dpl-corruption-allegations-unverified",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"DDCA's Response Timeline\": 'August 30, 2023' (August 30, 2023)"
+  },
+  {
+   "id": "01879e89-08b0-4dbd-b8aa-d806690c91d3",
+   "slug": "ddca-dpl-corruption-allegations-unverified",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"DDCA's Response Timeline\": whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "029eba6d-18ec-4199-a19c-924be6b37c4f",
+   "slug": "russia-welcomes-india-ukraine-ceasefire-proposal",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Diplomatic Engagements': 'September 2023' (September 2023)"
+  },
+  {
+   "id": "029eba6d-18ec-4199-a19c-924be6b37c4f",
+   "slug": "russia-welcomes-india-ukraine-ceasefire-proposal",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Diplomatic Engagements': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "073b1208-b452-447f-934d-e800d2e9a96a",
+   "slug": "fed-vice-chair-jefferson-inflation-patience-october-rate-hike",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Inflation History': 'October 2023' (October 2023)"
+  },
+  {
+   "id": "073b1208-b452-447f-934d-e800d2e9a96a",
+   "slug": "fed-vice-chair-jefferson-inflation-patience-october-rate-hike",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Inflation History': 'September 2023' (September 2023)"
+  },
+  {
+   "id": "073b1208-b452-447f-934d-e800d2e9a96a",
+   "slug": "fed-vice-chair-jefferson-inflation-patience-october-rate-hike",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Inflation History': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "0ea727d2-3fa3-4388-a25f-f1997cc4089d",
+   "slug": "why-japan-matters-crickets-global-growth-asian-games-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Cricket's Historic Milestones in Japan\": 'September 22, 2023' (September 22, 2023)"
+  },
+  {
+   "id": "10fda407-c77f-44d3-8a9b-ec2e9d176822",
+   "slug": "ai-agents-hack-retailers-600k-credit-cards",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Attack Timeline': 'September 10-15' (September 10-15)"
+  },
+  {
+   "id": "18b50136-588d-4691-b931-ac9c8af77ec5",
+   "slug": "richa-chadha-musafiri-bollywood-restructuring",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Musafiri Launch Details': 'September 25, 2023' (September 25, 2023)"
+  },
+  {
+   "id": "1ba2b3c0-9099-4785-9fb5-af8b6559f803",
+   "slug": "us-marine-arrested-strangling-death-japanese-woman-okinawa",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'October 4, 2023' (October 4, 2023)"
+  },
+  {
+   "id": "1ba2b3c0-9099-4785-9fb5-af8b6559f803",
+   "slug": "us-marine-arrested-strangling-death-japanese-woman-okinawa",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'October 3, 2023' (October 3, 2023)"
+  },
+  {
+   "id": "1ba2b3c0-9099-4785-9fb5-af8b6559f803",
+   "slug": "us-marine-arrested-strangling-death-japanese-woman-okinawa",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'October 4, 2023' (October 4, 2023)"
+  },
+  {
+   "id": "1ba2b3c0-9099-4785-9fb5-af8b6559f803",
+   "slug": "us-marine-arrested-strangling-death-japanese-woman-okinawa",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "1e39e707-9dc8-44ee-85bd-a07e694346c4",
+   "slug": "haryana-seizes-7500-kg-fake-paneer-delhi",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Raids and Seizures Timeline': 'September 2023' (September 2023)"
+  },
+  {
+   "id": "1e39e707-9dc8-44ee-85bd-a07e694346c4",
+   "slug": "haryana-seizes-7500-kg-fake-paneer-delhi",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Raids and Seizures Timeline': 'September 2023' (September 2023)"
+  },
+  {
+   "id": "1e39e707-9dc8-44ee-85bd-a07e694346c4",
+   "slug": "haryana-seizes-7500-kg-fake-paneer-delhi",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Raids and Seizures Timeline': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "21e8158f-4b91-4ee3-bd2d-e962e95a8143",
+   "slug": "gujarat-bans-analogue-paneer-dairy-substitutes-food-safety-crackdown",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Regulatory Actions': 'April 4, 2023' (April 4, 2023)"
+  },
+  {
+   "id": "21e8158f-4b91-4ee3-bd2d-e962e95a8143",
+   "slug": "gujarat-bans-analogue-paneer-dairy-substitutes-food-safety-crackdown",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Regulatory Actions': 'April 4-9, 2023' (April 4-9, 2023)"
+  },
+  {
+   "id": "21e8158f-4b91-4ee3-bd2d-e962e95a8143",
+   "slug": "gujarat-bans-analogue-paneer-dairy-substitutes-food-safety-crackdown",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Regulatory Actions': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "23d62791-20d7-4499-92f6-249191bbd6fa",
+   "slug": "h-1b-scrutiny-should-not-hurt-us-innovation-fiids",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Dates in H-1B Oversight': 'June 8, 2023' (June 8, 2023)"
+  },
+  {
+   "id": "23d62791-20d7-4499-92f6-249191bbd6fa",
+   "slug": "h-1b-scrutiny-should-not-hurt-us-innovation-fiids",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Dates in H-1B Oversight': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "23dff7a8-1252-4211-9645-946be32b658d",
+   "slug": "indore-alzheimers-blood-test-ptau217-sampurna-madhya-pradesh",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Alzheimer's Detection Timeline\": '2023' (2023)"
+  },
+  {
+   "id": "2a443316-290a-4094-910c-328e0c37293d",
+   "slug": "north-korea-ballistic-missile-launch-september-20",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Recent Launches': 'September 12, 2023' (September 12, 2023)"
+  },
+  {
+   "id": "2a443316-290a-4094-910c-328e0c37293d",
+   "slug": "north-korea-ballistic-missile-launch-september-20",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Recent Launches': 'September 20, 2023' (September 20, 2023)"
+  },
+  {
+   "id": "2a443316-290a-4094-910c-328e0c37293d",
+   "slug": "north-korea-ballistic-missile-launch-september-20",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Recent Launches': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "2df3e5a6-8ae4-4f10-9e54-f9eba0e16349",
+   "slug": "dubai-invite-scheme-tourism-perks",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Impact of Missile Strikes': 'February 2025' (February 2025)"
+  },
+  {
+   "id": "2df3e5a6-8ae4-4f10-9e54-f9eba0e16349",
+   "slug": "dubai-invite-scheme-tourism-perks",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Impact of Missile Strikes': 'March 2025' (March 2025)"
+  },
+  {
+   "id": "2df3e5a6-8ae4-4f10-9e54-f9eba0e16349",
+   "slug": "dubai-invite-scheme-tourism-perks",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Impact of Missile Strikes': 'Late May 2025' (Late May 2025)"
+  },
+  {
+   "id": "35dfd4c1-c1c1-4da4-8935-bfaea02d13ef",
+   "slug": "jd-vance-h-1b-visa-programme-should-be-scrapped",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Judicial Actions on H-1B Fee': 'June 2025' (June 2025)"
+  },
+  {
+   "id": "35dfd4c1-c1c1-4da4-8935-bfaea02d13ef",
+   "slug": "jd-vance-h-1b-visa-programme-should-be-scrapped",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Judicial Actions on H-1B Fee': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "385a0045-76ac-436c-beb5-bbba058e8df6",
+   "slug": "amarnath-yatra-resumes-six-day-weather-halt-monsoon-kashmir",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'July 28' (July 28)"
+  },
+  {
+   "id": "3cee043c-c3bf-4862-a32e-56a6d109510a",
+   "slug": "2026-10-04-veeraswamy-crown-estate-eviction-row",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Lease Dispute Timeline': 'Summer 2022' (Summer 2022)"
+  },
+  {
+   "id": "3cee043c-c3bf-4862-a32e-56a6d109510a",
+   "slug": "2026-10-04-veeraswamy-crown-estate-eviction-row",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Lease Dispute Timeline': 'June 29, 2023' (June 29, 2023)"
+  },
+  {
+   "id": "414574f7-2de1-4c84-bbaa-317b2dd473f9",
+   "slug": "grayslake-first-permit-18-billion-illinois-data-center",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Development': 'November 2023' (November 2023)"
+  },
+  {
+   "id": "41a78464-e8e0-40b6-84f1-a35935dd0536",
+   "slug": "google-project-suncatcher-ai-chips-orbit-spacex",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Launch Details': 'October 1, 2023' (October 1, 2023)"
+  },
+  {
+   "id": "41a78464-e8e0-40b6-84f1-a35935dd0536",
+   "slug": "google-project-suncatcher-ai-chips-orbit-spacex",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Launch Details': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "447e68e5-9df3-486b-a35e-4ad8b224615a",
+   "slug": "why-food-is-the-new-fuel-for-indias-run-clubs",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Races in Delhi': 'March 2027' (March 2027)"
+  },
+  {
+   "id": "447e68e5-9df3-486b-a35e-4ad8b224615a",
+   "slug": "why-food-is-the-new-fuel-for-indias-run-clubs",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Races in Delhi': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "46808e29-bdc1-487d-9597-6d77532e4b41",
+   "slug": "iran-weighs-options-us-pressure-nuclear-impasse",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Key Events': 'February 2023' (February 2023)"
+  },
+  {
+   "id": "46808e29-bdc1-487d-9597-6d77532e4b41",
+   "slug": "iran-weighs-options-us-pressure-nuclear-impasse",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Key Events': 'June 2023' (June 2023)"
+  },
+  {
+   "id": "46808e29-bdc1-487d-9597-6d77532e4b41",
+   "slug": "iran-weighs-options-us-pressure-nuclear-impasse",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Key Events': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "48664ee9-28bd-4a7b-896b-64b3e4fa5b33",
+   "slug": "zomato-cash-on-delivery-fee-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Fee History': 'March 2023' (March 2023)"
+  },
+  {
+   "id": "4940df63-b506-4498-8c16-40692e772075",
+   "slug": "dubai-gold-below-dh500-festive-buying-navratri-diwali",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Festival Dates': 'October 11, 2023' (October 11, 2023)"
+  },
+  {
+   "id": "4940df63-b506-4498-8c16-40692e772075",
+   "slug": "dubai-gold-below-dh500-festive-buying-navratri-diwali",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Festival Dates': 'November 6, 2023' (November 6, 2023)"
+  },
+  {
+   "id": "4940df63-b506-4498-8c16-40692e772075",
+   "slug": "dubai-gold-below-dh500-festive-buying-navratri-diwali",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Festival Dates': 'November 8, 2023' (November 8, 2023)"
+  },
+  {
+   "id": "4940df63-b506-4498-8c16-40692e772075",
+   "slug": "dubai-gold-below-dh500-festive-buying-navratri-diwali",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Festival Dates': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "4aeb46e7-811c-4807-b525-da0eece9ede7",
+   "slug": "biryani-king-punjabi-soul-food-honolulu",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Biryani King Opening Details': 'May 2023' (May 2023)"
+  },
+  {
+   "id": "4c76535f-7f1b-4b95-b674-3102f38fa674",
+   "slug": "lattice-sentry-quantum-resistant-security-stack-ai-infrastructure",
+   "outcome": "timeline_guard_drop",
+   "detail": "'OCP Global Summit 2026 Details': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "4e6a6698-1426-48cc-9864-ade8a5c2d05c",
+   "slug": "mathura-dairy-raid-1500-kg-fake-paneer-synthetic-milk",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Raids and Seizures in Uttar Pradesh': '2023' (2023)"
+  },
+  {
+   "id": "53374f5c-0897-4fb3-b1b2-efc04c82048a",
+   "slug": "jd-vance-h1b-completely-broken",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Legal Developments': 'October 1, 2023' (October 1, 2023)"
+  },
+  {
+   "id": "53374f5c-0897-4fb3-b1b2-efc04c82048a",
+   "slug": "jd-vance-h1b-completely-broken",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Legal Developments': 'October 5, 2023' (October 5, 2023)"
+  },
+  {
+   "id": "5527e913-6f8a-425e-9c83-7e540b98bb10",
+   "slug": "houthis-claim-missile-attack-riyadh-fuel-depot-fire",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Houthi Attacks': 'September 19, 2023' (September 19, 2023)"
+  },
+  {
+   "id": "5527e913-6f8a-425e-9c83-7e540b98bb10",
+   "slug": "houthis-claim-missile-attack-riyadh-fuel-depot-fire",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Houthi Attacks': 'September 19, 2023' (September 19, 2023)"
+  },
+  {
+   "id": "5527e913-6f8a-425e-9c83-7e540b98bb10",
+   "slug": "houthis-claim-missile-attack-riyadh-fuel-depot-fire",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Houthi Attacks': 'September 19, 2023' (September 19, 2023)"
+  },
+  {
+   "id": "5527e913-6f8a-425e-9c83-7e540b98bb10",
+   "slug": "houthis-claim-missile-attack-riyadh-fuel-depot-fire",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Houthi Attacks': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "56a7141c-3561-4483-8895-1b2e142ecf08",
+   "slug": "nick-joe-jonas-brothers-indian-food-bhajia-kachori-papad-tour",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Tour Highlights': 'August 1, 2023' (August 1, 2023)"
+  },
+  {
+   "id": "56a7141c-3561-4483-8895-1b2e142ecf08",
+   "slug": "nick-joe-jonas-brothers-indian-food-bhajia-kachori-papad-tour",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Tour Highlights': 'August 5, 2023' (August 5, 2023)"
+  },
+  {
+   "id": "56a7141c-3561-4483-8895-1b2e142ecf08",
+   "slug": "nick-joe-jonas-brothers-indian-food-bhajia-kachori-papad-tour",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Tour Highlights': 'August 7, 2023' (August 7, 2023)"
+  },
+  {
+   "id": "56a7141c-3561-4483-8895-1b2e142ecf08",
+   "slug": "nick-joe-jonas-brothers-indian-food-bhajia-kachori-papad-tour",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Tour Highlights': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "595aad0a-52a8-4308-a863-b6c8f94a0287",
+   "slug": "spacex-record-ipo-let-14-year-employee-fund-year-of-dreams-sept-18-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"The Couple's Year of Dreams\": 'June 12, 2023' (June 12, 2023)"
+  },
+  {
+   "id": "595aad0a-52a8-4308-a863-b6c8f94a0287",
+   "slug": "spacex-record-ipo-let-14-year-employee-fund-year-of-dreams-sept-18-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"The Couple's Year of Dreams\": 'July 2023' (July 2023)"
+  },
+  {
+   "id": "595aad0a-52a8-4308-a863-b6c8f94a0287",
+   "slug": "spacex-record-ipo-let-14-year-employee-fund-year-of-dreams-sept-18-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"The Couple's Year of Dreams\": 'August 2023' (August 2023)"
+  },
+  {
+   "id": "595aad0a-52a8-4308-a863-b6c8f94a0287",
+   "slug": "spacex-record-ipo-let-14-year-employee-fund-year-of-dreams-sept-18-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"The Couple's Year of Dreams\": 'September 2023' (September 2023)"
+  },
+  {
+   "id": "595aad0a-52a8-4308-a863-b6c8f94a0287",
+   "slug": "spacex-record-ipo-let-14-year-employee-fund-year-of-dreams-sept-18-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"The Couple's Year of Dreams\": 'Fall 2023' (Fall 2023)"
+  },
+  {
+   "id": "595aad0a-52a8-4308-a863-b6c8f94a0287",
+   "slug": "spacex-record-ipo-let-14-year-employee-fund-year-of-dreams-sept-18-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"The Couple's Year of Dreams\": whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "5a12fe46-b2a3-40fe-9577-7f1d3dde372b",
+   "slug": "russian-missile-drone-barrage-ukraine-19-injured",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Attacks Timeline': 'October 2023' (October 2023)"
+  },
+  {
+   "id": "5b04f5d2-0f5a-4a65-a423-94683f6c1d91",
+   "slug": "civil-engineer-red-banana-farmer-35-lakh-abhijeet-patil",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Success': '2023' (2023)"
+  },
+  {
+   "id": "5b3bccb2-e949-4ae3-9390-fecdcb01a05f",
+   "slug": "nalli-nihari-lotus-mithais-brics-summit-delhi-menu",
+   "outcome": "timeline_guard_drop",
+   "detail": "'BRICS Summit Overview': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "5b4809a0-cd0c-43ec-85b9-19a8ccce3f20",
+   "slug": "google-gemini-model-access-limits-free-ai-plus-oct9",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Changes Timeline': 'October 2023' (October 2023)"
+  },
+  {
+   "id": "5ba48ff1-83e0-4c2e-8285-9358f225f3ac",
+   "slug": "delhi-kalkaji-park-gang-rape-fake-cops-arrest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'September 25' (September 25)"
+  },
+  {
+   "id": "5bc23dd7-1319-41ca-9034-58211bedf5b1",
+   "slug": "indigo-crew-member-kainoor-mistry-dies-mumbai-cab-crash",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'September 18, 2023' (September 18, 2023)"
+  },
+  {
+   "id": "5bc23dd7-1319-41ca-9034-58211bedf5b1",
+   "slug": "indigo-crew-member-kainoor-mistry-dies-mumbai-cab-crash",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'September 20, 2023' (September 20, 2023)"
+  },
+  {
+   "id": "5bc23dd7-1319-41ca-9034-58211bedf5b1",
+   "slug": "indigo-crew-member-kainoor-mistry-dies-mumbai-cab-crash",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "5c782f47-738b-4c71-b7d2-d46e92819642",
+   "slug": "apple-cuts-fitness-plus-audio-jobs-second-layoff-round",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Layoffs at Apple': 'August 2023' (August 2023)"
+  },
+  {
+   "id": "5c782f47-738b-4c71-b7d2-d46e92819642",
+   "slug": "apple-cuts-fitness-plus-audio-jobs-second-layoff-round",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Layoffs at Apple': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "5d4f229f-cfd5-48fc-af7d-77ec2672762b",
+   "slug": "mortgage-rates-6-95-fed-hike-midterms-sep-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Home Sales Decline': 'August 2023' (August 2023)"
+  },
+  {
+   "id": "5d4f229f-cfd5-48fc-af7d-77ec2672762b",
+   "slug": "mortgage-rates-6-95-fed-hike-midterms-sep-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Home Sales Decline': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "6013d45c-0a1f-4e09-9b66-a54849e80990",
+   "slug": "mumbais-fda-crackdown-reaches-elite-clubs-and-street-eateries-alike",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Crackdown Timeline': 'July 24-27' (July 24-27)"
+  },
+  {
+   "id": "6013d45c-0a1f-4e09-9b66-a54849e80990",
+   "slug": "mumbais-fda-crackdown-reaches-elite-clubs-and-street-eateries-alike",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Crackdown Timeline': 'June 26-28' (June 26-28)"
+  },
+  {
+   "id": "6013d45c-0a1f-4e09-9b66-a54849e80990",
+   "slug": "mumbais-fda-crackdown-reaches-elite-clubs-and-street-eateries-alike",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Crackdown Timeline': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "68d096d3-f07a-432a-a5f3-30ecd7614caf",
+   "slug": "karan-johar-rn-kao-film-august-2028",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Dates for R&AW Film': 'September 21, 2023' (September 21, 2023)"
+  },
+  {
+   "id": "697328b8-5be9-4b5e-b3be-68f10c147093",
+   "slug": "infosys-sham-contract-case-australia-dismissed",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': '2023' (2023)"
+  },
+  {
+   "id": "697328b8-5be9-4b5e-b3be-68f10c147093",
+   "slug": "infosys-sham-contract-case-australia-dismissed",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': '2022' (2022)"
+  },
+  {
+   "id": "697328b8-5be9-4b5e-b3be-68f10c147093",
+   "slug": "infosys-sham-contract-case-australia-dismissed",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "6a3e4022-7e02-4da5-a1a7-aa66d3d909e3",
+   "slug": "peter-chan-chengdu-dementia-care-home-motto-toronto-road-not-taken",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Film Premiere Details': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "6f261556-bc67-4baa-b285-a4953e8fc58c",
+   "slug": "rcmp-arrests-five-extortion-probe-british-columbia-auto-dealership-2026-10-02",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'September 2025' (September 2025)"
+  },
+  {
+   "id": "72ac6689-db10-4d09-80f6-a073110f2ccc",
+   "slug": "sikh-truck-driver-stabbed-wyoming-rest-stop",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'Sept. 13, 2023' (Sept. 13, 2023)"
+  },
+  {
+   "id": "72ac6689-db10-4d09-80f6-a073110f2ccc",
+   "slug": "sikh-truck-driver-stabbed-wyoming-rest-stop",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'Sept. 13, 2023' (Sept. 13, 2023)"
+  },
+  {
+   "id": "72ac6689-db10-4d09-80f6-a073110f2ccc",
+   "slug": "sikh-truck-driver-stabbed-wyoming-rest-stop",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'Sept. 10, 2023' (Sept. 10, 2023)"
+  },
+  {
+   "id": "72ac6689-db10-4d09-80f6-a073110f2ccc",
+   "slug": "sikh-truck-driver-stabbed-wyoming-rest-stop",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "733372a6-6839-4326-b9ee-cc1999f7de2d",
+   "slug": "openai-fires-three-researchers-mishandling-sensitive-information-2026-10-02",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'October 2023' (October 2023)"
+  },
+  {
+   "id": "73902e4d-77e9-441a-abe7-2bc71b39c8ad",
+   "slug": "openai-invisible-text-watermarks-chatgpt-codex-eu",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Watermarking Rollout Timeline': 'October 5, 2023' (October 5, 2023)"
+  },
+  {
+   "id": "73902e4d-77e9-441a-abe7-2bc71b39c8ad",
+   "slug": "openai-invisible-text-watermarks-chatgpt-codex-eu",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Watermarking Rollout Timeline': 'August 2, 2023' (August 2, 2023)"
+  },
+  {
+   "id": "73902e4d-77e9-441a-abe7-2bc71b39c8ad",
+   "slug": "openai-invisible-text-watermarks-chatgpt-codex-eu",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Watermarking Rollout Timeline': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "7429899e-6797-44f8-bd02-4d534d452c13",
+   "slug": "from-manipur-to-the-world-air-india-siblings-share-career-in-skies",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Aviation Journey of the Siblings': '2024' (2024)"
+  },
+  {
+   "id": "7429899e-6797-44f8-bd02-4d534d452c13",
+   "slug": "from-manipur-to-the-world-air-india-siblings-share-career-in-skies",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Aviation Journey of the Siblings': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "775143a5-a72f-45a5-aaf1-cdf3333f786e",
+   "slug": "ayesha-kapur-bollywood-comeback-om-ka-hari-sep2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Ayesha Kapur's Journey\": '2023' (2023)"
+  },
+  {
+   "id": "7a2806b3-6b87-4238-818f-8d0c9c952bdc",
+   "slug": "tukaram-mundhe-nyt-front-page-food-safety",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Key Events in Mundhe's Tenure\": 'October 5, 2023' (October 5, 2023)"
+  },
+  {
+   "id": "7a2806b3-6b87-4238-818f-8d0c9c952bdc",
+   "slug": "tukaram-mundhe-nyt-front-page-food-safety",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Key Events in Mundhe's Tenure\": 'October 2023' (October 2023)"
+  },
+  {
+   "id": "7a2806b3-6b87-4238-818f-8d0c9c952bdc",
+   "slug": "tukaram-mundhe-nyt-front-page-food-safety",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Key Events in Mundhe's Tenure\": whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "7ad5b80c-341e-4f33-b235-6cfeef888676",
+   "slug": "vaishnaw-warns-chip-industry-cyberattacks-semiconductor-push",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Timeline of India's Semiconductor Push\": 'September 19, 2023' (September 19, 2023)"
+  },
+  {
+   "id": "7afe6726-b156-4633-89e1-95b54980f9d2",
+   "slug": "gondhal-angh-two-roads-oscars-2027",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Oscar Dates': 'March 2027' (March 2027)"
+  },
+  {
+   "id": "7cc18477-5b73-4ea7-875b-6d6e189fcacc",
+   "slug": "guwahati-nightclub-woman-assault-bouncers",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Historical Context': '2023' (2023)"
+  },
+  {
+   "id": "7cc18477-5b73-4ea7-875b-6d6e189fcacc",
+   "slug": "guwahati-nightclub-woman-assault-bouncers",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Historical Context': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "7dc20a75-cf03-4d98-826d-042ebf4262e8",
+   "slug": "fuel-loading-begins-rapp-8-india-fourth-homegrown-700-mwe-nuclear-reactor",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of RAPP-8': 'February 2023' (February 2023)"
+  },
+  {
+   "id": "7f81434b-1d75-4ba5-9cc8-11650aee8676",
+   "slug": "cabinet-resolution-modi-25-years-leadership",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Key Dates in Modi's Tenure\": 'October 7, 2023' (October 7, 2023)"
+  },
+  {
+   "id": "832cc189-a35d-4c03-85fc-d04e273d15d0",
+   "slug": "makhana-kheer-sawan-fasting-recipe",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Sawan 2026 Key Dates': 'August 10, 2026' (August 10, 2026)"
+  },
+  {
+   "id": "832cc189-a35d-4c03-85fc-d04e273d15d0",
+   "slug": "makhana-kheer-sawan-fasting-recipe",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Sawan 2026 Key Dates': 'August 17, 2026' (August 17, 2026)"
+  },
+  {
+   "id": "832cc189-a35d-4c03-85fc-d04e273d15d0",
+   "slug": "makhana-kheer-sawan-fasting-recipe",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Sawan 2026 Key Dates': 'August 24, 2026' (August 24, 2026)"
+  },
+  {
+   "id": "8487c45e-bc3e-438c-a1a6-43def6730c30",
+   "slug": "iberia-solar-eclipse-flight-august-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Eclipse Timeline': 'August 12, 2023' (August 12, 2023)"
+  },
+  {
+   "id": "87d12a9d-9e4d-4077-9ef8-ef155f2b850c",
+   "slug": "ranim-haddad-20-miscarriages-son-first-birthday",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Journey Through Loss': '2015-2020' (2015-2020)"
+  },
+  {
+   "id": "87d12a9d-9e4d-4077-9ef8-ef155f2b850c",
+   "slug": "ranim-haddad-20-miscarriages-son-first-birthday",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Journey Through Loss': 'May 2020' (May 2020)"
+  },
+  {
+   "id": "87d12a9d-9e4d-4077-9ef8-ef155f2b850c",
+   "slug": "ranim-haddad-20-miscarriages-son-first-birthday",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Journey Through Loss': 'October 1, 2021' (October 1, 2021)"
+  },
+  {
+   "id": "87f124ba-94b9-49f6-9148-f056add35fc0",
+   "slug": "fpis-turn-net-sellers-pull-35860-crore-from-indian-equities-september-2026-10-02",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Continued Selling in October': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "8a67ce7d-fcc9-4fae-b192-4ae2e90a135a",
+   "slug": "iit-bombay-suspends-professor-deanship-apologises-statement-student-death",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'September 22' (September 22)"
+  },
+  {
+   "id": "8b02ce26-a44b-4aec-b844-70571b3413d0",
+   "slug": "india-women-cricket-semifinal-shafali-charani-asian-games-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Matches': 'September 24' (September 24)"
+  },
+  {
+   "id": "8b02ce26-a44b-4aec-b844-70571b3413d0",
+   "slug": "india-women-cricket-semifinal-shafali-charani-asian-games-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Matches': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "8c451eb0-c897-4292-beeb-712286d7ae3f",
+   "slug": "ramayana-rise-of-a-legend-imax-release-date",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Release Details': 'September 28, 2023' (September 28, 2023)"
+  },
+  {
+   "id": "8c59fefa-98f8-452a-9aee-bb9becfe970d",
+   "slug": "brampton-diwali-mithai-mela-gta-sweet-tooth-punjabi-by-nature",
+   "outcome": "hero_stat_rewritten_to_stat_grid",
+   "card_title": "Visitor Expectations"
+  },
+  {
+   "id": "8caac1c7-9155-4184-87db-e577253d0392",
+   "slug": "2026-10-04-janhvi-kapoor-bof-500-gala-paris-ivory-muslin-saree",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Fashion Milestones': 'October 3, 2023' (October 3, 2023)"
+  },
+  {
+   "id": "8caac1c7-9155-4184-87db-e577253d0392",
+   "slug": "2026-10-04-janhvi-kapoor-bof-500-gala-paris-ivory-muslin-saree",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Fashion Milestones': 'Earlier 2023' (Earlier 2023)"
+  },
+  {
+   "id": "8caac1c7-9155-4184-87db-e577253d0392",
+   "slug": "2026-10-04-janhvi-kapoor-bof-500-gala-paris-ivory-muslin-saree",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Fashion Milestones': 'September 2023' (September 2023)"
+  },
+  {
+   "id": "8caac1c7-9155-4184-87db-e577253d0392",
+   "slug": "2026-10-04-janhvi-kapoor-bof-500-gala-paris-ivory-muslin-saree",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Fashion Milestones': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "8cbbae1b-0c69-49d5-a4f1-7f5e4ee049cd",
+   "slug": "delhi-hc-neet-nri-quota-guardianship-certificate-adult-candidates",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Key Events': 'September 3-9, 2026' (September 3-9, 2026)"
+  },
+  {
+   "id": "8d6b7c47-cd76-414d-87a7-999a30a6ef40",
+   "slug": "uttarakhand-butter-festival-anduri-utsav-dayara-bugyal-makhan-holi",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Trek to Dayara Bugyal': 'August 16-18' (August 16-18)"
+  },
+  {
+   "id": "8d6b7c47-cd76-414d-87a7-999a30a6ef40",
+   "slug": "uttarakhand-butter-festival-anduri-utsav-dayara-bugyal-makhan-holi",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Trek to Dayara Bugyal': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "8f9a3943-2b48-4440-8f94-2fd5015b6347",
+   "slug": "the-vvaan-box-office-day-7-50-crore-sidharth-tamannaah",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Film Performance Timeline': 'October 2, 2023' (October 2, 2023)"
+  },
+  {
+   "id": "8f9a3943-2b48-4440-8f94-2fd5015b6347",
+   "slug": "the-vvaan-box-office-day-7-50-crore-sidharth-tamannaah",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Film Performance Timeline': 'October 1, 2023' (October 1, 2023)"
+  },
+  {
+   "id": "8f9a3943-2b48-4440-8f94-2fd5015b6347",
+   "slug": "the-vvaan-box-office-day-7-50-crore-sidharth-tamannaah",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Film Performance Timeline': 'September 26, 2023' (September 26, 2023)"
+  },
+  {
+   "id": "8f9a3943-2b48-4440-8f94-2fd5015b6347",
+   "slug": "the-vvaan-box-office-day-7-50-crore-sidharth-tamannaah",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Film Performance Timeline': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "8fcd0052-cc80-496e-ba40-5f55043223ac",
+   "slug": "second-judge-blocks-trump-100000-h1b-fee",
+   "outcome": "timeline_guard_drop",
+   "detail": "'H-1B Fee Legal Battles': 'September 30, 2023' (September 30, 2023)"
+  },
+  {
+   "id": "8fcd0052-cc80-496e-ba40-5f55043223ac",
+   "slug": "second-judge-blocks-trump-100000-h1b-fee",
+   "outcome": "timeline_guard_drop",
+   "detail": "'H-1B Fee Legal Battles': 'September 21, 2023' (September 21, 2023)"
+  },
+  {
+   "id": "8fcd0052-cc80-496e-ba40-5f55043223ac",
+   "slug": "second-judge-blocks-trump-100000-h1b-fee",
+   "outcome": "timeline_guard_drop",
+   "detail": "'H-1B Fee Legal Battles': 'June 2023' (June 2023)"
+  },
+  {
+   "id": "8fcd0052-cc80-496e-ba40-5f55043223ac",
+   "slug": "second-judge-blocks-trump-100000-h1b-fee",
+   "outcome": "timeline_guard_drop",
+   "detail": "'H-1B Fee Legal Battles': 'July 2023' (July 2023)"
+  },
+  {
+   "id": "8fcd0052-cc80-496e-ba40-5f55043223ac",
+   "slug": "second-judge-blocks-trump-100000-h1b-fee",
+   "outcome": "timeline_guard_drop",
+   "detail": "'H-1B Fee Legal Battles': 'August 2023' (August 2023)"
+  },
+  {
+   "id": "8fcd0052-cc80-496e-ba40-5f55043223ac",
+   "slug": "second-judge-blocks-trump-100000-h1b-fee",
+   "outcome": "timeline_guard_drop",
+   "detail": "'H-1B Fee Legal Battles': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "92ca951d-9b64-4710-a14e-12a91328e253",
+   "slug": "air-india-tourism-ministry-mou-incredible-india",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of the MoU': 'July 27, 2023' (July 27, 2023)"
+  },
+  {
+   "id": "9556f288-967b-412c-9c65-af0c66ed0571",
+   "slug": "microlot-coffee-india-specialty-coffee-limited-edition",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Events in Indian Coffee': '2023' (2023)"
+  },
+  {
+   "id": "9b025ed7-d7a5-40a5-bcb2-c0d9f8096f09",
+   "slug": "india-demonstrates-first-free-space-quantum-link-5-56-km",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Quantum Key Distribution Milestones': 'Oct. 3, 2023' (Oct. 3, 2023)"
+  },
+  {
+   "id": "9b025ed7-d7a5-40a5-bcb2-c0d9f8096f09",
+   "slug": "india-demonstrates-first-free-space-quantum-link-5-56-km",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Quantum Key Distribution Milestones': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "9db2c28d-ece3-4180-b79f-501114edb21f",
+   "slug": "swiss-physicists-fire-atomic-cannon-to-test-einsteins-gravity-rule",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Key Events': '1915' (1915)"
+  },
+  {
+   "id": "9db2c28d-ece3-4180-b79f-501114edb21f",
+   "slug": "swiss-physicists-fire-atomic-cannon-to-test-einsteins-gravity-rule",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Key Events': '2023' (2023)"
+  },
+  {
+   "id": "9db2c28d-ece3-4180-b79f-501114edb21f",
+   "slug": "swiss-physicists-fire-atomic-cannon-to-test-einsteins-gravity-rule",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Key Events': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "9e7ce6fe-76cc-4c7c-a2c5-73fcabbcc170",
+   "slug": "iit-bombay-student-death-chatgpt-exam-protest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Student Suicides at IIT Bombay': 'February 2023' (February 2023)"
+  },
+  {
+   "id": "9e7ce6fe-76cc-4c7c-a2c5-73fcabbcc170",
+   "slug": "iit-bombay-student-death-chatgpt-exam-protest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Student Suicides at IIT Bombay': 'July 2023' (July 2023)"
+  },
+  {
+   "id": "9e7ce6fe-76cc-4c7c-a2c5-73fcabbcc170",
+   "slug": "iit-bombay-student-death-chatgpt-exam-protest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Student Suicides at IIT Bombay': 'October 2023' (October 2023)"
+  },
+  {
+   "id": "9e7ce6fe-76cc-4c7c-a2c5-73fcabbcc170",
+   "slug": "iit-bombay-student-death-chatgpt-exam-protest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Student Suicides at IIT Bombay': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "a1e5d711-a351-4da5-b709-b7a3a66d53ee",
+   "slug": "air-india-boeing-787-toronto-mumbai-service",
+   "outcome": "timeline_guard_drop",
+   "detail": "'New Service Launch': 'August 1, 2023' (August 1, 2023)"
+  },
+  {
+   "id": "a1e5d711-a351-4da5-b709-b7a3a66d53ee",
+   "slug": "air-india-boeing-787-toronto-mumbai-service",
+   "outcome": "timeline_guard_drop",
+   "detail": "'New Service Launch': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "a26faf93-176a-4d97-8765-5ab96aed7f82",
+   "slug": "disney-names-karandeep-anand-first-cto",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Leadership Changes at Disney': 'October 2, 2023' (October 2, 2023)"
+  },
+  {
+   "id": "a26faf93-176a-4d97-8765-5ab96aed7f82",
+   "slug": "disney-names-karandeep-anand-first-cto",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Leadership Changes at Disney': 'May 2023' (May 2023)"
+  },
+  {
+   "id": "a26faf93-176a-4d97-8765-5ab96aed7f82",
+   "slug": "disney-names-karandeep-anand-first-cto",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Leadership Changes at Disney': 'January 2023' (January 2023)"
+  },
+  {
+   "id": "a26faf93-176a-4d97-8765-5ab96aed7f82",
+   "slug": "disney-names-karandeep-anand-first-cto",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Leadership Changes at Disney': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "a2faea34-33a5-45fe-8b7a-8092d17de35a",
+   "slug": "indian-wrestlers-denied-us-visas-u23-worlds-las-vegas",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Visa Issues': 'October 2023' (October 2023)"
+  },
+  {
+   "id": "a3f62972-dcc6-4c49-8388-8c43bbb79fc3",
+   "slug": "hardik-pandya-trade-back-on-table-fresh-inquiry",
+   "outcome": "timeline_guard_drop",
+   "detail": "'IPL Trade Timeline': 'Mid-December 2023' (Mid-December 2023)"
+  },
+  {
+   "id": "a4f4df27-7635-4389-a33d-7b23026fd524",
+   "slug": "yami-gautam-asks-media-not-to-use-ai-to-alter-her-photos",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Release': 'October 16, 2023' (October 16, 2023)"
+  },
+  {
+   "id": "a4f4df27-7635-4389-a33d-7b23026fd524",
+   "slug": "yami-gautam-asks-media-not-to-use-ai-to-alter-her-photos",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Release': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "addd04c2-ec8a-4db8-8469-17a2fcdff776",
+   "slug": "new-york-declares-measles-disaster-emergency-rural-outbreak",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Measles Outbreak Timeline': 'October 5, 2023' (October 5, 2023)"
+  },
+  {
+   "id": "addd04c2-ec8a-4db8-8469-17a2fcdff776",
+   "slug": "new-york-declares-measles-disaster-emergency-rural-outbreak",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Measles Outbreak Timeline': 'October 3, 2023' (October 3, 2023)"
+  },
+  {
+   "id": "addd04c2-ec8a-4db8-8469-17a2fcdff776",
+   "slug": "new-york-declares-measles-disaster-emergency-rural-outbreak",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Measles Outbreak Timeline': 'November 4, 2023' (November 4, 2023)"
+  },
+  {
+   "id": "addd04c2-ec8a-4db8-8469-17a2fcdff776",
+   "slug": "new-york-declares-measles-disaster-emergency-rural-outbreak",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Measles Outbreak Timeline': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "af7bb434-11b0-49a4-b7fd-b336111c432f",
+   "slug": "sawan-somwar-vrat-thali-no-onion-paneer-masala",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Sawan Somwar Dates': 'August 24, 2026' (August 24, 2026)"
+  },
+  {
+   "id": "b60c3e78-ed78-42dc-9472-23607d833114",
+   "slug": "how-house-of-saud-seized-mecca-medina-sept-18-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Events of the Conquest': 'March 1924' (March 1924)"
+  },
+  {
+   "id": "ba3172cf-5ef7-4cd5-afe3-65e4ffa5e5d4",
+   "slug": "spicejet-delhi-pune-flight-ac-failure-gas-chamber-passengers-protest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'SpiceJet AC Failures in 2023': 'July 2023' (July 2023)"
+  },
+  {
+   "id": "ba3172cf-5ef7-4cd5-afe3-65e4ffa5e5d4",
+   "slug": "spicejet-delhi-pune-flight-ac-failure-gas-chamber-passengers-protest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'SpiceJet AC Failures in 2023': 'July 2023' (July 2023)"
+  },
+  {
+   "id": "ba3172cf-5ef7-4cd5-afe3-65e4ffa5e5d4",
+   "slug": "spicejet-delhi-pune-flight-ac-failure-gas-chamber-passengers-protest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'SpiceJet AC Failures in 2023': 'August 2023' (August 2023)"
+  },
+  {
+   "id": "ba3172cf-5ef7-4cd5-afe3-65e4ffa5e5d4",
+   "slug": "spicejet-delhi-pune-flight-ac-failure-gas-chamber-passengers-protest",
+   "outcome": "timeline_guard_drop",
+   "detail": "'SpiceJet AC Failures in 2023': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "bce7fdd1-b63e-43f2-a5fd-0300a3068dc1",
+   "slug": "delhi-seemapuri-building-collapse-child-killed",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Building Collapse Timeline': 'September 6, 2023' (September 6, 2023)"
+  },
+  {
+   "id": "bce7fdd1-b63e-43f2-a5fd-0300a3068dc1",
+   "slug": "delhi-seemapuri-building-collapse-child-killed",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Building Collapse Timeline': 'October 4, 2023' (October 4, 2023)"
+  },
+  {
+   "id": "bce7fdd1-b63e-43f2-a5fd-0300a3068dc1",
+   "slug": "delhi-seemapuri-building-collapse-child-killed",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Building Collapse Timeline': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "be4cd908-20fc-42ca-b307-20e7829f3463",
+   "slug": "gavaskar-india-batters-responsibility-west-indies-fourth-t20i",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Upcoming Decider': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "c89cfae9-f0c3-4646-802a-c9ecdcec5039",
+   "slug": "kolkata-flurys-first-north-india-outlet-gurugram-galleria-market",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Flurys Expansion Timeline': '2023' (2023)"
+  },
+  {
+   "id": "cbdd260e-6653-440b-b32d-83e186191029",
+   "slug": "sweetgreen-cuts-outlook-cyclospora-outbreak-salad",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Cyclospora Outbreak Impact': 'May 2023' (May 2023)"
+  },
+  {
+   "id": "cbdd260e-6653-440b-b32d-83e186191029",
+   "slug": "sweetgreen-cuts-outlook-cyclospora-outbreak-salad",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Cyclospora Outbreak Impact': 'July 2023' (July 2023)"
+  },
+  {
+   "id": "cbdd260e-6653-440b-b32d-83e186191029",
+   "slug": "sweetgreen-cuts-outlook-cyclospora-outbreak-salad",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Cyclospora Outbreak Impact': 'August 2023' (August 2023)"
+  },
+  {
+   "id": "cbdd260e-6653-440b-b32d-83e186191029",
+   "slug": "sweetgreen-cuts-outlook-cyclospora-outbreak-salad",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Cyclospora Outbreak Impact': whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "d07d573a-ebc8-4180-8b02-31b53c8493f7",
+   "slug": "asian-games-nagoya-diaspora-accommodation-crisis",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'September 23-29' (September 23-29)"
+  },
+  {
+   "id": "d2bd7ff0-416d-4d23-b496-3e306b48ed86",
+   "slug": "pm-modi-inaugurates-bhogapuram-airport-andhra-pradesh",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Dates': 'August 1, 2023' (August 1, 2023)"
+  },
+  {
+   "id": "d2bd7ff0-416d-4d23-b496-3e306b48ed86",
+   "slug": "pm-modi-inaugurates-bhogapuram-airport-andhra-pradesh",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Dates': 'January 2023' (January 2023)"
+  },
+  {
+   "id": "d2bd7ff0-416d-4d23-b496-3e306b48ed86",
+   "slug": "pm-modi-inaugurates-bhogapuram-airport-andhra-pradesh",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Dates': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "d4b0638a-efe8-42a0-98e7-7f54cc7d29e6",
+   "slug": "mindy-kaling-maitreyi-ramakrishnan-best-of-the-best",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Best of the Best Premiere': 'September 18, 2023' (September 18, 2023)"
+  },
+  {
+   "id": "d4b0638a-efe8-42a0-98e7-7f54cc7d29e6",
+   "slug": "mindy-kaling-maitreyi-ramakrishnan-best-of-the-best",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Best of the Best Premiere': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "d4bd7162-d1f4-41e7-99bd-0532ba4e73bd",
+   "slug": "googlebooks-android-loyalty-899-launch",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Googlebooks Launch Details': '2023' (2023)"
+  },
+  {
+   "id": "d4bd7162-d1f4-41e7-99bd-0532ba4e73bd",
+   "slug": "googlebooks-android-loyalty-899-launch",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Googlebooks Launch Details': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "d4f8a4a3-ddb1-4b11-b82d-f6a0ea026da4",
+   "slug": "gold-silver-price-today-october-6-2026",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Gold Price Trends': 'October 4' (October 4)"
+  },
+  {
+   "id": "d586281c-7428-4fa7-9026-25470ea92309",
+   "slug": "parveen-hooda-asian-games-gold-redemption",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Parveen Hooda's Comeback Journey\": '2022-12' (2022-12)"
+  },
+  {
+   "id": "d586281c-7428-4fa7-9026-25470ea92309",
+   "slug": "parveen-hooda-asian-games-gold-redemption",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Parveen Hooda's Comeback Journey\": '2023-09' (2023-09)"
+  },
+  {
+   "id": "d586281c-7428-4fa7-9026-25470ea92309",
+   "slug": "parveen-hooda-asian-games-gold-redemption",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Parveen Hooda's Comeback Journey\": '2024-05' (2024-05)"
+  },
+  {
+   "id": "d586281c-7428-4fa7-9026-25470ea92309",
+   "slug": "parveen-hooda-asian-games-gold-redemption",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Parveen Hooda's Comeback Journey\": '2026-09' (2026-09)"
+  },
+  {
+   "id": "d586281c-7428-4fa7-9026-25470ea92309",
+   "slug": "parveen-hooda-asian-games-gold-redemption",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Parveen Hooda's Comeback Journey\": whole card dropped (only 0 supported entries left)"
+  },
+  {
+   "id": "d6043332-7f3b-48f0-9000-70b0e6f66240",
+   "slug": "wall-of-hope-iit-madras-research-park-young-voices",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of the Initiative': 'October 2023' (October 2023)"
+  },
+  {
+   "id": "da563fd9-9efa-4b85-bfa1-7b27213c5b20",
+   "slug": "india-rebuts-pakistan-un-kashmir-right-of-reply",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Events in the Kashmir Dispute': 'September 25, 2023' (September 25, 2023)"
+  },
+  {
+   "id": "da563fd9-9efa-4b85-bfa1-7b27213c5b20",
+   "slug": "india-rebuts-pakistan-un-kashmir-right-of-reply",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Events in the Kashmir Dispute': 'September 26, 2023' (September 26, 2023)"
+  },
+  {
+   "id": "daba2fb4-f06c-4e58-847d-3b6d68ca3d3b",
+   "slug": "apple-pay-india-launch-axis-bank-next-month",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Apple Pay in India': '2023' (2023)"
+  },
+  {
+   "id": "ddeee317-be2a-491d-a7bb-be3fdc0b8949",
+   "slug": "jaipur-couple-gir-cows-organic-farm-kinaya-a2-milk",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Farm Growth Journey': '2023' (2023)"
+  },
+  {
+   "id": "ddeee317-be2a-491d-a7bb-be3fdc0b8949",
+   "slug": "jaipur-couple-gir-cows-organic-farm-kinaya-a2-milk",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Farm Growth Journey': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "e8a4365e-4fff-48f5-8d75-9009320c2afd",
+   "slug": "bengaluru-sisters-rnr-donne-biryani-empire",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"RNR's Growth Journey\": '2023' (2023)"
+  },
+  {
+   "id": "e8f88340-aced-4f85-8f73-3d2041be2e6d",
+   "slug": "randys-donuts-stans-santa-clara-doughnut-showdown",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'August 1, 2023' (August 1, 2023)"
+  },
+  {
+   "id": "ea9385d6-a8c7-4139-93ff-2fe0a20ff893",
+   "slug": "singeetam-srinivasa-rao-dies-94-obituary",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Career Highlights': '1987' (1987)"
+  },
+  {
+   "id": "ebdb6541-4c2b-4c4f-9c87-e6af162bf79b",
+   "slug": "microsoft-circular-centers-azure-hardware-second-life",
+   "outcome": "timeline_guard_drop",
+   "detail": "\"Microsoft's Circular Center Expansion\": '2023' (2023)"
+  },
+  {
+   "id": "f206e574-c3a6-4d4e-953a-99d538418a98",
+   "slug": "tata-sons-listing-shapoorji-pallonji-mistry-ipo",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Tata Sons Regulatory Timeline': 'September 11, 2023' (September 11, 2023)"
+  },
+  {
+   "id": "f206e574-c3a6-4d4e-953a-99d538418a98",
+   "slug": "tata-sons-listing-shapoorji-pallonji-mistry-ipo",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Tata Sons Regulatory Timeline': 'September 17, 2023' (September 17, 2023)"
+  },
+  {
+   "id": "f55638ca-4068-48e8-98f6-455814e119f5",
+   "slug": "iit-bombay-suicide-abetment-case-professor-casteist-slurs-allegation",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Student Suicides at IIT Bombay': 'February 2023' (February 2023)"
+  },
+  {
+   "id": "f55638ca-4068-48e8-98f6-455814e119f5",
+   "slug": "iit-bombay-suicide-abetment-case-professor-casteist-slurs-allegation",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Student Suicides at IIT Bombay': 'July 2023' (July 2023)"
+  },
+  {
+   "id": "f55638ca-4068-48e8-98f6-455814e119f5",
+   "slug": "iit-bombay-suicide-abetment-case-professor-casteist-slurs-allegation",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Recent Student Suicides at IIT Bombay': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "f571af94-ccb4-4f9f-999f-cf687dfd78cd",
+   "slug": "india-korea-kabaddi-asian-games-2026-09-22",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Match Progression': 'September 18' (September 18)"
+  },
+  {
+   "id": "f571af94-ccb4-4f9f-999f-cf687dfd78cd",
+   "slug": "india-korea-kabaddi-asian-games-2026-09-22",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Match Progression': 'September 19' (September 19)"
+  },
+  {
+   "id": "f571af94-ccb4-4f9f-999f-cf687dfd78cd",
+   "slug": "india-korea-kabaddi-asian-games-2026-09-22",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Match Progression': 'September 26' (September 26)"
+  },
+  {
+   "id": "f571af94-ccb4-4f9f-999f-cf687dfd78cd",
+   "slug": "india-korea-kabaddi-asian-games-2026-09-22",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Match Progression': whole card dropped (only 1 supported entry left)"
+  },
+  {
+   "id": "fb2f71e9-f2ba-4290-aef9-f5ec07d5e890",
+   "slug": "bricks-hurled-at-ohio-hindu-temple-windows-shattered",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of the Attack': 'October 2023' (October 2023)"
+  },
+  {
+   "id": "fb403062-b009-4e47-80c8-d83adf2b1a49",
+   "slug": "amd-crosses-1-trillion-as-meta-muse-ai-agent-ignites-chip-rally",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Muse AI Agent Downloads': 'Sept. 18' (Sept. 18)"
+  },
+  {
+   "id": "fb403062-b009-4e47-80c8-d83adf2b1a49",
+   "slug": "amd-crosses-1-trillion-as-meta-muse-ai-agent-ignites-chip-rally",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Muse AI Agent Downloads': 'Sept. 18' (Sept. 18)"
+  },
+  {
+   "id": "fb7513a0-503d-404c-992f-aea9bed85b1b",
+   "slug": "chime-telescope-ancient-hydrogen-glow-dark-energy",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Key Detection Milestones': 'September 28, 2023' (September 28, 2023)"
+  },
+  {
+   "id": "fdfefd99-57dc-4693-bc83-ce43a9de0d65",
+   "slug": "easemytrip-capt-smit-machchhar-free-flights-five-years",
+   "outcome": "timeline_guard_drop",
+   "detail": "'Timeline of Events': 'October 1' (October 1)"
+  }
+ ]
+}
