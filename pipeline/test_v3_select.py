@@ -229,8 +229,110 @@ check("sb_get success returns rows and clears evidence",
       result == [{"id": "t1"}] and S.SB_GET_LAST_ERROR is None,
       f"result={result} err={S.SB_GET_LAST_ERROR}")
 
+print("── starvation floor (Step 6c, Kiran 2026-12-16) ──")
+
+from datetime import datetime, timedelta, timezone
+
+F_NOW = datetime(2026, 12, 17, 5, 0, tzinfo=timezone.utc)
+
+
+def cand(tid, cat, score):
+    return {"topic_id": tid, "title": f"{cat} story {tid}",
+            "category": cat, "llm_score": score, "signal_count": 1,
+            "newest_signal": "2026-12-17T00:00:00Z"}
+
+
+def last_pub(stale_hours_by_cat):
+    """last_published map: given cats get the stated age; every other
+    category is 1h old (fresh, inside every window)."""
+    out = {}
+    for cat in S.CATEGORY_FRESHNESS_HOURS:
+        age = stale_hours_by_cat.get(cat, 1)
+        out[cat] = F_NOW - timedelta(hours=age)
+    return out
+
+
+# (f1) Starved category whose best candidate is already in the list →
+# marked as floor pick, list does not grow.
+bal = [cand("n1", "news", 5), cand("l1", "lifestyle-health", 3)]
+scored = list(bal)
+out, notes, restored = S.apply_starvation_floor(
+    bal, scored, set(), last_pub({"lifestyle-health": 332}), F_NOW)
+pick = [c for c in out if c.get("floor_pick")]
+check("(f1) in-list starved candidate is marked floor_pick",
+      len(pick) == 1 and pick[0]["topic_id"] == "l1", f"pick={pick}")
+check("(f1) floor_reason carries the staleness",
+      pick and pick[0].get("floor_reason") == "category stale 332h",
+      f"reason={pick[0].get('floor_reason') if pick else None}")
+check("(f1) marking does not grow the list", len(out) == 2 and restored == [],
+      f"len={len(out)} restored={restored}")
+
+# (f2) Starved category cut ONLY by the per-cat cap → best cap-cut
+# candidate is restored and marked; growth is exactly 1.
+bal = [cand("n1", "news", 5)]
+scored = [cand("n1", "news", 5), cand("f1", "food", 3), cand("f2", "food", 4)]
+out, notes, restored = S.apply_starvation_floor(
+    bal, scored, set(), last_pub({"food": 400}), F_NOW)
+pick = [c for c in out if c.get("floor_pick")]
+check("(f2) cap-cut candidate restored + marked",
+      len(out) == 2 and restored == ["f2"], f"len={len(out)} restored={restored}")
+check("(f2) restored pick is the highest-scoring eligible (f2, score 4)",
+      len(pick) == 1 and pick[0]["topic_id"] == "f2", f"pick={pick}")
+
+# (f3) Starved category whose only candidates were dedup-dropped →
+# nothing reserved (dedup is a gate; the floor never resurrects it).
+bal = [cand("n1", "news", 5)]
+scored = [cand("n1", "news", 5), cand("t1", "travel", 4)]
+out, notes, restored = S.apply_starvation_floor(
+    bal, scored, {"t1"}, last_pub({"travel": 300}), F_NOW)
+check("(f3) dedup-dropped candidate is NOT resurrected",
+      len(out) == 1 and restored == [] and not any(c.get("floor_pick") for c in out),
+      f"len={len(out)} restored={restored}")
+
+# (f4) Starved category with no candidates at all → nothing reserved.
+bal = [cand("n1", "news", 5)]
+out, notes, restored = S.apply_starvation_floor(
+    bal, list(bal), set(), last_pub({"food": 500}), F_NOW)
+check("(f4) starved category with no qualifying candidate gets nothing",
+      len(out) == 1 and restored == [] and not any(c.get("floor_pick") for c in out),
+      f"len={len(out)} restored={restored}")
+check("(f4) the no-candidate case is logged",
+      any("no gate-passing candidate" in n for n in notes), f"notes={notes}")
+
+# (f5) Fresh category → behavior unchanged (no marks, no growth) even
+# though it has candidates in and out of the list.
+bal = [cand("s1", "sports", 4)]
+scored = [cand("s1", "sports", 4), cand("s2", "sports", 3)]
+out, notes, restored = S.apply_starvation_floor(
+    bal, scored, set(), last_pub({}), F_NOW)
+check("(f5) fresh categories are untouched",
+      len(out) == 1 and restored == [] and not any(c.get("floor_pick") for c in out)
+      and notes == [],
+      f"len={len(out)} restored={restored} notes={notes}")
+
+# (f6) Never-published category counts as starved.
+lp = last_pub({})
+del lp["food"]
+bal = [cand("f9", "food", 3)]
+out, notes, restored = S.apply_starvation_floor(
+    bal, list(bal), set(), lp, F_NOW)
+pick = [c for c in out if c.get("floor_pick")]
+check("(f6) never-published category is starved and gets marked",
+      len(pick) == 1 and "never published" in pick[0].get("floor_reason", ""),
+      f"pick={pick}")
+
+# (f7) Window boundary: lifestyle-health at 100h is INSIDE its 168h
+# window (not starved); food at 100h also inside 168h; news at 25h is
+# OUTSIDE its 24h window (starved).
+bal = [cand("l1", "lifestyle-health", 3), cand("n1", "news", 4)]
+out, notes, restored = S.apply_starvation_floor(
+    bal, list(bal), set(), last_pub({"lifestyle-health": 100, "news": 25}), F_NOW)
+marked = {c["topic_id"] for c in out if c.get("floor_pick")}
+check("(f7) per-category windows respected (lh 100h fresh, news 25h starved)",
+      marked == {"n1"}, f"marked={marked}")
+
 print()
 if FAILURES:
     print(f"✗ {len(FAILURES)} FAILURE(S): {FAILURES}")
     sys.exit(1)
-print("✓ All v3-select fetch-guard tests passed")
+print("✓ All v3-select fetch-guard + starvation-floor tests passed")

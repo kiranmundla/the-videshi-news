@@ -810,6 +810,120 @@ def apply_event_freshness_gate(llm_result, topic_title):
     return "pass"
 
 
+# ── Category starvation floor (Kiran, 2026-12-16) ────────────────────────────
+# Freshness windows (hours) mirror the site monitor (videshi-site-monitor
+# cron §8): a category whose newest published article is older than its
+# window is STARVED. lifestyle-health was widened 72h→168h on 2026-11-14
+# under the quality-first posture. (videshi-health.py still carries 72h
+# for lifestyle-health — the monitor's 168h governs here.)
+CATEGORY_FRESHNESS_HOURS = {
+    "news": 24, "entertainment": 36, "sports": 48, "technology": 48,
+    "markets-finance": 48, "nri-world": 48, "immigration": 72,
+    "lifestyle-health": 168, "travel": 168, "food": 168,
+}
+MAX_FLOOR_ADDITIONS = 3  # candidate list may grow by ≤1 per starved category
+
+
+def fetch_category_last_published():
+    """Newest published_at per category from p2_articles (status=published).
+
+    Reads the newest 1000 published rows — any category absent from that
+    window is far beyond every freshness window anyway. Returns None when
+    the fetch fails (the floor must never guess staleness from no data).
+    """
+    rows = sb_get("p2_articles", {
+        "select": "category,published_at",
+        "status": "eq.published",
+        "order": "published_at.desc",
+    }, range_header="0-999")
+    if not isinstance(rows, list):
+        return None
+    last = {}
+    for r in rows:
+        cat = r.get("category")
+        ts = r.get("published_at")
+        if cat and ts and cat not in last:
+            try:
+                last[cat] = datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+            except ValueError:
+                pass
+    return last
+
+
+def apply_starvation_floor(balanced, scored, dedup_dropped_ids, last_published, now):
+    """Reserve one slot per starved category for its best gate-passing candidate.
+
+    A category is starved when its newest published article is older than
+    its CATEGORY_FRESHNESS_HOURS window (or it has never published). For
+    each starved category (most stale first):
+      - if the candidate list already carries the category, mark its
+        highest-scoring candidate as the floor pick;
+      - else, if a gate-passing candidate for the category was cut ONLY by
+        the per-category caps, restore the highest-scoring one (at most
+        MAX_FLOOR_ADDITIONS restorations);
+      - else reserve nothing — the floor never forces a sub-gate story.
+    Eligibility is strict: `scored` holds only candidates that passed every
+    scoring gate (relevance, coverage, diaspora gate, score floor ≥3,
+    event-freshness gate, hard/entity dedup), and ids in dedup_dropped_ids
+    (cut by the final LLM dedup or the same-day dedup) are NOT eligible.
+
+    Returns (balanced, notes, restored_ids). Mutates the picked candidate
+    dicts (adds floor_pick/floor_reason); restored_ids' topic statuses are
+    the caller's to flip back from "rejected" to "selected".
+    """
+    starved = []
+    for cat, window in CATEGORY_FRESHNESS_HOURS.items():
+        last = last_published.get(cat)
+        hours = float("inf") if last is None else (now - last).total_seconds() / 3600.0
+        if hours > window:
+            starved.append((cat, hours, window))
+    starved.sort(key=lambda x: x[1], reverse=True)
+
+    balanced = list(balanced)
+    in_balanced = {c["topic_id"] for c in balanced}
+    notes = []
+    restored = []
+    for cat, hours, window in starved:
+        if hours == float("inf"):
+            reason = "category stale (never published)"
+            stale_txt = "never published"
+        else:
+            reason = f"category stale {hours:.0f}h"
+            stale_txt = f"{hours:.0f}h stale (window {window}h)"
+        def _rank(c):
+            return (c.get("llm_score", 1), c.get("newest_signal", ""),
+                    c.get("signal_count", 1))
+
+        existing = [c for c in balanced if c["category"] == cat]
+        if existing:
+            pick = max(existing, key=_rank)
+            pick["floor_pick"] = True
+            pick["floor_reason"] = reason
+            notes.append(f"🌾 Floor pick [{cat}] ({stale_txt}): "
+                         f"'{pick['title'][:70]}' (score {pick.get('llm_score')}) — already in list, marked")
+            continue
+        if len(restored) >= MAX_FLOOR_ADDITIONS:
+            notes.append(f"🌾 Floor [{cat}] ({stale_txt}): addition cap "
+                         f"({MAX_FLOOR_ADDITIONS}) reached — no slot reserved")
+            continue
+        eligible = [c for c in scored
+                    if c["category"] == cat
+                    and c["topic_id"] not in in_balanced
+                    and c["topic_id"] not in dedup_dropped_ids]
+        if eligible:
+            pick = max(eligible, key=_rank)
+            pick["floor_pick"] = True
+            pick["floor_reason"] = reason
+            balanced.append(pick)
+            in_balanced.add(pick["topic_id"])
+            restored.append(pick["topic_id"])
+            notes.append(f"🌾 Floor pick [{cat}] ({stale_txt}): "
+                         f"'{pick['title'][:70]}' (score {pick.get('llm_score')}) — restored from cap cut")
+        else:
+            notes.append(f"🌾 Floor [{cat}] ({stale_txt}): no gate-passing candidate this run — nothing reserved")
+    return balanced, notes, restored
+
+
 # ── Step 1: pending-topic fetch (fail-loud) ───────────────────────────────────
 def fetch_pending_topics(topic_cutoff, eval_cooldown):
     """Page through ALL pending V3 topics.
@@ -1491,6 +1605,7 @@ def main():
         print("  ⚠ No news candidates selected this run (no re-tagging — subject rule)")
 
     # ── Step 6: Final LLM dedup on capped candidates ─────────────────────────
+    _dedup_dropped_ids = set()  # Steps 6/6b drops — the Step 6c floor must never resurrect these
     if len(balanced) > 1 and (OPENAI_KEY or GOOGLE_AI_KEY):
         print(f"\n── Step 6: Final LLM dedup ({len(balanced)} candidates) ──")
         survivor_titles = [c["title"][:120] for c in balanced]
@@ -1520,6 +1635,8 @@ def main():
                             drop_indices.add(idx0)
                             topic_statuses[balanced[idx0]["topic_id"]] = "rejected"
             if drop_indices:
+                for di in drop_indices:
+                    _dedup_dropped_ids.add(balanced[di]["topic_id"])
                 print(f"  Dropping {len(drop_indices)} cross-candidate duplicates")
                 for di in sorted(drop_indices):
                     print(f"    ✗ {balanced[di]['title'][:80]}")
@@ -1563,12 +1680,34 @@ def main():
                     break
             if _dup:
                 topic_statuses[c["topic_id"]] = "rejected"
+                _dedup_dropped_ids.add(c["topic_id"])
                 _sameday_dropped += 1
             else:
                 _kept.append(c)
         if _sameday_dropped:
             print(f"  Same-day dedup dropped {_sameday_dropped} candidate(s)")
         balanced = _kept
+
+    # ── Step 6c: Category starvation floor (Kiran, 2026-12-16) ────────────────
+    # A starved category (newest article older than its site-monitor
+    # freshness window) gets ONE reserved slot: its highest-scoring
+    # candidate that passed every gate above, marked floor_pick so the
+    # writer takes it first. The floor never resurrects a dedup drop and
+    # never forces a sub-gate story — when no candidate qualifies, the
+    # category simply gets nothing this run.
+    print(f"\n── Step 6c: Category starvation floor ──")
+    _last_pub = fetch_category_last_published()
+    if _last_pub is None:
+        print("  ⚠ Could not load last-published times — floor skipped (staleness is never guessed)")
+    else:
+        balanced, _floor_notes, _restored_ids = apply_starvation_floor(
+            balanced, scored, _dedup_dropped_ids, _last_pub, NOW)
+        for _n in _floor_notes:
+            print(f"  {_n}")
+        for _tid in _restored_ids:
+            topic_statuses[_tid] = "selected"  # undo the Step 5 cap rejection
+        if not _floor_notes:
+            print("  No starved categories — floor inactive")
 
     # ── Write candidates JSON FIRST (before DB updates, so timeout doesn't lose them) ──
     output = {
@@ -1626,6 +1765,8 @@ def main():
         score = c.get("llm_score", "?")
         stars = "⭐" * score if isinstance(score, int) else "?"
         coverage_tag = f" [UPDATE]" if c.get("coverage") == "update" else ""
+        if c.get("floor_pick"):
+            coverage_tag += f" [FLOOR: {c.get('floor_reason', '')}]"
         print(f"  {i}. [{c['category']}]{coverage_tag} {c['title'][:70]}")
         print(f"     Score: {stars} ({score}) | Signals: {c['signal_count']} | Sources: {c['source_diversity']}")
         if c.get("llm_reason"):

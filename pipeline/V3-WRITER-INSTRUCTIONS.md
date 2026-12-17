@@ -24,6 +24,7 @@ If volume grows, the answer is more writer and enricher cycles, not a thinner ar
 Article content is the site's retention lever; Kiran's standing posture is ~20 articles/day at the full standard, and fewer when the standard can't be met. Social distribution is secondary to this.
 
 - **Batch budget: publish at most 4 articles per run** — the highest selector scores first, at most 2 per category per run. Across the day's 6 runs that lands ≈20/day. The budget is a ceiling, not a quota: if only 2 candidates can be completed to the full standard, publish 2.
+- **Floor picks first (2026-12-16):** a candidate marked `"floor_pick": true` (with `"floor_reason"`, e.g. `"category stale 332h"`) is the selector's reserved slot for a category that has starved past its freshness window. Take floor picks into the batch BEFORE unmarked candidates, regardless of score order — still at most 2 per category, and still under the full-treatment checklist below: a floor pick that cannot reach the full standard this run is HELD and reported as held, exactly like any other candidate. The floor reserves the slot; it never lowers the bar for the article that fills it.
 - **Full-treatment checklist — every item must be true before insert:** (1) the article follows its type playbook (§3c) end to end, including the boxes/cards the playbook requires; (2) ≥2 legitimate sources, primaries preferred, every material claim traced (claim discipline below); (3) the hero is resolved — a verified image per §3d, or an honest intentional null with backfill blocked when no verified image exists — never a placeholder, aggregator graphic, or social-post graphic; (4) the embed pass has been attempted for the article's subjects (official posts/videos where they exist); (5) key takeaways + summary card present.
 - **If any checklist item cannot be completed in this run, HOLD the candidate:** do not insert it, do not mark its topic as written, and report it as held with the missing element named. A held story can complete in a later run; a thin published story is a defect that a reviewer then has to catch. Never lower the standard to fill the batch.
 
@@ -62,7 +63,7 @@ echo "Batch claimed: $CAND (mtime $MTIME)"
 If you see CLAIMED, stop immediately — do not write, do not publish. (Claims expire after 6h so a crashed run can't block the next slot forever; a fresh selector output always has a new mtime and is claimable.)
 
 ## Step 2 — Read candidates
-Read `/tmp/v3-candidates.json`. It has a `candidates` array — each entry has `topic_id`, `title`, `category`, `llm_score`, `coverage` ("new" or "update"), `source_urls`, `all_signals`, and `llm_reason`.
+Read `/tmp/v3-candidates.json`. It has a `candidates` array — each entry has `topic_id`, `title`, `category`, `llm_score`, `coverage` ("new" or "update"), `source_urls`, `all_signals`, and `llm_reason`. A starved category's reserved candidate additionally carries `floor_pick: true` and `floor_reason` — see the floor-picks rule in the QUALITY-FIRST BATCH RULE above and process those first.
 Fallback: if `/tmp/v3-candidates.json` is missing or stale (>30 min old), use `~/workspace/the-videshi-news/pipeline/.state/v3-candidates.json` provided it is < 6h old and has a non-empty candidates array.
 
 Write ONLY these candidates. Do NOT generate additional articles beyond what's in this JSON.

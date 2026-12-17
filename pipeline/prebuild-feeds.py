@@ -686,6 +686,7 @@ def build_homepage_feed(articles: list[dict], url: str = "", key: str = "") -> d
     now = datetime.now(timezone.utc)
     since_72h = (now - timedelta(hours=72)).isoformat()
     since_7d = (now - timedelta(days=7)).isoformat()
+    since_45d = (now - timedelta(days=45)).isoformat()
 
     # Fetch article IDs already in active developing stories — exclude from featured/hero
     storyline_article_ids: set[str] = set()
@@ -715,18 +716,34 @@ def build_homepage_feed(articles: list[dict], url: str = "", key: str = "") -> d
         cat = a["category"]
         by_cat.setdefault(cat, []).append(a)
 
-    def get_category_articles(slug: str, limit: int) -> list[dict]:
-        """Get articles for a category, sorted by freshness (newest first), preferring recent (72h), fallback to 7d."""
+    # Thin-rail backfill (Kiran, 2026-12-16): a category rail that yields
+    # fewer than RAIL_MIN articles from the standard windows is filled to
+    # RAIL_MIN with the newest older articles (lookback capped at 45 days),
+    # so a starved category never renders as a one-card tab. Rails only —
+    # the featured/hero selection below does not use this helper, and the
+    # carousel passes backfill=False to keep its selection untouched.
+    RAIL_MIN = 4
+
+    def get_category_articles(slug: str, limit: int, backfill: bool = True) -> list[dict]:
+        """Get articles for a category, sorted by freshness (newest first), preferring recent (72h), fallback to 7d.
+        When that yields fewer than RAIL_MIN and backfill is on, extend the
+        lookback up to 45 days to fill the rail to RAIL_MIN."""
         pool = [a for a in by_cat.get(slug, []) if a["id"] not in storyline_article_ids]
         recent = [a for a in pool if a["published_at"] >= since_72h]
         recent.sort(key=lambda a: a["published_at"], reverse=True)
         if len(recent) >= 3:
-            return [article_without_body(a) for a in recent[:limit]]
-        wider = [a for a in pool if a["published_at"] >= since_7d]
-        wider.sort(key=lambda a: a["published_at"], reverse=True)
-        if len(wider) > len(recent):
-            return [article_without_body(a) for a in wider[:limit]]
-        return [article_without_body(a) for a in recent[:limit]]
+            picked = recent
+        else:
+            wider = [a for a in pool if a["published_at"] >= since_7d]
+            wider.sort(key=lambda a: a["published_at"], reverse=True)
+            picked = wider if len(wider) > len(recent) else recent
+        if backfill and len(picked) < RAIL_MIN:
+            have = {a["id"] for a in picked}
+            older = [a for a in pool
+                     if a["published_at"] >= since_45d and a["id"] not in have]
+            older.sort(key=lambda a: a["published_at"], reverse=True)
+            picked = picked + older[: RAIL_MIN - len(picked)]
+        return [article_without_body(a) for a in picked[:limit]]
 
     # Featured article: cascading windows (24h → 72h → 7d) so hero never goes blank
     _NO_FEATURED_CATS = {"food", "travel", "lifestyle-health"}
@@ -790,7 +807,7 @@ def build_homepage_feed(articles: list[dict], url: str = "", key: str = "") -> d
     seen_ids = set()
     carousel = []
     for cat in CAROUSEL_CATEGORIES:
-        cat_articles = get_category_articles(cat, 10)  # get more to find one with image
+        cat_articles = get_category_articles(cat, 10, backfill=False)  # get more to find one with image; carousel selection stays on the standard windows
         for a in cat_articles:
             if a["hero_image_url"] and a["id"] not in seen_ids:
                 carousel.append(a)
