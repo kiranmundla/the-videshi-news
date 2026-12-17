@@ -1,0 +1,286 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "ED SEARCHES 17 ESSEL PREMISES IN \u20b91,322 CRORE LOAN FRAUD PROBE",
+      "numbers": [
+        17.0,
+        1322.0,
+        13220000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states ED searched 17 premises in a \u20b91,322 crore loan fraud probe.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "The Enforcement Directorate searched 17 premises linked to Essel Group promoter Subhash Chandra in Delhi and Mumbai on Wednesday in a money-laundering investigation into an alleged \u20b91,322 crore loan fraud.",
+      "numbers": [
+        17.0,
+        1322.0,
+        13220000000.0
+      ],
+      "entities": [
+        "Enforcement Directorate",
+        "Essel Group",
+        "Subhash Chandra"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the ED searched 17 premises linked to Chandra in Delhi and Mumbai.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "\u20b91,322 crore",
+      "numbers": [
+        1322.0,
+        13220000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions the alleged loss of \u20b91,322 crore.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Alleged loss to LIC Housing Finance from two loans totalling \u20b9980 crore",
+      "numbers": [
+        980.0,
+        9800000000.0
+      ],
+      "entities": [
+        "LIC Housing Finance"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the loans total \u20b9980 crore and caused a loss to LIC Housing Finance.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "17",
+      "numbers": [
+        17.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states that 17 premises were searched.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Premises searched in Delhi and Mumbai linked to Subhash Chandra",
+      "numbers": [],
+      "entities": [
+        "Subhash Chandra"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms premises searched were linked to Chandra in Delhi and Mumbai.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "\u20b9980 crore",
+      "numbers": [
+        980.0,
+        9800000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions the loans total \u20b9980 crore.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Two 2018 loans that later became non-performing assets",
+      "numbers": [
+        2018.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2018
+        ]
+      },
+      "llm_reason": "The article states the loans were from 2018 and became non-performing assets.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "\u20b931.79 crore",
+      "numbers": [
+        31.79,
+        317900000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Chandra's net worth for 2024 is \u20b931.79 crore.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Net worth Chandra stated for 2024 in insolvency proceedings",
+      "numbers": [
+        2024.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2024
+        ]
+      },
+      "llm_reason": "The article confirms Chandra stated his 2024 net worth as \u20b931.79 crore.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Zee Entertainment said the matter does not pertain to the company and has no linkage to its operations",
+      "numbers": [],
+      "entities": [
+        "Zee Entertainment"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article includes a statement from Zee Entertainment regarding the matter.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Officials announced no arrests; the searches were aimed at gathering documentary and digital evidence",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states no arrests were made and searches aimed to gather evidence.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The allegations have not been established in court, and the investigation is continuing.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions that allegations have not been established in court.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Subhash Chandra",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Essel Group",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Enforcement Directorate",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "LIC Housing Finance",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Zee Entertainment",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000696,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

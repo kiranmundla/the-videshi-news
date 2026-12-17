@@ -1,0 +1,33 @@
+{
+  "photo": {
+    "url": null,
+    "width": 1600,
+    "height": 900
+  },
+  "face": {
+    "method": "yunet (score 0.94)",
+    "has_face": true,
+    "box_source": [
+      679,
+      105,
+      333,
+      499
+    ]
+  },
+  "cover": {
+    "face_box_card": [
+      290.5,
+      157.5,
+      499.5,
+      748.5
+    ],
+    "headline_size": 74,
+    "headline_lines": 3
+  },
+  "facts": {
+    "facts_bottom": 1150
+  },
+  "end": {
+    "headline_size": 60
+  }
+}

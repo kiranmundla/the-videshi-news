@@ -1,0 +1,167 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "oracle-earnings-beat-revenue-jumps-38-cloud-demand",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Oracle Earnings Beat Estimates as Revenue Jumps 38% to $22.1 Billion on Surging Cloud Demand",
+        "numbers": [
+          22.1,
+          38.0,
+          22100000000.0
+        ],
+        "entities": [
+          "Oracle Earnings Beat Estimates",
+          "Revenue Jumps",
+          "Surging Cloud Demand"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Article states Oracle's earnings beat estimates with 38% revenue increase.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "Oracle's fiscal Q2 2027 revenue of $22.1 billion and non-GAAP EPS of $2.04 topped consensus as cloud infrastructure revenue surged 146% to $10 billion.",
+        "numbers": [
+          2.0,
+          2.04,
+          10.0,
+          22.1,
+          146.0,
+          2027.0,
+          10000000000.0,
+          22100000000.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {
+          "years_checked": [
+            2027
+          ]
+        },
+        "llm_reason": "Fiscal Q2 2027 revenue and EPS figures match the article's details.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "Oracle beat estimates on both lines: revenue rose 38% to $22.1 billion against a $21.32 billion consensus, and non-GAAP earnings reached $2.04 per share against $1.89 expected",
+        "numbers": [
+          1.89,
+          2.04,
+          21.32,
+          22.1,
+          38.0,
+          21320000000.0,
+          22100000000.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Both revenue and EPS figures are confirmed in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "Cloud revenue surged 80% to $14.3 billion, with cloud infrastructure revenue up 146% to $10.0 billion",
+        "numbers": [
+          10.0,
+          14.3,
+          80.0,
+          146.0,
+          10000000000.0,
+          14300000000.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Cloud revenue and infrastructure growth percentages are accurately reported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "Free cash flow was negative $24.4 billion in the quarter as capital spending accelerated; Oracle reaffirmed full-year capital expenditure guidance of $90\u2013$95 billion",
+        "numbers": [
+          24.4,
+          90.0,
+          95.0,
+          24400000000.0,
+          95000000000.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Negative free cash flow and capital expenditure guidance are stated in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Oracle Earnings Beat Estimates as Revenue Jumps 38% to $22.1 Billion on Surging Cloud Demand",
+        "numbers": [
+          22.1,
+          38.0,
+          22100000000.0
+        ],
+        "entities": [
+          "Oracle Earnings Beat Estimates",
+          "Revenue Jumps",
+          "Surging Cloud Demand"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This claim is identical to the hook line, which is supported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000513,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

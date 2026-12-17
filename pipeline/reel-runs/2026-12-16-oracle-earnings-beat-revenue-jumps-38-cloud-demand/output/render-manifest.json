@@ -1,0 +1,403 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "oracle-earnings-beat-revenue-jumps-38-cloud-demand",
+ "article_slug": "oracle-earnings-beat-revenue-jumps-38-cloud-demand",
+ "article_id": "edb57952-3e83-4fc1-9a89-2ef261882f06",
+ "category": "Markets Finance",
+ "video": "reel-runs/2026-12-16-oracle-earnings-beat-revenue-jumps-38-cloud-demand/output/oracle-earnings-beat-revenue-jumps-38-cloud-demand.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/3840px-Oracle_Campus_in_Austin_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "local_path": "reel-runs/2026-12-16-oracle-earnings-beat-revenue-jumps-38-cloud-demand/output/hero.jpg",
+  "width": 4752,
+  "height": 3168,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.450,0.578) damped=(0.475,0.539)",
+  "has_face": false,
+  "box_source": [
+   926,
+   1010,
+   2661,
+   1267
+  ],
+  "box_bg": [
+   -272,
+   612,
+   1613,
+   768
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.477,
+   0.541
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   556
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 342,
+   "block_top": 1238,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1238,
+    930,
+    1580
+   ],
+   "texts": [
+    "Markets Finance",
+    "ORACLE REVENUE JUMPS 38% ON SURGING CLOUD DEMAND"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "full-bleed",
+    "render_scale": 0.606,
+    "photo_px": [
+     4752,
+     3168
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6060606060606061,
+     "window": [
+      1375,
+      0,
+      3157,
+      3168
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 388,
+   "block_top": 1192,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1192,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Oracle beat estimates for its fiscal second quarter as revenue rose 38% to $22.1 billion, with cloud infrastructure revenue surging 146% to $10.0 billion as AI data center capacity came online."
+   ],
+   "v7": {
+    "image_source": "extra:oracle-campus-in-austin-2018",
+    "track": "full-bleed",
+    "render_scale": 0.606,
+    "photo_px": [
+     4752,
+     3168
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6060606060606061,
+     "window": [
+      1375,
+      0,
+      3157,
+      3168
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Picture of the Oracle Riverside Campus in Austin, Texas in 2018.",
+     "route": "identity \u2014 depicts (P180=Q19900)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Oracle_Campus_in_Austin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC0",
+     "artist": "DronePhotographer"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 393,
+   "block_top": 1187,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1187,
+    930,
+    1580
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "$22.1 billion",
+    "Total revenue, up 38%, topping the $21.32 billion consensus"
+   ],
+   "v7": {
+    "image_source": "inline:1",
+    "track": "full-bleed",
+    "render_scale": 0.853,
+    "photo_px": [
+     4000,
+     2250
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.8533333333333334,
+     "window": [
+      1361,
+      0,
+      2626,
+      2250
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 788,
+   "block_top": 792,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    792,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "146%",
+    "Cloud infrastructure revenue growth, to $10.0 billion",
+    "$14.3 billion",
+    "Cloud revenue, up 80% and nearly two-thirds of total revenue",
+    "$2.04",
+    "Non-GAAP earnings per share, against $1.89 expected"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "full-bleed",
+    "render_scale": 0.606,
+    "photo_px": [
+     4752,
+     3168
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6060606060606061,
+     "window": [
+      1375,
+      0,
+      3157,
+      3168
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 495,
+   "block_top": 1085,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1085,
+    930,
+    1580
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Free cash flow was negative $24.4 billion in the quarter as capital spending accelerated",
+    "Oracle reaffirmed full-year capital expenditure guidance of $90\u2013$95 billion"
+   ],
+   "v7": {
+    "image_source": "extra:dubai-internet-city-amphitheater",
+    "track": "full-bleed",
+    "render_scale": 0.853,
+    "photo_px": [
+     4000,
+     2250
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.8533333333333334,
+     "window": [
+      1361,
+      0,
+      2626,
+      2250
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Overview of the Dubai Internet City Amphitheater",
+     "route": "identity \u2014 depicts (P180=Q19900)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Dubai_Internet_City_Amphitheater.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Dubai_Internet_City_Amphitheater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 4.0",
+     "artist": "Nowitscorrect"
+    }
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 337,
+   "block_top": 691,
+   "block_bottom": 1028,
+   "text_bbox": [
+    70,
+    691,
+    930,
+    1028
+   ],
+   "texts": [
+    "The Takeaway",
+    "For the full fiscal year 2027, Oracle expects total revenue above $90 billion and non-GAAP earnings per share above $8.10.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/tech-corporate-technology.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 156.8,
+ "mp4_bytes": 17913597
+}

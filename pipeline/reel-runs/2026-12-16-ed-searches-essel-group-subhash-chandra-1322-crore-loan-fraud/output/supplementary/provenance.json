@@ -1,0 +1,44 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Subhash Chandra",
+    "Essel Group",
+    "Enforcement Directorate",
+    "LIC Housing Finance",
+    "Zee Entertainment",
+    "ED Searches"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Subhash Chandra' named 'Subhas Chandra Bose', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Zee Entertainment' named 'Zee Entertainment Enterprises', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'ED Searches' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Videocon d2h.png",
+      "route": "identity \u2014 depicts (P180=Q5399429)",
+      "verdict": "rejected",
+      "reason": "resolution: 1613x455 \u2014 below the 1080x600 floor; would force an upscale"
+    }
+  ],
+  "extras": []
+}

@@ -1,0 +1,114 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "oracle-earnings-beat-revenue-jumps-38-cloud-demand",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Oracle",
+    "Cloud",
+    "Revenue Jumps",
+    "Overview of the Dubai Internet",
+    "City Amphitheater"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Cloud' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Revenue Jumps' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Overview of the Dubai Internet' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'City Amphitheater' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Dubai Internet City Amphitheater.jpg",
+      "route": "identity \u2014 depicts (P180=Q19900)",
+      "verdict": "USED (diaspora)",
+      "reason": "4000x2250, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:OpenSolaris Logo (2).svg",
+      "route": "identity \u2014 depicts (P180=Q19900)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Oracle Campus in Austin 2018.jpg",
+      "route": "identity \u2014 depicts (P180=Q19900)",
+      "verdict": "USED (news)",
+      "reason": "4752x3168, CC0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "oracle-campus-in-austin-2018",
+      "path": "oracle-campus-in-austin-2018.jpg",
+      "size": [
+        4752,
+        3168
+      ],
+      "role": "establishing",
+      "subject": "Picture of the Oracle Riverside Campus in Austin, Texas in 2018.",
+      "route": "identity \u2014 depicts (P180=Q19900)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Oracle_Campus_in_Austin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "artist": "DronePhotographer",
+      "entity": "Oracle",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Oracle",
+        "Oracle Corporation",
+        "Big Red",
+        "Oracle International Corporation (Redwood Shores, CA)",
+        "ORCL",
+        "oracle.com"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "dubai-internet-city-amphitheater",
+      "path": "dubai-internet-city-amphitheater.jpg",
+      "size": [
+        4000,
+        2250
+      ],
+      "role": "establishing",
+      "subject": "Overview of the Dubai Internet City Amphitheater",
+      "route": "identity \u2014 depicts (P180=Q19900)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dubai_Internet_City_Amphitheater.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Dubai_Internet_City_Amphitheater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Nowitscorrect",
+      "entity": "Oracle",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Oracle",
+        "Oracle Corporation",
+        "Big Red",
+        "Oracle International Corporation (Redwood Shores, CA)",
+        "ORCL",
+        "oracle.com"
+      ]
+    }
+  ]
+}

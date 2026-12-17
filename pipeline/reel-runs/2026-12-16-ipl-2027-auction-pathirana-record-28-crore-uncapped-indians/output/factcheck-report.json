@@ -1,0 +1,300 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "PATHIRANA FETCHES RECORD \u20b928 CRORE AS UNCAPPED INDIANS STEAL IPL 2027 AUCTION",
+      "numbers": [
+        28.0,
+        2027.0,
+        280000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "Pathirana fetched \u20b928 crore and uncapped Indians had significant bids.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Mumbai Indians paid \u20b928 crore for Sri Lanka fast bowler Matheesha Pathirana at the IPL 2027 player auction in Goa on Wednesday, making him the most expensive player in the tournament's history.",
+      "numbers": [
+        28.0,
+        2027.0,
+        280000000.0
+      ],
+      "entities": [
+        "Mumbai Indians",
+        "Sri Lanka",
+        "Matheesha Pathirana"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "All details about Pathirana's bid and auction location are accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "\u20b928 crore",
+      "numbers": [
+        28.0,
+        280000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is the amount paid for Pathirana, as stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Mumbai Indians' bid for Matheesha Pathirana \u2014 the highest bid in IPL history",
+      "numbers": [],
+      "entities": [
+        "Mumbai Indians'",
+        "Matheesha Pathirana"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Pathirana's bid is confirmed as the highest in IPL history.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "THE PRICE TAG",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "\u20b9223.25 crore",
+      "numbers": [
+        223.25,
+        2232500000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is the total spending by franchises on players, as reported.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Combined spending by the ten franchises on 68 players",
+      "numbers": [
+        68.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states this exact figure and player count.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "\u20b919.75 crore",
+      "numbers": [
+        19.75,
+        197500000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is the amount Siddharth Joon was bought for, as mentioned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Siddharth Joon to Lucknow Super Giants \u2014 the most expensive uncapped player in IPL history",
+      "numbers": [],
+      "entities": [
+        "Siddharth Joon",
+        "Lucknow Super Giants"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Joon's bid makes him the most expensive uncapped player.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "\u20b915.25 crore",
+      "numbers": [
+        15.25,
+        152500000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is the amount Bailapudi Yeswanth was bought for.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Bailapudi Yeswanth to Sunrisers Hyderabad \u2014 also clearing the previous uncapped record",
+      "numbers": [],
+      "entities": [
+        "Bailapudi Yeswanth",
+        "Sunrisers Hyderabad"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Yeswanth's bid broke the previous uncapped record.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Uncapped Indians were the day's other big story, with Joon and Yeswanth both breaking the previous uncapped record",
+      "numbers": [],
+      "entities": [
+        "Uncapped Indians"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article highlights Joon and Yeswanth's significant bids.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "All ten squads are now complete for the 2027 season",
+      "numbers": [
+        2027.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article confirms that all squads are finalized.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "With the auction complete, all ten franchises have finalised their squads for the 2027 season, the tournament's 20th edition.",
+      "numbers": [
+        20.0,
+        2027.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article states that squads are finalized for the 2027 season.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "THE PRICE TAG",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Matheesha Pathirana",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Mumbai Indians",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Siddharth Joon",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Bailapudi Yeswanth",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "IPL",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000748,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

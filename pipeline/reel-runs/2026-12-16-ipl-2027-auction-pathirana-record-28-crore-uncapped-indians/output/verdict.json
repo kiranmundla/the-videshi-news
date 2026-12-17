@@ -1,0 +1,61 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v7.py",
+    "stage_color": "black",
+    "via": "v7 fallback \u2014 named-person distinct-image hold (Kiran 2026-11-22)"
+  },
+  "article_slug": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+  "name": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+  "script": "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000748
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/output/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "barabati-stadium-ipl-match-pune-warriors-ind",
+      "hero": "indian-premier-league"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Matheesha Pathirana, Siddharth Joon, Bailapudi Yeswanth) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "extra:barabati-stadium-ipl-match-pune-warriors-ind",
+      "extra:indian-premier-league"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Matheesha Pathirana",
+      "Siddharth Joon",
+      "Bailapudi Yeswanth"
+    ],
+    "reason": "v8 distinct-image hold: 4 distinct usable images for 6 scenes",
+    "qa_score": 10.0,
+    "qa_passed": true,
+    "result": "ready (QA 10.0)"
+  },
+  "manifest": "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/output/render-manifest.json",
+  "video": "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/output/ipl-2027-auction-pathirana-record-28-crore-uncapped-indians.mp4",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/output/tiktok-caption.txt"
+}

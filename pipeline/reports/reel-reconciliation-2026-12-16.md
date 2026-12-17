@@ -1,14 +1,14 @@
 # Reel reconciliation — The Videshi (YouTube @the.videshi)
 
-Generated: 2026-12-16T05:15:30+00:00 · Tool: `pipeline/reel_reconcile.py` (read-only; nothing was changed on YouTube or in the database)
+Generated: 2026-12-16T23:14:03+00:00 · Tool: `pipeline/reel_reconcile.py` (read-only; nothing was changed on YouTube or in the database)
 
 ## Counts
 
-- Channel uploads (actual, via API): **293**
-- prebuilt_reels rows: 226 (196 with a yt_video_id)
+- Channel uploads (actual, via API): **296**
+- prebuilt_reels rows: 229 (199 with a yt_video_id)
 - Legacy youtube-log.json entries: 205
-- Phase 2 publish-log entries: 109
-- **In sync** (channel video backed by a DB/publish-log record): **175**
+- Phase 2 publish-log entries: 112
+- **In sync** (channel video backed by a DB/publish-log record): **178**
 - Unknown — legacy-logged only: 101
 - Unknown — no record anywhere: 17
 - Ghost DB rows (yt_video_id not on channel): 16
@@ -292,7 +292,7 @@ _None._
 - row `9cc51a36-a469-4ddf-96b3-3570fdcc497a` · slug infosys-doj-investigation-h1b-classifications-disclosure · yt_video_id `sVryrh31poY` · on channel: no
 - row `3c385175-84c2-48c0-afec-378bee1ba1d6` · slug ambani-adds-6-3-billion-reliance-shares-jump-record-profit · yt_video_id `B45MLVEFtk4` · on channel: no
 
-## (d) In sync (175)
+## (d) In sync (178)
 
 - `JK4WlKchwm8` · public · 2026-06-11 · India's Retail Investors Just Blinked. Equity Fund Inflows Crashed 40% in May. #Shorts [prebuilt_reels:4baf43f8-9ffb-4f73-bcb9-1897ed9da505]
 - `5rPRXIxjDVc` · public · 2026-06-17 · Three Indian Seafarers Are Dead Off Oman. India's Invisible Diaspora Just Became a Diploma #Shorts [prebuilt_reels:a6848d3d-0ebf-4353-81ac-7a0d7139d0ee]
@@ -469,4 +469,7 @@ _None._
 - `MZwQztvMr2U` · public · 2026-11-25 · Immigration Court Memo Cuts Key Filing Deadlines to 10 Days #Shorts #Immigration [prebuilt_reels:e1f3d7b6-08ad-4d48-9284-68406cfab440]
 - `viWOufYYY1A` · public · 2026-12-15 · Rupee Hits Two-Week High as Foreign Inflows Blunt a Stronger Dollar #Shorts #Markets [prebuilt_reels:700cd407-db05-4877-ab63-78ec16d9e8b7]
 - `HCi5IiwP3ZE` · public · 2026-12-16 · IndiGo Cancelled 287 Flights After Azure Outage Hit Check-In Systems #Shorts #TechNews [prebuilt_reels:53d7f35d-b222-4008-b46d-d289ba644849]
+- `A2WRsxujSIg` · public · 2026-12-16 · Beat Estimates as Revenue Jumps 38% to $22.1 Billion on Surging Cloud Demand #Shorts #Markets [prebuilt_reels:f7c7852d-c22a-492f-bc74-c6312b8404d2]
+- `LtcKFNsRjLc` · public · 2026-12-16 · Pathirana Fetches Record ₹28 Crore as Uncapped Indians Steal IPL 2027 Auction #Shorts #Sports [prebuilt_reels:9c9517a0-55a0-46b9-979a-bda161dcfd4f]
+- `s_lSMjyuRWc` · public · 2026-12-16 · ED Searches 17 Essel Group Premises in ₹1,322 Crore Loan Fraud Probe #Shorts #News [prebuilt_reels:eb327111-105b-4e94-a9ff-e7a9b01f1019]
 

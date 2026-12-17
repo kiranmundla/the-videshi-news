@@ -1,0 +1,403 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+ "article_slug": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+ "article_id": "242f7ccd-7b80-4580-8dca-e49433ae80c4",
+ "category": "Sports",
+ "video": "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/output/ipl-2027-auction-pathirana-record-28-crore-uncapped-indians.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://img.jagranjosh.com/images/2026/December/16122026/IPL-Auction-2027-Live-Update.webp",
+  "local_path": "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/output/hero.webp",
+  "width": 1600,
+  "height": 900,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "yunet (score 0.77)",
+  "has_face": true,
+  "box_source": [
+   665,
+   285,
+   58,
+   75
+  ],
+  "box_bg": [
+   433,
+   305,
+   30,
+   39
+  ],
+  "chin_bg": 344,
+  "anchor": [
+   0.435,
+   0.358
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   468
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 264,
+   "block_top": 990,
+   "block_bottom": 1254,
+   "text_bbox": [
+    70,
+    990,
+    930,
+    1254
+   ],
+   "texts": [
+    "Sports",
+    "PATHIRANA FETCHES RECORD \u20b928 CRORE AS UNCAPPED INDIANS STEAL IPL 2027 AUCTION"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.521,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.52125,
+     "window": [
+      0,
+      0,
+      1600,
+      897
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 353,
+   "block_top": 1227,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1227,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Mumbai Indians paid \u20b928 crore for Sri Lanka fast bowler Matheesha Pathirana at the IPL 2027 player auction in Goa on Wednesday, making him the most expensive player in the tournament's history."
+   ],
+   "v7": {
+    "image_source": "extra:barabati-stadium-ipl-match-pune-warriors-ind",
+    "track": "full-bleed",
+    "render_scale": 0.64,
+    "photo_px": [
+     4000,
+     3000
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.64,
+     "window": [
+      1212,
+      0,
+      2899,
+      3000
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Pune Warriors India vs deccan chargers at cuttack",
+     "route": "identity \u2014 depicts (P180=Q396412)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Barabati_Stadium_IPL_Match_Pune_Warriors_India_vs._Deccan_Chargers.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Barabati_Stadium_IPL_Match_Pune_Warriors_India_vs._Deccan_Chargers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 3.0",
+     "artist": "Kamalakanta777"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 418,
+   "block_top": 913,
+   "block_bottom": 1331,
+   "text_bbox": [
+    70,
+    913,
+    930,
+    1331
+   ],
+   "texts": [
+    "THE PRICE TAG",
+    "\u20b928 crore",
+    "Mumbai Indians' bid for Matheesha Pathirana \u2014 the highest bid in IPL history"
+   ],
+   "v7": {
+    "image_source": "extra:indian-premier-league",
+    "track": "backdrop",
+    "render_scale": 0.521,
+    "photo_px": [
+     1600,
+     957
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.52125,
+     "window": [
+      0,
+      60,
+      1600,
+      957
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.01x \u2014 demoted to backdrop (never upscale)",
+    "provenance": {
+     "subject": "The second semifinal of the 2008 IPL played between CSK and KXIP.",
+     "route": "identity \u2014 Wikidata P18 (Q396412)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Indian_Premier_League.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Indian_Premier_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 2.0",
+     "artist": "Ashwin John"
+    }
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 828,
+   "zone_h": 752,
+   "scale": 0.975,
+   "content_h": 743,
+   "block_top": 837,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    837,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "\u20b9223.25 crore",
+    "Combined spending by the ten franchises on 68 players",
+    "\u20b919.75 crore",
+    "Siddharth Joon to Lucknow Super Giants \u2014 the most expensive uncapped player in IPL history",
+    "\u20b915.25 crore",
+    "Bailapudi Yeswanth to Sunrisers Hyderabad \u2014 also clearing the previous uncapped record"
+   ],
+   "v7": {
+    "image_source": "inline:1",
+    "track": "full-bleed",
+    "render_scale": 0.37,
+    "photo_px": [
+     3456,
+     5184
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.37037037037037035,
+     "window": [
+      216,
+      0,
+      3132,
+      5184
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 408,
+   "block_top": 918,
+   "block_bottom": 1326,
+   "text_bbox": [
+    70,
+    918,
+    930,
+    1326
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Uncapped Indians were the day's other big story, with Joon and Yeswanth both breaking the previous uncapped record",
+    "All ten squads are now complete for the 2027 season"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "backdrop",
+    "render_scale": 0.592,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.5923295454545454,
+     "window": [
+      0,
+      0,
+      1408,
+      790
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 337,
+   "block_top": 691,
+   "block_bottom": 1028,
+   "text_bbox": [
+    70,
+    691,
+    930,
+    1028
+   ],
+   "texts": [
+    "The Takeaway",
+    "With the auction complete, all ten franchises have finalised their squads for the 2027 season, the tournament's 20th edition.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/upbeat-celebration-fun-upbeat-mfcc.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 136.1,
+ "mp4_bytes": 16807713
+}

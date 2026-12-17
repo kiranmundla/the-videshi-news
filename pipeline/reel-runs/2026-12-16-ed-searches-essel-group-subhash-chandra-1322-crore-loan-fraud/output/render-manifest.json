@@ -1,0 +1,376 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+ "article_slug": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+ "article_id": "5819e74d-29f1-44c9-bb9c-5543a08e5180",
+ "category": "News",
+ "video": "reel-runs/2026-12-16-ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud/output/ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/Essel-Group-chairperson-Subhash-Chandra--File-Phot_1797398793607_p0r9.jpg",
+  "local_path": "reel-runs/2026-12-16-ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud/output/hero.jpg",
+  "width": 1600,
+  "height": 900,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "yunet (score 0.94)",
+  "has_face": true,
+  "box_source": [
+   679,
+   105,
+   333,
+   499
+  ],
+  "box_bg": [
+   440,
+   211,
+   174,
+   260
+  ],
+  "chin_bg": 471,
+  "anchor": [
+   0.53,
+   0.394
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   468
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": null,
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 315,
+   "block_top": 964,
+   "block_bottom": 1279,
+   "text_bbox": [
+    70,
+    964,
+    930,
+    1279
+   ],
+   "texts": [
+    "News",
+    "ED SEARCHES 17 ESSEL PREMISES IN \u20b91,322 CRORE LOAN FRAUD PROBE"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.521,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.52125,
+     "window": [
+      0,
+      0,
+      1600,
+      897
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 328,
+   "block_top": 958,
+   "block_bottom": 1286,
+   "text_bbox": [
+    70,
+    958,
+    930,
+    1286
+   ],
+   "texts": [
+    "What Happened",
+    "The Enforcement Directorate searched 17 premises linked to Essel Group promoter Subhash Chandra in Delhi and Mumbai on Wednesday in a money-laundering investigation into an alleged \u20b91,322 crore loan fraud."
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "backdrop",
+    "render_scale": 0.592,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.5923295454545454,
+     "window": [
+      143,
+      0,
+      1551,
+      790
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 397,
+   "block_top": 923,
+   "block_bottom": 1320,
+   "text_bbox": [
+    70,
+    923,
+    930,
+    1320
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "\u20b91,322 crore",
+    "Alleged loss to LIC Housing Finance from two loans totalling \u20b9980 crore"
+   ],
+   "v7": {
+    "image_source": "hero-win:left",
+    "track": "backdrop",
+    "render_scale": 0.652,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "left",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.6515625,
+     "window": [
+      0,
+      0,
+      1280,
+      718
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 788,
+   "block_top": 728,
+   "block_bottom": 1516,
+   "text_bbox": [
+    70,
+    728,
+    930,
+    1516
+   ],
+   "texts": [
+    "By The Numbers",
+    "17",
+    "Premises searched in Delhi and Mumbai linked to Subhash Chandra",
+    "\u20b9980 crore",
+    "Two 2018 loans that later became non-performing assets",
+    "\u20b931.79 crore",
+    "Net worth Chandra stated for 2024 in insolvency proceedings"
+   ],
+   "v7": {
+    "image_source": "hero-win:right",
+    "track": "backdrop",
+    "render_scale": 0.652,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "right",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.6515625,
+     "window": [
+      320,
+      0,
+      1600,
+      718
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 477,
+   "block_top": 883,
+   "block_bottom": 1360,
+   "text_bbox": [
+    70,
+    883,
+    930,
+    1360
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Zee Entertainment said the matter does not pertain to the company and has no linkage to its operations",
+    "Officials announced no arrests; the searches were aimed at gathering documentary and digital evidence"
+   ],
+   "v7": {
+    "image_source": "hero-win:bottom",
+    "track": "backdrop",
+    "render_scale": 0.704,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "bottom",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.7043918918918919,
+     "window": [
+      255,
+      105,
+      1439,
+      769
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 385,
+   "block_top": 667,
+   "block_bottom": 1052,
+   "text_bbox": [
+    70,
+    667,
+    930,
+    1052
+   ],
+   "texts": [
+    "The Takeaway",
+    "The allegations have not been established in court, and the investigation is continuing.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/sb-simulacra.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 94.1,
+ "mp4_bytes": 4368261
+}

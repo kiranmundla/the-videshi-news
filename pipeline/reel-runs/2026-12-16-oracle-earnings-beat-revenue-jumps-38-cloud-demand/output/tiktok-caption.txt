@@ -1,0 +1,12 @@
+VIDEO: /home/hatch/workspace/the-videshi-news/pipeline/reel-runs/2026-12-16-oracle-earnings-beat-revenue-jumps-38-cloud-demand/output/oracle-earnings-beat-revenue-jumps-38-cloud-demand.mp4
+
+CAPTION:
+ORACLE REVENUE JUMPS 38% ON SURGING CLOUD DEMAND
+
+Oracle beat estimates for its fiscal second quarter as revenue rose 38% to $22.1 billion, with cloud infrastructure revenue surging 146% to $10.0 billion as AI data center capacity came online.
+
+For the full fiscal year 2027, Oracle expects total revenue above $90 billion and non-GAAP earnings per share above $8.10.
+
+Full story: https://thevideshi.com/articles/oracle-earnings-beat-revenue-jumps-38-cloud-demand
+
+#TheVideshi #Oracle #Earnings #Markets #IndianDiaspora

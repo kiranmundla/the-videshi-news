@@ -1,0 +1,81 @@
+[
+  {
+    "id": "4b1a290a-b715-4802-846a-5897901f3529",
+    "headline": "US Homebuilder Confidence Falls to 24, Lowest Since April 2012",
+    "slug": "us-homebuilder-confidence-24-lowest-april-2012-nahb-december",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Builder confidence in the US fell to 24 in December, the lowest reading since Ap\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the implications of the builder confidence index falling to 24. For example, explain what this means for potential homebuyers or the housing market in general, including specific dollar amounts or trends in home prices that may result from this decline.",
+        "Include a quote or statement from a reputable economist or housing market expert to provide additional context and credibility to the analysis of the current market conditions.",
+        "Add a brief historical context section that compares the current index levels to previous years, highlighting how this decline fits into the broader trends in the housing market over the past decade."
+      ],
+      "embed_opportunities": [
+        "Embed the official NAHB tweet or press release regarding the Housing Market Index report for direct access to the source and additional data."
+      ]
+    }
+  },
+  {
+    "id": "23bb78a3-1050-4c24-b5e0-515bb5775a21",
+    "headline": "Anthropic in Talks to Raise About $17 Billion to Buy Nvidia Chips",
+    "slug": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+    "category": "technology",
+    "structural_issues": [
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Goldman Sachs, Apollo Global Management and Blackstone are in talks to arrange t\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the current status of the talks by specifying that the $17 billion is not yet a secured deal but rather a figure under discussion, emphasizing that details may change.",
+        "Include specific details about the potential implications of this financing for Anthropic and the AI industry, such as how this investment might affect their operations or product development timelines.",
+        "Provide a brief background on Anthropic and its significance in the AI landscape to give readers context on why this financing is noteworthy.",
+        "Ensure that the report does not repeat information unnecessarily; for instance, the mention of Goldman Sachs, Apollo Global Management, and Blackstone can be consolidated to avoid redundancy."
+      ],
+      "embed_opportunities": [
+        "Embed the official Nvidia announcement regarding the $500 billion partnership to provide readers with direct access to the source of this information."
+      ]
+    }
+  },
+  {
+    "id": "4cd44090-908a-47fa-aadc-3b0ee359b5c1",
+    "headline": "Google to Pay Record $1 Billion in FTC Settlement Over Children's AI Access",
+    "slug": "google-1-billion-ftc-settlement-gemini-children-schools-ai-opt-out",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying when the alleged violations occurred and when the FTC's complaint was filed. This will provide readers with a clearer context of the situation.",
+        "Include specific details about the implementation of the new parental controls, such as exact dates when the K-12 administrators can expect the new Search version to be available.",
+        "Add a quote or statement from Google regarding their response to the settlement and any changes they plan to implement moving forward. This would provide a more balanced view of the situation."
+      ],
+      "embed_opportunities": [
+        "Embed the official FTC announcement or press release regarding the settlement for authoritative context."
+      ]
+    }
+  },
+  {
+    "id": "cea0ab53-0439-41f2-b557-12eb41054316",
+    "headline": "India and EU Sign Free Trade Deal After Nearly Two Decades of Talks",
+    "slug": "india-eu-sign-free-trade-agreement-brussels",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for ratification by specifying the exact date when the European Parliament is expected to vote on the agreement, as this is crucial for understanding when the deal will take effect.",
+        "Include a brief overview of the key sectors that will benefit from the tariff reductions, as this would provide readers with a clearer understanding of the deal's implications for various industries.",
+        "Add a quote from India's Minister for Trade Piyush Goyal to provide a balanced perspective and enhance the article's attribution and depth."
+      ],
+      "embed_opportunities": [
+        "Embed the official European Commission tweet announcing the signing of the trade agreement to provide readers with direct access to official statements and updates."
+      ]
+    }
+  }
+]

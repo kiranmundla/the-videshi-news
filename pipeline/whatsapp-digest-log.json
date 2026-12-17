@@ -638,5 +638,15 @@
     "quick_hit_count": 0,
     "deadline_count": 1,
     "chars": 757
+  },
+  {
+    "type": "whatsapp-digest",
+    "sent_at": "2026-12-16T15:12:59.186825+00:00Z",
+    "subject": "WhatsApp digest \u2014 Dec 16 (ready to paste)",
+    "sent_to": "editor@thevideshi.com",
+    "top_story_slug": "mettle-capital-335-million-fund-former-sequoia-partners",
+    "quick_hit_count": 5,
+    "deadline_count": 0,
+    "chars": 2375
   }
 ]

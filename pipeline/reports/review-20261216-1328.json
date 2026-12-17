@@ -1,0 +1,84 @@
+[
+  {
+    "id": "28ddad37-fc80-4efc-aef5-68d7fd53c9fe",
+    "headline": "Telangana Nipah Outbreak Puts Unfinished Vaccine Race Under Pressure",
+    "slug": "telangana-nipah-outbreak-vaccine-race-oxford-moderna-gennova",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for the vaccine candidates mentioned. For instance, provide estimated dates for when the phase 2 and phase 1 trials are expected to conclude and when the investigational doses might be available for use.",
+        "Include more specific information about the current status of the outbreak, such as the total number of confirmed cases in Telangana and any ongoing public health measures being implemented to control the spread of the virus.",
+        "Provide context on the implications of the deaths in Haryana, including whether these individuals were confirmed to have contracted Nipah and what steps are being taken in that region to monitor and respond to potential cases.",
+        "Enhance clarity by breaking down complex information into bullet points or subheadings, particularly when discussing the vaccine candidates and their development stages."
+      ],
+      "embed_opportunities": [
+        "Embed the official WHO statement regarding the Nipah virus to provide authoritative context on its classification and fatality rate."
+      ]
+    }
+  },
+  {
+    "id": "af41c6a8-3181-4df5-aaa3-c746d23d4b1f",
+    "headline": "Amul Butter Shortage Hits Mumbai Eateries as 500g Slab Rises to Rs 325",
+    "slug": "amul-butter-shortage-mumbai-eateries-500g-rs-325",
+    "category": "food",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of the shortage by specifying the exact dates when the supply disruptions began and when the price increases occurred. This will provide readers with a clearer understanding of the situation.",
+        "Include a direct quote from a representative of Amul or GCMMF to provide a more balanced perspective on the claims of shortages versus their assertion of no shortages. This will enhance attribution and credibility.",
+        "Provide more context on the impact of the price increase on consumers and businesses. For example, how does this price change compare to historical prices, and what percentage increase does it represent for consumers?",
+        "Ensure that the article concludes with a summary of the potential future implications of this shortage and price increase for both restaurants and consumers, which would help readers understand the broader impact."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Amul or GCMMF addressing the butter supply issue to provide official context and updates directly from the source."
+      ]
+    }
+  },
+  {
+    "id": "c7f1f381-d928-4d5b-85df-7909d9418fbc",
+    "headline": "US Proposes Doubling Premium Processing Time for EB-1A and EB-1B Petitions",
+    "slug": "us-proposes-doubling-premium-processing-eb1a-eb1b-30-days",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by explicitly stating that the proposed rule will not take effect until a final rule is published, which is currently undetermined. This will help readers understand the immediacy of the changes.",
+        "Provide specific details on how the proposed changes to the premium processing clock will affect the overall processing times for other visa categories, as this context may be important for readers who are considering multiple options.",
+        "Include a brief explanation of the implications of the proposed changes on applicants' ability to expedite their petitions, such as potential delays in job offers or research opportunities, to give readers a clearer understanding of the impact."
+      ],
+      "embed_opportunities": [
+        "Embed the official DHS announcement or Federal Register link regarding the proposed rule for direct access to the source material."
+      ]
+    }
+  },
+  {
+    "id": "9bd4a7e5-588f-44f8-a434-016bfd139703",
+    "headline": "Fed Raises Rates to 4%-4.25% and Projects Two More Hikes in 2027",
+    "slug": "fed-raises-rates-4-425-projects-two-more-hikes-2027",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the date of the Federal Reserve meeting; the article states December 9, 2026, but does not specify if this is a future projection or an error, as the current date is October 2023.",
+        "Include specific details about how the rate hike will affect various types of loans (e.g., mortgages, auto loans, credit cards) with examples of potential dollar impacts for borrowers.",
+        "Provide context on how the current rate compares to historical rates, which would help readers understand the significance of the hike."
+      ],
+      "embed_opportunities": [
+        "Embed the official Federal Reserve statement or tweet regarding the rate hike for direct access to primary information."
+      ]
+    }
+  }
+]

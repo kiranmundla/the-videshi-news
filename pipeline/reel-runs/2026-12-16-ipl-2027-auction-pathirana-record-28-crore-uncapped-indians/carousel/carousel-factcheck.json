@@ -1,0 +1,163 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Pathirana Fetches Record \u20b928 Crore as Uncapped Indians Steal IPL 2027 Auction",
+        "numbers": [
+          28.0,
+          2027.0,
+          280000000.0
+        ],
+        "entities": [
+          "Pathirana Fetches Record",
+          "Uncapped Indians Steal IPL"
+        ],
+        "deterministic": "pass",
+        "detail": {
+          "years_checked": [
+            2027
+          ]
+        },
+        "llm_reason": "Pathirana's fee and uncapped Indians' performance are mentioned.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "Mumbai Indians made Matheesha Pathirana the most expensive player in IPL history at the Goa auction.",
+        "numbers": [],
+        "entities": [
+          "Mumbai Indians",
+          "Matheesha Pathirana"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states Pathirana was signed for a record fee at the Goa auction.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "Mumbai Indians paid \u20b928 crore for Sri Lanka fast bowler Matheesha Pathirana, making him the most expensive player in the tournament's history",
+        "numbers": [
+          28.0,
+          280000000.0
+        ],
+        "entities": [
+          "Mumbai Indians",
+          "Sri Lanka",
+          "Matheesha Pathirana"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the fee and its significance.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "The ten franchises spent a combined \u20b9223.25 crore on 68 players",
+        "numbers": [
+          68.0,
+          223.25,
+          2232500000.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This total expenditure is reported in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "Siddharth Joon went to Lucknow Super Giants for \u20b919.75 crore and Bailapudi Yeswanth to Sunrisers Hyderabad for \u20b915.25 crore, both breaking the previous uncapped record",
+        "numbers": [
+          15.25,
+          19.75,
+          152500000.0,
+          197500000.0
+        ],
+        "entities": [
+          "Siddharth Joon",
+          "Lucknow Super Giants",
+          "Bailapudi Yeswanth",
+          "Sunrisers Hyderabad"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article details both players' fees and their record-breaking status.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Pathirana Fetches Record \u20b928 Crore as Uncapped Indians Steal IPL 2027 Auction",
+        "numbers": [
+          28.0,
+          2027.0,
+          280000000.0
+        ],
+        "entities": [
+          "Pathirana Fetches Record",
+          "Uncapped Indians Steal IPL"
+        ],
+        "deterministic": "pass",
+        "detail": {
+          "years_checked": [
+            2027
+          ]
+        },
+        "llm_reason": "This claim is identical to the first claim, which is supported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000486,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

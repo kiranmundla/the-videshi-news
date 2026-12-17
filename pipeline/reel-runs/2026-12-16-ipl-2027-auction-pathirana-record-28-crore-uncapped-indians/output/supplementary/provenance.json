@@ -1,0 +1,95 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Matheesha Pathirana",
+    "Mumbai Indians",
+    "Siddharth Joon",
+    "Bailapudi Yeswanth",
+    "IPL",
+    "Uncapped"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Uncapped' named 'uncapped free membrane reed', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:Ambati Rayudu.jpg",
+      "route": "identity \u2014 depicts (P180=Q1195237)",
+      "verdict": "rejected",
+      "reason": "resolution: 484x468 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Indian Premier League.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q396412)",
+      "verdict": "USED (hero)",
+      "reason": "1600x957, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Andre Russell.jpg",
+      "route": "identity \u2014 depicts (P180=Q396412)",
+      "verdict": "rejected",
+      "reason": "resolution: 223x454 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Barabati Stadium IPL Match Pune Warriors India vs. Deccan Chargers.jpg",
+      "route": "identity \u2014 depicts (P180=Q396412)",
+      "verdict": "USED (news)",
+      "reason": "4000x3000, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "barabati-stadium-ipl-match-pune-warriors-ind",
+      "path": "barabati-stadium-ipl-match-pune-warriors-ind.jpg",
+      "size": [
+        4000,
+        3000
+      ],
+      "role": "establishing",
+      "subject": "Pune Warriors India vs deccan chargers at cuttack",
+      "route": "identity \u2014 depicts (P180=Q396412)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Barabati_Stadium_IPL_Match_Pune_Warriors_India_vs._Deccan_Chargers.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Barabati_Stadium_IPL_Match_Pune_Warriors_India_vs._Deccan_Chargers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Kamalakanta777",
+      "entity": "IPL",
+      "entity_type": "other",
+      "entity_aliases": [
+        "IPL",
+        "Indian Premier League"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "indian-premier-league",
+      "path": "indian-premier-league.jpg",
+      "size": [
+        1600,
+        957
+      ],
+      "role": "establishing",
+      "subject": "The second semifinal of the 2008 IPL played between CSK and KXIP.",
+      "route": "identity \u2014 Wikidata P18 (Q396412)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Indian_Premier_League.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Indian_Premier_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "Ashwin John",
+      "entity": "IPL",
+      "entity_type": "other",
+      "entity_aliases": [
+        "IPL",
+        "Indian Premier League"
+      ]
+    }
+  ]
+}

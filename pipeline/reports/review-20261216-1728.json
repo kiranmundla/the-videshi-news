@@ -1,0 +1,135 @@
+[
+  {
+    "id": "13939c35-3454-42bf-ae91-c616e65c509b",
+    "headline": "Ganesh: Dust to Stardust Review \u2014 A Dance of Nostalgia That Stumbles in Executio",
+    "slug": "ganesh-dust-to-stardust-review-roundup-critics",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the film's release date and where it can be viewed to provide readers with actionable information.",
+        "Include a brief comparison to other recent biographical films in the same genre to give context to the film's performance and reception.",
+        "Add quotes from the director or lead actor to enhance attribution and provide deeper insights into the film's intent and execution.",
+        "Provide a more detailed analysis of the specific dance styles featured in the film to enrich the discussion around choreography."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the film's official account or a prominent critic to enhance credibility and provide real-time reactions."
+      ]
+    }
+  },
+  {
+    "id": "27e733e5-b70e-4ab0-aa44-bf4897b3b7fa",
+    "headline": "Supreme Court Orders AI171 Crash Report Filed in Sealed Cover",
+    "slug": "ai171-crash-report-sealed-cover-supreme-court-final-leg",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by explicitly stating the date of the crash (June 12, 2025) in the first paragraph to ensure readers immediately understand the context of the report's timeline.",
+        "Provide more details about the nature of the interim report leak and the specific concerns raised by the petitioners regarding the blame game, as this would enhance the completeness of the article.",
+        "Include a brief explanation of what the implications of the sealed report could be for the families of the victims and the public, to address the 'what does this mean for me?' aspect."
+      ],
+      "embed_opportunities": [
+        "Embed the official Supreme Court tweet or announcement regarding the order to enhance credibility and provide readers with direct access to official information."
+      ]
+    }
+  },
+  {
+    "id": "37695c9f-b789-403b-aadd-a79dcb4a4a19",
+    "headline": "Ohio Reports First Measles Death in Decades as US Cases Pass 7,800",
+    "slug": "ohio-first-measles-death-decades-us-cases-7828",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Ohio announced its first measles-associated death in decades on Sunday, an unvac\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'The Ohio Department of Health (ODH) announced the death on Sunday, December 13.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the date of the teenager's death within the article, as it currently only mentions the announcement date.",
+        "Include more specific statistics about the vaccination rates in Ohio, such as the percentage of unvaccinated children in the state, to provide context for the significance of the measles outbreak.",
+        "Add a quote from a health expert or a representative from the Ohio Department of Health to enhance the authority of the information presented and provide additional insights on the implications of the outbreak."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet from the Ohio Department of Health regarding the measles death for direct access to the source of the information."
+      ]
+    }
+  },
+  {
+    "id": "5819e74d-29f1-44c9-bb9c-5543a08e5180",
+    "headline": "ED Searches 17 Essel Group Premises in \u20b91,322 Crore Loan Fraud Probe",
+    "slug": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the dates when the loans were sanctioned and when they were classified as non-performing assets. This will provide readers with a clearer understanding of the sequence of events.",
+        "Include a brief explanation of the implications of the Enforcement Directorate's actions under the Prevention of Money Laundering Act (PMLA), particularly how it affects Subhash Chandra and the Essel Group moving forward.",
+        "Add a quote from a relevant official or expert regarding the significance of this investigation or the potential consequences for the Essel Group. This would enhance the article's depth and provide authoritative context."
+      ],
+      "embed_opportunities": [
+        "Embed the official Enforcement Directorate tweet regarding the searches or the investigation for authenticity and to provide readers with direct information from the source."
+      ]
+    }
+  },
+  {
+    "id": "242f7ccd-7b80-4580-8dca-e49433ae80c4",
+    "headline": "Pathirana Fetches Record \u20b928 Crore as Uncapped Indians Steal IPL 2027 Auction",
+    "slug": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+    "category": "sports",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the reporting on the player fee structure: While the article mentions that Pathirana will receive \u20b918 crore under the overseas player fee cap, it would be beneficial to explain what the player welfare fund is and how it affects the total amount paid. This will provide readers with a clearer understanding of the financial implications of the auction.",
+        "Include a brief summary of the significance of the auction results: Adding context about how these record bids reflect trends in player valuation or the overall growth of the IPL would enhance the article's completeness and depth.",
+        "Provide more details on the auction process: A brief explanation of how the auction works, including the bidding process and how teams strategize, would help readers unfamiliar with IPL auctions understand the significance of these transactions."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the official IPL account announcing the record bids or summarizing the auction results to provide readers with real-time updates and official commentary."
+      ]
+    }
+  },
+  {
+    "id": "5d4aabb6-7deb-4795-9350-a6e2e2952bc3",
+    "headline": "ENE Repeat \u2013 Tharun Bhascker Trailer Out",
+    "slug": "ene-repeat-tharun-bhascker-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [
+      "Two embeds clustered within 200 chars of each other"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Correct the headline format to 'ENE Repeat Trailer Out' instead of 'ENE Repeat \u2013 Tharun Bhascker Trailer Out'.",
+        "Ensure the trailer drop date is clearly stated as December 16, 2026, without redundancy.",
+        "Remove the mention of the tweet and focus on the trailer embed only.",
+        "Clarify that the trailer is for a Netflix release to avoid confusion."
+      ],
+      "embed_opportunities": [
+        "Add a YouTube embed for the trailer directly in the article."
+      ]
+    }
+  },
+  {
+    "id": "82c1092e-67c2-4de4-9dc4-9ab5fe579ce7",
+    "headline": "Yeto Ka Naay Teaser Out",
+    "slug": "yeto-ka-naay-teaser-out",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "The headline should follow the format 'Yeto Ka Naay Teaser Out' to include the film name correctly and specify it's a teaser.",
+        "The drop date should be stated clearly in the body, and it should be confirmed that the teaser was dropped on December 16, 2026.",
+        "The source channel, Hombale Films, should be explicitly mentioned in the body to clarify where the teaser can be found."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

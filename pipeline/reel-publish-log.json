@@ -1434,5 +1434,44 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "A2WRsxujSIg",
+    "article_slug": "oracle-earnings-beat-revenue-jumps-38-cloud-demand",
+    "article_id": "edb57952-3e83-4fc1-9a89-2ef261882f06",
+    "title": "Beat Estimates as Revenue Jumps 38% to $22.1 Billion on Surging Cloud Demand #Shorts #Markets",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T11:13:36.947644+00:00",
+    "video_path": "reel-runs/2026-12-16-oracle-earnings-beat-revenue-jumps-38-cloud-demand/output/oracle-earnings-beat-revenue-jumps-38-cloud-demand.mp4",
+    "video_sha256": "9d19da73ac1db10299953a8ef040cc95e12ce174157863f519fae6d5a67d1b1f",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "LtcKFNsRjLc",
+    "article_slug": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+    "article_id": "242f7ccd-7b80-4580-8dca-e49433ae80c4",
+    "title": "Pathirana Fetches Record \u20b928 Crore as Uncapped Indians Steal IPL 2027 Auction #Shorts #Sports",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T17:14:28.201055+00:00",
+    "video_path": "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/output/ipl-2027-auction-pathirana-record-28-crore-uncapped-indians.mp4",
+    "video_sha256": "2d360797021fb07259e1ecd5a45da96efddfc88caebaad8d0d9e76b49a8f1138",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "s_lSMjyuRWc",
+    "article_slug": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+    "article_id": "5819e74d-29f1-44c9-bb9c-5543a08e5180",
+    "title": "ED Searches 17 Essel Group Premises in \u20b91,322 Crore Loan Fraud Probe #Shorts #News",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T23:12:56.435148+00:00",
+    "video_path": "reel-runs/2026-12-16-ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud/output/ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud.mp4",
+    "video_sha256": "28295bb37a3d3af1ee7e25a4d62aed915bed421e3cefd762f7606696278b3fb0",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]

@@ -1,0 +1,25 @@
+{
+  "kind": "carousel",
+  "article_slug": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+  "status": "ready",
+  "stage": "complete",
+  "factcheck": {
+    "verdict": "pass",
+    "quote_present": false,
+    "verbatim_quote": null,
+    "speaker_grounded": null,
+    "role_grounded": null,
+    "eyebrow_is_category": true,
+    "llm_cost_usd": 0.000471
+  },
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "cards": [
+    "reel-runs/2026-12-16-ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud/carousel/carousel-1.png",
+    "reel-runs/2026-12-16-ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud/carousel/carousel-2.png",
+    "reel-runs/2026-12-16-ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud/carousel/carousel-3.png"
+  ]
+}

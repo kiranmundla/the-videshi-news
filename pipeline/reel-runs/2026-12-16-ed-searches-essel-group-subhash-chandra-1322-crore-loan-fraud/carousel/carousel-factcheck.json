@@ -1,0 +1,157 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "ED Searches 17 Essel Group Premises in \u20b91,322 Crore Loan Fraud Probe",
+        "numbers": [
+          17.0,
+          1322.0,
+          13220000000.0
+        ],
+        "entities": [
+          "ED Searches",
+          "Essel Group Premises",
+          "Crore Loan Fraud Probe"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states ED searched 17 premises in a \u20b91,322 crore loan fraud case.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "The ED searched Subhash Chandra's Delhi home and 16 other premises on Wednesday.",
+        "numbers": [
+          16.0
+        ],
+        "entities": [
+          "Subhash Chandra's Delhi"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the ED searched Chandra's home and 16 other locations on Wednesday.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "The Enforcement Directorate searched 17 premises linked to Essel Group promoter Subhash Chandra in Delhi and Mumbai on Wednesday, including his Delhi residence",
+        "numbers": [
+          17.0
+        ],
+        "entities": [
+          "Enforcement Directorate",
+          "Essel Group",
+          "Subhash Chandra"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article details the ED's search of 17 premises in Delhi and Mumbai, including Chandra's residence.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "The money-laundering case rests on an alleged \u20b91,322 crore loss to LIC Housing Finance from two loans totalling \u20b9980 crore sanctioned in 2018 and later classified as non-performing assets",
+        "numbers": [
+          980.0,
+          1322.0,
+          2018.0,
+          9800000000.0,
+          13220000000.0
+        ],
+        "entities": [
+          "LIC Housing Finance"
+        ],
+        "deterministic": "pass",
+        "detail": {
+          "years_checked": [
+            2018
+          ]
+        },
+        "llm_reason": "The article states the case involves a \u20b91,322 crore loss from two \u20b9980 crore loans classified as non-performing.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "Zee Entertainment said the matter does not pertain to the company and has no linkage to its operations",
+        "numbers": [],
+        "entities": [
+          "Zee Entertainment"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article includes a statement from Zee Entertainment regarding the lack of linkage to the company.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "ED Searches 17 Essel Group Premises in \u20b91,322 Crore Loan Fraud Probe",
+        "numbers": [
+          17.0,
+          1322.0,
+          13220000000.0
+        ],
+        "entities": [
+          "ED Searches",
+          "Essel Group Premises",
+          "Crore Loan Fraud Probe"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the ED's search of 17 premises in a \u20b91,322 crore loan fraud case.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000471,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

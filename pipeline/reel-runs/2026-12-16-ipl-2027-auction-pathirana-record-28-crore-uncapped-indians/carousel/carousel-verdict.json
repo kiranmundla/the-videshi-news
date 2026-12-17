@@ -1,0 +1,25 @@
+{
+  "kind": "carousel",
+  "article_slug": "ipl-2027-auction-pathirana-record-28-crore-uncapped-indians",
+  "status": "ready",
+  "stage": "complete",
+  "factcheck": {
+    "verdict": "pass",
+    "quote_present": false,
+    "verbatim_quote": null,
+    "speaker_grounded": null,
+    "role_grounded": null,
+    "eyebrow_is_category": true,
+    "llm_cost_usd": 0.000486
+  },
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "cards": [
+    "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/carousel/carousel-1.png",
+    "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/carousel/carousel-2.png",
+    "reel-runs/2026-12-16-ipl-2027-auction-pathirana-record-28-crore-uncapped-indians/carousel/carousel-3.png"
+  ]
+}
