@@ -1473,5 +1473,31 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "vfATV-6W5T8",
+    "article_slug": "infosys-six-hour-office-attendance-rule-january-2027",
+    "article_id": "9faf0013-3db3-4b8a-953c-00ee7da5a832",
+    "title": "Infosys Raises Office Attendance Bar to Six Hours a Day From January 1 #Shorts #TechNews",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T17:14:06.207842+00:00",
+    "video_path": "reel-runs/2026-12-17-infosys-six-hour-office-attendance-rule-january-2027/output2/infosys-six-hour-office-attendance-rule-january-2027.mp4",
+    "video_sha256": "a76c4477dc903da931481ae91ea9b4e1f650052fa749174330b50b5ed15dde7d",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "VZspI5_Q_tQ",
+    "article_slug": "air-india-first-a350-1000-taj-mahal-commemorative-flight",
+    "article_id": "4ca91d97-5cc1-4fa6-b981-3a296bd44c4c",
+    "title": "Air India's First A350-1000 Circles the Taj Mahal on Commemorative Flight #Shorts #Travel",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T23:15:27.441702+00:00",
+    "video_path": "reel-runs/2026-12-17-air-india-first-a350-1000-taj-mahal-commemorative-flight/output/air-india-first-a350-1000-taj-mahal-commemorative-flight.mp4",
+    "video_sha256": "ecc3e490b4cc5d7a0d67e6df05f5fa63eea63229703fd27405eb512a5cc0be42",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "eeabaca6-1fc2-4be3-90b2-4f423f8168be",
+    "headline": "US Tells Americans in Saudi Arabia to Stay Alert as Houthi Attacks Hit Airports",
+    "slug": "us-security-alert-saudi-arabia-houthi-attacks-airports",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Mission in Saudi Arabia on December 11, cites an increased threat of armed attac\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the specific nature of the threat by including details about the types of attacks that have occurred recently, such as specific incidents or dates, to provide context for the heightened alert.",
+        "Include a direct quote from a U.S. official or a relevant expert to enhance attribution and credibility regarding the threat level and safety recommendations.",
+        "Add a brief summary of what actions Americans in Saudi Arabia should take in response to the alert, such as specific emergency contacts or resources, to improve clarity and completeness."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet from the U.S. Mission in Saudi Arabia that contains the security alert for direct access to the source of information."
+      ]
+    }
+  },
+  {
+    "id": "656b94df-7488-4a02-a7e5-bef766a4bbf1",
+    "headline": "India Slashes Diesel Export Tax to 50 Paise a Litre, Scraps Jet Fuel Levy",
+    "slug": "india-slashes-diesel-export-tax-50-paise-scraps-jet-fuel-levy",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the effective date of the changes by explicitly stating 'effective December 17, 2026' at the beginning of the article to ensure readers understand the timeline immediately.",
+        "Provide a brief explanation of the implications of these tax changes for exporters and investors, such as potential impacts on pricing strategies or profit margins, to enhance completeness.",
+        "Include a quote or attribution from a government official or industry expert to add credibility and depth to the reporting, particularly regarding the rationale behind the tax changes.",
+        "Add a brief summary of the historical context of the windfall tax on fuel exports, including its introduction and previous rates, to give readers a clearer understanding of the significance of the current changes."
+      ],
+      "embed_opportunities": [
+        "Embed the official Finance Ministry notification or a relevant government tweet regarding the tax changes to provide readers with direct access to primary sources."
+      ]
+    }
+  }
+]

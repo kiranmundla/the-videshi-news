@@ -1,0 +1,278 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "air-india-first-a350-1000-taj-mahal-commemorative-flight",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "AIR INDIA'S FIRST A350-1000 CIRCLES THE TAJ MAHAL ON COMMEMORATIVE FLIGHT",
+      "numbers": [
+        350.0,
+        1000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the A350-1000 circled the Taj Mahal on a commemorative flight.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Air India's first Airbus A350-1000, registered VT-JRP, circled the Taj Mahal at 3,850 feet during a special 90-minute commemorative flight from Delhi on December 15.",
+      "numbers": [
+        15.0,
+        90.0,
+        350.0,
+        1000.0,
+        3850.0
+      ],
+      "entities": [
+        "Air India's",
+        "Airbus A350-1000",
+        "Taj Mahal"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details about the flight, registration, and date are present in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "3,850 feet",
+      "numbers": [
+        3850.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies the altitude of 3,850 feet during the flight.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Altitude at which the A350-1000 circled the Taj Mahal",
+      "numbers": [
+        350.0,
+        1000.0
+      ],
+      "entities": [
+        "Taj Mahal"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the altitude of 3,850 feet for the circling maneuver.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "90 minutes",
+      "numbers": [
+        90.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the flight duration was 90 minutes.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Duration of the special commemorative flight from Delhi on December 15",
+      "numbers": [
+        15.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the flight duration as 90 minutes.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "358",
+      "numbers": [
+        358.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the aircraft has 358 seats.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Seats across Business, Premium Economy and Economy",
+      "numbers": [],
+      "entities": [
+        "Premium Economy"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article details the seating configuration totaling 358 seats.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "44",
+      "numbers": [
+        44.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies there are 44 business class suites.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Business Class suites on board",
+      "numbers": [],
+      "entities": [
+        "Business Class"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the number of business class suites as 44.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The A350-1000 is the type Air India is counting on for its longest non-stop routes linking India with North America, Europe and Australia",
+      "numbers": [
+        350.0,
+        1000.0
+      ],
+      "entities": [
+        "Air India",
+        "North America"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions the A350-1000's role in long-haul routes.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "No commercial routes or booking details have been announced yet",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states that commercial routes and bookings are unannounced.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Air India has not announced when VT-JRP enters commercial service or which route it will fly first.",
+      "numbers": [],
+      "entities": [
+        "Air India"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms no announcement on commercial service or routes.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Air India",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Airbus A350-1000",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Taj Mahal",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Flightradar24",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000701,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

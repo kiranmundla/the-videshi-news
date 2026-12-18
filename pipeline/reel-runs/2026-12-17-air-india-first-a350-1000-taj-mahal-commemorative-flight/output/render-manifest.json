@@ -1,0 +1,419 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "air-india-first-a350-1000-taj-mahal-commemorative-flight",
+ "article_slug": "air-india-first-a350-1000-taj-mahal-commemorative-flight",
+ "article_id": "4ca91d97-5cc1-4fa6-b981-3a296bd44c4c",
+ "category": "Travel",
+ "video": "reel-runs/2026-12-17-air-india-first-a350-1000-taj-mahal-commemorative-flight/output/air-india-first-a350-1000-taj-mahal-commemorative-flight.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "local_path": "reel-runs/2026-12-17-air-india-first-a350-1000-taj-mahal-commemorative-flight/output/hero.jpeg",
+  "width": 3840,
+  "height": 2525,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.107,0.881) damped=(0.303,0.691)",
+  "has_face": false,
+  "box_source": [
+   90,
+   1188,
+   2150,
+   1010
+  ],
+  "box_bg": [
+   -471,
+   903,
+   1635,
+   768
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.37,
+   0.498
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   548
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 300,
+   "block_top": 1280,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1280,
+    930,
+    1580
+   ],
+   "texts": [
+    "Travel",
+    "AIR INDIA'S FIRST A350-1000 CIRCLES THE TAJ MAHAL ON COMMEMORATIVE FLIGHT"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "full-bleed",
+    "render_scale": 0.76,
+    "photo_px": [
+     3840,
+     2525
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7603960396039604,
+     "window": [
+      710,
+      0,
+      2130,
+      2525
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 413,
+   "block_top": 1167,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1167,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Air India's first Airbus A350-1000, registered VT-JRP, circled the Taj Mahal at 3,850 feet during a special 90-minute commemorative flight from Delhi on December 15."
+   ],
+   "v7": {
+    "image_source": "extra:taj-mahal-edited",
+    "track": "full-bleed",
+    "render_scale": 0.76,
+    "photo_px": [
+     3840,
+     2525
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7603960396039604,
+     "window": [
+      710,
+      0,
+      2130,
+      2525
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Taj Mahal, Agra . FP on the English Wikipedia .",
+     "route": "identity \u2014 Wikidata P18 (Q9141)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Taj_Mahal_%28Edited%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 4.0",
+     "artist": "Yann ; edited by Jim Carter"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 436,
+   "block_top": 1144,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1144,
+    930,
+    1580
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "3,850 feet",
+    "Altitude at which the A350-1000 circled the Taj Mahal"
+   ],
+   "v7": {
+    "image_source": "inline:1",
+    "track": "full-bleed",
+    "render_scale": 0.74,
+    "photo_px": [
+     3905,
+     2596
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7395993836671803,
+     "window": [
+      1031,
+      0,
+      2491,
+      2596
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 739,
+   "block_top": 841,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    841,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "90 minutes",
+    "Duration of the special commemorative flight from Delhi on December 15",
+    "358",
+    "Seats across Business, Premium Economy and Economy",
+    "44",
+    "Business Class suites on board"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "full-bleed",
+    "render_scale": 0.76,
+    "photo_px": [
+     3840,
+     2525
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7603960396039604,
+     "window": [
+      710,
+      0,
+      2130,
+      2525
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 378,
+   "block_top": 1202,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1202,
+    930,
+    1580
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "The A350-1000 is the type Air India is counting on for its longest non-stop routes linking India with North America, Europe and Australia",
+    "No commercial routes or booking details have been announced yet"
+   ],
+   "v7": {
+    "image_source": "extra:boeing-777-337er-air-india-vt-alk",
+    "track": "full-bleed",
+    "render_scale": 0.8,
+    "photo_px": [
+     3596,
+     2400
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.8,
+     "window": [
+      1096,
+      0,
+      2446,
+      2400
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Boeing 777-337ER - Air India (VT-ALK)",
+     "route": "identity \u2014 Wikidata P18 (Q69906)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Boeing_777-337ER_-_Air_India_(VT-ALK).JPG",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Boeing_777-337ER_-_Air_India_%28VT-ALK%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 3.0",
+     "artist": "Eluveitie"
+    }
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 379,
+   "block_top": 1201,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1201,
+    930,
+    1580
+   ],
+   "texts": [
+    "The Takeaway",
+    "Air India has not announced when VT-JRP enters commercial service or which route it will fly first.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "extra:air-india-777",
+    "track": "full-bleed",
+    "render_scale": 0.786,
+    "photo_px": [
+     3634,
+     2442
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7862407862407862,
+     "window": [
+      1085,
+      0,
+      2458,
+      2442
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Photo of an Air India 777 at YVR.",
+     "route": "identity \u2014 depicts (P180=Q69906)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Air_India_777.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Air_India_777.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC0",
+     "artist": "LaTsunoda"
+    }
+   }
+  }
+ },
+ "music": {
+  "path": "music/emotional-inspiring-inspiring-uplifting.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 162.2,
+ "mp4_bytes": 19787957
+}

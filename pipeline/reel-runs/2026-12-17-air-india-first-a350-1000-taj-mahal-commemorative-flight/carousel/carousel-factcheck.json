@@ -1,0 +1,155 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "air-india-first-a350-1000-taj-mahal-commemorative-flight",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Air India's First A350-1000 Circles the Taj Mahal on Commemorative Flight",
+        "numbers": [
+          350.0,
+          1000.0
+        ],
+        "entities": [
+          "Air India's First A350-1000 Circles",
+          "Taj Mahal",
+          "Commemorative Flight"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states the A350-1000 circled the Taj Mahal on a commemorative flight.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "A 90-minute commemorative flight from Delhi for invited guests showcased India's first A350-1000 circling the Taj Mahal at 3,850 feet.",
+        "numbers": [
+          90.0,
+          350.0,
+          1000.0,
+          3850.0
+        ],
+        "entities": [
+          "Taj Mahal"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the flight's duration, purpose, and altitude.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "Air India's first Airbus A350-1000, registered VT-JRP, circled the Taj Mahal at 3,850 feet during a special 90-minute commemorative flight from Delhi on December 15",
+        "numbers": [
+          15.0,
+          90.0,
+          350.0,
+          1000.0,
+          3850.0
+        ],
+        "entities": [
+          "Air India's",
+          "Airbus A350-1000",
+          "Taj Mahal"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article provides the registration, altitude, flight duration, and date.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "The jet seats 358 passengers \u2014 44 business suites, 32 premium economy and 282 economy seats",
+        "numbers": [
+          32.0,
+          44.0,
+          282.0,
+          358.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article details the seating configuration of the aircraft.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "The flight was invitation-only and not on sale; Air India has not announced an entry-into-service date or first commercial route",
+        "numbers": [],
+        "entities": [
+          "Air India"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states the flight was invitation-only and lacks service date details.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Air India's First A350-1000 Circles the Taj Mahal on Commemorative Flight",
+        "numbers": [
+          350.0,
+          1000.0
+        ],
+        "entities": [
+          "Air India's First A350-1000 Circles",
+          "Taj Mahal",
+          "Commemorative Flight"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This claim repeats the hook line, which is supported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000476,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

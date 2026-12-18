@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+  "name": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+  "script": "reel-runs/2026-12-17-anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "diaspora_bullets[1]"
+    ],
+    "llm_cost_usd": 0.000602
+  }
+}

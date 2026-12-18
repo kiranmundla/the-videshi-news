@@ -1,0 +1,141 @@
+[
+  {
+    "id": "9a031aaa-4584-483f-86a5-a8417d66f74e",
+    "headline": "Lutnick Tells Senate an Alice Huang Indictment Is Coming 'Very, Very Soon'",
+    "slug": "lutnick-senate-alice-huang-nvidia-chip-indictment-megaspeed",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by providing a specific timeframe for when the indictment is expected, as Lutnick's statement is vague. For example, include phrases like 'within the next few weeks' or 'by the end of the month' to give readers a clearer expectation.",
+        "Include more context about the implications of the alleged diversion of Nvidia AI chips to China, such as potential impacts on U.S.-China relations or the tech industry, to enhance completeness.",
+        "Add a quote or statement from Alice Huang or her legal representation, if available, to provide balance and attribution, especially since she has not been publicly charged."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet from the Senate Banking Committee's official account summarizing Lutnick's statements or the committee's stance on export controls."
+      ]
+    }
+  },
+  {
+    "id": "d7a70d7d-66a8-4f13-af0f-f2509c1f4477",
+    "headline": "AIG Hospitals Opens Heart-Rhythm and Blood-Thinner Clinics in Hyderabad",
+    "slug": "aig-hospitals-hyderabad-atrial-fibrillation-anticoagulation-clinics",
+    "category": "lifestyle-health",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Include specific details about the services offered at the clinics, such as the types of tests or treatments available, to provide readers with a clearer understanding of what to expect.",
+        "Add a quote from Dr. C Narasimhan or another hospital representative to provide a personal touch and enhance the article's credibility.",
+        "Clarify the target audience for the clinics by specifying whether they are open to all patients or if there are particular eligibility criteria for attending the clinics.",
+        "Provide information on how to make appointments at the clinics, including any contact details or online booking options available."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "e384296f-6e40-4236-be43-606f31ead2c1",
+    "headline": "Adani in Exploratory Talks With IndiGo Co-Founder Gangwal on Airline Venture",
+    "slug": "adani-gangwal-airline-venture-exploratory-talks-reuters",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the regulatory hurdle mentioned by providing specific details about the restrictions Adani faces due to its ownership of Mumbai airport. This could include the nature of the regulations and any timelines for when government approval might be expected.",
+        "Add a quote or statement from a representative of the Adani Group or Rakesh Gangwal to enhance attribution and provide a clearer perspective on the discussions. This could help in understanding the stakes involved.",
+        "Include more context about the competitive landscape of the airline industry in India, particularly how the entry of Adani could impact existing players like IndiGo and Air India. This could help readers understand the significance of the potential partnership.",
+        "Revise the headline to make it more compelling and specific, such as 'Adani Group Explores Partnership with IndiGo Co-Founder Gangwal Amid Regulatory Hurdles for New Airline Venture'. This emphasizes both the exploratory nature and the challenges involved."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet from Reuters or a news outlet reporting on the exploratory talks to provide real-time updates and credibility."
+      ]
+    }
+  },
+  {
+    "id": "b43adfde-be66-4058-9ee8-a395f35498b1",
+    "headline": "US Raises H-1B Wage Floors, With New Benchmarks Effective February 9, 2027",
+    "slug": "us-h1b-prevailing-wage-rule-february-2027-indian-tech-workers",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the implications of the new wage floors by providing specific examples of how much the new wages will be for common job titles in the tech industry, such as software engineers or data analysts, to give readers a clearer understanding of the financial impact.",
+        "Include a brief explanation of how the new wage levels compare to the previous levels, particularly for Level I, to highlight the significance of the changes and provide context for readers unfamiliar with the wage structure.",
+        "Ensure that the attribution to 'Press Insider' is clear and includes a direct quote or paraphrase from the source to enhance credibility and provide readers with a sense of the original reporting.",
+        "Add a section summarizing key dates and action steps for affected individuals and employers, such as deadlines for filing under the current wage levels versus the new levels, to help readers understand what they need to do next."
+      ],
+      "embed_opportunities": [
+        "Embed the official Department of Labor announcement or a relevant tweet that outlines the key changes to the H-1B wage structure for further credibility and direct access to primary information."
+      ]
+    }
+  },
+  {
+    "id": "33e6830c-ef7b-4d15-b249-f550fda5b670",
+    "headline": "O.M Trailer Out: Dhanush, Mammootty, Sai Pallavi, Sreeleela",
+    "slug": "o-m-trailer-out-dhanush-mammootty-sai-pallavi-sreeleela",
+    "category": "entertainment",
+    "structural_issues": [
+      "Two embeds clustered within 200 chars of each other"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Correct the headline format to 'O.M Trailer Out' to match the required format.",
+        "Ensure that the trailer drop date is clearly stated in the body, as it is currently mentioned but could be more prominent.",
+        "Remove the unnecessary details about the film's plot to focus on the trailer announcement.",
+        "Add a direct link to the YouTube embed in the body for clarity."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "0cc2f71e-0c25-4853-9085-b140cf531564",
+    "headline": "Udta Teer \u2013 Ayushmann Khurrana, Sara Ali Khan Trailer Out",
+    "slug": "udta-teer-ayushmann-khurrana-sara-ali-khan-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [
+      "Two embeds clustered within 200 chars of each other"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Change the headline to follow the 'Film Teaser/Trailer Out' format, e.g., 'Udta Teer Trailer Out'.",
+        "Ensure the YouTube embed link is correctly placed in the article body.",
+        "Clarify the drop date in the body to match the headline format, as it currently states 'dropped December 17, 2026' but could be clearer."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "44321b4d-8c94-435f-bf72-b4a64a3b1ed1",
+    "headline": "A Glimpse Into the World of Yeto Ka Naay! Teaser Out",
+    "slug": "a-glimpse-into-the-world-of-yeto-ka-naay-teaser-out",
+    "category": "entertainment",
+    "structural_issues": [
+      "Two embeds clustered within 200 chars of each other"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Change the headline to follow the 'Film Teaser/Trailer Out' format.",
+        "Ensure the film name is consistently presented as 'Yeto Ka Naay' instead of 'A Glimpse Into the World of Yeto Ka Naay!'",
+        "Include the drop date and source channel in a clearer format.",
+        "Remove any redundant phrases to eliminate fluff."
+      ],
+      "embed_opportunities": [
+        "Consider embedding the official teaser video directly in the article for better accessibility."
+      ]
+    }
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "b0583c07-33d5-4284-b61c-72eba5752436",
+    "headline": "Nike Earnings Preview: Analysts Expect EPS Drop Amid Market Challenges",
+    "slug": "happening-2026-12-17-nike-earnings",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Strengthen the diaspora/NRI angle by including insights on how Nike's performance may affect Indian investors or NRIs holding Nike stock. For example, discuss potential impacts on stock prices and dividends that could affect their investments directly.",
+        "Include specific financial details such as the expected impact on Nike's stock price in rupee terms, or how fluctuations in the dollar-rupee exchange rate might affect NRI investors. This could help answer the question, 'What does this mean for me?' more concretely.",
+        "Consider embedding a relevant tweet from Nike's official account or a financial analyst discussing the earnings report to provide real-time insights and enhance the article's credibility.",
+        "Revise the headline to be more specific and compelling, such as 'Nike's Q2 Earnings Report: What a Projected EPS Drop Means for NRI Investors in 2026'. This would immediately signal the relevance to the NRI audience."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Nike's official account or a financial analyst discussing the earnings report to provide real-time insights."
+      ]
+    }
+  },
+  {
+    "id": "4ed508ba-ab5b-4ab9-867b-5ea8c0c55018",
+    "headline": "Micron Technology Set to Report Q1 Earnings Amid Market Anticipation",
+    "slug": "happening-2026-12-17-micron-technology-earnings",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Strengthen the diaspora angle by discussing how Micron Technology's performance could impact Indian NRIs who invest in US tech stocks or have interests in the semiconductor industry. Include specific examples of how fluctuations in Micron's stock might affect their investments or financial planning.",
+        "Provide concrete specifics regarding the financial implications of Micron's earnings report for NRIs. For example, include potential changes in stock prices, expected dividend amounts, or how the earnings report could influence the USD/INR exchange rate, which would be relevant for NRIs considering remittances or investments.",
+        "Add a section that outlines action steps for NRIs, such as monitoring Micron's stock performance post-earnings report, considering investment strategies based on the earnings results, or evaluating their portfolio in light of the semiconductor market trends.",
+        "Include a brief analysis of how Micron's earnings could affect technology job markets in India, which would resonate with NRIs concerned about employment opportunities in the tech sector back home."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet from Micron Technology's official account or a financial analyst discussing the earnings report to provide real-time insights and enhance credibility."
+      ]
+    }
+  },
+  {
+    "id": "66e270e4-04a0-460d-b4c0-fd96cace1fbe",
+    "headline": "O.M \u2013 Dhanush, Mammootty, Sai Pallavi, Sreeleela Trailer Out",
+    "slug": "o-m-dhanush-mammootty-sai-pallavi-sreeleela-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [
+      "All 1 embed(s) placed in the bottom 30% \u2014 move higher for engagement"
+    ],
+    "llm_review": {
+      "quality_score": 9,
+      "suggestions": [
+        "Ensure the headline follows the exact format 'Film Teaser/Trailer Out' without including the cast names for clarity.",
+        "Consider removing repetitive phrases in the body to enhance conciseness."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "70479773-e3c0-4c76-a404-60041b5deeed",
+    "headline": "A New Story Begins! Yeto Ka Naay \u2013 Sarang Sanjeev Sathaye Teaser Out",
+    "slug": "a-new-story-begins-yeto-ka-naay-sarang-sanjeev-sathaye-teaser-out",
+    "category": "entertainment",
+    "structural_issues": [
+      "All 1 embed(s) placed in the bottom 30% \u2014 move higher for engagement"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "The headline does not follow the required format of 'Film Teaser/Trailer Out'. It should be rephrased to 'Yeto Ka Naay Teaser Out'.",
+        "The teaser drop date is mentioned twice, which is redundant. It should be stated once for clarity.",
+        "The film name 'A New Story Begins! Yeto Ka Naay' is inconsistent; it should just be 'Yeto Ka Naay'.",
+        "The teaser description contains unnecessary fluff that could be trimmed to focus on key details."
+      ],
+      "embed_opportunities": [
+        "Consider embedding social media links to promote engagement, such as a tweet or Instagram post related to the teaser."
+      ]
+    }
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+  "trigger": {
+    "own_images": 3,
+    "target_distinct": 5,
+    "extras_needed": 2
+  },
+  "entities": [
+    "Anthropic",
+    "Nvidia",
+    "Goldman Sachs",
+    "Apollo Global Management",
+    "Blackstone",
+    "Raise About"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Raise About' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Anthropic corporate structure.svg",
+      "route": "identity \u2014 depicts (P180=Q116758847)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Claude ru wiki.png",
+      "route": "identity \u2014 depicts (P180=Q116758847)",
+      "verdict": "rejected",
+      "reason": "resolution: 776x595 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:NVIDIA Headquarters.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q182477)",
+      "verdict": "USED (news)",
+      "reason": "4662x2852, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Asus X50N Specs.jpg",
+      "route": "identity \u2014 depicts (P180=Q182477)",
+      "verdict": "rejected",
+      "reason": "ui-capture: the file's own evidence marks it as a software screenshot / UI capture, or a device displaying content \u2014 not a photograph of 'Nvidia' (a Surface Laptop Go showing a Persian Word document as 'Microsoft'; a German Windows Update screenshot as the Windows Update P18 \u2014 X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:CeBIT 2005 Nvidia Stand.jpg",
+      "route": "identity \u2014 depicts (P180=Q182477)",
+      "verdict": "USED (hero)",
+      "reason": "2560x1920, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:GoldmanSachsHeadquarters.JPG",
+      "route": "identity \u2014 Wikidata P18 (Q193326)",
+      "verdict": "accepted",
+      "reason": "1536x2048, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Apple credit card14 07 57 638000.jpeg",
+      "route": "identity \u2014 depicts (P180=Q193326)",
+      "verdict": "accepted",
+      "reason": "4032x3024, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "nvidia-headquarters",
+      "path": "nvidia-headquarters.jpg",
+      "size": [
+        4662,
+        2852
+      ],
+      "role": "establishing",
+      "subject": "Nvidia headquarters in Santa Clara, California. Photographed by user Coolcaesar on August 4, 2018.",
+      "route": "identity \u2014 Wikidata P18 (Q182477)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Coolcaesar",
+      "entity": "Nvidia",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Nvidia"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "cebit-2005-nvidia-stand",
+      "path": "cebit-2005-nvidia-stand.jpg",
+      "size": [
+        2560,
+        1920
+      ],
+      "role": "establishing",
+      "subject": "CeBIT 2005 Nvidia Stand",
+      "route": "identity \u2014 depicts (P180=Q182477)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:CeBIT_2005_Nvidia_Stand.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/CeBIT_2005_Nvidia_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Strubbl",
+      "entity": "Nvidia",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Nvidia"
+      ]
+    }
+  ]
+}

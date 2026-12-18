@@ -2086,5 +2086,16 @@
     "top_story_slug": "trump-g20-putin-zelensky-meet-holiday-ceasefires",
     "quick_hit_count": 5,
     "deadline_count": 0
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-17T14:58:12.249766+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 17, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "ganesh-dust-to-stardust-review-roundup-critics",
+    "quick_hit_count": 5,
+    "deadline_count": 1
   }
 ]

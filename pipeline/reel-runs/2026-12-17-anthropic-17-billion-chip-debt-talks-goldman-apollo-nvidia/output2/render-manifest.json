@@ -1,0 +1,401 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+ "article_slug": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+ "article_id": "23bb78a3-1050-4c24-b5e0-515bb5775a21",
+ "category": "Technology",
+ "video": "reel-runs/2026-12-17-anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia/output2/anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isgokZzvV1z8/v0/1200x800.jpg",
+  "local_path": "reel-runs/2026-12-17-anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia/output2/hero.jpg",
+  "width": 1200,
+  "height": 800,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.500,0.566) damped=(0.500,0.533)",
+  "has_face": false,
+  "box_source": [
+   264,
+   250,
+   672,
+   320
+  ],
+  "box_bg": [
+   269,
+   330,
+   467,
+   222
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.485,
+   0.531
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   556
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 776,
+   "zone_h": 780,
+   "scale": 1.0,
+   "content_h": 327,
+   "block_top": 1002,
+   "block_bottom": 1329,
+   "text_bbox": [
+    70,
+    1002,
+    930,
+    1329
+   ],
+   "texts": [
+    "Technology",
+    "ANTHROPIC IN TALKS TO RAISE ABOUT $17 BILLION TO BUY NVIDIA CHIPS"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.695,
+    "photo_px": [
+     1200,
+     800
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 556,
+     "scale": 0.695,
+     "window": [
+      0,
+      0,
+      1200,
+      800
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.40x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 363,
+   "block_top": 1217,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1217,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Anthropic is in talks with lenders to raise about $17 billion to buy chips from Nvidia, Bloomberg News reported, with Goldman Sachs, Apollo Global Management and Blackstone in talks to arrange the deal."
+   ],
+   "v7": {
+    "image_source": "extra:nvidia-headquarters",
+    "track": "full-bleed",
+    "render_scale": 0.673,
+    "photo_px": [
+     4662,
+     2852
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6732117812061711,
+     "window": [
+      1680,
+      0,
+      3284,
+      2852
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Nvidia headquarters in Santa Clara, California. Photographed by user Coolcaesar on August 4, 2018.",
+     "route": "identity \u2014 Wikidata P18 (Q182477)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 4.0",
+     "artist": "Coolcaesar"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 422,
+   "block_top": 1158,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1158,
+    930,
+    1580
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "$17 billion",
+    "Reported borrowing under discussion to buy chips from Nvidia"
+   ],
+   "v7": {
+    "image_source": "extra:cebit-2005-nvidia-stand",
+    "track": "full-bleed",
+    "render_scale": 1.0,
+    "photo_px": [
+     2560,
+     1920
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 1.0,
+     "window": [
+      361,
+      0,
+      1441,
+      1920
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "CeBIT 2005 Nvidia Stand",
+     "route": "identity \u2014 depicts (P180=Q182477)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:CeBIT_2005_Nvidia_Stand.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/CeBIT_2005_Nvidia_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 4.0",
+     "artist": "Strubbl"
+    }
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 513,
+   "block_top": 1067,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1067,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "$500 billion",
+    "Outside capital Nvidia's partnership aims to raise for AI infrastructure built on its hardware",
+    "6",
+    "Firms in the Nvidia partnership announced in August, including Apollo and Blackstone"
+   ],
+   "v7": {
+    "image_source": "inline:1",
+    "track": "full-bleed",
+    "render_scale": 0.938,
+    "photo_px": [
+     1536,
+     2048
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.9375,
+     "window": [
+      187,
+      0,
+      1339,
+      2048
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 432,
+   "block_top": 1148,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1148,
+    930,
+    1580
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "AI computing costs are increasingly being debt-funded",
+    "It would be the first deal to emerge from Nvidia's $500 billion partnership"
+   ],
+   "v7": {
+    "image_source": "inline:2",
+    "track": "full-bleed",
+    "render_scale": 0.673,
+    "photo_px": [
+     4662,
+     2852
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6732117812061711,
+     "window": [
+      1680,
+      0,
+      3284,
+      2852
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 325,
+   "block_top": 697,
+   "block_bottom": 1022,
+   "text_bbox": [
+    70,
+    697,
+    930,
+    1022
+   ],
+   "texts": [
+    "The Takeaway",
+    "The $17 billion figure is the scale of a negotiation at an early stage, not a committed borrowing, and its size and structure may change.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/breaking-news-newer-wave.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 155.0,
+ "mp4_bytes": 16030705
+}

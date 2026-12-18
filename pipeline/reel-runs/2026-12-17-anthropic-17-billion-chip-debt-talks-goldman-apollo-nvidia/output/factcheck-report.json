@@ -1,0 +1,243 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+  "verdict": "fail",
+  "held_claims": [
+    "diaspora_bullets[1]"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "ANTHROPIC IN TALKS TO RAISE ABOUT $17 BILLION TO BUY NVIDIA CHIPS",
+      "numbers": [
+        17.0,
+        17000000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Anthropics' talks to raise $17 billion for Nvidia chips.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Anthropic is in talks with lenders to raise about $17 billion to buy chips from Nvidia, Bloomberg News reported, with Goldman Sachs, Apollo Global Management and Blackstone in talks to arrange the deal.",
+      "numbers": [
+        17.0,
+        17000000000.0
+      ],
+      "entities": [
+        "Bloomberg News",
+        "Goldman Sachs",
+        "Apollo Global Management"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details about the talks and involved parties are present in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "$17 billion",
+      "numbers": [
+        17.0,
+        17000000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "$17 billion is the figure mentioned for the borrowing in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Reported borrowing under discussion to buy chips from Nvidia",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article discusses borrowing for Nvidia chips.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "$500 billion",
+      "numbers": [
+        500.0,
+        500000000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions a $500 billion partnership announced by Nvidia.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Outside capital Nvidia's partnership aims to raise for AI infrastructure built on its hardware",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Nvidia's partnership aims to raise over $500 billion for AI infrastructure.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "6",
+      "numbers": [
+        6.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions six firms in Nvidia's partnership.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Firms in the Nvidia partnership announced in August, including Apollo and Blackstone",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the partnership was announced in August and includes Apollo and Blackstone.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "AI computing costs are increasingly being debt-funded",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article discusses financing AI computing hardware through debt.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Indian tech workers and investors in US AI firms are directly exposed to the trend",
+      "numbers": [],
+      "entities": [
+        "US AI"
+      ],
+      "deterministic": "fail",
+      "detail": {
+        "ungrounded_entities": [
+          "US AI"
+        ]
+      },
+      "llm_reason": "The article does not mention Indian tech workers or investors.",
+      "verdicts": {
+        "deterministic": "fail",
+        "llm": "unsupported"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "payoff",
+      "text": "The $17 billion figure is the scale of a negotiation at an early stage, not a committed borrowing, and its size and structure may change.",
+      "numbers": [
+        17.0,
+        17000000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article clarifies the $17 billion figure is not a committed borrowing.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Anthropic",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Nvidia",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Goldman Sachs",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Apollo Global Management",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Blackstone",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000602,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

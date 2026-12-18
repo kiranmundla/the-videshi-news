@@ -1,0 +1,59 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v7.py",
+    "stage_color": "black",
+    "via": "v7 fallback \u2014 named-person distinct-image hold (Kiran 2026-11-22)"
+  },
+  "article_slug": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+  "name": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+  "script": "reel-runs/2026-12-17-anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000602
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-17-anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia/output2/supplementary/provenance.json",
+    "own_images": 3,
+    "extras": {
+      "news": "nvidia-headquarters",
+      "hero": "cebit-2005-nvidia-stand"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Raise About) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "inline:2",
+      "extra:cebit-2005-nvidia-stand"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Raise About"
+    ],
+    "reason": "v8 distinct-image hold: 4 distinct usable images for 6 scenes",
+    "qa_score": 10.0,
+    "qa_passed": true,
+    "result": "ready (QA 10.0)"
+  },
+  "manifest": "reel-runs/2026-12-17-anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia/output2/render-manifest.json",
+  "video": "reel-runs/2026-12-17-anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia/output2/anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia.mp4",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-17-anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia/output2/tiktok-caption.txt"
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "138eec4b-77a3-4ba7-b91a-3cee8c0f49b3",
+    "headline": "Congress Overrides Trump Veto to Make Epstein Files Act II Law",
+    "slug": "congress-overrides-trump-veto-epstein-files-act-ii-law",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the implications of the new law for Epstein survivors, including specific steps they can take to access their records and any deadlines they should be aware of.",
+        "Provide additional context about the Epstein Files Transparency Act II, such as its objectives and how it differs from previous legislation, to enhance reader understanding.",
+        "Include a brief summary of President Trump's arguments against the bill to present a more balanced view of the situation."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Rep. Ro Khanna or another key supporter of the bill to highlight their perspective on the law's significance."
+      ]
+    }
+  },
+  {
+    "id": "73007409-be4f-499e-ba79-883cbe0fae34",
+    "headline": "Qantas to Suspend Sydney-Bengaluru Nonstop for Seven Months in 2027",
+    "slug": "qantas-suspend-sydney-bengaluru-nonstop-seasonal-2027",
+    "category": "travel",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Qantas will suspend its Sydney-Bengaluru nonstop after March 27, 2027, resuming \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the reason for the seasonal change by providing more context on the 'weaker off-season performance' and 'higher fuel costs' mentioned. Specific data or examples would enhance understanding.",
+        "Include a direct quote from a Qantas spokesperson or an industry expert to provide authoritative attribution and depth to the reporting.",
+        "Add a section detailing the implications for travelers who have already booked flights, such as specific deadlines for rebooking or refund requests to ensure clarity on their options.",
+        "Provide a brief comparison of how this change affects overall flight availability to India, especially in relation to other airlines, to give readers a broader context of the travel landscape."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Qantas or a relevant aviation news source that confirms this change or provides additional insights."
+      ]
+    }
+  },
+  {
+    "id": "fa3b5532-848a-4c8d-905b-7d3f99d2c981",
+    "headline": "Scout Motors to Build First US-Made Audi in $800 Million South Carolina Expansio",
+    "slug": "scout-motors-build-first-us-made-audi-south-carolina",
+    "category": "technology",
+    "structural_issues": [
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Confirmed: the vehicle will be built in Blythewood, South Carolina, on a Scout M\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying that production is expected to begin in 2029, not 'around the turn of the decade,' to avoid ambiguity.",
+        "Include a brief explanation of what the 'rugged off-road platform' entails, as readers may want to understand how it differentiates from other Audi models.",
+        "Provide context about Scout Motors' previous investments or projects to give readers a clearer picture of the company's background and reliability.",
+        "Ensure that the announcement date is clearly stated at the beginning of the article to emphasize the timeliness of the news."
+      ],
+      "embed_opportunities": [
+        "Embed the official Scout Motors or Audi announcement tweet to provide readers with direct access to the source of the news."
+      ]
+    }
+  }
+]

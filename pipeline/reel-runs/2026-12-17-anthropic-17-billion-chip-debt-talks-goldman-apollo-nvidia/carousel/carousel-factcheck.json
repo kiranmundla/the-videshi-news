@@ -1,0 +1,142 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "anthropic-17-billion-chip-debt-talks-goldman-apollo-nvidia",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Anthropic in Talks to Raise About $17 Billion to Buy Nvidia Chips",
+        "numbers": [
+          17.0,
+          17000000000.0
+        ],
+        "entities": [
+          "Raise About",
+          "Buy Nvidia Chips"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states Anthropic is in talks to raise $17 billion for Nvidia chips.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "The reported deal would be the first to emerge from Nvidia's $500 billion partnership, and the $17 billion figure is the scale of a negotiation, not a committed borrowing.",
+        "numbers": [
+          17.0,
+          500.0,
+          17000000000.0,
+          500000000000.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the deal's significance and clarifies the $17 billion figure's status.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "Anthropic is in talks with lenders to raise about $17 billion to buy chips from Nvidia, Bloomberg News reported, citing people familiar with the matter",
+        "numbers": [
+          17.0,
+          17000000000.0
+        ],
+        "entities": [
+          "Bloomberg News"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article cites Bloomberg reporting on Anthropic's talks to raise $17 billion.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "Goldman Sachs, Apollo Global Management and Blackstone are in talks to arrange the deal",
+        "numbers": [],
+        "entities": [
+          "Goldman Sachs",
+          "Apollo Global Management"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states these firms are involved in arranging the financing.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "The financing is at an early stage and its size and structure may change; Anthropic declined to comment",
+        "numbers": [],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article mentions the early stage of financing and Anthropic's lack of comment.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Anthropic in Talks to Raise About $17 Billion to Buy Nvidia Chips",
+        "numbers": [
+          17.0,
+          17000000000.0
+        ],
+        "entities": [
+          "Raise About",
+          "Buy Nvidia Chips"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This claim is identical to the first claim, which is supported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.00044,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

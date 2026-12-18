@@ -1,0 +1,149 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "infosys-six-hour-office-attendance-rule-january-2027",
+    "verdict": "fail",
+    "held_claims": [
+      "hook_line",
+      "payoff"
+    ],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Infosys Raises Office Attendance Bar to Six Hours a Day From January 1",
+        "numbers": [
+          1.0
+        ],
+        "entities": [
+          "Infosys Raises Office Attendance Bar",
+          "Six Hours",
+          "Day From January"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The effective date is January 1, 2027, not January 1.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "unsupported"
+        },
+        "verdict": "fail"
+      },
+      {
+        "field": "news_summary",
+        "text": "An internal memo raises the minimum time for a day to count from 3.5 hours to six, and stops holidays and leave counting toward the 10-day monthly rule.",
+        "numbers": [
+          3.5,
+          10.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "All facts are present in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "From January 1, 2027, an Infosys office day counts toward attendance only if the employee spends at least six hours on site, up from 3.5 hours now",
+        "numbers": [
+          1.0,
+          3.5,
+          2027.0
+        ],
+        "entities": [
+          "From January"
+        ],
+        "deterministic": "pass",
+        "detail": {
+          "years_checked": [
+            2027
+          ]
+        },
+        "llm_reason": "This is directly stated in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "The existing rule of 10 days a month at the employee's designated base location stays, but holidays and leave days will no longer count toward it",
+        "numbers": [
+          10.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This is confirmed in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "Tata Consultancy Services and Cognizant have also tightened their office attendance rules, citing team building and training, Reuters reported",
+        "numbers": [],
+        "entities": [
+          "Tata Consultancy Services"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This information is included in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Infosys Raises Office Attendance Bar to Six Hours a Day From January 1",
+        "numbers": [
+          1.0
+        ],
+        "entities": [
+          "Infosys Raises Office Attendance Bar",
+          "Six Hours",
+          "Day From January"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The effective date is January 1, 2027, not January 1.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "unsupported"
+        },
+        "verdict": "fail"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000432,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "fail"
+}

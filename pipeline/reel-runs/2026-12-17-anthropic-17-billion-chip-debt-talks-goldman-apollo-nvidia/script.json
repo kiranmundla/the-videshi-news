@@ -1,0 +1,33 @@
+{
+  "hook_line": "ANTHROPIC IN TALKS TO RAISE ABOUT $17 BILLION TO BUY NVIDIA CHIPS",
+  "hook_stat": {
+    "big": "$17 billion",
+    "eyebrow": "BY THE NUMBERS",
+    "sub": "Reported borrowing under discussion to buy chips from Nvidia"
+  },
+  "stats": [
+    {
+      "big": "$500 billion",
+      "label": "Outside capital Nvidia's partnership aims to raise for AI infrastructure built on its hardware"
+    },
+    {
+      "big": "6",
+      "label": "Firms in the Nvidia partnership announced in August, including Apollo and Blackstone"
+    }
+  ],
+  "diaspora_bullets": [
+    "AI computing costs are increasingly being debt-funded",
+    "It would be the first deal to emerge from Nvidia's $500 billion partnership"
+  ],
+  "key_entities": [
+    "Anthropic",
+    "Nvidia",
+    "Goldman Sachs",
+    "Apollo Global Management",
+    "Blackstone"
+  ],
+  "news_summary": "Anthropic is in talks with lenders to raise about $17 billion to buy chips from Nvidia, Bloomberg News reported, with Goldman Sachs, Apollo Global Management and Blackstone in talks to arrange the deal.",
+  "payoff": "The $17 billion figure is the scale of a negotiation at an early stage, not a committed borrowing, and its size and structure may change.",
+  "versus": "",
+  "story_mood": "tense"
+}

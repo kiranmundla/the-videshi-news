@@ -1,0 +1,25 @@
+{
+  "kind": "carousel",
+  "article_slug": "air-india-first-a350-1000-taj-mahal-commemorative-flight",
+  "status": "ready",
+  "stage": "complete",
+  "factcheck": {
+    "verdict": "pass",
+    "quote_present": false,
+    "verbatim_quote": null,
+    "speaker_grounded": null,
+    "role_grounded": null,
+    "eyebrow_is_category": true,
+    "llm_cost_usd": 0.000476
+  },
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "cards": [
+    "reel-runs/2026-12-17-air-india-first-a350-1000-taj-mahal-commemorative-flight/carousel/carousel-1.png",
+    "reel-runs/2026-12-17-air-india-first-a350-1000-taj-mahal-commemorative-flight/carousel/carousel-2.png",
+    "reel-runs/2026-12-17-air-india-first-a350-1000-taj-mahal-commemorative-flight/carousel/carousel-3.png"
+  ]
+}

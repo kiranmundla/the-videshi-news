@@ -1,0 +1,101 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "us-homebuilder-confidence-24-lowest-april-2012-nahb-december",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "NAHB",
+    "Wells Fargo",
+    "Robert Dietz",
+    "Wells Fargo Housing Market Index"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'NAHB' named 'Nabedes', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Wells Fargo Housing Market Index' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Wellsfargohq.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q744149)",
+      "verdict": "rejected",
+      "reason": "resolution: 979x1306 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:\"His Lips Unsealed\" George Contant's (Sontag) confession. The San Francisco Examiner Sun Oct 1 1893.jpg",
+      "route": "identity \u2014 depicts (P180=Q744149)",
+      "verdict": "USED (hero)",
+      "reason": "5214x7396, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:14th St Union Sq E td (2018-03-22) 01 - Wells Fargo.jpg",
+      "route": "identity \u2014 depicts (P180=Q744149)",
+      "verdict": "USED (news)",
+      "reason": "5472x3648, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Robert Diez photo.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q882012)",
+      "verdict": "rejected",
+      "reason": "resolution: 244x342 \u2014 below the 1080x600 floor; would force an upscale"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "14th-st-union-sq-e-td-2018-03-22-01-wells-fa",
+      "path": "14th-st-union-sq-e-td-2018-03-22-01-wells-fa.jpg",
+      "size": [
+        5472,
+        3648
+      ],
+      "role": "establishing",
+      "subject": "The Wells Fargo branch at ground level of the Mayfair apartments (145 Fourth Avenue), on the south side of 14th Street between Union Square East / 4th Avenue and Irving Place (Lexington Avenue) in the East Village / Union Square, Manhattan.",
+      "route": "identity \u2014 depicts (P180=Q744149)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:14th_St_Union_Sq_E_td_(2018-03-22)_01_-_Wells_Fargo.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/14th_St_Union_Sq_E_td_%282018-03-22%29_01_-_Wells_Fargo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Tdorante10",
+      "entity": "Wells Fargo",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Wells Fargo",
+        "Wells Fargo Bank",
+        "International company"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "his-lips-unsealed-george-contant-s-sontag-co",
+      "path": "his-lips-unsealed-george-contant-s-sontag-co.jpg",
+      "size": [
+        5214,
+        7396
+      ],
+      "role": "establishing",
+      "subject": "\"His Lips Unsealed\", confession by George Contant, aka George Sontag, published in the San Francisco Examiner, Sunday, October 1, 1893",
+      "route": "identity \u2014 depicts (P180=Q744149)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%22His_Lips_Unsealed%22_George_Contant%27s_(Sontag)_confession._The_San_Francisco_Examiner_Sun_Oct_1_1893.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%22His_Lips_Unsealed%22_George_Contant%27s_%28Sontag%29_confession._The_San_Francisco_Examiner_Sun_Oct_1_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "San Francisco Examiner",
+      "entity": "Wells Fargo",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Wells Fargo",
+        "Wells Fargo Bank",
+        "International company"
+      ]
+    }
+  ]
+}

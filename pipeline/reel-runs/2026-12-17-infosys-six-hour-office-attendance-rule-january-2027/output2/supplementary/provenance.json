@@ -1,0 +1,165 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "infosys-six-hour-office-attendance-rule-january-2027",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Infosys",
+    "Reuters",
+    "Tata Consultancy Services",
+    "Cognizant",
+    "Six Hours",
+    "From January"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "outlet: 'Reuters' is a news outlet \u2014 outlets are sources, never picture subjects; never queried"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Six Hours' named 'Six Hours to Lose', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'From January' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Infosys (4911287704).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q26989)",
+      "verdict": "USED (news)",
+      "reason": "3264x1840, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Equatex, Vulkanstrasse 106 Zurich (Ank Kumar).jpg",
+      "route": "identity \u2014 depicts (P180=Q26989)",
+      "verdict": "USED (hero)",
+      "reason": "4032x3024, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:TCS SIPCOT Building.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q13227919)",
+      "verdict": "USED (diaspora)",
+      "reason": "4032x2399, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Candor Tech Space, Kolkata.jpg",
+      "route": "identity \u2014 depicts (P180=Q13227919)",
+      "verdict": "USED (grid)",
+      "reason": "4000x2250, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Cognizant's Delivery Center in Pune- Hinjewadi.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1107035)",
+      "verdict": "rejected",
+      "reason": "resolution: 800x454 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Saltoniskiu 9b by Augustas Didzgalvis.jpg",
+      "route": "identity \u2014 depicts (P180=Q1107035)",
+      "verdict": "accepted",
+      "reason": "1800x1200, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "infosys-4911287704",
+      "path": "infosys-4911287704.jpg",
+      "size": [
+        3264,
+        1840
+      ],
+      "role": "establishing",
+      "subject": "Infosys",
+      "route": "identity \u2014 Wikidata P18 (Q26989)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Infosys_(4911287704).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Infosys_%284911287704%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "Ashwin Kumar from Bangalore, India",
+      "entity": "Infosys",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Infosys",
+        "Infosys Limited",
+        "Infosys Ltd"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "equatex-vulkanstrasse-106-zurich-ank-kumar",
+      "path": "equatex-vulkanstrasse-106-zurich-ank-kumar.jpg",
+      "size": [
+        4032,
+        3024
+      ],
+      "role": "establishing",
+      "subject": "Equatex Vulkanstrasse 106 Zurich (Ank Kumar)",
+      "route": "identity \u2014 depicts (P180=Q26989)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Equatex,_Vulkanstrasse_106_Zurich_(Ank_Kumar).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Equatex%2C_Vulkanstrasse_106_Zurich_%28Ank_Kumar%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Ank Kumar",
+      "entity": "Infosys",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Infosys",
+        "Infosys Limited",
+        "Infosys Ltd"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "candor-tech-space-kolkata",
+      "path": "candor-tech-space-kolkata.jpg",
+      "size": [
+        4000,
+        2250
+      ],
+      "role": "establishing",
+      "subject": "Some buildings of the Candor Tech Space, Kolkata",
+      "route": "identity \u2014 depicts (P180=Q13227919)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Candor_Tech_Space,_Kolkata.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Candor_Tech_Space%2C_Kolkata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Sr sudiptaroy",
+      "entity": "Tata Consultancy Services",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Tata Consultancy Services",
+        "TCS"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "tcs-sipcot-building",
+      "path": "tcs-sipcot-building.jpg",
+      "size": [
+        4032,
+        2399
+      ],
+      "role": "interior",
+      "subject": "SIPCOT TCS OFFICE",
+      "route": "identity \u2014 Wikidata P18 (Q13227919)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:TCS_SIPCOT_Building.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/TCS_SIPCOT_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Naveen.kumar.kotta",
+      "entity": "Tata Consultancy Services",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Tata Consultancy Services",
+        "TCS"
+      ]
+    }
+  ]
+}

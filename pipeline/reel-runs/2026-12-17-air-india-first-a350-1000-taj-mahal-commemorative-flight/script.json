@@ -1,0 +1,36 @@
+{
+  "diaspora_bullets": [
+    "The A350-1000 is the type Air India is counting on for its longest non-stop routes linking India with North America, Europe and Australia",
+    "No commercial routes or booking details have been announced yet"
+  ],
+  "hook_line": "AIR INDIA'S FIRST A350-1000 CIRCLES THE TAJ MAHAL ON COMMEMORATIVE FLIGHT",
+  "hook_stat": {
+    "big": "3,850 feet",
+    "eyebrow": "BY THE NUMBERS",
+    "sub": "Altitude at which the A350-1000 circled the Taj Mahal"
+  },
+  "key_entities": [
+    "Air India",
+    "Airbus A350-1000",
+    "Taj Mahal",
+    "Flightradar24"
+  ],
+  "news_summary": "Air India's first Airbus A350-1000, registered VT-JRP, circled the Taj Mahal at 3,850 feet during a special 90-minute commemorative flight from Delhi on December 15.",
+  "payoff": "Air India has not announced when VT-JRP enters commercial service or which route it will fly first.",
+  "stats": [
+    {
+      "big": "90 minutes",
+      "label": "Duration of the special commemorative flight from Delhi on December 15"
+    },
+    {
+      "big": "358",
+      "label": "Seats across Business, Premium Economy and Economy"
+    },
+    {
+      "big": "44",
+      "label": "Business Class suites on board"
+    }
+  ],
+  "story_mood": "celebratory",
+  "versus": ""
+}

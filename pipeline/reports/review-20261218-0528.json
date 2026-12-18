@@ -1,0 +1,82 @@
+[
+  {
+    "id": "d8fca0a0-57b6-464b-bc86-87cce348f0f4",
+    "headline": "Zuckerberg Passes Larry Page to Become World's Third-Richest Person",
+    "slug": "zuckerberg-passes-larry-page-third-richest",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the exact dates when the stock movements occurred and when the rankings were updated. For example, state that the rankings were updated on December 16 for Forbes and December 11 for Bloomberg.",
+        "Provide a brief explanation of why the stock prices of Meta and Alphabet changed, particularly focusing on the factors influencing investor sentiment towards their AI strategies. This context would enhance the completeness of the article.",
+        "Ensure consistency in the figures presented by clearly stating which index each figure is coming from when mentioning net worths. For instance, specify that the $232.7 billion figure is from Forbes and the $243 billion figure is from Bloomberg to avoid confusion.",
+        "Consider rephrasing the sentence about the difference in valuation methods between the two indexes to make it clearer for readers who may not be familiar with how these valuations are calculated."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet from Forbes or Bloomberg that highlights the ranking changes to provide readers with direct access to the source of the information."
+      ]
+    }
+  },
+  {
+    "id": "fedf8219-789c-45b3-8c30-8ac140f07496",
+    "headline": "Air India Flies Delhi\u2013London on Domestically Produced Green Fuel",
+    "slug": "air-india-delhi-london-domestically-produced-saf",
+    "category": "travel",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the significance of the 0.75-1% SAF blend by providing context on how this compares to current industry standards or practices, which would help readers understand the impact of this initiative.",
+        "Include a quote from a relevant official or expert to enhance attribution and provide a human element to the story, which would also add credibility to the reporting.",
+        "Add a brief explanation of what sustainable aviation fuel (SAF) is and its environmental benefits, as this would provide readers with necessary context about the importance of this development."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Air India or the Ministry of Civil Aviation announcing this milestone, which would provide official confirmation and enhance the article's credibility."
+      ]
+    }
+  },
+  {
+    "id": "d211b698-3d14-4785-b7e8-2ef38ccddf33",
+    "headline": "Amritsar Blast Collapses Shops on Tarn Taran Road, Two Injured",
+    "slug": "amritsar-blast-tarn-taran-road-shops-collapse-two-injured",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying the exact time of the explosion in the lead paragraph instead of just stating 'early on Friday, December 18'.",
+        "Provide more context about the potential causes of the explosion by including information on any previous incidents in the area or related safety concerns, which would help readers understand the significance of the event.",
+        "Include a quote from a police spokesperson or a local official regarding the ongoing investigation to enhance attribution and provide authoritative insight into the situation."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the local police department or a relevant news agency providing updates on the investigation or safety measures in response to the explosion."
+      ]
+    }
+  },
+  {
+    "id": "de4e09b3-c4a5-4234-9f1e-0e3061a59d0f",
+    "headline": "Accenture Beats Q1 Estimates as Indian IT Stocks Weigh the Read-Through",
+    "slug": "accenture-q1-fy27-beats-estimates-indian-it-stocks",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying the fiscal year context for 'fiscal 2027' and 'the quarter, which ended November 30, 2026', as this may confuse readers unfamiliar with the fiscal calendar.",
+        "Provide more context on the implications of Accenture's earnings report for Indian IT stocks, including specific examples of how the performance of Accenture may influence investor sentiment or stock prices for companies like Infosys and TCS.",
+        "Include a brief explanation of what 'GAAP diluted earnings per share' means for readers who may not be familiar with financial terminology, enhancing clarity for a broader audience.",
+        "Add a direct quote from Accenture's management or a financial analyst to provide authoritative attribution and enhance the article's credibility."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet from Accenture or a financial analyst commenting on the earnings report to provide real-time insights and reactions."
+      ]
+    }
+  }
+]

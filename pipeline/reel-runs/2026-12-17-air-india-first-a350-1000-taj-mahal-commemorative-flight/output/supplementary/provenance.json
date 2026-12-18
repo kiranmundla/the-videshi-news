@@ -1,0 +1,134 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "air-india-first-a350-1000-taj-mahal-commemorative-flight",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Air India",
+    "Airbus A350-1000",
+    "Taj Mahal",
+    "Flightradar24",
+    "Commemorative",
+    "Air India's First"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Commemorative' named 'commemorative plaque', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: \"Air India's First\" has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Boeing 777-337ER - Air India (VT-ALK).JPG",
+      "route": "identity \u2014 Wikidata P18 (Q69906)",
+      "verdict": "USED (diaspora)",
+      "reason": "3596x2400, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:1985-06-10 VT-EFO Air India EGLL.jpg",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "verdict": "rejected",
+      "reason": "resolution: 1024x683 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Air India 777.jpg",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "verdict": "USED (payoff)",
+      "reason": "3634x2442, CC0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:G-XWBA LEMD 15-08-2019b.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q65280198)",
+      "verdict": "accepted",
+      "reason": "3980x2989, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Airbus A350, Paris Air Show 2019, Le Bourget (SIAE9584).jpg",
+      "route": "identity \u2014 depicts (P180=Q65280198)",
+      "verdict": "accepted",
+      "reason": "5562x3708, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Taj Mahal (Edited).jpeg",
+      "route": "identity \u2014 Wikidata P18 (Q9141)",
+      "verdict": "USED (news)",
+      "reason": "3840x2525, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "taj-mahal-edited",
+      "path": "taj-mahal-edited.jpeg",
+      "size": [
+        3840,
+        2525
+      ],
+      "role": "establishing",
+      "subject": "Taj Mahal, Agra . FP on the English Wikipedia .",
+      "route": "identity \u2014 Wikidata P18 (Q9141)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Taj_Mahal_%28Edited%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Yann ; edited by Jim Carter",
+      "entity": "Taj Mahal",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Taj Mahal",
+        "Crown of the Palace",
+        "the Taj Mahal"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "boeing-777-337er-air-india-vt-alk",
+      "path": "boeing-777-337er-air-india-vt-alk.jpg",
+      "size": [
+        3596,
+        2400
+      ],
+      "role": "establishing",
+      "subject": "Boeing 777-337ER - Air India (VT-ALK)",
+      "route": "identity \u2014 Wikidata P18 (Q69906)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Boeing_777-337ER_-_Air_India_(VT-ALK).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Boeing_777-337ER_-_Air_India_%28VT-ALK%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Eluveitie",
+      "entity": "Air India",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Air India"
+      ]
+    },
+    {
+      "beat": "payoff",
+      "label": "air-india-777",
+      "path": "air-india-777.jpg",
+      "size": [
+        3634,
+        2442
+      ],
+      "role": "establishing",
+      "subject": "Photo of an Air India 777 at YVR.",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Air_India_777.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Air_India_777.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "artist": "LaTsunoda",
+      "entity": "Air India",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Air India"
+      ]
+    }
+  ]
+}

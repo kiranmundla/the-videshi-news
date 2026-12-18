@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "infosys-six-hour-office-attendance-rule-january-2027",
+  "name": "infosys-six-hour-office-attendance-rule-january-2027",
+  "script": "reel-runs/2026-12-17-infosys-six-hour-office-attendance-rule-january-2027/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "hook_line"
+    ],
+    "llm_cost_usd": 0.000603
+  }
+}

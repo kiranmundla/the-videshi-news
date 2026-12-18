@@ -1,0 +1,82 @@
+[
+  {
+    "id": "9595d28c-e3cc-4e36-a10a-59ae95229ce6",
+    "headline": "Two Indians Missing After Projectile Strike Sinks Tanker Off Djibouti",
+    "slug": "two-indians-missing-tanker-lilac-sunk-gulf-of-aden-djibouti",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the discrepancy in the number of people aboard the tanker by providing a brief explanation of why Djibouti's count differs from India's. This will enhance completeness and clarity.",
+        "Include a specific timeline for the ongoing search and rescue efforts, such as when they are expected to conclude or when updates will be provided, to give readers a clearer understanding of the situation.",
+        "Provide more context on the implications of the attack on commercial shipping in the region, such as potential impacts on shipping routes or international trade, to enhance the article's depth and relevance.",
+        "Ensure that the attribution for the information from the United Kingdom Maritime Trade Operations and Djibouti's presidency is clearly stated in the article to improve accuracy and credibility."
+      ],
+      "embed_opportunities": [
+        "Embed the official statement from India's Ministry of External Affairs regarding the incident to provide readers with direct access to the government's position."
+      ]
+    }
+  },
+  {
+    "id": "e43b5959-22dc-4bac-ad29-54b48aedd216",
+    "headline": "Indian Scientists Build Smart Glass That Cuts Indoor Heat by Up to 14.5\u00b0C in Tes",
+    "slug": "cens-iit-guwahati-smart-glass-coating-blocks-heat",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for the technology's availability. The article mentions a patent filed in September 2025, but it should specify when the product might be commercially available or if there are any expected milestones leading up to that date.",
+        "Include a comparison of potential cost savings for consumers or businesses using this smart glass versus traditional glass. Providing specific figures or estimates would enhance the article's relevance and utility.",
+        "Add a brief explanation of the significance of the research findings in the context of energy efficiency and environmental impact. This could help readers understand the broader implications of the technology.",
+        "Ensure that the attribution to the Department of Science and Technology is clear and consistent throughout the article, particularly in relation to the announcement date and the research teams involved."
+      ],
+      "embed_opportunities": [
+        "Embed the official announcement or tweet from the Department of Science and Technology regarding this breakthrough to provide readers with direct access to the source."
+      ]
+    }
+  },
+  {
+    "id": "89eac423-2145-4df9-ab0e-7eb0716cf7bc",
+    "headline": "Textile Exporters Seek Policy Certainty as Trade Pacts Open New Markets",
+    "slug": "textile-exporters-policy-certainty-trade-pacts-rodtep-rosctl",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the specific dates for the expiration of the RoDTEP and RoSCTL schemes, as well as the import duty exemption on cotton, to provide readers with concrete deadlines they need to be aware of.",
+        "Include direct quotes from additional industry experts or stakeholders to enhance attribution and provide a broader perspective on the implications of the policy uncertainty.",
+        "Explain what the potential consequences of not extending these schemes would be for exporters and the overall textile industry, to provide readers with a clearer understanding of the stakes involved."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the Southern India Mills' Association or relevant government agency regarding the status of the RoDTEP and RoSCTL schemes."
+      ]
+    }
+  },
+  {
+    "id": "b9ad25a4-9282-4309-9fb9-b85c2a9c1a5e",
+    "headline": "Modi, Zelenskyy Discuss India's Three-Part Peace Plan in Brussels",
+    "slug": "modi-zelenskyy-brussels-india-three-part-peace-plan",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the date of the India-EU Leaders' meeting and the significance of the December 17 talks in relation to previous meetings.",
+        "Provide more context on the implications of India's three-part peace plan, particularly how it may affect ongoing negotiations or the humanitarian situation in Ukraine.",
+        "Include direct quotes from Modi or Zelenskyy to enhance attribution and provide a clearer picture of their positions during the talks."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet from the Indian Prime Minister's Office summarizing the outcomes of the meeting for immediate context."
+      ]
+    }
+  }
+]

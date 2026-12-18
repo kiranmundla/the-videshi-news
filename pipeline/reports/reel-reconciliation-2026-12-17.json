@@ -1,11 +1,11 @@
 {
   "counts": {
-    "channel_videos": 296,
-    "db_rows": 229,
-    "db_rows_with_yt_id": 199,
+    "channel_videos": 299,
+    "db_rows": 232,
+    "db_rows_with_yt_id": 202,
     "legacy_log_entries": 205,
-    "publish_log_entries": 112,
-    "in_sync": 178,
+    "publish_log_entries": 114,
+    "in_sync": 181,
     "unknown_legacy_logged": 101,
     "unknown_no_record": 17,
     "ghost_db_rows": 16,
@@ -1259,6 +1259,27 @@
       "privacy": "public",
       "video_id": "s_lSMjyuRWc",
       "record": "prebuilt_reels:eb327111-105b-4e94-a9ff-e7a9b01f1019"
+    },
+    {
+      "title": "Anthropic in Talks to Raise About $17 Billion to Buy Nvidia Chips #Shorts #TechNews",
+      "published_at": "2026-12-17T11:13:43Z",
+      "privacy": "public",
+      "video_id": "uNImbYZRWkk",
+      "record": "prebuilt_reels:b88be053-478d-40d4-b58f-948bcf7e3821"
+    },
+    {
+      "title": "Infosys Raises Office Attendance Bar to Six Hours a Day From January 1 #Shorts #TechNews",
+      "published_at": "2026-12-17T17:14:25Z",
+      "privacy": "public",
+      "video_id": "vfATV-6W5T8",
+      "record": "prebuilt_reels:585ed513-7234-46e7-a716-c47faecd471f"
+    },
+    {
+      "title": "Air India's First A350-1000 Circles the Taj Mahal on Commemorative Flight #Shorts #Travel",
+      "published_at": "2026-12-17T23:15:59Z",
+      "privacy": "public",
+      "video_id": "VZspI5_Q_tQ",
+      "record": "prebuilt_reels:90609aa6-a26a-487d-afad-5438c3ef83af"
     }
   ],
   "unknown_legacy_logged": [
@@ -4268,5 +4289,5 @@
     }
   ],
   "phase2_uploads_now_public": [],
-  "generated_at": "2026-12-17T05:13:10+00:00"
+  "generated_at": "2026-12-17T23:16:58+00:00"
 }

@@ -648,5 +648,15 @@
     "quick_hit_count": 5,
     "deadline_count": 0,
     "chars": 2375
+  },
+  {
+    "type": "whatsapp-digest",
+    "sent_at": "2026-12-17T15:12:57.642278+00:00Z",
+    "subject": "WhatsApp digest \u2014 Dec 17 (ready to paste)",
+    "sent_to": "editor@thevideshi.com",
+    "top_story_slug": "ed-searches-essel-group-subhash-chandra-1322-crore-loan-fraud",
+    "quick_hit_count": 5,
+    "deadline_count": 1,
+    "chars": 2528
   }
 ]

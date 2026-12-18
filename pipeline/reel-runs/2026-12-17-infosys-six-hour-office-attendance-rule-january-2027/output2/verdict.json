@@ -1,0 +1,61 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v7.py",
+    "stage_color": "black",
+    "via": "v7 fallback \u2014 named-person distinct-image hold (Kiran 2026-11-22)"
+  },
+  "article_slug": "infosys-six-hour-office-attendance-rule-january-2027",
+  "name": "infosys-six-hour-office-attendance-rule-january-2027",
+  "script": "reel-runs/2026-12-17-infosys-six-hour-office-attendance-rule-january-2027/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000619
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-17-infosys-six-hour-office-attendance-rule-january-2027/output2/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "infosys-4911287704",
+      "hero": "equatex-vulkanstrasse-106-zurich-ank-kumar",
+      "grid": "candor-tech-space-kolkata",
+      "diaspora": "tcs-sipcot-building"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (From January) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:equatex-vulkanstrasse-106-zurich-ank-kumar",
+      "extra:candor-tech-space-kolkata",
+      "extra:tcs-sipcot-building"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "From January"
+    ],
+    "reason": "v8 distinct-image hold: 4 distinct usable images for 6 scenes",
+    "qa_score": 10.0,
+    "qa_passed": true,
+    "result": "ready (QA 10.0)"
+  },
+  "manifest": "reel-runs/2026-12-17-infosys-six-hour-office-attendance-rule-january-2027/output2/render-manifest.json",
+  "video": "reel-runs/2026-12-17-infosys-six-hour-office-attendance-rule-january-2027/output2/infosys-six-hour-office-attendance-rule-january-2027.mp4",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-17-infosys-six-hour-office-attendance-rule-january-2027/output2/tiktok-caption.txt"
+}
