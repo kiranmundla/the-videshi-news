@@ -397,8 +397,12 @@ def main():
         nonlocal fallback_qa
         import reel_stock_sourcing
         try:
-            persons = reel_stock_sourcing.story_person_names(
-                article, script)
+            # VERIFIED persons only: a shape-only match here
+            # would unlock hero-crop publishing on a story with
+            # no named person (2026-12-17: 'Rule From January',
+            # "Air India's First"). See verified_story_person_names.
+            persons = reel_stock_sourcing \
+                .verified_story_person_names(article, script)
         except Exception as e:
             print(f"   ⚠ v7 fallback: person check failed ({e})")
             return None

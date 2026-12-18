@@ -241,6 +241,27 @@ ok, why = STOCK.is_concept_policy_story(person_article,
                                         person_script)
 check(f"named-person story is stock-ineligible ({why})",
       not ok)
+# 2026-12-17: shape-only "persons" unlocked the v7 hero-crop
+# fallback on stories with no named person. The fallback's
+# predicate must require verified identity; the stock gate's
+# shape-inclusive predicate stays fail-closed.
+for _headline, _ents in (
+        ("Infosys Imposes Six-Hour Office Attendance Rule "
+         "From January 2027", ["Infosys"]),
+        ("Air India's First A350-1000 Circles the Taj Mahal "
+         "on Commemorative Flight", ["Air India", "Taj Mahal"])):
+    _art = {"headline": _headline, "body": _headline}
+    _scr = {"key_entities": _ents, "hook_line": _headline.upper()}
+    check_eq(f"no verified person in {_headline[:38]}… "
+             "(v7 fallback stays locked)",
+             STOCK.verified_story_person_names(_art, _scr), [])
+check_eq("a verified person still unlocks the fallback",
+         STOCK.verified_story_person_names(
+             {"headline": "Sachin Tendulkar Backs Recykal",
+              "body": "Sachin Tendulkar Backs Recykal"},
+             {"key_entities": ["Sachin Tendulkar"],
+              "hook_line": "SACHIN TENDULKAR BACKS RECYKAL"}),
+         ["Sachin Tendulkar"])
 plain_article = {"slug": "y", "headline": "Local Team Wins "
                                           "Final",
                  "category": "sports", "body": ""}

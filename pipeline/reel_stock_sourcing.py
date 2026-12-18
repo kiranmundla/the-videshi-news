@@ -176,12 +176,42 @@ def _entity_is_person(e, context_text=""):
 
 def story_person_names(article, script):
     """Entities that are named people — strict determination
-    (see _entity_is_person)."""
+    (see _entity_is_person). Shape-only matches count: this is
+    the stock gate's predicate, where a false positive merely
+    withholds stock (fail closed)."""
     ctx = " ".join([article.get("headline") or "",
                     (script or {}).get("hook_line") or ""])
     persons = []
     for e in RES.extract_entities(article, script or {}):
         if _entity_is_person(e, ctx):
+            persons.append(e)
+    return persons
+
+
+def verified_story_person_names(article, script):
+    """Entities VERIFIED as people by identity resolution
+    (registry/Wikidata type == 'person') — no shape fallback.
+
+    This is the predicate for anything a person-match UNLOCKS,
+    above all reel_produce's v7 hero-crop fallback: there a
+    false positive publishes a reel Kiran's 2026-11-22 ruling
+    never authorized, so the risk runs opposite to the stock
+    gate and shape alone must not suffice. Measured 2026-12-17:
+    'Rule From January' (Infosys attendance) and "Air India's
+    First" / 'Commemorative Flight' (Air India A350) all passed
+    the shape test and unlocked the fallback on stories with no
+    named person. An unverifiable real person simply holds —
+    the safe side of Kiran's 2026-12-16 hero-reuse objection."""
+    import entity_resolve as ER
+    ctx = " ".join([article.get("headline") or "",
+                    (script or {}).get("hook_line") or ""])
+    persons = []
+    for e in RES.extract_entities(article, script or {}):
+        try:
+            res = ER.resolve(e, ctx)
+        except Exception:
+            res = None
+        if res and res.get("type") == "person":
             persons.append(e)
     return persons
 
