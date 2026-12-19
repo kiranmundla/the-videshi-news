@@ -39475,6 +39475,264 @@
    "resolved_confidence": "medium",
    "resolved_context": "Veeraswamy, Britain's Oldest Indian Restaurant, Loses Court Fight Over Its Regent Street Home   <div class=\"key-takeaways\"><ul>\n<li>Veeraswamy, Britain's oldest Indian restaurant, has lost its court battle with landlord the Crown Estate and must leave the Regent Street premises it has occupied since 1926.</li>\n<li>Judge Alan Johns KC ruled at Central London County Court that the Crown Estate is en",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Veeraswamy, Britain\\'s Oldest Indian Restaurant, Loses Court Fight Over Its Regent Street Home   <div class=\"key-takeaways\"><ul>\\n<li>Veeraswamy, Britain\\'s oldest Indian restaurant, has lost its court b'; description: district of Central and West London"
+  },
+  {
+   "name": "court of first instance",
+   "aliases": [
+    "Trial Court",
+    "court of first instance",
+    "trial court",
+    "primary court"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3125101",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Supreme Court Upholds Sambhal Mosque Survey Order, Leaves Main Suit to Trial Court   <div class=\"key-takeaways\"><ul>\n<li>The Supreme Court on December 18, 2026 upheld the Sambhal trial court's November 19, 2024 order appointing an Advocate Commissioner to survey the Shahi Jama Masjid.</li>\n<li>A bench of Justices P.S. Narasimha and Alok Aradhe held that prior notice to the other side is not mandat",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Supreme Court Upholds Sambhal Mosque Survey Order, Leaves Main Suit to Trial Court   <div class=\"key-takeaways\"><ul>\\n<li>The Supreme Court on December 18, 2026 upheld the Sambhal trial court\\'s Novembe'; description: type of court in which trials take place"
+  },
+  {
+   "name": "Palos Verdes Peninsula High School",
+   "aliases": [
+    "Palos Verdes Peninsula High School"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7128669",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "California Student Wins Congressional App Challenge With Voice AI That Limits Itself   <div class=\"key-takeaways\"><ul>\n<li>Akshobh Karthik, an 11th-grade student at Palos Verdes Peninsula High School, won the 2026 Congressional App Challenge for California's 36th Congressional District.</li>\n<li>His app, VoiceShield, uses voice AI to control smart-home devices while letting users set limits on wha",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'California Student Wins Congressional App Challenge With Voice AI That Limits Itself   <div class=\"key-takeaways\"><ul>\\n<li>Akshobh Karthik, an 11th-grade student at Palos Verdes Peninsula High School,'; description: in Rolling Hills Estates, California, USA"
+  },
+  {
+   "name": "United States Capitol",
+   "aliases": [
+    "US Capitol Building",
+    "United States Capitol",
+    "US Capitol",
+    "Capitol",
+    "United States Capitol building",
+    "Punchbowl",
+    "U.S. Capitol",
+    "Capitol building",
+    "U.S. Capitol Building"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q54109",
+   "p18_file": "United States Capitol west front edit2.jpg",
+   "p18_quality": 2953,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "California Student Wins Congressional App Challenge With Voice AI That Limits Itself   <div class=\"key-takeaways\"><ul>\n<li>Akshobh Karthik, an 11th-grade student at Palos Verdes Peninsula High School, won the 2026 Congressional App Challenge for California's 36th Congressional District.</li>\n<li>His app, VoiceShield, uses voice AI to control smart-home devices while letting users set limits on wha",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'California Student Wins Congressional App Challenge With Voice AI That Limits Itself   <div class=\"key-takeaways\"><ul>\\n<li>Akshobh Karthik, an 11th-grade student at Palos Verdes Peninsula High School,'; description: meeting place of the United States Congress"
+  },
+  {
+   "name": "Micron Technology",
+   "aliases": [
+    "Micron Technology"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q1197548",
+   "p18_file": "Micron Fab in Taichung, Taiwan.jpeg",
+   "p18_quality": 4032,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Micron Technology Results: Record Revenue of $63.61 Billion, EPS Beats Estimates   <div class=\"key-takeaways\"><ul>\n<li>Micron Technology reported record fiscal first-quarter 2027 revenue of $63.61 billion, up from $54.23 billion in the prior quarter and $13.64 billion a year earlier.</li>\n<li>GAAP net income was $47.21 billion, or $41.19 per diluted share; non-GAAP net income was $45.90 billion, o",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Micron Technology Results: Record Revenue of $63.61 Billion, EPS Beats Estimates   <div class=\"key-takeaways\"><ul>\\n<li>Micron Technology reported record fiscal first-quarter 2027 revenue of $63.61 bil'; description: American multinational corporation based in Boise, Idaho"
+  },
+  {
+   "name": "Greater China",
+   "aliases": [
+    "Greater China",
+    "Greater China Region"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1143195",
+   "p18_file": "Greater China.GIF",
+   "p18_quality": 801,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37   <div class=\"key-takeaways\"><ul>\n<li>Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down 11 percent on both a reported and currency-neutral basis, for the quarter ended November 30, 2026.</li>\n<li>Net income fell 31 percent to $543 million and diluted earnings per share dropped to $0.37, from $0.53 a year ear",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37   <div class=\"key-takeaways\"><ul>\\n<li>Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down 11 percent on both a '; description: China plus places with cultural/commercial ties: PRC + Taiwan, sometimes Singapore"
+  },
+  {
+   "name": "Nike",
+   "aliases": [
+    "Nike",
+    "Nike Inc.",
+    "耐克",
+    "Nike, Inc.",
+    "NKE",
+    "Blue Ribbon Sports"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q483915",
+   "p18_file": "Nike Campus, Beaverton - DPLA - ffa63f1bbaf5cd21aeada3d3978db2b0.jpg",
+   "p18_quality": 2000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37   <div class=\"key-takeaways\"><ul>\n<li>Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down 11 percent on both a reported and currency-neutral basis, for the quarter ended November 30, 2026.</li>\n<li>Net income fell 31 percent to $543 million and diluted earnings per share dropped to $0.37, from $0.53 a year ear",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37   <div class=\"key-takeaways\"><ul>\\n<li>Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down 11 percent on both a '; description: American athletic equipment company"
+  },
+  {
+   "name": "FDA-approved",
+   "aliases": [
+    "FDA-approved",
+    "FDA approved"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q111972129",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "FDA Approves Galleri, the First Blood Test That Screens for Many Cancers at Once   Galleri is the first FDA-approved multi-cancer detection blood test.   \n The US Food and Drug Administration approved Galleri on December 15, 2026 — the first multi-cancer detection blood test to win FDA approval. \n The prescription test is for adults aged 50 and older who are not already being evaluated for suspect",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'FDA Approves Galleri, the First Blood Test That Screens for Many Cancers at Once   Galleri is the first FDA-approved multi-cancer detection blood test.   \\n The US Food and Drug Administration approved'; description: a legal status of substances approved by the United States of America Food and Drug Administration for use in some formulation"
+  },
+  {
+   "name": "research and development",
+   "aliases": [
+    "R&D",
+    "research and development",
+    "scientific research and development",
+    "NACE 72",
+    "industrial research"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q276099",
+   "p18_file": "NYC Public Library Research Room Jan 2006-1- 3.jpg",
+   "p18_quality": 4160,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record   Teradyne Robotics opened a new R&D hub in Bengaluru on December 18.   \n Teradyne Robotics opened a new R&amp;D and customer centre at Manyata Tech Park in Bengaluru on December 18, putting more than 25 engineers alongside application, training and service teams. \n The engineers work on physical AI, perception and navigat",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record   Teradyne Robotics opened a new R&D hub in Bengaluru on December 18.   \\n Teradyne Robotics opened a new R&amp;D and custome'; description: innovative activities to develop new products in the long-term"
+  },
+  {
+   "name": "Nature India",
+   "aliases": [
+    "Nature India"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2108418",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Central India's Granites Carry Traces of Earth's Earliest Crust   Granites in Chhattisgarh contain Earth's oldest crust traces, dating 4.1 to 3.9 billion years.   \n Granites in the Central Bastar Craton of Chhattisgarh carry traces of crust that formed around 4.1 to 3.9 billion years ago, in the Hadean, Earth's oldest eon, researchers report in Nature India. \n The team from IISER Kolkata, the Univ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Central India's Granites Carry Traces of Earth's Earliest Crust   Granites in Chhattisgarh contain Earth's oldest crust traces, dating 4.1 to 3.9 billion years.   \\n Granites in the Central Bastar Crat\"; description: journal"
+  },
+  {
+   "name": "Neel Nanda",
+   "aliases": [
+    "Neel Nanda"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q126287414",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Google DeepMind's Interpretability Lead Quits, Warning of an 'AI Chernobyl'   \n<div class=\"key-takeaways\"><ul>\n<li>Neel Nanda, the Indian-origin researcher who led Google DeepMind's interpretability team for three years, has resigned and joined METR, the nonprofit that evaluates AI risks.</li>\n<li>He warned The Guardian that frontier labs risk causing an \"AI Chernobyl\" — a big, dramatic incident t",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Google DeepMind\\'s Interpretability Lead Quits, Warning of an \\'AI Chernobyl\\'   \\n<div class=\"key-takeaways\"><ul>\\n<li>Neel Nanda, the Indian-origin researcher who led Google DeepMind\\'s interpretability t'; description: artificial intelligence researcher"
+  },
+  {
+   "name": "Sanjay Mehrotra",
+   "aliases": [
+    "Sanjay Mehrotra"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q20714493",
+   "p18_file": "Sanjay Mehrotra.png",
+   "p18_quality": 450,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Micron Technology Results: Record Revenue of $63.61 Billion, EPS Beats Estimates MICRON POSTS RECORD REVENUE, EPS BEATS ESTIMATES Micron Technology reported record fiscal first-quarter 2027 revenue of $63.61 billion for the quarter ended December 3, 2026, and non-GAAP EPS of $39.93 beat the Zacks consensus estimate of $38.47. Micron expects another record quarter in fiscal Q2, guiding revenue to $",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Micron Technology Results: Record Revenue of $63.61 Billion, EPS Beats Estimates MICRON POSTS RECORD REVENUE, EPS BEATS ESTIMATES Micron Technology reported record fiscal first-quarter 2027 revenue of'; description: Indian American business executive and CEO of Micron"
+  },
+  {
+   "name": "Khelo India Youth Games 2020",
+   "aliases": [
+    "Khelo India Youth Games",
+    "Khelo India Youth Games 2020"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q85774248",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Fisherman's Son Athul Wins Khelo India 100m Gold on an Injured Hamstring   <div class=\"key-takeaways\"><ul><li>Kerala sprinter Athul TM, 17, won the 100m gold at the Khelo India Youth Games 2026 in Hanumakonda, Telangana, clocking 10.74 seconds despite a hamstring injury suffered in the heats.</li><li>Athul trains at DVHSS Charamangalam School in Cherthala, Alappuzha district, under coach Sam Ji, a",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Fisherman\\'s Son Athul Wins Khelo India 100m Gold on an Injured Hamstring   <div class=\"key-takeaways\"><ul><li>Kerala sprinter Athul TM, 17, won the 100m gold at the Khelo India Youth Games 2026 in Han'; description: Multi-sport event season"
+  },
+  {
+   "name": "Public distribution system",
+   "aliases": [
+    "Public Distribution System",
+    "Public distribution system"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q60901",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased People   <div class=\"key-takeaways\"><ul><li>UIDAI has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals, it said in an official statement reported on December 19.</li><li>The data came from the Registrar General of India, state governments, the Public Distribution System, major banks and the National Social As",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased People   <div class=\"key-takeaways\"><ul><li>UIDAI has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals, it sai'; description: Indian food security system"
   }
  ]
 }
