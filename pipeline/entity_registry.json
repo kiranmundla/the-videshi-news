@@ -692,7 +692,9 @@
    "p18_quality": 1024,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 197.jpg"
+   ],
    "notes": ""
   },
   {
@@ -39733,6 +39735,126 @@
    "resolved_confidence": "medium",
    "resolved_context": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased People   <div class=\"key-takeaways\"><ul><li>UIDAI has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals, it said in an official statement reported on December 19.</li><li>The data came from the Registrar General of India, state governments, the Public Distribution System, major banks and the National Social As",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased People   <div class=\"key-takeaways\"><ul><li>UIDAI has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals, it sai'; description: Indian food security system"
+  },
+  {
+   "name": "Yvette Clarke",
+   "aliases": [
+    "Yvette Clarke",
+    "Yvette Diane Clarke"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q461679",
+   "p18_file": "2026 Official Portrait of Rep. Clarke (D-NY).jpg",
+   "p18_quality": 3360,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs LAWMAKERS PROPOSE HIGHER VISA QUOTAS AND AN END TO GREEN CARD BACKLOGS Three Democratic caucus chairs — Grace Meng, Yvette Clarke and Adriano Espaillat — unveiled a five-point immigration agenda on December 17 for the incoming 120th Congress, calling for higher visa quotas and an end to green card backlogs. Nothing changes yet ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs LAWMAKERS PROPOSE HIGHER VISA QUOTAS AND AN END TO GREEN CARD BACKLOGS Three Democratic caucus chairs — Grace Meng, Yvette Clarke'; description: American politician (born 1964)"
+  },
+  {
+   "name": "Adriano Espaillat",
+   "aliases": [
+    "Adriano Espaillat",
+    "Adriano Espaillat Rodriguez",
+    "Adriano de Jesús Espaillat Rodríguez"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q4685569",
+   "p18_file": "Rep. Adriano Espaillat 117th Official Photo.jpg",
+   "p18_quality": 3360,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs LAWMAKERS PROPOSE HIGHER VISA QUOTAS AND AN END TO GREEN CARD BACKLOGS Three Democratic caucus chairs — Grace Meng, Yvette Clarke and Adriano Espaillat — unveiled a five-point immigration agenda on December 17 for the incoming 120th Congress, calling for higher visa quotas and an end to green card backlogs. Nothing changes yet ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs LAWMAKERS PROPOSE HIGHER VISA QUOTAS AND AN END TO GREEN CARD BACKLOGS Three Democratic caucus chairs — Grace Meng, Yvette Clarke'; description: Dominican-American politician (born 1954)"
+  },
+  {
+   "name": "Environmental Research Letters",
+   "aliases": [
+    "Environmental Research Letters",
+    "ERL"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5381163",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Climate Change Made Record El Niño 6.5 Times More Likely, Study Finds   <div class=\"key-takeaways\"><ul><li>A peer-reviewed attribution study published December 1 in Environmental Research Letters estimates that an El Niño as strong as the current event's forecast peak is about 6.5 times more likely because of human-caused climate change — with a wide model range of roughly 3 to 18 times.</li><li>T",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Climate Change Made Record El Niño 6.5 Times More Likely, Study Finds   <div class=\"key-takeaways\"><ul><li>A peer-reviewed attribution study published December 1 in Environmental Research Letters esti'; description: scientific journal"
+  },
+  {
+   "name": "Aditya Sengupta",
+   "aliases": [
+    "Aditya Sengupta"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q92982242",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Climate Change Made Record El Niño 6.5 Times More Likely, Study Finds   <div class=\"key-takeaways\"><ul><li>A peer-reviewed attribution study published December 1 in Environmental Research Letters estimates that an El Niño as strong as the current event's forecast peak is about 6.5 times more likely because of human-caused climate change — with a wide model range of roughly 3 to 18 times.</li><li>T",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Climate Change Made Record El Niño 6.5 Times More Likely, Study Finds   <div class=\"key-takeaways\"><ul><li>A peer-reviewed attribution study published December 1 in Environmental Research Letters esti'; description: researcher (ORCID 0000-0001-9217-9252)"
+  },
+  {
+   "name": "University of Melbourne",
+   "aliases": [
+    "University of Melbourne",
+    "Melbourne University",
+    "The University of Melbourne",
+    "UMelb",
+    "Melbourne Uni",
+    "UniMelb"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q319078",
+   "p18_file": "Trinity college university of melbourne.jpg",
+   "p18_quality": 498,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Climate Change Made Record El Niño 6.5 Times More Likely, Study Finds   <div class=\"key-takeaways\"><ul><li>A peer-reviewed attribution study published December 1 in Environmental Research Letters estimates that an El Niño as strong as the current event's forecast peak is about 6.5 times more likely because of human-caused climate change — with a wide model range of roughly 3 to 18 times.</li><li>T",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Climate Change Made Record El Niño 6.5 Times More Likely, Study Finds   <div class=\"key-takeaways\"><ul><li>A peer-reviewed attribution study published December 1 in Environmental Research Letters esti'; description: Australian public university located in Melbourne, Victoria, Australia"
+  },
+  {
+   "name": "West Bank",
+   "aliases": [
+    "West Bank",
+    "Cisjordan",
+    "Judea and Samaria",
+    "WestBank"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q36678",
+   "p18_file": "Qalandia checkpoint - panoramio (535).jpg",
+   "p18_quality": 3264,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objections   <div class=\"key-takeaways\"><ul><li>The State Department formally notified Congress on Friday of 13 arms sales cases to four countries totalling $7.75 billion, nearly $7 billion of it for Israel, according to State Department documents reported by The New York Times and <a href=\"https://www.reuters.com/legal/gover",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objections   <div class=\"key-takeaways\"><ul><li>The State Department formally notified Congress on Friday of 13 arms sales case'; description: Palestinian territory on the western bank of the Jordan River, occupied by Israel"
   }
  ]
 }
