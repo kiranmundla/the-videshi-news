@@ -1,0 +1,42 @@
+[
+  {
+    "id": "54018835-c1e1-49fc-94f1-d7d80f6da3e3",
+    "headline": "Micron Technology Results: Record Revenue of $63.61 Billion, EPS Beats Estimates",
+    "slug": "micron-technology-results-record-revenue-63-61-billion-eps-beats",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of the fiscal quarters mentioned, as the article references both fiscal Q1 2027 and the quarter ended December 3, 2026, which could confuse readers about the reporting period.",
+        "Provide a brief explanation of what non-GAAP earnings are, as not all readers may be familiar with the term and its significance in financial reporting.",
+        "Include a comparison of Micron's performance with competitors in the semiconductor industry to give readers context about its market position and the implications of these results."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Micron Technology or a financial analyst summarizing the key results and market implications to enhance credibility and provide real-time insights."
+      ]
+    }
+  },
+  {
+    "id": "954adf40-b569-4fbc-8e4b-0c4397054735",
+    "headline": "Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37",
+    "slug": "nike-results-revenue-falls-11-percent-eps-037-fiscal-2027-q2",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the fiscal year reference by explicitly stating that fiscal 2027 refers to the year ending in 2027, as this may confuse readers unfamiliar with fiscal reporting timelines.",
+        "Include a brief explanation of what the 'Pace restructuring expenses' entail, as this is a key factor in understanding the adjusted EPS guidance.",
+        "Add a quote from a financial analyst or expert to provide context on the implications of these results for investors and the market, enhancing the article's depth."
+      ],
+      "embed_opportunities": [
+        "Embed the official Nike press release regarding these financial results for direct access to primary information."
+      ]
+    }
+  }
+]

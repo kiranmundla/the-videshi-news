@@ -1,0 +1,83 @@
+[
+  {
+    "id": "2101f4f2-bedb-4b96-bb34-837ee5c6913e",
+    "headline": "India Win First-Ever Medal at World Squash Team Championships, Take Bronze",
+    "slug": "india-first-medal-world-squash-team-championships-bronze",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the dates of the quarter-final and semi-final matches more prominently in the article to enhance clarity for readers unfamiliar with the tournament schedule.",
+        "Include a brief explanation of the tournament format, particularly how both losing semi-finalists receive bronze, to provide context for readers who may not be familiar with squash championships.",
+        "Add a quote from a team member or coach to provide a personal touch and insight into the significance of this achievement for the players and the country."
+      ],
+      "embed_opportunities": [
+        "Embed a video highlight of the quarter-final match against Switzerland to visually engage readers and provide context to the achievement."
+      ]
+    }
+  },
+  {
+    "id": "2bd5880c-c645-4ab0-8fab-b1eb4c854213",
+    "headline": "India's APAR to Invest $31 Million in First US Plant, Creating 280 Jobs",
+    "slug": "apar-usa-31-million-south-carolina-plant-280-jobs",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for job creation. While the article mentions 280 jobs will be created, it does not specify when these jobs will be available. Adding a timeline for when hiring will begin would provide readers with more actionable information.",
+        "Include a quote from a company representative or a local government official to enhance attribution and provide a human element to the story. This could help contextualize the investment's significance for the local economy.",
+        "Provide more context about APAR Industries Limited's operations and its impact on the local economy. A brief overview of the company's history or its previous investments could enhance completeness.",
+        "Ensure that the headline reflects the significance of the investment and job creation. Consider rephrasing it to emphasize the local impact, such as 'APAR Industries to Invest $31 Million in South Carolina, Creating 280 Jobs in New Manufacturing Plant.'"
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the South Carolina Coordinating Council for Economic Development announcing the investment, which would provide official confirmation and enhance credibility."
+      ]
+    }
+  },
+  {
+    "id": "7701f484-e97c-4064-8b03-6bd7d0d2aacd",
+    "headline": "Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record",
+    "slug": "teradyne-robotics-bengaluru-rd-hub-india",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Manyata Tech Park facility, opened on December 18, 2026, combines R&D with a\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of the robot demand statistics by specifying that the record of 10,487 industrial robots was installed in 2025, as it currently reads ambiguously. Consider rephrasing for clarity, e.g., 'According to the International Federation of Robotics, India installed a record 10,487 industrial robots in 2025, marking a 15% increase and the third consecutive year of record growth.'",
+        "Provide a direct quote from the PR Newswire announcement to enhance attribution and credibility, especially regarding the significance of the R&D center for local manufacturers.",
+        "Include specific details about the types of robots or technologies being developed at the new R&D hub, as this would add depth and completeness to the article."
+      ],
+      "embed_opportunities": [
+        "Embed the official Teradyne Robotics tweet announcing the opening of the R&D center to provide readers with direct access to the company's communications."
+      ]
+    }
+  },
+  {
+    "id": "59a2a02f-3dbf-4ad9-b97a-7e451fb819ac",
+    "headline": "Indian-Origin Man Kills Wife and Teen Daughter in Los Altos Murder-Suicide",
+    "slug": "indian-origin-man-kills-wife-teen-daughter-los-altos-murder-suicide",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the dates of the mortgage default and the welfare check in relation to the deaths, as this could provide important context for readers.",
+        "Include a statement from the police or a relevant authority regarding the ongoing investigation to enhance the completeness of the report.",
+        "Provide more detail on the fundraiser launched for Krithika Rao, such as the platform being used and how readers can contribute, which would give a concrete action step for those interested in helping."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the Los Altos police department or a local news outlet providing updates on the investigation or community response to the tragedy."
+      ]
+    }
+  }
+]

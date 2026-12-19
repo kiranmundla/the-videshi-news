@@ -1,0 +1,40 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "indian-army-pratham-ai-offline-model-neuralix",
+  "name": "indian-army-pratham-ai-offline-model-neuralix",
+  "script": "reel-runs/2026-12-18-indian-army-pratham-ai-offline-model-neuralix/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000624
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-18-indian-army-pratham-ai-offline-model-neuralix/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "indian-army-chetak-helicopter",
+      "hero": "arjun-mark-1-alpha"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Neuralix AI, EKAM AI) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:indian-army-chetak-helicopter",
+      "extra:arjun-mark-1-alpha"
+    ]
+  },
+  "detail": "only 3 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

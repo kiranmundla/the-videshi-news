@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "teradyne-robotics-bengaluru-rd-hub-india",
+  "name": "teradyne-robotics-bengaluru-rd-hub-india",
+  "script": "reel-runs/2026-12-18-teradyne-robotics-bengaluru-rd-hub-india/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[1].big"
+    ],
+    "llm_cost_usd": 0.000577
+  }
+}

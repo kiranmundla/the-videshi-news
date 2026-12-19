@@ -1,0 +1,234 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "indian-army-pratham-ai-offline-model-neuralix",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "INDIAN ARMY LAUNCHES PRATHAM, ITS FIRST SOVEREIGN AI MODEL",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states it's the first sovereign military language model.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "The Indian Army has launched PRATHAM, a 10-billion-parameter language model built from scratch in India by startup Neuralix AI, trained only on military material and designed to run entirely offline inside the Army's EKAM AI platform.",
+      "numbers": [
+        10.0
+      ],
+      "entities": [
+        "Indian Army",
+        "Neuralix AI",
+        "Army's EKAM AI"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details about PRATHAM's specifications and purpose are in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "Rs 50 crore",
+      "numbers": [
+        50.0,
+        500000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions the project cost as Rs 50 crore.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Cost of PRATHAM, built from scratch in India by Neuralix AI",
+      "numbers": [],
+      "entities": [
+        "Neuralix AI"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the cost and builder of PRATHAM.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "10-billion",
+      "numbers": [
+        10.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states PRATHAM has 10 billion parameters.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Parameters in PRATHAM, trained only on military material",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms PRATHAM's parameters and training data.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "3,000",
+      "numbers": [
+        3000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states there are over 3,000 active users on EKAM AI.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Active users on EKAM AI, the Army platform PRATHAM runs inside",
+      "numbers": [],
+      "entities": [
+        "EKAM AI"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the number of active users on EKAM AI.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "PRATHAM never touches the public internet or outside cloud services",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states PRATHAM operates in an air-gapped environment.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The model was built by Indian startup Neuralix AI under the iDEX ADITI 2.0 programme",
+      "numbers": [
+        2.0
+      ],
+      "entities": [
+        "Neuralix AI"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms Neuralix AI's involvement and the program.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "PRATHAM is a text tool on an internal Army platform, built in India at a stated cost of Rs 50 crore rather than rented from abroad.",
+      "numbers": [
+        50.0,
+        500000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article describes PRATHAM's function and cost accurately.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "PRATHAM",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Indian Army",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Neuralix AI",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "EKAM AI",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000624,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

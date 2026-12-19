@@ -1,0 +1,42 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "teradyne-robotics-bengaluru-rd-hub-india",
+  "name": "teradyne-robotics-bengaluru-rd-hub-india",
+  "script": "reel-runs/2026-12-18-teradyne-robotics-bengaluru-rd-hub-india/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000576
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-18-teradyne-robotics-bengaluru-rd-hub-india/output2/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "a-photo-of-a-city-scene-in-bengaluru",
+      "hero": "ur16e-robot-arm",
+      "diaspora": "aerial-view-of-bangalore-in-2011-18"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Teradyne Robotics) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:a-photo-of-a-city-scene-in-bengaluru",
+      "extra:ur16e-robot-arm",
+      "extra:aerial-view-of-bangalore-in-2011-18"
+    ]
+  },
+  "detail": "only 4 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

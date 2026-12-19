@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "air-india-delhi-london-domestically-produced-saf",
+  "name": "air-india-delhi-london-domestically-produced-saf",
+  "script": "reel-runs/2026-12-18-air-india-delhi-london-domestically-produced-saf/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[2].label"
+    ],
+    "llm_cost_usd": 0.000701
+  }
+}

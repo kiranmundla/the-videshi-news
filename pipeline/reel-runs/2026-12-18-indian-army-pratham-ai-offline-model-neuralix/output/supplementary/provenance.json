@@ -1,0 +1,127 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "indian-army-pratham-ai-offline-model-neuralix",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "PRATHAM",
+    "Indian Army",
+    "Neuralix AI",
+    "EKAM AI"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Neuralix AI' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'EKAM AI' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:14th P.W. Sikhs Indian Army.jpg",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "verdict": "rejected",
+      "reason": "resolution: 180x172 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:1st P.W.O Gurkha Rifles Indian Army.jpg",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "verdict": "rejected",
+      "reason": "resolution: 176x169 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Arjun Mark 1 Alpha.jpg",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "verdict": "USED (hero)",
+      "reason": "1893x837, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Flag of the Eastern Command (India).jpg",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Flag of the Northern Command (India).jpg",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Flag of the South Western Command (India).jpg",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Indian Army BTR-60PB 8\u00d78 Armoured Personnel Carrier, National Military Museum, Bengaluru, India (Ank Kumar, Infosys Limited) 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Indian army CHetak helicopter.jpg",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "verdict": "USED (news)",
+      "reason": "1562x1080, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "indian-army-chetak-helicopter",
+      "path": "indian-army-chetak-helicopter.jpg",
+      "size": [
+        1562,
+        1080
+      ],
+      "role": "establishing",
+      "subject": "Indian Army Chetak Helicopter",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Indian_army_CHetak_helicopter.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Indian_army_CHetak_helicopter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Aditya4421",
+      "entity": "Indian Army",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Indian Army",
+        "IA",
+        "Army of India",
+        "Bh\u0101rat\u012bya Thals\u0113n\u0101"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "arjun-mark-1-alpha",
+      "path": "arjun-mark-1-alpha.jpg",
+      "size": [
+        1893,
+        837
+      ],
+      "role": "establishing",
+      "subject": "Main Battle Tank Arjun Mark 1 Alpha",
+      "route": "identity \u2014 depicts (P180=Q355771)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Arjun_Mark_1_Alpha.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Arjun_Mark_1_Alpha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "InSameer",
+      "entity": "Indian Army",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Indian Army",
+        "IA",
+        "Army of India",
+        "Bh\u0101rat\u012bya Thals\u0113n\u0101"
+      ]
+    }
+  ]
+}

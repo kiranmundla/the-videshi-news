@@ -1,0 +1,179 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "us-visa-integrity-units-recheck-approved-immigrant-visas",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "USCIS",
+    "Visa Integrity Units",
+    "State Department",
+    "Immigrant",
+    "Immigrant Visas",
+    "White House"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Visa Integrity Units' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Immigrant' named 'introduced species', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Immigrant Visas' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:U.S. Citizenship and Immigration Service.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q2097315)",
+      "verdict": "USED (news)",
+      "reason": "4320x3240, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:DHS Senior Official Kristie Canegallo, attends a USCIS All-Employee Town Hall at USCIS Headquarters in Camp Springs, Maryland on June 20, 2024 - 1.jpg",
+      "route": "identity \u2014 depicts (P180=Q2097315)",
+      "verdict": "USED (grid)",
+      "reason": "3500x2333, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:United States Department of State headquarters.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q789915)",
+      "verdict": "rejected",
+      "reason": "resolution: 1024x815 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ambassador Jack Lew visits Nazareth, Israel on December 6, 2023 - 36.jpg",
+      "route": "identity \u2014 depicts (P180=Q789915)",
+      "verdict": "USED (hero)",
+      "reason": "7158x5113, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Antony Blinken farewell at the U.S. State Department in Washington, D.C. on January 17 2025 - 109.jpg",
+      "route": "identity \u2014 depicts (P180=Q789915)",
+      "verdict": "USED (payoff)",
+      "reason": "5000x3335, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:WhiteHouseSouthFacade.JPG",
+      "route": "identity \u2014 Wikidata P18 (Q35525)",
+      "verdict": "accepted",
+      "reason": "1614x1196, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Carlos Latuff - Crimes in Progress (2007) Iraq190.jpg",
+      "route": "identity \u2014 depicts (P180=Q35525)",
+      "verdict": "accepted",
+      "reason": "3056x4352, CC0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "u-s-citizenship-and-immigration-service",
+      "path": "u-s-citizenship-and-immigration-service.jpg",
+      "size": [
+        4320,
+        3240
+      ],
+      "role": "establishing",
+      "subject": "Northlake area - DeKalb County, Georgia",
+      "route": "identity \u2014 Wikidata P18 (Q2097315)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:U.S._Citizenship_and_Immigration_Service.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/U.S._Citizenship_and_Immigration_Service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Gulbenk",
+      "entity": "USCIS",
+      "entity_type": "other",
+      "entity_aliases": [
+        "USCIS",
+        "United States Citizenship and Immigration Services",
+        "U.S. Citizenship and Immigration Services",
+        "Bureau of Citizenship and Immigration Services",
+        "BCIS",
+        "Citizenship and Immigration Services",
+        "U.S. Citizenship & Immigration Services"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "ambassador-jack-lew-visits-nazareth-israel-o",
+      "path": "ambassador-jack-lew-visits-nazareth-israel-o.jpg",
+      "size": [
+        7158,
+        5113
+      ],
+      "role": "establishing",
+      "subject": "Ambassador Jack Lew visits Nazareth, Israel on December 6, 2023",
+      "route": "identity \u2014 depicts (P180=Q789915)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ambassador_Jack_Lew_visits_Nazareth,_Israel_on_December_6,_2023_-_36.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ambassador_Jack_Lew_visits_Nazareth%2C_Israel_on_December_6%2C_2023_-_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "artist": "U.S. Embassy Jerusalem",
+      "entity": "State Department",
+      "entity_type": "place",
+      "entity_aliases": [
+        "United States Department of State",
+        "State Department"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "dhs-senior-official-kristie-canegallo-attend",
+      "path": "dhs-senior-official-kristie-canegallo-attend.jpg",
+      "size": [
+        3500,
+        2333
+      ],
+      "role": "interior",
+      "subject": "CAMP SPRINGS (June 20, 2024) Department of Homeland Security (DHS), Senior Official Performing the Duties of the Deputy Secretary, Kristie Canegallo, attends a USCIS All-Employee Town Hall at USCIS Headquarters in Camp Springs, M.D. (DHS ph",
+      "route": "identity \u2014 depicts (P180=Q2097315)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:DHS_Senior_Official_Kristie_Canegallo,_attends_a_USCIS_All-Employee_Town_Hall_at_USCIS_Headquarters_in_Camp_Springs,_Maryland_on_June_20,_2024_-_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/DHS_Senior_Official_Kristie_Canegallo%2C_attends_a_USCIS_All-Employee_Town_Hall_at_USCIS_Headquarters_in_Camp_Springs%2C_Maryland_on_June_20%2C_2024_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "DHSgov",
+      "entity": "USCIS",
+      "entity_type": "other",
+      "entity_aliases": [
+        "USCIS",
+        "United States Citizenship and Immigration Services",
+        "U.S. Citizenship and Immigration Services",
+        "Bureau of Citizenship and Immigration Services",
+        "BCIS",
+        "Citizenship and Immigration Services",
+        "U.S. Citizenship & Immigration Services"
+      ]
+    },
+    {
+      "beat": "payoff",
+      "label": "antony-blinken-farewell-at-the-u-s-state-dep",
+      "path": "antony-blinken-farewell-at-the-u-s-state-dep.jpg",
+      "size": [
+        5000,
+        3335
+      ],
+      "role": "establishing",
+      "subject": "Secretary Antony J. Blinken attends a C Street gathering of staff on Jan 17 2025 (Official State Department photo by Chuck Kennedy)",
+      "route": "identity \u2014 depicts (P180=Q789915)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Antony_Blinken_farewell_at_the_U.S._State_Department_in_Washington,_D.C._on_January_17_2025_-_109.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Antony_Blinken_farewell_at_the_U.S._State_Department_in_Washington%2C_D.C._on_January_17_2025_-_109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "U.S. Department of State",
+      "entity": "State Department",
+      "entity_type": "place",
+      "entity_aliases": [
+        "United States Department of State",
+        "State Department"
+      ]
+    }
+  ]
+}

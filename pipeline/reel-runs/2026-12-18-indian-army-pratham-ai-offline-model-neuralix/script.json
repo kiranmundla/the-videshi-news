@@ -1,0 +1,26 @@
+{
+  "diaspora_bullets": [
+    "PRATHAM never touches the public internet or outside cloud services",
+    "The model was built by Indian startup Neuralix AI under the iDEX ADITI 2.0 programme"
+  ],
+  "hook_line": "INDIAN ARMY LAUNCHES PRATHAM, ITS FIRST SOVEREIGN AI MODEL",
+  "hook_stat": {
+    "big": "Rs 50 crore",
+    "eyebrow": "BY THE NUMBERS",
+    "sub": "Cost of PRATHAM, built from scratch in India by Neuralix AI"
+  },
+  "key_entities": [
+    "PRATHAM",
+    "Indian Army",
+    "Neuralix AI",
+    "EKAM AI"
+  ],
+  "news_summary": "The Indian Army has launched PRATHAM, a 10-billion-parameter language model built from scratch in India by startup Neuralix AI, trained only on military material and designed to run entirely offline inside the Army's EKAM AI platform.",
+  "payoff": "PRATHAM is a text tool on an internal Army platform, built in India at a stated cost of Rs 50 crore rather than rented from abroad.",
+  "stats": [
+    {"big": "10-billion", "label": "Parameters in PRATHAM, trained only on military material"},
+    {"big": "3,000", "label": "Active users on EKAM AI, the Army platform PRATHAM runs inside"}
+  ],
+  "story_mood": "tense",
+  "versus": ""
+}

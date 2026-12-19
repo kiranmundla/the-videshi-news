@@ -39194,6 +39194,287 @@
    "resolved_confidence": "high",
    "resolved_context": "Central India's Granites Carry Traces of Earth's Earliest Crust   <div class=\"key-takeaways\"><ul>\n<li>Granites in the Central Bastar Craton of Chhattisgarh carry traces of crust that formed around 4.1 to 3.9 billion years ago, in the Hadean, Earth's oldest eon, researchers report in Nature India.</li>\n<li>The team from IISER Kolkata, the University of Oslo and the University of the Witwatersrand r",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Central India\\'s Granites Carry Traces of Earth\\'s Earliest Crust   <div class=\"key-takeaways\"><ul>\\n<li>Granites in the Central Bastar Craton of Chhattisgarh carry traces of crust that formed around 4.1'; description: common type of intrusive, felsic, igneous rock with grained texture"
+  },
+  {
+   "name": "Indian Oil Corporation",
+   "aliases": [
+    "IndianOil",
+    "Indian Oil Corporation"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q1289348",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Flies Delhi–London on Domestically Produced Green Fuel AIR INDIA'S DELHI-LONDON FLIGHT RUNS ON INDIA-MADE GREEN FUEL Air India is operating its Delhi-London Heathrow flight AI 2017 on Friday, December 18, with domestically produced sustainable aviation fuel supplied from IndianOil's Panipat refinery, ahead of India's SAF blending targets of 1% by 2027, 2% by 2028 and 5% by 2030. For trav",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Air India Flies Delhi–London on Domestically Produced Green Fuel AIR INDIA'S DELHI-LONDON FLIGHT RUNS ON INDIA-MADE GREEN FUEL Air India is operating its Delhi-London Heathrow flight AI 2017 on Friday\"; description: oil company based in India"
+  },
+  {
+   "name": "Panipat Refinery",
+   "aliases": [
+    "Panipat refinery",
+    "Panipat Refinery"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7131186",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Flies Delhi–London on Domestically Produced Green Fuel AIR INDIA'S DELHI-LONDON FLIGHT RUNS ON INDIA-MADE GREEN FUEL Air India is operating its Delhi-London Heathrow flight AI 2017 on Friday, December 18, with domestically produced sustainable aviation fuel supplied from IndianOil's Panipat refinery, ahead of India's SAF blending targets of 1% by 2027, 2% by 2028 and 5% by 2030. For trav",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Air India Flies Delhi–London on Domestically Produced Green Fuel AIR INDIA'S DELHI-LONDON FLIGHT RUNS ON INDIA-MADE GREEN FUEL Air India is operating its Delhi-London Heathrow flight AI 2017 on Friday\"; description: located at the Grand Trunk Road Highway in Panipat"
+  },
+  {
+   "name": "Hardeep Singh Puri",
+   "aliases": [
+    "Hardeep Singh Puri"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q5655835",
+   "p18_file": "Hardeep Singh Puri - 2018 (45176824921) (cropped).jpg",
+   "p18_quality": 285,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India Aims to Export Green Jet Fuel as First SAF Flight Reaches London   <div class=\"key-takeaways\"><ul>\n<li>India wants to sell sustainable aviation fuel (SAF) to the world, not just use it at home: Petroleum Minister Hardeep Singh Puri said the country must emerge as a reliable global supplier and exporter of the fuel.</li>\n<li>Potential domestic SAF production capacity is 84.76 crore litres a y",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'India Aims to Export Green Jet Fuel as First SAF Flight Reaches London   <div class=\"key-takeaways\"><ul>\\n<li>India wants to sell sustainable aviation fuel (SAF) to the world, not just use it at home: '; description: Indian diplomat"
+  },
+  {
+   "name": "Pratham",
+   "aliases": [
+    "PRATHAM",
+    "Pratham"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2376803",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline   PRATHAM operates fully offline, ensuring data security.   \n The Indian Army has launched PRATHAM, a 10-billion-parameter language model built from scratch in India by startup Neuralix AI and trained only on military material. \n The project cost Rs 50 crore, funded equally by Neuralix and the Defence Ministry under t",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline   PRATHAM operates fully offline, ensuring data security.   \\n The Indian Army has launched PRATHAM, a 10-billion-parame'; description: Indian non-governmental organisation"
+  },
+  {
+   "name": "Ramit Tandon",
+   "aliases": [
+    "Ramit Tandon"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q16235072",
+   "p18_file": "Ramit Tandon.jpg",
+   "p18_quality": 235,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India Win First-Ever Medal at World Squash Team Championships, Take Bronze   <div class=\"key-takeaways\"><ul>\n<li>India's men's team won bronze at the World Squash Team Championships 2026 in Cheongju, South Korea — the country's first-ever medal at the tournament.</li>\n<li>India beat fourth-seeded Switzerland 2-0 in the quarter-finals on Thursday: Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8 ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'India Win First-Ever Medal at World Squash Team Championships, Take Bronze   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s men\\'s team won bronze at the World Squash Team Championships 2026 in Cheongju, '; description: squash player"
+  },
+  {
+   "name": "Abhay Singh",
+   "aliases": [
+    "Abhay Singh"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q49028819",
+   "p18_file": "Abhay Singh in January 2025.jpg",
+   "p18_quality": 269,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "India Win First-Ever Medal at World Squash Team Championships, Take Bronze   <div class=\"key-takeaways\"><ul>\n<li>India's men's team won bronze at the World Squash Team Championships 2026 in Cheongju, South Korea — the country's first-ever medal at the tournament.</li>\n<li>India beat fourth-seeded Switzerland 2-0 in the quarter-finals on Thursday: Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8 ",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'India Win First-Ever Medal at World Squash Team Championships, Take Bronze   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s men\\'s team won bronze at the World Squash Team Championships 2026 in Cheongju, '; description: Indian squash player"
+  },
+  {
+   "name": "Nicolas Müller",
+   "aliases": [
+    "Nicolas Mueller",
+    "Nicolas Müller"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q2757462",
+   "p18_file": "Mueller-Golan-EICC2017.jpg",
+   "p18_quality": 636,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "India Win First-Ever Medal at World Squash Team Championships, Take Bronze   <div class=\"key-takeaways\"><ul>\n<li>India's men's team won bronze at the World Squash Team Championships 2026 in Cheongju, South Korea — the country's first-ever medal at the tournament.</li>\n<li>India beat fourth-seeded Switzerland 2-0 in the quarter-finals on Thursday: Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8 ",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'India Win First-Ever Medal at World Squash Team Championships, Take Bronze   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s men\\'s team won bronze at the World Squash Team Championships 2026 in Cheongju, '; description: Swiss squash player"
+  },
+  {
+   "name": "Dimitri Steinmann",
+   "aliases": [
+    "Dimitri Steinmann"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q38603242",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "India Win First-Ever Medal at World Squash Team Championships, Take Bronze   <div class=\"key-takeaways\"><ul>\n<li>India's men's team won bronze at the World Squash Team Championships 2026 in Cheongju, South Korea — the country's first-ever medal at the tournament.</li>\n<li>India beat fourth-seeded Switzerland 2-0 in the quarter-finals on Thursday: Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8 ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'India Win First-Ever Medal at World Squash Team Championships, Take Bronze   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s men\\'s team won bronze at the World Squash Team Championships 2026 in Cheongju, '; description: Swiss squash player"
+  },
+  {
+   "name": "Spartanburg County",
+   "aliases": [
+    "Spartanburg County",
+    "Spartanburg County, South Carolina",
+    "Spartanburg County, SC"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q507488",
+   "p18_file": "Spartanburg County Courthouse.jpg",
+   "p18_quality": 3257,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India's APAR to Invest $31 Million in First US Plant, Creating 280 Jobs   <div class=\"key-takeaways\"><ul>\n<li>APAR USA, a subsidiary of India's APAR Industries Limited, will invest $31 million in its first U.S. manufacturing operation, in Spartanburg County, South Carolina, creating 280 new jobs.</li>\n<li>The 430,700-square-foot facility at Inland Woods Logistics Center in Duncan will initially ma",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India\\'s APAR to Invest $31 Million in First US Plant, Creating 280 Jobs   <div class=\"key-takeaways\"><ul>\\n<li>APAR USA, a subsidiary of India\\'s APAR Industries Limited, will invest $31 million in its '; description: county in South Carolina, United States"
+  },
+  {
+   "name": "Manyata Embassy Business Park",
+   "aliases": [
+    "Manyata Tech Park",
+    "Manyata Embassy Business Park"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q19893712",
+   "p18_file": "Manyata Embassy Business Park.jpg",
+   "p18_quality": 4048,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record   <div class=\"key-takeaways\"><ul>\n<li>Teradyne Robotics opened a new R&amp;D and customer centre at Manyata Tech Park in Bengaluru on December 18, putting more than 25 engineers alongside application, training and service teams.</li>\n<li>The engineers work on physical AI, perception and navigation, simulation and digital t",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record   <div class=\"key-takeaways\"><ul>\\n<li>Teradyne Robotics opened a new R&amp;D and customer centre at Manyata Tech Park in Ben'; description: Business park in Bangalore, India"
+  },
+  {
+   "name": "Sandhya Rao",
+   "aliases": [
+    "Sandhya Rao"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q112042109",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian-Origin Man Kills Wife and Teen Daughter in Los Altos Murder-Suicide   <div class=\"key-takeaways\"><ul>\n<li>Sandip Deb, 60, shot his wife Sandhya Rao, 53, and their 16-year-old daughter Keiyona Deb at their Los Altos, California home before shooting himself, according to police and the Santa Clara County Medical Examiner's Office.</li>\n<li>All three were found dead on December 10. The medical",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian-Origin Man Kills Wife and Teen Daughter in Los Altos Murder-Suicide   <div class=\"key-takeaways\"><ul>\\n<li>Sandip Deb, 60, shot his wife Sandhya Rao, 53, and their 16-year-old daughter Keiyona D'; description: American academic in journalism and mass communication"
+  },
+  {
+   "name": "Universal Robots",
+   "aliases": [
+    "Universal Robots"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q7894055",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record INDIA INSTALLED A RECORD 10,487 ROBOTS IN 2025 Teradyne Robotics opened a new R&D and customer centre at Manyata Tech Park in Bengaluru on December 18, putting more than 25 engineers alongside application, training and service teams, as India installed a record 10,487 industrial robots in 2025. Indian manufacturers can now",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record INDIA INSTALLED A RECORD 10,487 ROBOTS IN 2025 Teradyne Robotics opened a new R&D and customer centre at Manyata Tech Park i'; description: Danish robotics manufacturer"
+  },
+  {
+   "name": "International Federation of Robotics",
+   "aliases": [
+    "International Federation of Robotics",
+    "IFR"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q111548",
+   "p18_file": "Factory Automation Robotics Palettizing Bread.jpg",
+   "p18_quality": 3417,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record INDIA INSTALLED A RECORD 10,487 ROBOTS IN 2025 Teradyne Robotics opened a new R&D and customer centre at Manyata Tech Park in Bengaluru on December 18, putting more than 25 engineers alongside application, training and service teams, as India installed a record 10,487 industrial robots in 2025. Indian manufacturers can now",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Teradyne Robotics Opens Bengaluru R&D Hub as India Robot Demand Hits Record INDIA INSTALLED A RECORD 10,487 ROBOTS IN 2025 Teradyne Robotics opened a new R&D and customer centre at Manyata Tech Park i'; description: robotics organization"
+  },
+  {
+   "name": "AMERICA Act",
+   "aliases": [
+    "America Act",
+    "AMERICA Act",
+    "Advertising Middlemen Endangering Rigorous Internet Competition Accountability (AMERICA) Act"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q118904225",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Senate Bill Would Write OPT Into Law and Let F-1 Students Pursue Green Cards   <div class=\"key-takeaways\"><ul>\n<li>Senators Andy Kim and John Hickenlooper have introduced the Keep Innovators in America Act (S. 5967), which would write Optional Practical Training into the Immigration and Nationality Act for the first time.</li>\n<li>The bill would also let an F-1 student keep student status while a ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Senate Bill Would Write OPT Into Law and Let F-1 Students Pursue Green Cards   <div class=\"key-takeaways\"><ul>\\n<li>Senators Andy Kim and John Hickenlooper have introduced the Keep Innovators in Americ'; description: U.S. bipartisan antitrust proposal"
+  },
+  {
+   "name": "West End",
+   "aliases": [
+    "West End",
+    "West End of London"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q460735",
+   "p18_file": "Open Happiness Piccadilly Circus Blue-Pink Hour 120917-1126-jikatu.jpg",
+   "p18_quality": 5366,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Veeraswamy, Britain's Oldest Indian Restaurant, Loses Court Fight Over Its Regent Street Home   <div class=\"key-takeaways\"><ul>\n<li>Veeraswamy, Britain's oldest Indian restaurant, has lost its court battle with landlord the Crown Estate and must leave the Regent Street premises it has occupied since 1926.</li>\n<li>Judge Alan Johns KC ruled at Central London County Court that the Crown Estate is en",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Veeraswamy, Britain\\'s Oldest Indian Restaurant, Loses Court Fight Over Its Regent Street Home   <div class=\"key-takeaways\"><ul>\\n<li>Veeraswamy, Britain\\'s oldest Indian restaurant, has lost its court b'; description: district of Central and West London"
   }
  ]
 }

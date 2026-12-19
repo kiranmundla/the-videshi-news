@@ -1,0 +1,291 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "air-india-delhi-london-domestically-produced-saf",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "AIR INDIA'S DELHI-LONDON FLIGHT RUNS ON INDIA-MADE GREEN FUEL",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Air India's flight uses domestically produced sustainable aviation fuel.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Air India is operating its Delhi-London Heathrow flight AI 2017 on Friday, December 18, with domestically produced sustainable aviation fuel supplied from IndianOil's Panipat refinery, ahead of India's SAF blending targets of 1% by 2027, 2% by 2028 and 5% by 2030.",
+      "numbers": [
+        1.0,
+        2.0,
+        5.0,
+        18.0,
+        2017.0,
+        2027.0,
+        2028.0,
+        2030.0
+      ],
+      "entities": [
+        "Air India",
+        "Delhi-London Heathrow",
+        "IndianOil's Panipat",
+        "India's SAF"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2017,
+          2027,
+          2028,
+          2030
+        ]
+      },
+      "llm_reason": "All details about the flight, fuel source, and blending targets are present in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "1%",
+      "numbers": [
+        1.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions India's SAF blending target of 1% by 2027.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "SAF blend India targets on international flights by 2027",
+      "numbers": [
+        2027.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article discusses India's SAF blending targets for international flights.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "2% by 2028",
+      "numbers": [
+        2.0,
+        2028.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2028
+        ]
+      },
+      "llm_reason": "The article states the target of 2% blending by 2028.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "India's next SAF blending target for international flights",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies 2% as the next target for international flights.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "5% by 2030",
+      "numbers": [
+        5.0,
+        2030.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2030
+        ]
+      },
+      "llm_reason": "The article mentions the target of 5% blending by 2030.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "India's SAF blending target for international flights",
+      "numbers": [],
+      "entities": [
+        "India's SAF"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article discusses India's SAF blending targets for international flights.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "787-9",
+      "numbers": [
+        9.0,
+        787.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the flight is operated by a Boeing 787-9 Dreamliner.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Boeing 787-9 Dreamliner operating the Delhi-London Heathrow flight",
+      "numbers": [
+        9.0,
+        787.0
+      ],
+      "entities": [
+        "Delhi-London Heathrow"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the aircraft type for the flight.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Delhi-London is one of the busiest corridors for the Indian diaspora",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions the route's significance for the Indian diaspora.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Nothing changes for passengers - same aircraft, schedule and booking",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states that passenger experience remains unchanged.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "For travellers on the Delhi-London route, nothing changes - the same aircraft, schedule and booking process apply.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms that the passenger experience is unchanged.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Air India",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "IndianOil",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Panipat refinery",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Delhi-London",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000696,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

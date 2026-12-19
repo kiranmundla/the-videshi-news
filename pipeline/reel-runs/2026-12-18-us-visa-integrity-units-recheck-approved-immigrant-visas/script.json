@@ -1,0 +1,35 @@
+{
+ "hook_line": "APPROVED VISAS FACE A SECOND REVIEW",
+ "hook_stat": {
+  "big": "60",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "USCIS officers in London, Paris and Rome re-examining immigrant visas already approved"
+ },
+ "stats": [
+  {
+   "big": "3",
+   "label": "Visa Integrity Units, based in London, Paris and Rome"
+  },
+  {
+   "big": "20",
+   "label": "Maximum USCIS officers staffing each unit"
+  },
+  {
+   "big": "$99,404",
+   "label": "Top yearly salary in the federal posting for the overseas vetting roles"
+  }
+ ],
+ "diaspora_bullets": [
+  "An interview approval is no longer final \u2014 approved cases face an additional adjudication review",
+  "Do not make permanent financial commitments or travel arrangements until the visa is actually in hand"
+ ],
+ "key_entities": [
+  "USCIS",
+  "Visa Integrity Units",
+  "State Department"
+ ],
+ "news_summary": "Up to 60 USCIS officers in London, Paris and Rome are re-examining immigrant visa cases that consular officers already approved, and immigration lawyers report refusals, many on public-charge grounds, after applicants had passed their interviews.",
+ "payoff": "An interview approval is no longer the final step: the State Department guidance is not to make permanent financial commitments or travel arrangements until the visa is actually in hand.",
+ "versus": null,
+ "story_mood": "tense"
+}

@@ -1,0 +1,107 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "veeraswamy-loses-court-battle-crown-estate-regent-street",
+  "trigger": {
+    "own_images": 3,
+    "target_distinct": 5,
+    "extras_needed": 2
+  },
+  "entities": [
+    "Veeraswamy",
+    "Crown Estate",
+    "Regent Street",
+    "Britain's Oldest Indian Restaurant",
+    "MW Eat",
+    "Judge Alan Johns KC"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: \"Britain's Oldest Indian Restaurant\" has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'MW Eat' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Judge Alan Johns KC' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Veeraswamy 2008 07 01.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q7918202)",
+      "verdict": "accepted",
+      "reason": "3628x2223, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Inside Veeraswamy.jpg",
+      "route": "identity \u2014 depicts (P180=Q7918202)",
+      "verdict": "accepted",
+      "reason": "2592x1936, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Regent Street 2011-04-25.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1123106)",
+      "verdict": "USED (hero)",
+      "reason": "2741x1827, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Christmas tree on Regent Street St James in 2018.jpg",
+      "route": "identity \u2014 depicts (P180=Q1123106)",
+      "verdict": "USED (grid)",
+      "reason": "1836x2329, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "hero",
+      "label": "regent-street-2011-04-25",
+      "path": "regent-street-2011-04-25.jpg",
+      "size": [
+        2741,
+        1827
+      ],
+      "role": "establishing",
+      "subject": "London's Regent Street",
+      "route": "identity \u2014 Wikidata P18 (Q1123106)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Regent_Street_2011-04-25.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Regent_Street_2011-04-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "aur\u00e9lien.",
+      "entity": "Regent Street",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Regent Street",
+        "Regent Street, London"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "christmas-tree-on-regent-street-st-james-in",
+      "path": "christmas-tree-on-regent-street-st-james-in.jpg",
+      "size": [
+        1836,
+        2329
+      ],
+      "role": "establishing",
+      "subject": "Christmas tree on Regent Street St James in 2018",
+      "route": "identity \u2014 depicts (P180=Q1123106)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Christmas_tree_on_Regent_Street_St_James_in_2018.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Christmas_tree_on_Regent_Street_St_James_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "VirtuallyLondonBecky",
+      "entity": "Regent Street",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Regent Street",
+        "Regent Street, London"
+      ]
+    }
+  ]
+}

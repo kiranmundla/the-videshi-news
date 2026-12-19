@@ -1,0 +1,158 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "qantas-suspend-sydney-bengaluru-nonstop-seasonal-2027",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Qantas",
+    "Sydney-Bengaluru",
+    "Bengaluru",
+    "Simple Flying",
+    "Air India"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Qantas' named 'Qantas Airways', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Sydney-Bengaluru' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:UB City.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1355)",
+      "verdict": "rejected",
+      "reason": "resolution: 800x546 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:A photo of a city scene in Bengaluru.jpg",
+      "route": "identity \u2014 depicts (P180=Q1355)",
+      "verdict": "USED (hero)",
+      "reason": "6092x4569, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Aerial view of Bangalore in 2011 (18).jpg",
+      "route": "identity \u2014 depicts (P180=Q1355)",
+      "verdict": "USED (grid)",
+      "reason": "5184x3456, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Boeing 777-337ER - Air India (VT-ALK).JPG",
+      "route": "identity \u2014 Wikidata P18 (Q69906)",
+      "verdict": "USED (diaspora)",
+      "reason": "3596x2400, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:1985-06-10 VT-EFO Air India EGLL.jpg",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "verdict": "rejected",
+      "reason": "resolution: 1024x683 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:213ai - Air India Boeing 747-437, VT-ESN@LHR,13.03.2003 - Flickr - Aero Icarus.jpg",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "verdict": "USED (news)",
+      "reason": "4643x3146, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "213ai-air-india-boeing-747-437-vt-esn-lhr-13",
+      "path": "213ai-air-india-boeing-747-437-vt-esn-lhr-13.jpg",
+      "size": [
+        4643,
+        3146
+      ],
+      "role": "establishing",
+      "subject": "213ai - Air India Boeing 747-437; VT-ESN@LHR;13.03.2003",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:213ai_-_Air_India_Boeing_747-437,_VT-ESN@LHR,13.03.2003_-_Flickr_-_Aero_Icarus.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/213ai_-_Air_India_Boeing_747-437%2C_VT-ESN%40LHR%2C13.03.2003_-_Flickr_-_Aero_Icarus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "Aero Icarus from Z\u00fcrich, Switzerland",
+      "entity": "Air India",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Air India"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "a-photo-of-a-city-scene-in-bengaluru",
+      "path": "a-photo-of-a-city-scene-in-bengaluru.jpg",
+      "size": [
+        6092,
+        4569
+      ],
+      "role": "establishing",
+      "subject": "A photo of a city scene in Bengaluru",
+      "route": "identity \u2014 depicts (P180=Q1355)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_photo_of_a_city_scene_in_Bengaluru.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/A_photo_of_a_city_scene_in_Bengaluru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Matthew T Rader",
+      "entity": "Bengaluru",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Bengaluru",
+        "Bangalore",
+        "Bendakaaluru",
+        "Silicon Valley of India"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "aerial-view-of-bangalore-in-2011-18",
+      "path": "aerial-view-of-bangalore-in-2011-18.jpg",
+      "size": [
+        5184,
+        3456
+      ],
+      "role": "establishing",
+      "subject": "IMG_0418",
+      "route": "identity \u2014 depicts (P180=Q1355)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bangalore_in_2011_(18).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Aerial_view_of_Bangalore_in_2011_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "Vinu Thomas from Bangalore, India",
+      "entity": "Bengaluru",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Bengaluru",
+        "Bangalore",
+        "Bendakaaluru",
+        "Silicon Valley of India"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "boeing-777-337er-air-india-vt-alk",
+      "path": "boeing-777-337er-air-india-vt-alk.jpg",
+      "size": [
+        3596,
+        2400
+      ],
+      "role": "establishing",
+      "subject": "Boeing 777-337ER - Air India (VT-ALK)",
+      "route": "identity \u2014 Wikidata P18 (Q69906)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Boeing_777-337ER_-_Air_India_(VT-ALK).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Boeing_777-337ER_-_Air_India_%28VT-ALK%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Eluveitie",
+      "entity": "Air India",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Air India"
+      ]
+    }
+  ]
+}

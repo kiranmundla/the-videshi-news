@@ -1,0 +1,144 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "air-india-delhi-london-domestically-produced-saf",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Air India",
+    "IndianOil",
+    "Panipat refinery",
+    "Delhi-London",
+    "Delhi",
+    "London"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Delhi-London' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Boeing 777-337ER - Air India (VT-ALK).JPG",
+      "route": "identity \u2014 Wikidata P18 (Q69906)",
+      "verdict": "USED (news)",
+      "reason": "3596x2400, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:1985-06-10 VT-EFO Air India EGLL.jpg",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "verdict": "rejected",
+      "reason": "resolution: 1024x683 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:213ai - Air India Boeing 747-437, VT-ESN@LHR,13.03.2003 - Flickr - Aero Icarus.jpg",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "verdict": "USED (hero)",
+      "reason": "4643x3146, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:India-Bharat-Hindustan.svg",
+      "route": "identity \u2014 depicts (P180=Q1289348)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Tankstelle der Indian Oil Corporation Limited (IOCL).jpg",
+      "route": "identity \u2014 depicts (P180=Q1289348)",
+      "verdict": "accepted",
+      "reason": "3200x1440, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Red Fort in Delhi 03-2016 img3.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1353)",
+      "verdict": "rejected",
+      "reason": "license: FAL \u2014 not CC / public domain"
+    },
+    {
+      "candidate": "File:1989delhi.png",
+      "route": "identity \u2014 depicts (P180=Q1353)",
+      "verdict": "rejected",
+      "reason": "resolution: 945x1300 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:20191203 Muhammad Wali Masjid, Delhi 0915 6500 DxO.jpg",
+      "route": "identity \u2014 depicts (P180=Q1353)",
+      "verdict": "USED (grid)",
+      "reason": "3597x4235, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:A pillared Mandapa in Red Fort.jpg",
+      "route": "identity \u2014 depicts (P180=Q1353)",
+      "verdict": "accepted",
+      "reason": "3264x2448, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "boeing-777-337er-air-india-vt-alk",
+      "path": "boeing-777-337er-air-india-vt-alk.jpg",
+      "size": [
+        3596,
+        2400
+      ],
+      "role": "establishing",
+      "subject": "Boeing 777-337ER - Air India (VT-ALK)",
+      "route": "identity \u2014 Wikidata P18 (Q69906)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Boeing_777-337ER_-_Air_India_(VT-ALK).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Boeing_777-337ER_-_Air_India_%28VT-ALK%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Eluveitie",
+      "entity": "Air India",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Air India"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "213ai-air-india-boeing-747-437-vt-esn-lhr-13",
+      "path": "213ai-air-india-boeing-747-437-vt-esn-lhr-13.jpg",
+      "size": [
+        4643,
+        3146
+      ],
+      "role": "establishing",
+      "subject": "213ai - Air India Boeing 747-437; VT-ESN@LHR;13.03.2003",
+      "route": "identity \u2014 depicts (P180=Q69906)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:213ai_-_Air_India_Boeing_747-437,_VT-ESN@LHR,13.03.2003_-_Flickr_-_Aero_Icarus.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/213ai_-_Air_India_Boeing_747-437%2C_VT-ESN%40LHR%2C13.03.2003_-_Flickr_-_Aero_Icarus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "Aero Icarus from Z\u00fcrich, Switzerland",
+      "entity": "Air India",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Air India"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "20191203-muhammad-wali-masjid-delhi-0915-650",
+      "path": "20191203-muhammad-wali-masjid-delhi-0915-650.jpg",
+      "size": [
+        3597,
+        4235
+      ],
+      "role": "establishing",
+      "subject": "Muhammad Wali Masjid in Delhi",
+      "route": "identity \u2014 depicts (P180=Q1353)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:20191203_Muhammad_Wali_Masjid,_Delhi_0915_6500_DxO.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/20191203_Muhammad_Wali_Masjid%2C_Delhi_0915_6500_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Jakub Ha\u0142un",
+      "entity": "Delhi",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Delhi"
+      ]
+    }
+  ]
+}

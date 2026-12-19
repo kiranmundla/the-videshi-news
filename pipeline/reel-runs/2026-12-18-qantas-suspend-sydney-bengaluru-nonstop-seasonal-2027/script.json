@@ -1,0 +1,35 @@
+{
+ "hook_line": "QANTAS DROPS ITS LAST YEAR-ROUND INDIA ROUTE",
+ "hook_stat": {
+  "big": "93,373",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Seats removed from sale as the Sydney-Bengaluru nonstop goes seasonal"
+ },
+ "stats": [
+  {
+   "big": "7 months",
+   "label": "With no Qantas flights to India at all, April to October 2027"
+  },
+  {
+   "big": "Mar 27, 2027",
+   "label": "Final Sydney-Bengaluru departure before the suspension"
+  },
+  {
+   "big": "Oct 31, 2027",
+   "label": "Date the Sydney-Bengaluru nonstop resumes"
+  }
+ ],
+ "diaspora_bullets": [
+  "Booked past March 27? Rebook via Singapore, take a credit, or get a full refund",
+  "Air India flies Delhi to Sydney and Melbourne year-round"
+ ],
+ "key_entities": [
+  "Qantas",
+  "Sydney-Bengaluru",
+  "Bengaluru"
+ ],
+ "news_summary": "Qantas will suspend its Sydney-Bengaluru nonstop after a final departure on March 27, 2027, and resume it on October 31, 2027, making the route seasonal and leaving Qantas with no flights to India between April and October 2027.",
+ "payoff": "Travellers booked past March 27, 2027 can rebook via Singapore, take a credit, or get a full refund.",
+ "versus": null,
+ "story_mood": "practical"
+}

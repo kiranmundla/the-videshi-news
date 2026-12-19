@@ -1,0 +1,129 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "teradyne-robotics-bengaluru-rd-hub-india",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Teradyne Robotics",
+    "Bengaluru",
+    "Universal Robots",
+    "International Federation of Robotics",
+    "Manyata Tech Park"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Teradyne Robotics' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:UB City.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1355)",
+      "verdict": "rejected",
+      "reason": "resolution: 800x546 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:A photo of a city scene in Bengaluru.jpg",
+      "route": "identity \u2014 depicts (P180=Q1355)",
+      "verdict": "USED (news)",
+      "reason": "6092x4569, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Aerial view of Bangalore in 2011 (18).jpg",
+      "route": "identity \u2014 depicts (P180=Q1355)",
+      "verdict": "USED (diaspora)",
+      "reason": "5184x3456, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:UR16e robot arm.png",
+      "route": "identity \u2014 depicts (P180=Q7894055)",
+      "verdict": "USED (hero)",
+      "reason": "8605x6963, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Factory Automation Robotics Palettizing Bread.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q111548)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Manyata Embassy Business Park.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q19893712)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "a-photo-of-a-city-scene-in-bengaluru",
+      "path": "a-photo-of-a-city-scene-in-bengaluru.jpg",
+      "size": [
+        6092,
+        4569
+      ],
+      "role": "establishing",
+      "subject": "A photo of a city scene in Bengaluru",
+      "route": "identity \u2014 depicts (P180=Q1355)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_photo_of_a_city_scene_in_Bengaluru.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/A_photo_of_a_city_scene_in_Bengaluru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Matthew T Rader",
+      "entity": "Bengaluru",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Bengaluru",
+        "Bangalore",
+        "Bendakaaluru",
+        "Silicon Valley of India"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "ur16e-robot-arm",
+      "path": "ur16e-robot-arm.png",
+      "size": [
+        8605,
+        6963
+      ],
+      "role": "establishing",
+      "subject": "A UR16e cobot from the Universal Robots company. The robotic arm, controller, and the teach pendant can be seen.",
+      "route": "identity \u2014 depicts (P180=Q7894055)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:UR16e_robot_arm.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/UR16e_robot_arm.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Auledas",
+      "entity": "Universal Robots",
+      "entity_type": "company",
+      "entity_aliases": []
+    },
+    {
+      "beat": "diaspora",
+      "label": "aerial-view-of-bangalore-in-2011-18",
+      "path": "aerial-view-of-bangalore-in-2011-18.jpg",
+      "size": [
+        5184,
+        3456
+      ],
+      "role": "establishing",
+      "subject": "IMG_0418",
+      "route": "identity \u2014 depicts (P180=Q1355)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bangalore_in_2011_(18).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Aerial_view_of_Bangalore_in_2011_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "Vinu Thomas from Bangalore, India",
+      "entity": "Bengaluru",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Bengaluru",
+        "Bangalore",
+        "Bendakaaluru",
+        "Silicon Valley of India"
+      ]
+    }
+  ]
+}

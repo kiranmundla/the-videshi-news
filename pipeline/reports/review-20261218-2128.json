@@ -1,0 +1,80 @@
+[
+  {
+    "id": "02ac9ef9-4a99-49ef-a363-8f91712346f0",
+    "headline": "Basement IT Startup, Then Indian Fast Food: Georgia Honours Srinivas Nimmagadda",
+    "slug": "srinivas-nimmagadda-outstanding-georgia-citizen-vensai-sankranti",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying when the recognition was announced versus when it was presented. This will help readers understand the timeliness of the event.",
+        "Provide more details about the significance of the Outstanding Georgia Citizen award and what being a Goodwill Ambassador entails. This could include specific responsibilities or expectations associated with the title.",
+        "Include a quote from Srinivas Nimmagadda or Secretary of State Brad Raffensperger to add a personal touch and provide insight into the impact of this recognition.",
+        "Correct the redundancy in the text regarding Nimmagadda's founding of Vensai Technologies in the basement of his Connecticut home, which is mentioned multiple times. Streamlining this will improve clarity."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the Georgia Secretary of State's office announcing the award or a relevant statement about Nimmagadda."
+      ]
+    }
+  },
+  {
+    "id": "ba633330-4800-4025-9c27-2112e30f72a6",
+    "headline": "Veeraswamy, Britain's Oldest Indian Restaurant, Loses Court Fight Over Its Regen",
+    "slug": "veeraswamy-loses-court-battle-crown-estate-regent-street",
+    "category": "food",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for the restaurant's closure by explicitly stating the expected last day of operation, as this is crucial for readers who wish to visit before it closes.",
+        "Include a direct quote from the judge's ruling to enhance the article's authority and provide readers with a clearer understanding of the legal context.",
+        "Provide more context about the 'Save Veeraswamy' campaign, including its goals and any public response to the ruling, to give readers a fuller picture of the community's engagement with this issue."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the Crown Estate or a relevant news outlet summarizing the court's decision to provide readers with official commentary on the ruling."
+      ]
+    }
+  },
+  {
+    "id": "a1178a60-b886-405e-8a1a-9f4a13df7924",
+    "headline": "Senate Bill Would Write OPT Into Law and Let F-1 Students Pursue Green Cards",
+    "slug": "senate-bill-keep-innovators-act-codify-opt-f1-dual-intent",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the implications of the proposed bill for current F-1 students, including specific timelines or actions they need to take in light of the bill's introduction.",
+        "Provide more context on the current status of OPT and how this bill differs from existing regulations, especially regarding the proposed $70,000 OPT fees, to give readers a clearer understanding of potential future changes.",
+        "Include a brief summary of the key benefits of the bill for F-1 students, such as potential pathways to green cards, to enhance reader comprehension."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet from Senator Hickenlooper announcing the bill to provide direct access to the source and enhance credibility."
+      ]
+    }
+  },
+  {
+    "id": "ebb4a890-7b56-4ccd-8220-96406f407d94",
+    "headline": "Approved Is No Longer Final: US 'Visa Integrity Units' Recheck Granted Immigrant",
+    "slug": "us-visa-integrity-units-recheck-approved-immigrant-visas",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for the implementation of the 'Visa Integrity Units' and when applicants can expect to see changes in their visa processing timelines.",
+        "Include specific examples or statistics on how many cases have been affected by this new review process, particularly regarding refusals on public-charge grounds.",
+        "Add a quote from a relevant official or immigration expert to provide authoritative context and enhance credibility.",
+        "Ensure that the article clearly states the implications for applicants, such as potential delays in processing times or changes in the approval process. This could help readers understand what to expect moving forward."
+      ],
+      "embed_opportunities": [
+        "Embed the official State Department tweet or announcement regarding the 'Visa Integrity Units' for direct reference to their stance on the new policy."
+      ]
+    }
+  }
+]

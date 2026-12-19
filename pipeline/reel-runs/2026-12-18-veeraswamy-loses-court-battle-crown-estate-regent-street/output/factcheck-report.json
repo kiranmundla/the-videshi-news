@@ -1,0 +1,289 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "veeraswamy-loses-court-battle-crown-estate-regent-street",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "VEERASWAMY LOSES ITS REGENT STREET HOME",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Veeraswamy lost its court battle and must leave Regent Street.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Veeraswamy, Britain's oldest Indian restaurant and a Michelin-starred dining room trading since 1926, lost its court battle with landlord the Crown Estate, which can refuse a new tenancy and turn Victory House into offices.",
+      "numbers": [
+        1926.0
+      ],
+      "entities": [
+        "Crown Estate",
+        "Victory House"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          1926
+        ]
+      },
+      "llm_reason": "All facts about Veeraswamy, the court battle, and the Crown Estate are present.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "1926",
+      "numbers": [
+        1926.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          1926
+        ]
+      },
+      "llm_reason": "The article states Veeraswamy was founded in 1926.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Year Britain's oldest Indian restaurant opened on Regent Street \u2014 it must now leave",
+      "numbers": [],
+      "entities": [
+        "Year Britain's",
+        "Regent Street"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Veeraswamy opened in 1926 and must leave its location.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "THE FALLOUT",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "\u00a31 billion",
+      "numbers": [
+        1.0,
+        1000000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions a \u00a31 billion regeneration plan for Regent Street.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Regent Street regeneration behind the Crown Estate redevelopment of Victory House",
+      "numbers": [],
+      "entities": [
+        "Regent Street",
+        "Crown Estate",
+        "Victory House"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The redevelopment of Victory House is part of the Regent Street regeneration.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "20,000",
+      "numbers": [
+        20000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the petition to save Veeraswamy had 20,000 signatures.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Signatures on the petition to save Veeraswamy",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim accurately reflects the number of signatures mentioned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "\u00a3205,000",
+      "numbers": [
+        205000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Veeraswamy's yearly lease was \u00a3205,000.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Veeraswamy's yearly lease, which expired in the summer of 2025",
+      "numbers": [
+        2025.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2025
+        ]
+      },
+      "llm_reason": "The lease expiration and amount are confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Veeraswamy is still open at Victory House until early 2027",
+      "numbers": [
+        2027.0
+      ],
+      "entities": [
+        "Victory House"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article states Veeraswamy will remain open until early 2027.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Owner MW Eat is searching for a new West End home; no new location has been announced",
+      "numbers": [],
+      "entities": [
+        "Owner MW Eat",
+        "West End"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions MW Eat is searching for a new location, which is not yet announced.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Veeraswamy is expected to stay open at its original site until early 2027 while owner MW Eat searches for a new West End home.",
+      "numbers": [
+        2027.0
+      ],
+      "entities": [
+        "MW Eat",
+        "West End"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "This claim is directly supported by the article's content.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "THE FALLOUT",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Veeraswamy",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Crown Estate",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Regent Street",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000726,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

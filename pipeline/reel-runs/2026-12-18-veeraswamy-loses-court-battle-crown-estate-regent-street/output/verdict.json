@@ -1,0 +1,40 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "veeraswamy-loses-court-battle-crown-estate-regent-street",
+  "name": "veeraswamy-loses-court-battle-crown-estate-regent-street",
+  "script": "reel-runs/2026-12-18-veeraswamy-loses-court-battle-crown-estate-regent-street/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000726
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-18-veeraswamy-loses-court-battle-crown-estate-regent-street/output/supplementary/provenance.json",
+    "own_images": 3,
+    "extras": {
+      "hero": "regent-street-2011-04-25",
+      "grid": "christmas-tree-on-regent-street-st-james-in"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (MW Eat) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "inline:2"
+    ]
+  },
+  "detail": "only 3 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

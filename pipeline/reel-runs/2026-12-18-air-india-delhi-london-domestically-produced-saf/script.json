@@ -1,0 +1,36 @@
+{
+ "hook_line": "AIR INDIA'S DELHI-LONDON FLIGHT RUNS ON INDIA-MADE GREEN FUEL",
+ "hook_stat": {
+  "big": "1%",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "SAF blend India targets on international flights by 2027"
+ },
+ "stats": [
+  {
+   "big": "2% by 2028",
+   "label": "India's next SAF blending target for international flights"
+  },
+  {
+   "big": "5% by 2030",
+   "label": "India's SAF blending target for international flights"
+  },
+  {
+   "big": "787-9",
+   "label": "Boeing 787-9 Dreamliner operating the Delhi-London Heathrow flight"
+  }
+ ],
+ "diaspora_bullets": [
+  "Delhi-London is one of the busiest corridors for the Indian diaspora",
+  "Nothing changes for passengers - same aircraft, schedule and booking"
+ ],
+ "key_entities": [
+  "Air India",
+  "IndianOil",
+  "Panipat refinery",
+  "Delhi-London"
+ ],
+ "news_summary": "Air India is operating its Delhi-London Heathrow flight AI 2017 on Friday, December 18, with domestically produced sustainable aviation fuel supplied from IndianOil's Panipat refinery, ahead of India's SAF blending targets of 1% by 2027, 2% by 2028 and 5% by 2030.",
+ "payoff": "For travellers on the Delhi-London route, nothing changes - the same aircraft, schedule and booking process apply.",
+ "versus": null,
+ "story_mood": "uplifting"
+}

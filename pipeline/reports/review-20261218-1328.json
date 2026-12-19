@@ -1,0 +1,78 @@
+[
+  {
+    "id": "b2370121-b403-4bf9-ac69-002182bfae92",
+    "headline": "Claude Learns to Talk in Tamil, Telugu, Marathi, Kannada and Urdu",
+    "slug": "claude-voice-mode-tamil-telugu-marathi-kannada-urdu",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the availability of the new features by specifying the exact timeline for when they will be fully rolled out from beta status, as well as any potential limitations during the beta phase.",
+        "Include specific details about the subscription plans (Pro, Max, Ultra) that offer the live translation and Quick Write features, such as pricing or eligibility criteria, to provide readers with actionable information.",
+        "Provide a brief context or background on Anthropic and its significance in the AI landscape to enhance reader understanding of the company's role and the importance of this language expansion.",
+        "Ensure that the statement from Irina Ghose is clearly attributed to a specific source or press release to enhance credibility."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet or official announcement from Anthropic regarding this language expansion to provide readers with direct access to the source of the information."
+      ]
+    }
+  },
+  {
+    "id": "50a4a1fa-9697-45c1-8712-400bafa651f6",
+    "headline": "Gold Heads for Second Weekly Fall as Traders Price More Fed Rate Hikes",
+    "slug": "gold-second-weekly-fall-fed-rate-hike-expectations",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for the expected rate hike in January by providing specific dates or context regarding when the decision will be made and its potential impact on gold prices.",
+        "Include more detailed statistics or context about the recent gold exports to India, such as historical comparisons or implications for the market, to enhance completeness.",
+        "Ensure that all statistics and quotes are accurately attributed to their sources, particularly the mention of the CME's FedWatch Tool and the comments from Cleveland Fed President Beth Hammack, to improve accuracy and attribution."
+      ],
+      "embed_opportunities": [
+        "Embed the official CME FedWatch Tool link for readers to directly access the probability of rate hikes.",
+        "Embed a relevant tweet from the Federal Reserve or a financial news outlet summarizing the rate hike expectations to provide additional context."
+      ]
+    }
+  },
+  {
+    "id": "563a0d93-0626-4fe5-96dd-936279b877fb",
+    "headline": "Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline",
+    "slug": "indian-army-pratham-ai-offline-model-neuralix",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the significance of the Rs 50 crore investment by providing a comparison to similar projects or budgets in the defense sector to give readers context on the scale of this initiative.",
+        "Include a brief explanation of the implications of using an offline AI model for military applications, such as potential security benefits or limitations, to enhance reader understanding.",
+        "Add a quote from a relevant official or expert to provide authoritative insight into the importance of PRATHAM and its expected impact on military operations."
+      ],
+      "embed_opportunities": [
+        "Embed a video of President Droupadi Murmu's inauguration speech or the launch event to provide visual context and enhance engagement."
+      ]
+    }
+  },
+  {
+    "id": "aeeaccd3-ddff-4bf1-801a-4bf47a5b5efc",
+    "headline": "India Aims to Export Green Jet Fuel as First SAF Flight Reaches London",
+    "slug": "india-saf-export-ambition-air-india-london-green-fuel",
+    "category": "travel",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for India's SAF export ambitions. While the article mentions blending targets for 2027, 2028, and 2030, it would be beneficial to specify when the export strategy will be fully operational or when the first exports are expected to begin.",
+        "Provide more context on the significance of the SAF flight and its implications for the aviation industry. For example, include details on how this flight compares to other global efforts in SAF adoption or any potential environmental impacts.",
+        "Include specific figures or projections regarding the economic impact of becoming a global SAF supplier, such as estimated revenue or market size, to give readers a clearer picture of what this means for India's economy."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the Ministry of Petroleum and Natural Gas or Air India announcing the successful SAF flight and the export strategy to enhance credibility and provide real-time updates."
+      ]
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "qantas-suspend-sydney-bengaluru-nonstop-seasonal-2027",
+  "name": "qantas-suspend-sydney-bengaluru-nonstop-seasonal-2027",
+  "script": "reel-runs/2026-12-18-qantas-suspend-sydney-bengaluru-nonstop-seasonal-2027/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000714
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-18-qantas-suspend-sydney-bengaluru-nonstop-seasonal-2027/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "213ai-air-india-boeing-747-437-vt-esn-lhr-13",
+      "hero": "a-photo-of-a-city-scene-in-bengaluru",
+      "grid": "aerial-view-of-bangalore-in-2011-18",
+      "diaspora": "boeing-777-337er-air-india-vt-alk"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "no concept/policy signal \u2014 not a stock story"
+  },
+  "distinct_images": {
+    "usable": 5,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:213ai-air-india-boeing-747-437-vt-esn-lhr-13",
+      "extra:a-photo-of-a-city-scene-in-bengaluru",
+      "extra:aerial-view-of-bangalore-in-2011-18",
+      "extra:boeing-777-337er-air-india-vt-alk"
+    ]
+  },
+  "detail": "only 5 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

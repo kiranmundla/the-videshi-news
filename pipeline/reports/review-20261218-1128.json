@@ -1,0 +1,19 @@
+[
+  {
+    "id": "844cdfd0-89af-4de9-a6f1-9f982f8da6fd",
+    "headline": "Adhure Hum Adhure Tum \u2013 Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada Tra",
+    "slug": "adhure-hum-adhure-tum-imran-khan-bhumi-satish-pednekkar-gurfateh-pirza",
+    "category": "entertainment",
+    "structural_issues": [
+      "All 1 embed(s) placed in the bottom 30% \u2014 move higher for engagement"
+    ],
+    "llm_review": {
+      "quality_score": 8,
+      "suggestions": [
+        "Ensure the headline follows the correct format: 'Film Teaser/Trailer Out'. It should be 'Adhure Hum Adhure Tum Trailer Out' instead of including the cast names.",
+        "Clarify the release date in the body to avoid confusion, as it currently states both the trailer drop date and the film release date."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]
