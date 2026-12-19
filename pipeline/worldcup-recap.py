@@ -604,18 +604,20 @@ def fetch_stadium_image(venue_name, city):
 
 
 def call_openai_match(system_prompt, user_prompt, max_tokens=2500):
-    """Call OpenAI GPT-4o for match article generation. Returns parsed JSON or None."""
+    """Call OpenAI GPT-6-luna for match article generation. Returns parsed JSON or None."""
     if not OPENAI_KEY:
         print("   ⚠ No OPENAI_API_KEY found, falling back to template")
         return None
     payload = {
-        "model": "gpt-4o",
+        # Migrated 2026-12-19 gpt-4o -> gpt-6-luna (gpt-4o retires 2027-01-14).
+        # Luna: no temperature, max_completion_tokens covers reasoning+output (3x).
+        "model": "gpt-6-luna",
         "messages": [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_prompt}
         ],
-        "max_tokens": max_tokens,
-        "temperature": 0.7,
+        "max_completion_tokens": max_tokens * 3,
+        "reasoning_effort": "low",
         "response_format": {"type": "json_object"}
     }
     try:
@@ -748,7 +750,7 @@ def generate_match_article(match, all_data):
         f"Write 600-800 words minimum."
     )
 
-    print(f"   🤖 Generating article with GPT-4o...")
+    print(f"   🤖 Generating article with GPT-6-luna...")
     gpt_result = call_openai_match(system_prompt, user_prompt)
 
     if gpt_result and gpt_result.get("body"):

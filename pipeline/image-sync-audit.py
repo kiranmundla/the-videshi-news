@@ -2,7 +2,7 @@
 """
 image-sync-audit.py — Detect articles whose HERO image does not match the story.
 
-Uses GPT-4o vision to look at each recent article's hero image and judge whether
+Uses GPT-6-luna vision to look at each recent article's hero image and judge whether
 it plausibly belongs to the headline/subject. Flags clear mismatches (e.g. a band
 photo on a shipping story, a wrong-person photo, a generic stock image that
 contradicts the subject).
@@ -111,7 +111,9 @@ def judge(article, b64, mime):
         caption=article.get('image_caption', '') or '(none)',
     )
     payload = {
-        "model": "gpt-4o",
+        # Migrated 2026-12-19 gpt-4o -> gpt-6-luna (vision verified live).
+        # Luna: no temperature, max_completion_tokens covers reasoning+output.
+        "model": "gpt-6-luna",
         "messages": [{
             "role": "user",
             "content": [
@@ -119,8 +121,8 @@ def judge(article, b64, mime):
                 {"type": "image_url", "image_url": {"url": f"data:{mime};base64,{b64}", "detail": "low"}},
             ],
         }],
-        "max_tokens": 150,
-        "temperature": 0,
+        "max_completion_tokens": 450,
+        "reasoning_effort": "low",
         "response_format": {"type": "json_object"},
     }
     for attempt in range(3):

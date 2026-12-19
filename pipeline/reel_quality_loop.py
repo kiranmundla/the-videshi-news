@@ -230,12 +230,14 @@ Return JSON only:
         "https://api.openai.com/v1/chat/completions",
         headers={"Authorization": f"Bearer {OPENAI_KEY}", "Content-Type": "application/json"},
         json={
-            "model": "gpt-4o",
+            # Migrated 2026-12-19 gpt-4o -> gpt-6-luna (vision verified live).
+            # Luna: no temperature, max_completion_tokens covers reasoning+output.
+            "model": "gpt-6-luna",
             "messages": messages,
-            "temperature": 0.2,
-            "max_tokens": 800,
+            "max_completion_tokens": 2400,
+            "reasoning_effort": "low",
         },
-        timeout=45
+        timeout=90
     )
 
     if r.status_code != 200:

@@ -112,8 +112,10 @@ Return JSON only:
 
     print(f"📝 Planning {num_slides} carousel slides...", flush=True)
     r = requests.post(RESP_URL, headers=RESP_HEADERS, json={
-        "model": "gpt-4o",
+        # Migrated 2026-12-19 gpt-4o -> gpt-6-luna (gpt-4o retires 2027-01-14).
+        "model": "gpt-6-luna",
         "input": prompt,
+        "reasoning": {"effort": "low"},
     }, timeout=120)
     r.raise_for_status()
     resp = r.json()
@@ -166,7 +168,9 @@ def generate_slides(plan, prev_id, output_dir):
 
         try:
             r = requests.post(RESP_URL, headers=RESP_HEADERS, json={
-                "model": "gpt-4o",
+                # Migrated 2026-12-19 gpt-4o -> gpt-6-luna; image_generation
+                # tool verified working on luna 2026-12-19.
+                "model": "gpt-6-luna",
                 "input": gen_prompt,
                 "previous_response_id": prev_id,
                 "tools": [{"type": "image_generation", "size": "1024x1536",

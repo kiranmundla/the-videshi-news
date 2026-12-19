@@ -52,7 +52,7 @@ def _download_image(url, timeout=15):
 
 
 def _vision_evaluate(img_b64, article_headline, img_source="hero"):
-    """Ask GPT-4o to evaluate image quality and relevance for reel use.
+    """Ask GPT-6-luna to evaluate image quality and relevance for reel use.
     
     Returns dict: {tier: DIRECT|BLEND|SKIP, description: str, reason: str}
     """
@@ -64,9 +64,11 @@ def _vision_evaluate(img_b64, article_headline, img_source="hero"):
                 "Content-Type": "application/json"
             },
             json={
-                "model": "gpt-4o",
-                "max_tokens": 200,
-                "temperature": 0,
+                # Migrated 2026-12-19 gpt-4o -> gpt-6-luna (vision verified live).
+                # Luna: no temperature, max_completion_tokens covers reasoning+output.
+                "model": "gpt-6-luna",
+                "max_completion_tokens": 600,
+                "reasoning_effort": "low",
                 "response_format": {"type": "json_object"},
                 "messages": [
                     {"role": "system", "content": (
@@ -86,7 +88,7 @@ def _vision_evaluate(img_b64, article_headline, img_source="hero"):
                     ]}
                 ]
             },
-            timeout=30
+            timeout=60
         )
         if r.status_code == 200:
             content = r.json()["choices"][0]["message"]["content"]

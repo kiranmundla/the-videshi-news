@@ -88,12 +88,14 @@ Return ONLY valid JSON (no markdown fences):
         "https://api.openai.com/v1/chat/completions",
         headers={"Authorization": f"Bearer {OPENAI_KEY}", "Content-Type": "application/json"},
         json={
-            "model": "gpt-4o",
+            # Migrated 2026-12-19 gpt-4o -> gpt-6-luna (gpt-4o retires 2027-01-14).
+            # Luna: no temperature, max_completion_tokens covers reasoning+output.
+            "model": "gpt-6-luna",
             "messages": [{"role": "user", "content": prompt}],
-            "temperature": 0.7,
-            "max_tokens": 500,
+            "max_completion_tokens": 1500,
+            "reasoning_effort": "low",
         },
-        timeout=30,
+        timeout=60,
     )
     if r.status_code != 200:
         print(f"  ❌ Segmented script generation failed: {r.status_code}")
