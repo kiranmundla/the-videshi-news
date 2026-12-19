@@ -1499,5 +1499,31 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "2h8R0aI1zX4",
+    "article_slug": "lawmakers-propose-higher-visa-quotas-green-card-backlogs",
+    "article_id": "2128db21-f8c9-4683-9bcc-83fdeaed36bd",
+    "title": "Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs #Shorts #H1B",
+    "privacy": "public",
+    "uploaded_at": "2026-12-19T11:17:36.544338+00:00",
+    "video_path": "reel-runs/2026-12-19-lawmakers-propose-higher-visa-quotas-green-card-backlogs/output2/lawmakers-propose-higher-visa-quotas-green-card-backlogs.mp4",
+    "video_sha256": "71d2d7227d4df995cecc7980c9b2f6d3cb708f1bd6235d5e5ba2c1c69f46a347",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "5t0gwzk-3fY",
+    "article_slug": "uidai-deactivates-3-crore-aadhaar-deceased",
+    "article_id": "577e785b-971c-477b-8184-4697c055d0c9",
+    "title": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased People #Shorts #News",
+    "privacy": "public",
+    "uploaded_at": "2026-12-19T17:15:44.918477+00:00",
+    "video_path": "reel-runs/2026-12-19-uidai-deactivates-3-crore-aadhaar-deceased/output/uidai-deactivates-3-crore-aadhaar-deceased.mp4",
+    "video_sha256": "e83bdbc1d53d6dc23068de92eaddc260d745701a9da70e9eb687f4f6d8e6d38b",
+    "factcheck_verdict": "pass",
+    "qa_score": 9.5,
+    "publisher": "reel_publish.py"
   }
 ]

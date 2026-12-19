@@ -1,0 +1,84 @@
+[
+  {
+    "id": "71460405-5b87-4319-b2e1-64c73d3ea7c7",
+    "headline": "Harvard Foreign Student Ban Appeal Dismissed as Moot, Injunction Stays for Now",
+    "slug": "harvard-foreign-student-ban-appeal-dismissed-moot",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying the dates of the original proclamation and the injunction more clearly. For example, mention the exact date when Proclamation 10948 was issued and when the preliminary injunction was granted.",
+        "Include a brief explanation of the implications of the court's decision for current and prospective international students at Harvard, such as how this affects their visa applications or status.",
+        "Provide more context on the legal framework surrounding the case, particularly the significance of the 8 U.S.C. 1182(f) and 1185(a) provisions mentioned, to help readers understand the legal implications of the ruling."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the First Circuit Court of Appeals or a relevant legal expert summarizing the court's decision for additional context."
+      ]
+    }
+  },
+  {
+    "id": "bffbddde-2258-4d2f-9a61-bc584e91b000",
+    "headline": "Fisherman's Son Athul Wins Khelo India 100m Gold on an Injured Hamstring",
+    "slug": "athul-tm-khelo-india-100m-gold-sanju-samson-foundation",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The 17-year-old Kerala sprinter won the 100m gold in 10.74 seconds despite a ham\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying when the hamstring injury occurred during the heats and how it impacted Athul's performance in the final. This will provide readers with a clearer understanding of the circumstances surrounding his victory.",
+        "Include a direct quote from Athul about his feelings during the race or the significance of winning the gold medal. This would add a personal touch and enhance the emotional impact of the story.",
+        "Provide more context about the Khelo India Youth Games, such as its significance in Indian sports, the level of competition, and how Athul's performance compares to other athletes. This will help readers understand the importance of his achievement.",
+        "Correct the redundancy in mentioning the support from the Sanju Samson Foundation multiple times. Streamlining this information will improve clarity and readability."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the Khelo India Youth Games official account announcing Athul's victory or celebrating his achievement, which would provide readers with real-time updates and enhance engagement."
+      ]
+    }
+  },
+  {
+    "id": "577e785b-971c-477b-8184-4697c055d0c9",
+    "headline": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased People",
+    "slug": "uidai-deactivates-3-crore-aadhaar-deceased",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'UIDAI said it has deactivated more than 3 crore Aadhaar numbers belonging to dec\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of the deactivation process. Include specific dates or a timeline of when the deactivation of the 3 crore Aadhaar numbers began and how it relates to previous deactivations mentioned in the article.",
+        "Provide a more detailed explanation of the process for families to report a death on the myAadhaar portal. Include any deadlines or specific steps they need to follow to ensure their deceased family member's Aadhaar number is deactivated.",
+        "Add a quote from a UIDAI official or a relevant expert to provide authoritative context and enhance the credibility of the information presented.",
+        "Include statistics or data on how many Aadhaar numbers have been deactivated in previous years to give readers a better understanding of the scale and importance of this ongoing effort."
+      ],
+      "embed_opportunities": [
+        "Embed the official UIDAI tweet or statement regarding the deactivation of Aadhaar numbers to provide readers with direct access to the source of the information."
+      ]
+    }
+  },
+  {
+    "id": "2128db21-f8c9-4683-9bcc-83fdeaed36bd",
+    "headline": "Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs",
+    "slug": "lawmakers-propose-higher-visa-quotas-green-card-backlogs",
+    "category": "immigration",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Three Democratic caucus chairs proposed higher visa quotas and an end to green c\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the specific numbers or percentages related to the proposed higher visa quotas and the elimination of green card backlogs, as this information is crucial for understanding the impact of the proposal.",
+        "Provide a timeline for when these proposals are expected to be discussed or voted on in Congress, as this would give readers a clearer sense of urgency and relevance.",
+        "Include direct quotes from the lawmakers or relevant stakeholders to enhance attribution and provide a more personal touch to the reporting."
+      ],
+      "embed_opportunities": [
+        "Embed the official tweet or statement from the lawmakers regarding the immigration agenda to provide readers with direct access to the source of the information."
+      ]
+    }
+  }
+]

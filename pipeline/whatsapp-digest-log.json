@@ -668,5 +668,15 @@
     "quick_hit_count": 5,
     "deadline_count": 1,
     "chars": 2484
+  },
+  {
+    "type": "whatsapp-digest",
+    "sent_at": "2026-12-19T15:12:58.621312+00:00Z",
+    "subject": "WhatsApp digest \u2014 Dec 19 (ready to paste)",
+    "sent_to": "editor@thevideshi.com",
+    "top_story_slug": "us-visa-integrity-units-recheck-approved-immigrant-visas",
+    "quick_hit_count": 5,
+    "deadline_count": 1,
+    "chars": 2581
   }
 ]

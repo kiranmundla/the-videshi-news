@@ -1,0 +1,168 @@
+{
+  "quote_present": true,
+  "verbatim_quote": true,
+  "speaker_grounded": true,
+  "role_grounded": true,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "lawmakers-propose-higher-visa-quotas-green-card-backlogs",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs",
+        "numbers": [],
+        "entities": [
+          "Lawmakers Propose Higher Visa Quotas",
+          "Green Card Backlogs"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states lawmakers propose higher visa quotas and ending green card backlogs.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "Three Democratic caucus chairs unveiled a five-point immigration agenda for the incoming Congress on December 17. It proposes easier permanent residence for temporary workers, but states no new visa numbers.",
+        "numbers": [
+          17.0
+        ],
+        "entities": [
+          "Three Democratic"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the agenda's unveiling and mentions no new visa numbers.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "Three Democratic caucus chairs unveiled a five-point immigration agenda on December 17 for the incoming 120th Congress",
+        "numbers": [
+          17.0,
+          120.0
+        ],
+        "entities": [
+          "Three Democratic"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states this exact information about the caucus chairs and the date.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "At least 140,000 employment-based immigrant visas are available worldwide each year, with a general per-country limit of seven per cent",
+        "numbers": [
+          140000.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article provides this exact statistic regarding employment-based immigrant visas.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "The lawmakers did not specify how many additional visas they would seek, and they did not propose any specific increase in the annual H-1B visa quota",
+        "numbers": [
+          1.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article explicitly states that no specific increase in H-1B visas was proposed.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "diaspora_bullets[0]",
+        "text": "Grace Meng, Yvette Clarke and Adriano Espaillat",
+        "numbers": [],
+        "entities": [
+          "Grace Meng",
+          "Yvette Clarke",
+          "Adriano Espaillat"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article names these three lawmakers as the caucus chairs.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "diaspora_bullets[1]",
+        "text": "Democratic caucus chairs, in a joint statement",
+        "numbers": [],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article mentions the lawmakers made a joint statement.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs",
+        "numbers": [],
+        "entities": [
+          "Lawmakers Propose Higher Visa Quotas",
+          "Green Card Backlogs"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This claim is identical to the first claim, which is supported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000546,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

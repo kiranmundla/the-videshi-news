@@ -1,0 +1,268 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "lawmakers-propose-higher-visa-quotas-green-card-backlogs",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "LAWMAKERS PROPOSE HIGHER VISA QUOTAS AND AN END TO GREEN CARD BACKLOGS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states lawmakers propose higher visa quotas and ending green card backlogs.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Three Democratic caucus chairs \u2014 Grace Meng, Yvette Clarke and Adriano Espaillat \u2014 unveiled a five-point immigration agenda on December 17 for the incoming 120th Congress, calling for higher visa quotas and an end to green card backlogs.",
+      "numbers": [
+        17.0,
+        120.0
+      ],
+      "entities": [
+        "Three Democratic",
+        "Grace Meng",
+        "Yvette Clarke",
+        "Adriano Espaillat"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the three chairs unveiled the agenda on December 17.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "140,000",
+      "numbers": [
+        140000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions at least 140,000 employment-based immigrant visas available each year.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Employment-based immigrant visas available worldwide each year under existing law",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the number of employment-based immigrant visas available each year.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "5-point",
+      "numbers": [
+        5.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article refers to a five-point immigration agenda.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Immigration agenda unveiled by three Democratic caucus chairs on December 17",
+      "numbers": [
+        17.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the agenda was unveiled by the three chairs on December 17.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "7%",
+      "numbers": [
+        7.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions the general per-country limit is seven percent.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "General per-country limit of the combined family-sponsored and employment-based preference limits",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article explains the per-country limit related to visa preferences.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "1990",
+      "numbers": [
+        1990.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          1990
+        ]
+      },
+      "llm_reason": "The article states the current visa limits were set in 1990.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Year the current visa limits were set, per the lawmakers' joint statement",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the year the visa limits were established.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Indian H-1B workers waiting in employment-based green card queues are among those the proposed quota and backlog measures are aimed at",
+      "numbers": [
+        1.0
+      ],
+      "entities": [
+        "Indian H-1B"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article indicates the proposals are relevant for Indian H-1B workers.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The agenda also seeks a path to retain international students and pathways for entrepreneurs",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions the agenda seeks to retain international students and entrepreneurs.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Nothing changes yet for Indian H-1B workers: this is a proposal for the Congress that begins in January, with no specific increase to visa numbers or the H-1B cap stated.",
+      "numbers": [
+        1.0
+      ],
+      "entities": [
+        "Indian H-1B"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states no changes for Indian H-1B workers and no specific visa number increase.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Grace Meng",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Yvette Clarke",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Adriano Espaillat",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "H-1B",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000731,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

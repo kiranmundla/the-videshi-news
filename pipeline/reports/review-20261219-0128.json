@@ -1,0 +1,85 @@
+[
+  {
+    "id": "4ca2c453-5e6b-4646-8d8d-e0f1e2e3dd4c",
+    "headline": "Supreme Court Upholds Sambhal Mosque Survey Order, Leaves Main Suit to Trial Cou",
+    "slug": "supreme-court-upholds-sambhal-mosque-survey-order",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Supreme Court upheld the trial court order appointing an Advocate Commission\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by explicitly stating the dates of the trial court's order and the appeals, as well as the significance of the December 18, 2026 ruling in relation to those dates. This will help readers understand the progression of the case more clearly.",
+        "Include a brief explanation of the Places of Worship Act, 1991, and its relevance to the current case. This context is crucial for readers unfamiliar with the legal implications of the dispute.",
+        "Ensure that the article maintains a consistent structure by separating the court's decision and its implications into distinct sections. This will enhance readability and allow readers to grasp the key points more easily."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from the Supreme Court or a legal expert summarizing the ruling for immediate context and credibility."
+      ]
+    }
+  },
+  {
+    "id": "19c354e4-be17-4610-b593-85ba4b82fc28",
+    "headline": "California Student Wins Congressional App Challenge With Voice AI That Limits It",
+    "slug": "akshobh-karthik-voiceshield-congressional-app-challenge",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline by specifying the date when the Congressional App Challenge took place, as the current mention of the win being announced on December 7, 2026, may confuse readers about the competition's timeline.",
+        "Provide more details about the app's functionality, such as specific examples of smart-home devices that VoiceShield can control, to enhance reader understanding of its practical applications.",
+        "Include a quote from Congressman Ted Lieu or Akshobh Karthik to add a personal touch and provide insight into the significance of the win and the app's potential impact.",
+        "Correct the year mentioned in the headline and body; it states '2026' when it should be '2023' to reflect the current year accurately."
+      ],
+      "embed_opportunities": [
+        "Embed the official announcement or tweet from Congressman Ted Lieu's office regarding the Congressional App Challenge and Karthik's win to provide readers with direct access to the source."
+      ]
+    }
+  },
+  {
+    "id": "cd634523-816b-48c4-8264-dbf828bf30f4",
+    "headline": "Approved Immigrant Visas Now Face a Second Review by US Units in Europe",
+    "slug": "visa-integrity-units-europe-second-review-approved-immigrant-visas",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of the implementation of the Visa Integrity Units. Include specific dates when the units were established and when the first reviews began, as this information is crucial for readers to understand the context and urgency of the changes.",
+        "Provide specific examples of how the public-charge questions will affect applicants. For instance, include details on what constitutes reliance on government support and how this might impact visa approvals.",
+        "Include a brief explanation of what 'additional adjudication review' entails. Readers would benefit from understanding what this process involves and how it differs from the previous system.",
+        "Ensure that the article clearly states the implications of this new review process for applicants, such as potential delays in visa issuance and how applicants can prepare for this additional review."
+      ],
+      "embed_opportunities": [
+        "Embed the official USCIS announcement or relevant tweet regarding the establishment of the Visa Integrity Units to provide readers with direct access to primary sources."
+      ]
+    }
+  },
+  {
+    "id": "9c2aee0f-7b26-45c5-ab77-adc456946bf7",
+    "headline": "FDA Approves Galleri, the First Blood Test That Screens for Many Cancers at Once",
+    "slug": "fda-approves-galleri-first-multi-cancer-blood-test",
+    "category": "lifestyle-health",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The FDA approved Galleri on December 15, 2026, as the first multi-cancer detecti\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the significance of the 35% detection rate by providing context on how this compares to traditional cancer screening methods. This will help readers understand the effectiveness of Galleri.",
+        "Include specific eligibility criteria for the test beyond age and current health status, such as any necessary medical history or risk factors that might affect a person's ability to get the test.",
+        "Add a timeline for when the test will be widely available to the public and any potential insurance coverage details, as this information is crucial for readers considering the test.",
+        "Correct the date of FDA approval mentioned in the article; it states December 15, 2026, which is in the future. Ensure that the approval date is accurate and reflects the current timeline."
+      ],
+      "embed_opportunities": [
+        "Embed the official FDA announcement or tweet regarding the approval of Galleri to provide readers with direct access to the source of the information."
+      ]
+    }
+  }
+]

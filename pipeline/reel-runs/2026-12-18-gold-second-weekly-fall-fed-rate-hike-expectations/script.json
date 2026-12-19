@@ -1,0 +1,35 @@
+{
+ "hook_line": "GOLD HEADS FOR A SECOND WEEKLY FALL",
+ "hook_stat": {
+  "big": "$3,672.29",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Spot gold per ounce by 0436 GMT on Friday, down 0.6 percent"
+ },
+ "stats": [
+  {
+   "big": "84%",
+   "label": "Chance traders give a US rate hike in January, according to CME's FedWatch Tool"
+  },
+  {
+   "big": "4.00%-4.25%",
+   "label": "Federal Reserve benchmark rate after last week's quarter-point rise"
+  },
+  {
+   "big": "125.8",
+   "label": "Metric tons of Swiss gold exports in November, up 16 percent"
+  }
+ ],
+ "diaspora_bullets": [
+  "Swiss gold shipments to India jumped to their highest level in 13 months in November",
+  "Higher interest rates diminish the appeal of the non-yielding metal, increasing returns on interest-bearing assets"
+ ],
+ "key_entities": [
+  "gold",
+  "Federal Reserve",
+  "CME FedWatch Tool"
+ ],
+ "news_summary": "Spot gold fell 0.6 percent to $3,672.29 an ounce on Friday, heading for a second consecutive weekly decline as persistent inflation fuelled expectations of further Federal Reserve rate hikes.",
+ "payoff": "Gold is considered a hedge against inflation, but higher interest rates diminish the appeal of the non-yielding metal.",
+ "versus": "",
+ "story_mood": "tense"
+}

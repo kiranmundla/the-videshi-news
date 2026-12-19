@@ -39855,6 +39855,82 @@
    "resolved_confidence": "medium",
    "resolved_context": "US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objections   <div class=\"key-takeaways\"><ul><li>The State Department formally notified Congress on Friday of 13 arms sales cases to four countries totalling $7.75 billion, nearly $7 billion of it for Israel, according to State Department documents reported by The New York Times and <a href=\"https://www.reuters.com/legal/gover",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objections   <div class=\"key-takeaways\"><ul><li>The State Department formally notified Congress on Friday of 13 arms sales case'; description: Palestinian territory on the western bank of the Jordan River, occupied by Israel"
+  },
+  {
+   "name": "Navya Naveli Nanda",
+   "aliases": [
+    "Navya Naveli Nanda",
+    "Navya"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q56701844",
+   "p18_file": "Navya-Naveli-Nanda-snapped-at-Sanjay-Kapoor’s-house-in-Juhu-3.jpg",
+   "p18_quality": 480,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Navya Naveli Nanda Graduates in IIM Ahmedabad's First Blended MBA Batch   <div class=\"key-takeaways\"><ul>\n<li>Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad's first MBA-BPGP batch, a two-year blended programme for working professionals that she joined in 2024.</li>\n<li>IIM Ahmedabad conferred degrees and diplomas on 181 graduates in all on December 19, including 45 from its ePGD-A",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Navya Naveli Nanda Graduates in IIM Ahmedabad\\'s First Blended MBA Batch   <div class=\"key-takeaways\"><ul>\\n<li>Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad\\'s first MBA-BPGP batch, a '; description: daughter of Shweta Bachchan Nanda"
+  },
+  {
+   "name": "Indian Institute of Management Ahmedabad",
+   "aliases": [
+    "IIM Ahmedabad",
+    "Indian Institute of Management Ahmedabad",
+    "IIMA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q46027",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Navya Naveli Nanda Graduates in IIM Ahmedabad's First Blended MBA Batch   <div class=\"key-takeaways\"><ul>\n<li>Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad's first MBA-BPGP batch, a two-year blended programme for working professionals that she joined in 2024.</li>\n<li>IIM Ahmedabad conferred degrees and diplomas on 181 graduates in all on December 19, including 45 from its ePGD-A",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Navya Naveli Nanda Graduates in IIM Ahmedabad\\'s First Blended MBA Batch   <div class=\"key-takeaways\"><ul>\\n<li>Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad\\'s first MBA-BPGP batch, a '; description: business school in India"
+  },
+  {
+   "name": "Jaya Bachchan",
+   "aliases": [
+    "Jaya Bachchan",
+    "Jaya Bhaduri Bachchan"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q464932",
+   "p18_file": "Jaya B Big B’s birthday.jpg",
+   "p18_quality": 582,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Navya Naveli Nanda Graduates in IIM Ahmedabad's First Blended MBA Batch   <div class=\"key-takeaways\"><ul>\n<li>Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad's first MBA-BPGP batch, a two-year blended programme for working professionals that she joined in 2024.</li>\n<li>IIM Ahmedabad conferred degrees and diplomas on 181 graduates in all on December 19, including 45 from its ePGD-A",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Navya Naveli Nanda Graduates in IIM Ahmedabad\\'s First Blended MBA Batch   <div class=\"key-takeaways\"><ul>\\n<li>Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad\\'s first MBA-BPGP batch, a '; description: Indian politician and actress"
+  },
+  {
+   "name": "Mrinank Sharma",
+   "aliases": [
+    "Mrinank Sharma"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q104479142",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Former Researchers Allege OpenAI and Anthropic Bent Safety Rules to Win, Lawsuit Filings Say   <div class=\"key-takeaways\"><ul>\n<li>Four state attorneys general have sued major AI companies, backed by sworn declarations from more than a dozen practitioners and researchers, NPR reported.</li>\n<li>Former Anthropic safeguards researcher Mrinank Sharma alleged the company relaxed part of its model-secu",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Former Researchers Allege OpenAI and Anthropic Bent Safety Rules to Win, Lawsuit Filings Say   <div class=\"key-takeaways\"><ul>\\n<li>Four state attorneys general have sued major AI companies, backed by '; description: AI safety researcher at Anthropic"
   }
  ]
 }

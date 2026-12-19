@@ -1,0 +1,16 @@
+{
+  "kind": "carousel",
+  "article_slug": "lawmakers-propose-higher-visa-quotas-green-card-backlogs",
+  "status": "held",
+  "stage": "render_fit",
+  "factcheck": {
+    "verdict": "pass",
+    "quote_present": true,
+    "verbatim_quote": true,
+    "speaker_grounded": true,
+    "role_grounded": true,
+    "eyebrow_is_category": true,
+    "llm_cost_usd": 0.000546
+  },
+  "detail": "inter cannot fit 'Three Democratic caucus chairs unveiled a five-point immigration agenda for the incoming Congress on December 17. It proposes easier permanent residence for temporary workers, but states no new visa numbers.'"
+}

@@ -1,0 +1,110 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "gold-second-weekly-fall-fed-rate-hike-expectations",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "gold",
+    "Federal Reserve",
+    "CME FedWatch Tool",
+    "Traders",
+    "Markets Finance",
+    "CME's FedWatch Tool"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'gold' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'CME FedWatch Tool' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Traders' named 'Traders: The Intergalactic Trading Game', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "category label: 'Markets Finance' is this article's category name, not a picture subject"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: \"CME's FedWatch Tool\" has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 04.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 05.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 06.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 07.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen 03.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester 01.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Janet Yellen 22.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "blocklist: this file is on the entity's corpus blocklist \u2014 proven wrong for 'Federal Reserve' in a prior run"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Janet Yellen 23.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "blocklist: this file is on the entity's corpus blocklist \u2014 proven wrong for 'Federal Reserve' in a prior run"
+    }
+  ],
+  "extras": []
+}

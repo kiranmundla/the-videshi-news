@@ -1,0 +1,115 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "lawmakers-propose-higher-visa-quotas-green-card-backlogs",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Grace Meng",
+    "Yvette Clarke",
+    "Adriano Espaillat",
+    "H-1B",
+    "Green Card Backlogs",
+    "Registry Act"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'H-1B' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Green Card Backlogs' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Registry Act' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Grace Meng Official Congressional Photo.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q5591303)",
+      "verdict": "USED (news)",
+      "reason": "2832x4256, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:APAICS 2025 Ceremonial Swearing-In.jpg",
+      "route": "identity \u2014 depicts (P180=Q5591303)",
+      "verdict": "rejected",
+      "reason": "identity: depicts (P180) file for a person whose own title/description/categories never name 'Grace Meng' (or a known alias) \u2014 a depicts statement alone is not identity (polluted Commons structured data: the Mount Charleston trail file 'depicts' Mukesh Ambani); fail closed"
+    },
+    {
+      "candidate": "File:Congressional Delegation visit (9668492245).jpg",
+      "route": "identity \u2014 depicts (P180=Q5591303)",
+      "verdict": "accepted",
+      "reason": "1840x1224, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2026 Official Portrait of Rep. Clarke (D-NY).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q461679)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Bilateral Meeting with the US Congressional Delegation visiting CARICOM (July 6, 2023) (53026314047).jpg",
+      "route": "identity \u2014 depicts (P180=Q461679)",
+      "verdict": "accepted",
+      "reason": "2048x1152, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Bilateral Meeting with the US Congressional Delegation visiting CARICOM (July 6, 2023) (53027383378).jpg",
+      "route": "identity \u2014 depicts (P180=Q461679)",
+      "verdict": "accepted",
+      "reason": "2048x1152, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Rep. Adriano Espaillat 117th Official Photo.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q4685569)",
+      "verdict": "accepted",
+      "reason": "3360x4200, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Adriano Espaillat signature.svg",
+      "route": "identity \u2014 depicts (P180=Q4685569)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Rep. Adriano Espaillat on 176 Years of Independence for the Dominican Republic.oga",
+      "route": "identity \u2014 depicts (P180=Q4685569)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (application/ogg)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "grace-meng-official-congressional-photo",
+      "path": "grace-meng-official-congressional-photo.jpg",
+      "size": [
+        2832,
+        4256
+      ],
+      "role": "establishing",
+      "subject": "Official Congressional Photo",
+      "route": "identity \u2014 Wikidata P18 (Q5591303)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Grace_Meng_Official_Congressional_Photo.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Grace_Meng_Official_Congressional_Photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "U.S. House of Representatives",
+      "entity": "Grace Meng",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Grace Meng",
+        "Meng Zhaowen"
+      ]
+    }
+  ]
+}

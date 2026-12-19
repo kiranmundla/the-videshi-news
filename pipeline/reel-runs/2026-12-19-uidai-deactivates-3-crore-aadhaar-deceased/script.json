@@ -1,0 +1,32 @@
+{
+ "hook_line": "UIDAI DEACTIVATES OVER 3 CRORE AADHAAR NUMBERS OF DECEASED PEOPLE",
+ "hook_stat": {
+  "big": "3 CRORE+",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Aadhaar numbers of deceased people deactivated by UIDAI"
+ },
+ "stats": [
+  {
+   "big": "2.5 CRORE+",
+   "label": "Aadhaar numbers of deceased persons had been deactivated by February 4, 2026"
+  },
+  {
+   "big": "NEVER",
+   "label": "An Aadhaar number is never reassigned to another individual"
+  }
+ ],
+ "diaspora_bullets": [
+  "Families can report a death on the myAadhaar portal without visiting a centre, after obtaining a death certificate",
+  "NRI families handling a parent's affairs from abroad should obtain the death certificate first, then use the myAadhaar reporting facility"
+ ],
+ "key_entities": [
+  "UIDAI",
+  "Aadhaar",
+  "myAadhaar",
+  "Registrar General of India"
+ ],
+ "news_summary": "UIDAI has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals, using data from the Registrar General of India, state governments, the Public Distribution System, major banks and the National Social Assistance Programme.",
+ "payoff": "Deactivation is meant to stop identity fraud and unauthorised use of a deceased person's credentials for welfare benefits and services.",
+ "versus": "",
+ "story_mood": "practical"
+}

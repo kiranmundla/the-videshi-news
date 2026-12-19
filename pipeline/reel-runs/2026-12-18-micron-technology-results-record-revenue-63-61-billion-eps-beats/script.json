@@ -1,0 +1,35 @@
+{
+ "hook_line": "MICRON POSTS RECORD REVENUE, EPS BEATS ESTIMATES",
+ "hook_stat": {
+  "big": "$63.61B",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Record fiscal first-quarter revenue, up from $13.64 billion a year earlier"
+ },
+ "stats": [
+  {
+   "big": "$39.93",
+   "label": "Non-GAAP EPS, beating the Zacks consensus estimate of $38.47"
+  },
+  {
+   "big": "87.0%",
+   "label": "Non-GAAP gross margin, up from 56.8 percent a year earlier"
+  },
+  {
+   "big": "$68.0B",
+   "label": "Fiscal second-quarter revenue Micron guided to, plus or minus $1.5 billion"
+  }
+ ],
+ "diaspora_bullets": [
+  "Chairman and CEO Sanjay Mehrotra said Micron delivered record revenue and EPS, both above the high end of its guidance",
+  "Micron is investing in American manufacturing expansion across Idaho, Virginia and New York"
+ ],
+ "key_entities": [
+  "Micron Technology",
+  "Sanjay Mehrotra",
+  "Zacks"
+ ],
+ "news_summary": "Micron Technology reported record fiscal first-quarter 2027 revenue of $63.61 billion for the quarter ended December 3, 2026, and non-GAAP EPS of $39.93 beat the Zacks consensus estimate of $38.47.",
+ "payoff": "Micron expects another record quarter in fiscal Q2, guiding revenue to $68.0 billion.",
+ "versus": "",
+ "story_mood": "celebratory"
+}

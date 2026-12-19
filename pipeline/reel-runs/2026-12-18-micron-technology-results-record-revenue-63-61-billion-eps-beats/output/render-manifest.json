@@ -1,0 +1,403 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "micron-technology-results-record-revenue-63-61-billion-eps-beats",
+ "article_slug": "micron-technology-results-record-revenue-63-61-billion-eps-beats",
+ "article_id": "54018835-c1e1-49fc-94f1-d7d80f6da3e3",
+ "category": "Markets Finance",
+ "video": "reel-runs/2026-12-18-micron-technology-results-record-revenue-63-61-billion-eps-beats/output/micron-technology-results-record-revenue-63-61-billion-eps-beats.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Honeywell_4600g_-_board_1_-_Micron_Technology_48LC2M32B2-8725.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "local_path": "reel-runs/2026-12-18-micron-technology-results-record-revenue-63-61-billion-eps-beats/output/hero.jpg",
+  "width": 4619,
+  "height": 2598,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.079,0.742) damped=(0.289,0.621)",
+  "has_face": false,
+  "box_source": [
+   44,
+   1041,
+   2586,
+   1039
+  ],
+  "box_bg": [
+   -414,
+   769,
+   1911,
+   768
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.289,
+   0.625
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   468
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 357,
+   "block_top": 1223,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1223,
+    930,
+    1580
+   ],
+   "texts": [
+    "Markets Finance",
+    "MICRON POSTS RECORD REVENUE, EPS BEATS ESTIMATES"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "full-bleed",
+    "render_scale": 0.739,
+    "photo_px": [
+     4619,
+     2598
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7390300230946882,
+     "window": [
+      604,
+      0,
+      2065,
+      2598
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 363,
+   "block_top": 1217,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1217,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Micron Technology reported record fiscal first-quarter 2027 revenue of $63.61 billion for the quarter ended December 3, 2026, and non-GAAP EPS of $39.93 beat the Zacks consensus estimate of $38.47."
+   ],
+   "v7": {
+    "image_source": "extra:micron-fab-in-taichung-taiwan",
+    "track": "full-bleed",
+    "render_scale": 0.635,
+    "photo_px": [
+     4032,
+     3024
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6349206349206349,
+     "window": [
+      1143,
+      0,
+      2844,
+      3024
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "The photo has been taken in November 2023",
+     "route": "identity \u2014 Wikidata P18 (Q1197548)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Micron_Fab_in_Taichung%2C_Taiwan.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 4.0",
+     "artist": "Thingreenline4546"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 438,
+   "block_top": 1142,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1142,
+    930,
+    1580
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "$63.61B",
+    "Record fiscal first-quarter revenue, up from $13.64 billion a year earlier"
+   ],
+   "v7": {
+    "image_source": "inline:1",
+    "track": "full-bleed",
+    "render_scale": 0.635,
+    "photo_px": [
+     4032,
+     3024
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6349206349206349,
+     "window": [
+      1143,
+      0,
+      2844,
+      3024
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 784,
+   "block_top": 796,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    796,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "$39.93",
+    "Non-GAAP EPS, beating the Zacks consensus estimate of $38.47",
+    "87.0%",
+    "Non-GAAP gross margin, up from 56.8 percent a year earlier",
+    "$68.0B",
+    "Fiscal second-quarter revenue Micron guided to, plus or minus $1.5 billion"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "full-bleed",
+    "render_scale": 0.739,
+    "photo_px": [
+     4619,
+     2598
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7390300230946882,
+     "window": [
+      604,
+      0,
+      2065,
+      2598
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 456,
+   "block_top": 894,
+   "block_bottom": 1350,
+   "text_bbox": [
+    70,
+    894,
+    930,
+    1350
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Chairman and CEO Sanjay Mehrotra said Micron delivered record revenue and EPS, both above the high end of its guidance",
+    "Micron is investing in American manufacturing expansion across Idaho, Virginia and New York"
+   ],
+   "v7": {
+    "image_source": "extra:micron-ceo-meets-pm-ishiba",
+    "track": "backdrop",
+    "render_scale": 0.321,
+    "photo_px": [
+     2600,
+     1734
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.32076923076923075,
+     "window": [
+      0,
+      0,
+      2600,
+      1458
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.11x \u2014 demoted to backdrop (never upscale)",
+    "provenance": {
+     "subject": "On July 23, 2025, Prime Minister Ishiba received a courtesy call from Mr. Sanjay Mehrotra, Chairman, President, and CEO of Micron Technology, Inc., at the Prime Minister\u2019s Office.",
+     "route": "identity \u2014 depicts (P180=Q20714493)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Micron_CEO_meets_PM_Ishiba.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Micron_CEO_meets_PM_Ishiba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY 4.0",
+     "artist": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8"
+    }
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 385,
+   "block_top": 667,
+   "block_bottom": 1052,
+   "text_bbox": [
+    70,
+    667,
+    930,
+    1052
+   ],
+   "texts": [
+    "The Takeaway",
+    "Micron expects another record quarter in fiscal Q2, guiding revenue to $68.0 billion.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/pixabay-breaking-full.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 142.8,
+ "mp4_bytes": 15528947
+}

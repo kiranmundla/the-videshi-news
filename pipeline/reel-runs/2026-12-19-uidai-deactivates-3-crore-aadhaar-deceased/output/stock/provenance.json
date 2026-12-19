@@ -1,0 +1,72 @@
+{
+  "route": "stock \u2014 Pexels topical scenes, per-beat matched (reels only, 2026-11-11)",
+  "story": "uidai-deactivates-3-crore-aadhaar-deceased",
+  "scenes": [
+    {
+      "path": "stock-37899504.jpg",
+      "size": [
+        7533,
+        5022
+      ],
+      "pexels_id": 37899504,
+      "page": "https://www.pexels.com/photo/majestic-view-of-the-taj-mahal-in-agra-37899504/",
+      "photographer": "Mahmut Y\u0131lmaz",
+      "query": "taj mahal india travel",
+      "beat": "hero",
+      "alt": "A serene and captivating perspective of the iconic Taj Mahal in Agra with reflection in pool.",
+      "sha256": "b12de9ebfba5ca5d8b1460307c131b091de2c72ee8046fee4628702760025ded",
+      "license": "Pexels License (free use); credited in the reel footer"
+    },
+    {
+      "path": "stock-35560504.jpg",
+      "size": [
+        7360,
+        4912
+      ],
+      "pexels_id": 35560504,
+      "page": "https://www.pexels.com/photo/signage-of-general-post-office-in-kolkata-35560504/",
+      "photographer": "Souvik  Dutta",
+      "query": "Registrar General of India landmark",
+      "beat": "grid",
+      "alt": "Historic General Post Office sign in Kolkata, India, with tree branches and colonial architecture.",
+      "sha256": "8383946031c3423e0e2e94684d06eca7072e5b831f3ee90b103c3c4e0425304d",
+      "license": "Pexels License (free use); credited in the reel footer"
+    },
+    {
+      "path": "stock-54380.jpg",
+      "size": [
+        4608,
+        3072
+      ],
+      "pexels_id": 54380,
+      "page": "https://www.pexels.com/photo/people-walking-in-the-hallway-inside-the-building-54380/",
+      "photographer": "Download a pic Donate a buck! ^",
+      "query": "family arriving at airport travel",
+      "beat": "diaspora",
+      "alt": "Travelers with luggage walking through a modern airport hallway with a vintage tone.",
+      "sha256": "907e12c8136e270dcaa29ec92de67952036f91e9f85e11fb481562f509e38d4b",
+      "license": "Pexels License (free use); credited in the reel footer"
+    },
+    {
+      "path": "stock-32261878.jpg",
+      "size": [
+        6720,
+        4480
+      ],
+      "pexels_id": 32261878,
+      "page": "https://www.pexels.com/photo/taj-mahal-under-clear-skies-agra-india-32261878/",
+      "photographer": "urtimud.89",
+      "query": "taj mahal india travel",
+      "beat": "payoff",
+      "alt": "A beautiful view of the Taj Mahal with tourists and reflection in Agra, India.",
+      "sha256": "702ce2b1639820e214772b9dc4db700fb147a06b9a95d7be7c901ebd8f1b02b5",
+      "license": "Pexels License (free use); credited in the reel footer"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "pexels 31519545",
+      "reason": "signage screen: alt text names unrelated locale(s): china, shanghai"
+    }
+  ]
+}

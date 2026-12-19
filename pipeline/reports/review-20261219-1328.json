@@ -1,0 +1,85 @@
+[
+  {
+    "id": "3cdfcecb-e436-45df-abd1-e01045a0e5e0",
+    "headline": "Climate Change Made Record El Ni\u00f1o 6.5 Times More Likely, Study Finds",
+    "slug": "climate-change-super-el-nino-6-5-times-more-likely-study",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of the current El Ni\u00f1o event by specifying the expected peak dates in December-January and the projected persistence until March 2027 more prominently in the article's introduction.",
+        "Include a brief explanation of the implications of the study's findings on global weather patterns or climate policy, providing readers with a clearer understanding of why this information is significant.",
+        "Provide more context on the scientific debate surrounding the study's conclusions by summarizing the opposing views from Nicholas Leach and the WMO earlier in the article to enhance completeness.",
+        "Ensure that the attribution of the study's findings is clear by explicitly stating the names and affiliations of the researchers involved in the study earlier in the article."
+      ],
+      "embed_opportunities": [
+        "Embed a relevant tweet from the World Meteorological Organization regarding the current El Ni\u00f1o event or its implications for climate change."
+      ]
+    }
+  },
+  {
+    "id": "bfab73ea-3582-4259-b84c-58675fd47964",
+    "headline": "India's SIM Binding Rule Starts January 1: Who Keeps WhatsApp, Who Risks a Logou",
+    "slug": "india-sim-binding-rule-whatsapp-january-1-nri",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline for existing users: While the article mentions that existing accounts are not cut off on January 1, it would be beneficial to specify what the phased restrictions entail and provide a clearer timeline for when users might face logout prompts or other restrictions.",
+        "Include specific examples of what users should do to comply with the new rule. For instance, detail the steps for maintaining an active Indian SIM or eSIM, including any potential costs or processes involved in acquiring or maintaining these services.",
+        "Add a brief explanation of the implications of the SIM binding rule for users who may not be aware of the context, such as the reasons behind the government's crackdown on fraud and how this rule fits into broader regulatory changes.",
+        "Ensure that the headline reflects the urgency and significance of the rule by making it more compelling, such as 'India's New SIM Binding Rule: What WhatsApp Users Need to Know Before January 1, 2027.'"
+      ],
+      "embed_opportunities": [
+        "Embed the official announcement or statement from the Ministry of Communications regarding the SIM binding rule to provide authoritative context and enhance credibility."
+      ]
+    }
+  },
+  {
+    "id": "6b4c1862-c30e-4051-8a12-0d781aa3ccd2",
+    "headline": "RBI Panel Favoured Forceful Hike to Anchor Inflation Expectations, Minutes Show",
+    "slug": "rbi-minutes-forceful-hike-inflation-expectations",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the implications of the repo rate hike for consumers and businesses, such as how it may affect loan interest rates or mortgage payments, providing specific examples or estimates.",
+        "Include a quote from a financial expert or economist to provide additional context and analysis on the potential impact of the RBI's decision on the economy.",
+        "Ensure that the timeline for the next MPC meeting is clearly stated and emphasize any potential changes that could occur before that date, such as upcoming economic indicators that may influence future rate decisions."
+      ],
+      "embed_opportunities": [
+        "Embed the official RBI statement or tweet regarding the repo rate hike for direct access to primary information."
+      ]
+    }
+  },
+  {
+    "id": "ddcd2b23-f7f5-4de6-9880-740bde6b2be3",
+    "headline": "US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objecti",
+    "slug": "us-arms-sales-israel-7-billion-congress-holds",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'The State Department confirmed to AFP that it had notified Congress of 13 arms s\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline regarding the 15-day review clock under the Arms Export Control Act by specifying the date when the review period ends, which would provide readers with a concrete deadline for potential congressional action.",
+        "Include a brief explanation of the implications of the arms sales for U.S.-Israel relations or regional stability, as this context is crucial for understanding the significance of the news.",
+        "Ensure that all figures mentioned, such as the total amount of arms sales and specific package values, are clearly attributed to the correct sources to enhance accuracy and credibility."
+      ],
+      "embed_opportunities": [
+        "Embed the official State Department announcement or a relevant tweet from a credible source to provide readers with direct access to the original information."
+      ]
+    }
+  }
+]

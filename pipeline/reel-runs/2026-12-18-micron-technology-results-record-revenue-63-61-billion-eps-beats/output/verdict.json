@@ -1,0 +1,59 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v7.py",
+    "stage_color": "black",
+    "via": "v7 fallback \u2014 named-person distinct-image hold (Kiran 2026-11-22)"
+  },
+  "article_slug": "micron-technology-results-record-revenue-63-61-billion-eps-beats",
+  "name": "micron-technology-results-record-revenue-63-61-billion-eps-beats",
+  "script": "reel-runs/2026-12-18-micron-technology-results-record-revenue-63-61-billion-eps-beats/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000759
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-18-micron-technology-results-record-revenue-63-61-billion-eps-beats/output/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "micron-fab-in-taichung-taiwan",
+      "diaspora": "micron-ceo-meets-pm-ishiba"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Sanjay Mehrotra, Zacks, GAAP EPS) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "extra:micron-ceo-meets-pm-ishiba"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Sanjay Mehrotra",
+      "Zacks"
+    ],
+    "reason": "v8 distinct-image hold: 3 distinct usable images for 6 scenes",
+    "qa_score": 10.0,
+    "qa_passed": true,
+    "result": "ready (QA 10.0)"
+  },
+  "manifest": "reel-runs/2026-12-18-micron-technology-results-record-revenue-63-61-billion-eps-beats/output/render-manifest.json",
+  "video": "reel-runs/2026-12-18-micron-technology-results-record-revenue-63-61-billion-eps-beats/output/micron-technology-results-record-revenue-63-61-billion-eps-beats.mp4",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-18-micron-technology-results-record-revenue-63-61-billion-eps-beats/output/tiktok-caption.txt"
+}

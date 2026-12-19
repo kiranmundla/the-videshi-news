@@ -1,0 +1,90 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "uidai-deactivates-3-crore-aadhaar-deceased",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "UIDAI",
+    "Aadhaar",
+    "myAadhaar",
+    "Registrar General of India",
+    "Crore Aadhaar Numbers of Deceased",
+    "Public Distribution System"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'UIDAI' named 'Aadhaar', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'myAadhaar' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Registrar General of India' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Crore Aadhaar Numbers of Deceased' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:A sample of Aadhaar card.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q12052688)",
+      "verdict": "rejected",
+      "reason": "resolution: 400x244 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:AADHAAR SEVA KENDRA.jpg",
+      "route": "identity \u2014 depicts (P180=Q12052688)",
+      "verdict": "USED (news)",
+      "reason": "3169x2377, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Aadhaar Kannada logo.png",
+      "route": "identity \u2014 depicts (P180=Q12052688)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Aadhaar Seva Kendra, Bhopal.jpg",
+      "route": "identity \u2014 depicts (P180=Q12052688)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "aadhaar-seva-kendra",
+      "path": "aadhaar-seva-kendra.jpg",
+      "size": [
+        3169,
+        2377
+      ],
+      "role": "establishing",
+      "subject": "Aadhar enrollment centre, Bhopal, India",
+      "route": "identity \u2014 depicts (P180=Q12052688)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AADHAAR_SEVA_KENDRA.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/AADHAAR_SEVA_KENDRA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Suyash.dwivedi",
+      "entity": "Aadhaar",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Aadhaar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "lawmakers-propose-higher-visa-quotas-green-card-backlogs",
+  "name": "lawmakers-propose-higher-visa-quotas-green-card-backlogs",
+  "script": "reel-runs/2026-12-19-lawmakers-propose-higher-visa-quotas-green-card-backlogs/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000731
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-19-lawmakers-propose-higher-visa-quotas-green-card-backlogs/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "grace-meng-official-congressional-photo"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Grace Meng, Yvette Clarke, Adriano Espaillat, Green Card Backlogs, Registry Act) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 2,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:grace-meng-official-congressional-photo"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Grace Meng",
+      "Yvette Clarke",
+      "Adriano Espaillat"
+    ],
+    "reason": "v8 distinct-image hold: 2 distinct usable images for 6 scenes",
+    "result": "v7 render failed: Inter cannot fit 'GENERAL PER-COUNTRY LIMIT OF THE COMBINED FAMILY-SPONSORED AND EMPLOYMENT-BASED PREFERENCE LIMITS'"
+  },
+  "detail": "only 2 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

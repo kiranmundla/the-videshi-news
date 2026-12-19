@@ -1,0 +1,84 @@
+[
+  {
+    "id": "d312651c-b14d-44e1-aa63-8c1506b2cbe6",
+    "headline": "Jadhav's Fifty and Ahire's Blitz Put India Into the U19 Women's Asia Cup Final",
+    "slug": "india-beat-bangladesh-u19-womens-asia-cup-semifinal",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the date of the match in the first sentence to avoid confusion, as the article mentions 'December 18' but does not specify the year, which is important for context.",
+        "Include a brief overview of the significance of the U19 Women's Asia Cup final, such as India's previous performance in the tournament or historical context, to provide readers with a better understanding of the stakes involved.",
+        "Add quotes from players or coaches to enhance the article's depth and provide personal insights into the match and its outcome."
+      ],
+      "embed_opportunities": [
+        "Embed the official ICC tweet announcing the match result or highlights to provide visual context and engage readers further."
+      ]
+    }
+  },
+  {
+    "id": "efe2a1de-cebe-42b1-bfd9-7f27b76f7844",
+    "headline": "More People Left the US Than Moved In, for the First Time Since 1954",
+    "slug": "us-net-migration-negative-first-time-since-1954-census",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of the migration data by explicitly stating the years being referenced in the context of the negative migration figure, as the current phrasing may confuse readers about the specific time frame.",
+        "Include a direct quote from a relevant expert or demographic analyst to provide additional context and authority to the claims made about the implications of this migration trend.",
+        "Provide specific numbers or percentages regarding the impact on states that lost population, such as economic implications or demographic shifts, to enhance completeness and clarity."
+      ],
+      "embed_opportunities": [
+        "Embed the official US Census Bureau tweet or announcement regarding the Vintage 2026 population estimates to provide readers with direct access to the source of the information."
+      ]
+    }
+  },
+  {
+    "id": "c8f87d49-90ad-4069-a14c-14ec43ce7785",
+    "headline": "Google DeepMind's Interpretability Lead Quits, Warning of an 'AI Chernobyl'",
+    "slug": "neel-nanda-quits-google-deepmind-ai-chernobyl-warning",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of Nanda's claims regarding AI safety; specify what 'within months' means in terms of potential risks or incidents.",
+        "Include more context about the implications of Nanda's resignation for Google DeepMind and the broader AI industry, such as potential impacts on AI development timelines or regulatory responses.",
+        "Provide a direct quote from Nanda's post on X to enhance attribution and clarity regarding his views on AI safety.",
+        "Mention any relevant statistics or studies that support Nanda's claims about AI interpretability and safety to strengthen the article's completeness."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Neel Nanda announcing his departure for METR to provide direct insight into his perspective."
+      ]
+    }
+  },
+  {
+    "id": "c503b1eb-a981-49b6-97a4-127e3d77a402",
+    "headline": "She Wrote Down 1,000 Tamil Recipes. Now They Anchor Her Brooklyn Restaurant",
+    "slug": "rasika-venkatesa-1000-tamil-recipes-mythily-brooklyn",
+    "category": "food",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the timeline of events by specifying that Venkatesa's travels occurred in 2024, but the restaurant opened in 2026. This could help avoid confusion about when the recipes were documented versus when the restaurant was established.",
+        "Include a brief explanation of what makes the recipes unique or significant to provide readers with a clearer understanding of the cultural importance of the dishes featured at Mythily.",
+        "Add a quote from Venkatesa or a customer to provide a personal touch and insight into her vision for the restaurant or the dining experience.",
+        "Ensure that all figures mentioned, such as the Kickstarter goal and funds raised, are clearly attributed to their sources for better credibility."
+      ],
+      "embed_opportunities": [
+        "Embed a tweet from Venkatesa or Mythily's official account announcing the restaurant opening or sharing a notable recipe to engage readers visually."
+      ]
+    }
+  }
+]

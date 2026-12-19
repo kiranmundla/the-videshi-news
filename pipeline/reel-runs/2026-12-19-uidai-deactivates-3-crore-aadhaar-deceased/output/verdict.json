@@ -1,0 +1,51 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "uidai-deactivates-3-crore-aadhaar-deceased",
+  "name": "uidai-deactivates-3-crore-aadhaar-deceased",
+  "script": "reel-runs/2026-12-19-uidai-deactivates-3-crore-aadhaar-deceased/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000623
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-19-uidai-deactivates-3-crore-aadhaar-deceased/output/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "aadhaar-seva-kendra"
+    }
+  },
+  "stock": {
+    "eligible": true,
+    "reason": "concept entity 'myAadhaar' has no identity to photograph",
+    "scenes": 4,
+    "provenance": "reel-runs/2026-12-19-uidai-deactivates-3-crore-aadhaar-deceased/output/stock/provenance.json"
+  },
+  "distinct_images": {
+    "usable": 6,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "stock:37899504",
+      "stock:35560504",
+      "stock:54380",
+      "stock:32261878"
+    ]
+  },
+  "manifest": "reel-runs/2026-12-19-uidai-deactivates-3-crore-aadhaar-deceased/output/render-manifest.json",
+  "video": "reel-runs/2026-12-19-uidai-deactivates-3-crore-aadhaar-deceased/output/uidai-deactivates-3-crore-aadhaar-deceased.mp4",
+  "qa": {
+    "score": 9.5,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-19-uidai-deactivates-3-crore-aadhaar-deceased/output/tiktok-caption.txt"
+}

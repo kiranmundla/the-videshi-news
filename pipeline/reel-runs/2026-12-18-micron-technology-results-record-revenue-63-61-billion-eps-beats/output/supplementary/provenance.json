@@ -1,0 +1,159 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "micron-technology-results-record-revenue-63-61-billion-eps-beats",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Micron Technology",
+    "Sanjay Mehrotra",
+    "Zacks",
+    "Record Revenue",
+    "Markets Finance",
+    "GAAP EPS"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Zacks' named 'Zacks Nkosi', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Record Revenue' named \"Record revenue in Folkekirkens N\u00f8dhjaelp (People's Church Relief Assistance)\", which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "category label: 'Markets Finance' is this article's category name, not a picture subject"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'GAAP EPS' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Micron Fab in Taichung, Taiwan.jpeg",
+      "route": "identity \u2014 Wikidata P18 (Q1197548)",
+      "verdict": "USED (news)",
+      "reason": "4032x3024, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Crucial 512 MB Gizmo USB 2 pen drive (c 2005) (inside).jpg",
+      "route": "identity \u2014 depicts (P180=Q1197548)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Crucial 512 MB Gizmo USB 2 pen drive (c 2005) (outside).jpg",
+      "route": "identity \u2014 depicts (P180=Q1197548)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Crucial Logo.png",
+      "route": "identity \u2014 depicts (P180=Q1197548)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Disassembled Lenovo ThinkPad X220 motherboard without keyboard bezel.jpg",
+      "route": "identity \u2014 depicts (P180=Q1197548)",
+      "verdict": "rejected",
+      "reason": "ui-capture: the file's own evidence marks it as a software screenshot / UI capture, or a device displaying content \u2014 not a photograph of 'Micron Technology' (a Surface Laptop Go showing a Persian Word document as 'Microsoft'; a German Windows Update screenshot as the Windows Update P18 \u2014 X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:Fully equipped Lenovo ThinkPad X220 motherboard with keyboard bezel.jpg",
+      "route": "identity \u2014 depicts (P180=Q1197548)",
+      "verdict": "rejected",
+      "reason": "ui-capture: the file's own evidence marks it as a software screenshot / UI capture, or a device displaying content \u2014 not a photograph of 'Micron Technology' (a Surface Laptop Go showing a Persian Word document as 'Microsoft'; a German Windows Update screenshot as the Windows Update P18 \u2014 X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:Lenovo ThinkPad X220 Motherboard (FRU 04W3286) with 16GB Crucial RAM.jpg",
+      "route": "identity \u2014 depicts (P180=Q1197548)",
+      "verdict": "rejected",
+      "reason": "ui-capture: the file's own evidence marks it as a software screenshot / UI capture, or a device displaying content \u2014 not a photograph of 'Micron Technology' (a Surface Laptop Go showing a Persian Word document as 'Microsoft'; a German Windows Update screenshot as the Windows Update P18 \u2014 X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:Micron Logo.png",
+      "route": "identity \u2014 depicts (P180=Q1197548)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Micron Technology logo 2024.svg",
+      "route": "identity \u2014 depicts (P180=Q1197548)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Sanjay Mehrotra.png",
+      "route": "identity \u2014 Wikidata P18 (Q20714493)",
+      "verdict": "rejected",
+      "reason": "resolution: 450x630 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Micron CEO meets PM Ishiba.jpg",
+      "route": "identity \u2014 depicts (P180=Q20714493)",
+      "verdict": "USED (diaspora)",
+      "reason": "2600x1734, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:P20221027AS-0700 (52651187039).jpg",
+      "route": "identity \u2014 depicts (P180=Q20714493)",
+      "verdict": "accepted",
+      "reason": "3000x2000, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "micron-fab-in-taichung-taiwan",
+      "path": "micron-fab-in-taichung-taiwan.jpeg",
+      "size": [
+        4032,
+        3024
+      ],
+      "role": "establishing",
+      "subject": "The photo has been taken in November 2023",
+      "route": "identity \u2014 Wikidata P18 (Q1197548)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Micron_Fab_in_Taichung%2C_Taiwan.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Thingreenline4546",
+      "entity": "Micron Technology",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Micron Technology"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "micron-ceo-meets-pm-ishiba",
+      "path": "micron-ceo-meets-pm-ishiba.jpg",
+      "size": [
+        2600,
+        1734
+      ],
+      "role": "interior",
+      "subject": "On July 23, 2025, Prime Minister Ishiba received a courtesy call from Mr. Sanjay Mehrotra, Chairman, President, and CEO of Micron Technology, Inc., at the Prime Minister\u2019s Office.",
+      "route": "identity \u2014 depicts (P180=Q20714493)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Micron_CEO_meets_PM_Ishiba.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Micron_CEO_meets_PM_Ishiba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "artist": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8",
+      "entity": "Sanjay Mehrotra",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Sanjay Mehrotra"
+      ]
+    }
+  ]
+}

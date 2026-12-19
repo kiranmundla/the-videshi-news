@@ -1,0 +1,63 @@
+[
+  {
+    "id": "9c01dba2-e656-4599-8484-1657b4d6e896",
+    "headline": "Navya Naveli Nanda Graduates in IIM Ahmedabad's First Blended MBA Batch",
+    "slug": "navya-naveli-nanda-iim-ahmedabad-first-blended-mba-batch-graduates",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Nanda was among the 136 graduates of the institute's first blended MBA batch.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Resolve the date and cohort-year ambiguity: the article says the convocation was on December 19, while Navya\u2019s caption identifies the \u201cBPGP Batch of 2026.\u201d State the year of the ceremony and explain whether 2026 is the cohort label or graduation year.",
+        "Trim the duplicated opening: the first two paragraphs repeat the 136 MBA-BPGP graduates, 45 ePGD-ABA graduates and 181 total. Use the lead for the key news, then move directly to the programme\u2019s significance.",
+        "Check the credential wording against IIM Ahmedabad\u2019s official announcement. Clearly distinguish the MBA-BPGP degree from the ePGD-ABA diploma, and avoid wording that could imply all 181 graduates received degrees."
+      ],
+      "embed_opportunities": [
+        "Embed Navya Naveli Nanda\u2019s original Instagram convocation post, which is cited for her caption and the family photographs; this lets readers verify the post directly."
+      ]
+    }
+  },
+  {
+    "id": "5b7c8ee2-bed1-4f99-933b-73d5e411746b",
+    "headline": "Former Researchers Allege OpenAI and Anthropic Bent Safety Rules to Win, Lawsuit",
+    "slug": "former-researchers-allege-openai-anthropic-bent-safety-rules-lawsuit",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first two sentences largely repeat the next paragraph\u2019s account of the sworn declarations and company responses. Use the space to move directly into what the lawsuit asks the court to do.",
+        "Pin down the lawsuit\u2019s timing and procedural status with the exact filing date and a link or citation to the complaint. \u201cMid-December\u201d is imprecise, and readers need to know whether the court has acted on the requested halt to high-risk AI training and releases.",
+        "Clarify the list of defendants. The article names both Alphabet and Google, then refers to \u201centities associated with\u201d several companies; identify the actual parties named in the complaint and explain any parent-company or subsidiary distinction.",
+        "Make the headline\u2019s claim more tightly match the evidence: the allegations come from former employees\u2019 sworn declarations described in NPR\u2019s reporting, not necessarily from findings by the court. Consider wording that makes that attribution clear without implying the claims are established."
+      ],
+      "embed_opportunities": [
+        "If available, embed the Rhode Island Attorney General\u2019s official post announcing the lawsuit; it would let readers verify the filing date, plaintiff states and requested remedies directly."
+      ]
+    }
+  },
+  {
+    "id": "465a2b92-b104-407f-9419-af6483a4cef8",
+    "headline": "AI Narrows India's IT Entry-Level Hiring as Fresher Jobs Fall Sharply",
+    "slug": "ai-narrows-india-it-entry-level-hiring-fresher-jobs-fall",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "The headline says AI is narrowing hiring, but the figures shown establish a fall in entry-level hiring\u2014not how much AI caused it. Attribute the AI explanation to a specific source and distinguish it from other factors behind the decline, such as broader hiring or demand changes.",
+        "Make the time references precise. \u201cThis year\u2019s recruitment cycle\u201d is unclear alongside figures for 2024\u201325, 2025\u201326 and June 2026; give the cycle\u2019s dates and the publication date so readers can tell which claims are current.",
+        "Strengthen the sourcing for the headline figures: identify what Xpheno counts as \u201cfresher hiring,\u201d and link or cite the underlying dataset rather than relying only on figures relayed through Daily Excelsior. Also specify the period and sample behind the reported 44% fall in openings."
+      ],
+      "embed_opportunities": [
+        "Embed ICRIER\u2019s original survey or an official ICRIER post summarizing its entry-level employment findings, so readers can inspect the survey basis for the 55% figure."
+      ]
+    }
+  }
+]

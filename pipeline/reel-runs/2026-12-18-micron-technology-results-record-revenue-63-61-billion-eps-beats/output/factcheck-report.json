@@ -1,0 +1,277 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "micron-technology-results-record-revenue-63-61-billion-eps-beats",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "MICRON POSTS RECORD REVENUE, EPS BEATS ESTIMATES",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states record revenue and EPS beating estimates.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Micron Technology reported record fiscal first-quarter 2027 revenue of $63.61 billion for the quarter ended December 3, 2026, and non-GAAP EPS of $39.93 beat the Zacks consensus estimate of $38.47.",
+      "numbers": [
+        3.0,
+        38.47,
+        39.93,
+        63.61,
+        2026.0,
+        2027.0,
+        63610000000.0
+      ],
+      "entities": [
+        "Micron Technology"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026,
+          2027
+        ]
+      },
+      "llm_reason": "All details about revenue, EPS, and dates are present in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "$63.61B",
+      "numbers": [
+        63.61
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "$63.61 billion is the reported record revenue in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Record fiscal first-quarter revenue, up from $13.64 billion a year earlier",
+      "numbers": [
+        13.64,
+        13640000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Revenue increase from $13.64 billion is mentioned in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "$39.93",
+      "numbers": [
+        39.93
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Non-GAAP EPS of $39.93 is stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Non-GAAP EPS, beating the Zacks consensus estimate of $38.47",
+      "numbers": [
+        38.47
+      ],
+      "entities": [
+        "Non-GAAP EPS"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms EPS beat the Zacks estimate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "87.0%",
+      "numbers": [
+        87.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Non-GAAP gross margin of 87.0% is reported in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Non-GAAP gross margin, up from 56.8 percent a year earlier",
+      "numbers": [
+        56.8
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Gross margin increase from 56.8% is mentioned in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "$68.0B",
+      "numbers": [
+        68.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Guided revenue of $68.0 billion is stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Fiscal second-quarter revenue Micron guided to, plus or minus $1.5 billion",
+      "numbers": [
+        1.5,
+        1500000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Guidance for fiscal Q2 revenue is detailed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Chairman and CEO Sanjay Mehrotra said Micron delivered record revenue and EPS, both above the high end of its guidance",
+      "numbers": [],
+      "entities": [
+        "CEO Sanjay Mehrotra"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Mehrotra's statement about record revenue and EPS is included.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Micron is investing in American manufacturing expansion across Idaho, Virginia and New York",
+      "numbers": [],
+      "entities": [
+        "New York"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Investment in American manufacturing across these states is mentioned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Micron expects another record quarter in fiscal Q2, guiding revenue to $68.0 billion.",
+      "numbers": [
+        2.0,
+        68.0,
+        68000000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The expectation for another record quarter and guidance is stated.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Micron Technology",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Sanjay Mehrotra",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Zacks",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000759,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

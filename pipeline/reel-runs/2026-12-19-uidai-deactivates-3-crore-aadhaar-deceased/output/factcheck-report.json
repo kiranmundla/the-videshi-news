@@ -1,0 +1,233 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "uidai-deactivates-3-crore-aadhaar-deceased",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "UIDAI DEACTIVATES OVER 3 CRORE AADHAAR NUMBERS OF DECEASED PEOPLE",
+      "numbers": [
+        3.0,
+        30000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states UIDAI deactivated over 3 crore Aadhaar numbers of deceased individuals.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "UIDAI has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals, using data from the Registrar General of India, state governments, the Public Distribution System, major banks and the National Social Assistance Programme.",
+      "numbers": [
+        3.0,
+        30000000.0
+      ],
+      "entities": [
+        "Registrar General",
+        "Public Distribution System",
+        "National Social Assistance Programme"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms UIDAI's use of these data sources for deactivations.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "3 CRORE+",
+      "numbers": [
+        3.0,
+        30000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions more than 3 crore Aadhaar numbers deactivated.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Aadhaar numbers of deceased people deactivated by UIDAI",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states UIDAI deactivated Aadhaar numbers of deceased individuals.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "2.5 CRORE+",
+      "numbers": [
+        2.5,
+        25000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions 2.5 crore Aadhaar numbers deactivated by February 4, 2026.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Aadhaar numbers of deceased persons had been deactivated by February 4, 2026",
+      "numbers": [
+        4.0,
+        2026.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026
+        ]
+      },
+      "llm_reason": "The article provides this specific figure and date.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "NEVER",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Aadhaar numbers are never reassigned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "An Aadhaar number is never reassigned to another individual",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms Aadhaar numbers are not reassigned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Families can report a death on the myAadhaar portal without visiting a centre, after obtaining a death certificate",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article explains how families can report a death online.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "NRI families handling a parent's affairs from abroad should obtain the death certificate first, then use the myAadhaar reporting facility",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article advises families to obtain a death certificate first.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Deactivation is meant to stop identity fraud and unauthorised use of a deceased person's credentials for welfare benefits and services.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states deactivation aims to prevent identity fraud and misuse.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "UIDAI",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Aadhaar",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "myAadhaar",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Registrar General of India",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000623,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}
