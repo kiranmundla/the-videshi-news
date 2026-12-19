@@ -708,7 +708,10 @@
           "photo_url": ""
         }
       ],
-      "review_slug": "ganesh-dust-to-stardust-review-roundup-critics"
+      "review_slug": "ganesh-dust-to-stardust-review-roundup-critics",
+      "poster_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/Ganesh-Dust-To-Stardust.jpg/500px-Ganesh-Dust-To-Stardust.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "poster_width": 585,
+      "poster_height": 824
     },
     {
       "title": "King",
