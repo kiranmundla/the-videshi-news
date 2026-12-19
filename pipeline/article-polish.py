@@ -5,7 +5,7 @@ article-polish.py — Single LLM call per article combining:
   2. Data cards (stat grids, comparisons, timelines for data_cards column)
   3. Proofread (grammar fixes, irrelevant image detection)
 
-GPT-4o-mini primary, Gemini 2.5 Flash fallback.
+GPT-6-luna primary, Gemini 2.5 Flash fallback.
 Called by the writer at insert time. review-articles.py remains as safety net.
 
 Usage:
@@ -492,25 +492,27 @@ Return ONLY valid JSON:
 # ── LLM Calls ──
 
 def _call_openai(prompt):
-    """GPT-4o-mini primary."""
+    """GPT-6-luna primary (migrated 2026-12-19; gpt-4o-mini retires 2027-01-14).
+    Luna is a reasoning model: no temperature (locked to default), cap is
+    max_completion_tokens and must cover reasoning + output, effort pinned low."""
     payload = json.dumps({
-        "model": "gpt-4o-mini",
+        "model": "gpt-6-luna",
         "messages": [{"role": "user", "content": prompt}],
         "response_format": {"type": "json_object"},
-        "max_tokens": 2000,
-        "temperature": 0.1,
+        "max_completion_tokens": 6000,
+        "reasoning_effort": "low",
     })
     with tempfile.NamedTemporaryFile(mode='w', suffix='.json', delete=False) as tmp:
         tmp.write(payload)
         tmp_path = tmp.name
     try:
         r = subprocess.run(
-            ["curl", "-sS", "--max-time", "45",
+            ["curl", "-sS", "--max-time", "60",
              "https://api.openai.com/v1/chat/completions",
              "-H", f"Authorization: Bearer {OAI_KEY}",
              "-H", "Content-Type: application/json",
              "-d", f"@{tmp_path}"],
-            capture_output=True, text=True, timeout=50
+            capture_output=True, text=True, timeout=70
         )
         os.unlink(tmp_path)
         if r.returncode != 0:
@@ -523,7 +525,7 @@ def _call_openai(prompt):
         result = json.loads(content)
         usage = data.get("usage", {})
         if usage:
-            cost = usage.get("prompt_tokens", 0) * 0.15 / 1e6 + usage.get("completion_tokens", 0) * 0.60 / 1e6
+            cost = usage.get("prompt_tokens", 0) * 0.10 / 1e6 + usage.get("completion_tokens", 0) * 0.50 / 1e6
             print(f"     Tokens: {usage.get('prompt_tokens',0)} in + {usage.get('completion_tokens',0)} out = ${cost:.4f}")
         return result
     except Exception as e:
@@ -591,7 +593,7 @@ def polish_article(article):
         images_block=images_block, body_text=body_text
     )
 
-    # Try GPT-4o-mini first
+    # Try GPT-6-luna first
     if OAI_KEY:
         result = _call_openai(prompt)
         if result:

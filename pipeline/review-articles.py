@@ -12,7 +12,7 @@ Catches what Kiran catches manually:
      - Irrelevant YouTube embeds (title mismatch)
      - Caption grounding (venue claims vs Commons filename)
      - Hero party mismatch (wrong-party person on candidate story)
-  2. LLM editorial review (GPT-4o-mini, cheap):
+  2. LLM editorial review (GPT-6-luna, cheap):
      - Diaspora angle strength
      - Headline quality
      - Content gaps / suggestions
@@ -352,13 +352,16 @@ Score 8-10 when ALL of these hold:
 Deduct only for real problems: wrong film name, wrong video embedded, missing embed, factual errors, or clickbait headline."""
 
 
-def _llm_json(prompt, model="gpt-4o-mini"):
-    """One OpenAI chat-completions JSON call. Returns parsed dict or None."""
+def _llm_json(prompt, model="gpt-6-luna"):
+    """One OpenAI chat-completions JSON call. Returns parsed dict or None.
+    Migrated 2026-12-19 from gpt-4o-mini (retires 2027-01-14). Luna is a
+    reasoning model: no temperature, max_completion_tokens covers reasoning
+    + output (3x the old cap), effort pinned low."""
     payload = json.dumps({
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
-        "temperature": 0.3,
-        "max_tokens": 500,
+        "max_completion_tokens": 1500,
+        "reasoning_effort": "low",
         "response_format": {"type": "json_object"}
     })
     try:
@@ -367,7 +370,7 @@ def _llm_json(prompt, model="gpt-4o-mini"):
              "-H", f"Authorization: Bearer {OAI_KEY}",
              "-H", "Content-Type: application/json",
              "-d", payload],
-            capture_output=True, text=True, timeout=30
+            capture_output=True, text=True, timeout=60
         )
         data = json.loads(r.stdout)
         content = data["choices"][0]["message"]["content"]
@@ -384,8 +387,8 @@ def _breaking_rubric_violation(review):
     return any(re.search(r"diaspora|\bnri\b", str(t), re.I) for t in texts if t)
 
 
-def llm_review(article, model="gpt-4o-mini"):
-    """GPT-4o-mini editorial review — costs ~$0.001 per article."""
+def llm_review(article, model="gpt-6-luna"):
+    """GPT-6-luna editorial review — costs ~$0.001 per article."""
     if not OAI_KEY:
         return None
     
