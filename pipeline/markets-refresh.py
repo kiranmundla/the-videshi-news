@@ -4,6 +4,10 @@
 Reads Yahoo Finance free chart API (no key needed) and writes the file the
 frontend actually reads: public/data/market-indices.json with schema
 {last_updated, indices: [{symbol, name, flag, value, change, change_pct}]}.
+
+Exception: USDINR is NOT fetched from Yahoo — it is single-sourced from the
+canonical daily FX snapshot public/data/usdinr.json (fetch-usdinr.py,
+open.er-api.com) so the ticker always matches Your Hub / remittance tracker.
 """
 import json, subprocess, datetime
 from pathlib import Path
@@ -35,9 +39,43 @@ def fetch_json_curl(url):
         raise RuntimeError(f"curl failed rc={out.returncode}")
     return json.loads(out.stdout)
 
+def load_usdinr_snapshot():
+    """Canonical USD/INR snapshot written by fetch-usdinr.py (open.er-api.com).
+
+    The ticker MUST show the same rate as Your Hub / the remittance tracker,
+    which read usdinr.json. Yahoo's USDINR=X quote diverged (stuck at 92.31
+    while the canonical rate was 92.67 on 2026-12-20 — a reader caught it),
+    so USDINR is single-sourced from this snapshot, never from Yahoo.
+    Returns None if the snapshot is missing/unreadable (caller falls back).
+    """
+    try:
+        with open(DATA_DIR / "usdinr.json") as f:
+            snap = json.load(f)
+        rate = float(snap["rate"])
+        if rate <= 0:
+            return None
+        return {
+            "value": round(rate, 2),
+            "change": round(float(snap.get("day_change", 0)), 2),
+            "change_pct": round(float(snap.get("day_change_pct", 0)), 2),
+        }
+    except Exception as e:
+        print(f"  ⚠️ usdinr.json snapshot unavailable ({e}); USDINR falls back to Yahoo")
+        return None
+
 def fetch_markets():
     results = []
+    usdinr = load_usdinr_snapshot()
     for yahoo_sym, symbol, name, flag in INDICES:
+        if symbol == "USDINR" and usdinr is not None:
+            results.append({
+                "symbol": symbol,
+                "name": name,
+                "flag": flag,
+                **usdinr,
+            })
+            print(f"  ✅ {name}: {usdinr['value']:,.2f} ({usdinr['change_pct']:+.2f}%) [usdinr.json snapshot]")
+            continue
         try:
             url = f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(yahoo_sym, safe='')}?range=5d&interval=1d"
             data = fetch_json_curl(url)
