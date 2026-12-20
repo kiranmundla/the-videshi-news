@@ -213,6 +213,237 @@ pick = iem.shadow_choice([
 check("shadow_choice prefers exact_event over portrait", pick,
       "rohit.jpg")
 
+# ══ Phase 1.5 fixes ══
+
+# ── Fix 1: typed person checks ──
+check("Prince Charles resolves as a verified person (registry: "
+      "Charles III)", iem._entity_type_for_name("Prince Charles"),
+      "person")
+check("European Union is NOT typed as a person",
+      iem._entity_type_for_name("European Union") == "person", False)
+check("White House is NOT typed as a person",
+      iem._entity_type_for_name("White House") == "person", False)
+check("Federal Reserve is NOT typed as a person",
+      iem._entity_type_for_name("Federal Reserve") == "person",
+      False)
+for _np in ("European Union", "White House", "Federal Reserve"):
+    r = iem.classify_candidate(
+        er, {"img_url": "https://x.example/np.jpg",
+             "source_name": "commons_search",
+             "title": _np + " official building",
+             "width": 2000, "height": 1200}, MATCH_ARTICLE)
+    check(f"'{_np}' in candidate text makes no person conflict",
+          [c for c in r["conflicts"] if "person" in c], [])
+
+# Stubbed live typing (registry-first; the stub replaces ONLY the
+# live Wikidata step for names the registry does not know).
+iem._ENTITY_TYPE_RESOLVER = lambda n: {
+    "Antony Blinken": "person", "Worli Sea": None,
+    "Birthday Parade": None, "Wiki Loves": None,
+    "Adobe Inc": "company"}.get(n)
+r = iem.classify_candidate(
+    er, {"img_url": "https://x.example/blinken.jpg",
+         "source_name": "commons_search",
+         "title": "Antony Blinken farewell portrait",
+         "width": 2000, "height": 1200}, MATCH_ARTICLE)
+check("Wikidata-typed person (Blinken) still hard-conflicts",
+      r["visual_class"], "unsuitable")
+check("Blinken conflict names him",
+      any("Antony Blinken" in c for c in r["conflicts"]), True)
+for _np in ("Worli Sea", "Birthday Parade", "Wiki Loves"):
+    r = iem.classify_candidate(
+        er, {"img_url": "https://x.example/np2.jpg",
+             "source_name": "commons_search",
+             "title": _np + " Link at dusk" if _np == "Worli Sea"
+             else _np + " celebration scene",
+             "width": 2000, "height": 1200}, MATCH_ARTICLE)
+    check(f"unresolved '{_np}' makes no person conflict",
+          [c for c in r["conflicts"] if "person" in c], [])
+    check(f"unresolved '{_np}' is an unverified mention in evidence",
+          any("unverified" in e and _np in e
+              for e in r["evidence"]), True)
+iem._ENTITY_TYPE_RESOLVER = None
+iem._clear_person_type_cache()
+
+# ── Fix 2: successor/predecessor widening (the Chakravarthy case) ──
+chakra = {
+    "headline": ("Who Is Anil Chakravarthy? The Varanasi-Trained, "
+                 "MIT-PhD Engineer Who Just Succeeded Shantanu "
+                 "Narayen as Adobe's CEO"),
+    "body": "Anil Chakravarthy was named chief executive on "
+            "December 1, 2026.",
+    "category": "technology",
+    "published_at": "2026-12-20T09:00:00Z",
+    "image_entities": ["Anil Chakravarthy", "Shantanu Narayen"],
+}
+er_c = iem.extract_event_record(chakra)
+check("Chakravarthy headline: successor is an actor",
+      any(a["name"] == "Anil Chakravarthy" for a in er_c["actors"]),
+      True)
+check("Chakravarthy headline: Narayen is a predecessor",
+      any(p["name"] == "Shantanu Narayen"
+          for p in er_c["predecessors"]), True)
+check("predecessor from image_entities does NOT remain an actor",
+      any(a["name"] == "Shantanu Narayen" for a in er_c["actors"]),
+      False)
+iem._ENTITY_TYPE_RESOLVER = lambda n: {"Adobe Inc": "company"}.get(n)
+r = iem.classify_candidate(
+    er_c, {"img_url": "https://upload.wikimedia.org/narayen.jpg",
+           "source_name": "commons_search",
+           "title": "Shantanu Narayen - the CEO of Adobe Inc.jpg",
+           "width": 2000, "height": 1200}, chakra)
+check("Narayen candidate hits the predecessor hard conflict",
+      any("predecessor" in c for c in r["conflicts"]), True)
+check("Narayen candidate is unsuitable", r["visual_class"],
+      "unsuitable")
+check("'Adobe Inc' (company-typed) makes no person conflict",
+      any("Adobe Inc" in c and "person" in c
+          for c in r["conflicts"]), False)
+iem._ENTITY_TYPE_RESOLVER = None
+iem._clear_person_type_cache()
+# "takes over from" / "replaces" forms, mid-headline
+for _h, _succ, _pred in (
+        ("Board Names Meera Kapoor, Who Takes Over From Rajan Iyer "
+         "Next Month", "Meera Kapoor", "Rajan Iyer"),
+        ("Club Confirms Diego Santos Replaces Marco Ruiz as Coach",
+         "Diego Santos", "Marco Ruiz")):
+    _er = iem.extract_event_record(
+        {"headline": _h, "body": "The change was announced on "
+         "December 16, 2026.", "category": "news",
+         "published_at": "2026-12-20T09:00:00Z"})
+    check(f"widened successor form: {_succ} is the actor",
+          any(a["name"] == _succ for a in _er["actors"]), True)
+    check(f"widened successor form: {_pred} is the predecessor",
+          any(p["name"] == _pred for p in _er["predecessors"]), True)
+
+# ── Fix 3: surname-only actor resolution (Gill/Kohli) ──
+gill = {
+    "headline": ("Gill's 172 and Kohli's 107 Seal India's 2-1 ODI "
+                 "Series Win Over Sri Lanka"),
+    "body": "Shubman Gill scored 172 in Ahmedabad on "
+            "December 19, 2026.",
+    "category": "sports", "published_at": "2026-12-20T09:00:00Z",
+    "image_entities": ["Sri Lanka"],
+}
+er_g = iem.extract_event_record(gill)
+check("Gill surname resolves to Shubman Gill",
+      any(a["name"] == "Shubman Gill" for a in er_g["actors"]), True)
+check("Kohli surname resolves to Virat Kohli",
+      any(a["name"] == "Virat Kohli" for a in er_g["actors"]), True)
+r = iem.classify_candidate(
+    er_g, {"img_url": "https://x.example/gill-hero.jpg",
+           "source_name": "commons_search",
+           "title": "Shubman Gill batting vs Sri Lanka ODI "
+                    "Ahmedabad",
+           "capture_date": "2026-12-19",
+           "width": 2400, "height": 1350}, gill)
+check("real Gill hero produces NO person conflict",
+      [c for c in r["conflicts"] if "person" in c], [])
+check("real Gill hero is not unsuitable", r["visual_class"],
+      "exact_event")
+check("ambiguous surname Sharma never resolves",
+      iem._resolve_surname("Sharma"), None)
+amb = {"headline": "Sharma Stars in Domestic Final",
+       "body": "The domestic final was played on December 16, "
+               "2026.",
+       "category": "sports", "published_at": "2026-12-20T09:00:00Z"}
+er_amb = iem.extract_event_record(amb)
+check("ambiguous Sharma headline adds no registry Sharma actor",
+      any(a["name"] == "Rohit Sharma" for a in er_amb["actors"]),
+      False)
+
+# ── Fix 4: event-date window guard ──
+tariff = {
+    "headline": "Trade Panel Announces New Tariffs",
+    "body": ("The panel announced the tariffs on December 16, "
+             "2026 after a long hearing. The duties take effect "
+             "on January 5, 2027, officials said."),
+    "category": "news", "published_at": "2026-12-20T09:00:00Z",
+}
+check("lead event date beats a later effective date",
+      iem.extract_event_record(tariff)["event_date_start"],
+      "2026-12-16")
+future_only = {
+    "headline": "Trade Panel Announces New Tariffs",
+    "body": ("The duties take effect on January 5, 2027, "
+             "officials said, with no other date given."),
+    "category": "news", "published_at": "2026-12-20T09:00:00Z",
+}
+er_f = iem.extract_event_record(future_only)
+check("only a future effective date -> event date null",
+      er_f["event_date_start"], None)
+check("only a future effective date -> precision unknown",
+      er_f["date_precision"], "unknown")
+headline_future = {
+    "headline": "Tariffs Take Effect January 5, 2027",
+    "body": "Officials confirmed the plan this week.",
+    "category": "news", "published_at": "2026-12-20T09:00:00Z",
+}
+check("headline-stated future date is exempt from the guard",
+      iem.extract_event_record(headline_future)["event_date_start"],
+      "2027-01-05")
+_filler = ("The committee discussed the proposal at length and "
+           "heard from many witnesses about the wider effects on "
+           "trade and jobs across the country. " * 8)
+freq = {
+    "headline": "Panel Holds Hearing",
+    "body": (_filler + " The hearing was held on December 10, "
+             "2026. A follow-up on December 10, 2026 was set. An "
+             "older reference mentioned March 3, 2026."),
+    "category": "news", "published_at": "2026-12-20T09:00:00Z",
+}
+check("most frequent body date wins outside the lead",
+      iem.extract_event_record(freq)["event_date_start"],
+      "2026-12-10")
+
+# ── Fix 5: flight-identifier guard ──
+deep = {
+    "headline": "Air India Adds Toronto Service",
+    "body": (("Travellers welcomed the news and bookings opened "
+              "quickly for the winter season ahead with strong "
+              "demand expected. " * 6)
+             + " Officials recalled AI171 and the victims in a "
+               "memorial note."),
+    "category": "travel", "published_at": "2026-12-20T09:00:00Z",
+}
+check("AI171 deep in body boilerplate yields NO flight id",
+      iem.extract_event_record(deep)["identifiers"].get("flight"),
+      None)
+noctx = {
+    "headline": "Memorial Held for Crash Victims",
+    "body": ("Residents gathered to remember AI171 and those "
+             "lost, in a quiet ceremony at the community hall on "
+             "Sunday evening."),
+    "category": "news", "published_at": "2026-12-20T09:00:00Z",
+}
+check("flight code without flight context yields NO flight id",
+      iem.extract_event_record(noctx)["identifiers"].get("flight"),
+      None)
+withctx = {
+    "headline": "Air India Announces New Flight AI-202 From Delhi "
+                "to Toronto",
+    "body": "The airline said bookings are open.",
+    "category": "travel", "published_at": "2026-12-20T09:00:00Z",
+}
+check("hyphenated flight code with context extracts normalized",
+      iem.extract_event_record(withctx)["identifiers"].get("flight"),
+      "AI202")
+
+# ── Fix 6: upload_date is not a capture date ──
+up_only = {"img_url": "https://x.example/rohit.jpg",
+           "source_name": "commons_search",
+           "title": "Rohit Sharma batting",
+           "upload_date": "2015-01-01",
+           "width": 2000, "height": 1200}
+check("candidate with only upload_date has no capture date",
+      iem._candidate_date(up_only), None)
+r = iem.classify_candidate(er, up_only, MATCH_ARTICLE)
+check("upload-only candidate scores 0 date points",
+      r["components"]["date"], 0)
+check("upload-only candidate has no date conflict",
+      any("outside the event window" in c for c in r["conflicts"]),
+      False)
+
 total = N[0]
 print(f"\n{total - len(FAILURES)}/{total} checks passed"
       if not FAILURES else f"\nFAILURES: {FAILURES}")

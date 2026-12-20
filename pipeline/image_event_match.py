@@ -167,7 +167,7 @@ def _pub_year(article):
     return int(m.group(1)) if m else None
 
 
-# ── entity / registry helpers (registry only — no live network) ────
+# ── entity / registry helpers ──────────────────────────────────────
 
 def _registry_entries_for(name):
     try:
@@ -175,6 +175,132 @@ def _registry_entries_for(name):
         return entity_resolve._candidates(name) or []
     except Exception:
         return []
+
+
+# ── typed person resolution (Phase 1.5 fix 1) ─────────────────────
+# A capitalized two-word sequence in candidate text is NOT a person
+# by shape alone ('European Union', 'White House', 'Federal
+# Reserve', 'Worli Sea', 'Adobe Inc', 'Birthday Parade',
+# 'Wiki Loves' all fired the old heuristic). A name counts as a
+# depicted/named PERSON only when it is VERIFIED as a person:
+# registry entry of type "person", or a live Wikidata resolution
+# (entity_resolve.resolve) of type "person" whose item actually
+# bears the queried name. Any other type, an ambiguous registry
+# hit, or no resolution at all => NOT a person for the hard
+# person-conflict (the name may still be reported as an unverified
+# mention in evidence).
+#
+# Cost guard: resolution is memoized per unique name for the whole
+# run, and the live Wikidata path runs ONLY when the registry has
+# no entry at all for the name (registry-first).
+_PERSON_TYPE_CACHE = {}
+
+# Test seam: when set to a callable(name) -> type|None, it replaces
+# the LIVE Wikidata step only (registry lookup still runs first).
+_ENTITY_TYPE_RESOLVER = None
+
+
+def _entity_type_for_name(name, context_text=""):
+    """The verified entity type for `name` ('person', 'company',
+    'place', ...) or None when nothing resolves. Memoized."""
+    key = _norm(name)
+    if not key:
+        return None
+    if key in _PERSON_TYPE_CACHE:
+        return _PERSON_TYPE_CACHE[key]
+    result = _entity_type_uncached(name, context_text)
+    _PERSON_TYPE_CACHE[key] = result
+    return result
+
+
+def _entity_type_uncached(name, context_text=""):
+    entries = _registry_entries_for(name)
+    if entries:
+        types = {(e.get("type") or "other") for e in entries}
+        if types == {"person"}:
+            return "person"
+        if "person" not in types:
+            return sorted(types)[0] if len(types) == 1 else "other"
+        return None  # mixed person/non-person namesakes: ambiguous
+    # Registry has no entry at all — only now may live resolution run.
+    if _ENTITY_TYPE_RESOLVER is not None:
+        try:
+            return _ENTITY_TYPE_RESOLVER(name) or None
+        except Exception:
+            return None
+    try:
+        import entity_resolve
+        res = entity_resolve.resolve(name, context_text)
+    except Exception:
+        return None
+    if not res:
+        return None
+    # The live winner must actually BEAR the queried name (the
+    # names_agree standard) before its type says anything about
+    # this name — sitelink primacy alone once resolved unrelated
+    # names to namesakes.
+    try:
+        if not entity_resolve.names_agree(
+                name, res.get("name"), res.get("aliases")):
+            return None
+    except Exception:
+        pass
+    return res.get("type") or None
+
+
+def _is_verified_person(name, context_text=""):
+    return _entity_type_for_name(name, context_text) == "person"
+
+
+def _clear_person_type_cache():
+    _PERSON_TYPE_CACHE.clear()
+
+
+# ── surname-only resolution (Phase 1.5 fix 3) ─────────────────────
+# Headlines routinely name sportspeople by surname alone, often
+# possessive ("Gill's 172 and Kohli's 107 ..."). A surname token
+# resolves to a registry PERSON only when it is UNAMBIGUOUS: exactly
+# one registry person carries it as the last token of their name or
+# as a surname alias. Ambiguous surnames (Sharma, Singh, ...) never
+# resolve.
+_SURNAME_MAP = None
+
+
+def _surname_map():
+    global _SURNAME_MAP
+    if _SURNAME_MAP is not None:
+        return _SURNAME_MAP
+    m = {}
+    try:
+        import entity_resolve
+        reg = entity_resolve.load_registry()
+    except Exception:
+        reg = {}
+    for ent in reg.get("entities", []) or []:
+        if (ent.get("type") or "") != "person":
+            continue
+        canon = (ent.get("name") or "").strip()
+        if not canon:
+            continue
+        surnames = set()
+        surnames.add(re.sub(r"[^\w'-]", "", canon.split()[-1]).lower())
+        for a in ent.get("aliases") or []:
+            a = str(a or "").strip()
+            if a:
+                surnames.add(
+                    re.sub(r"[^\w'-]", "", a.split()[-1]).lower())
+        for s in surnames:
+            if s and len(s) >= 3 and s not in _STOPWORDS:
+                m.setdefault(s, set()).add(canon)
+    _SURNAME_MAP = m
+    return m
+
+
+def _resolve_surname(token):
+    """Canonical registry-person name for a surname token, or None
+    when the surname is unknown or shared by multiple persons."""
+    hits = _surname_map().get(_norm(token)) or set()
+    return next(iter(hits)) if len(hits) == 1 else None
 
 
 def _aliases_and_confusables(name):
@@ -264,9 +390,21 @@ def _extract_identifiers(text, headline):
     m = re.search(r"\b([A-Z][A-Za-z' -]*?(?:Act|Bill))\b", headline)
     if m:
         ids["bill"] = m.group(1).strip()
-    m = re.search(r"\b([A-Z]{2}\d{3,4})\b", text)
-    if m:
-        ids["flight"] = m.group(1)
+    # Flight identifiers (Phase 1.5 fix 5): the old full-body regex
+    # harvested spurious codes from deep boilerplate (an unrelated
+    # 'AI171' crash reference became several articles' flight id).
+    # Scope: headline + first ~400 chars of body ONLY, and a
+    # flight-context word must appear within ~80 chars of the code.
+    # The hyphenated form 'AI-202' normalizes to 'AI202'.
+    _flight_scope = headline + " " + text[:400]
+    _FLIGHT_CTX = (r"flight|airline|airport|aircraft|route|nonstop|"
+                   r"departure|arrival")
+    for fm in re.finditer(r"\b([A-Z]{2})-?(\d{3,4})\b", _flight_scope):
+        lo = max(0, fm.start() - 80)
+        hi = min(len(_flight_scope), fm.end() + 80)
+        if re.search(_FLIGHT_CTX, _flight_scope[lo:hi], re.IGNORECASE):
+            ids["flight"] = fm.group(1) + fm.group(2)
+            break
     m = re.search(r"\b(IPL|ODI|T20|Test|World Cup|Championship|League)"
                   r"\s+(20\d{2})\b", text)
     if m:
@@ -302,23 +440,66 @@ def extract_event_record(article, use_llm=None):
         actors.append({"name": name, "role": role})
 
     predecessors = []
-    # Successor pattern FIRST: "X Succeeded Y as CEO" — the actor is
-    # X; Y is the predecessor (a photo of Y is a hard conflict).
-    sm = re.search(
-        r"^([A-Z][\w.'-]+(?: [A-Z][\w.'-]+){0,2}?) "
-        r"(?:Succeeds|Succeeded|Succeds|Replaces|Replaced|Takes Over "
-        r"From|To Succeed) "
-        r"([A-Z][\w.'-]+(?: [A-Z][\w.'-]+){0,2}?)"
-        r"(?:\s+as\s+([A-Z][A-Za-z ]{2,30}?))?(?:[,.]|$|\s+(?:at|of|in)\b)",
-        headline)
+    # Successor patterns FIRST (Phase 1.5 fix 2, widened): the verb
+    # may sit anywhere in the headline, not just anchored at its
+    # start — "Who Is Anil Chakravarthy? The Varanasi-Trained,
+    # MIT-PhD Engineer Who Just Succeeded Shantanu Narayen as
+    # Adobe's CEO" must engage exactly like "X Succeeded Y as CEO".
+    # The actor is the successor; the predecessor's photo is a hard
+    # conflict. Successor = the "Who Is <Name>?" subject when the
+    # headline has one, else the name immediately governing the
+    # verb, else headline_person_name (added below).
+    _NAME = r"[A-Z][\w.'-]+(?: [A-Z][\w.'-]+){0,2}?"
+    _VERB = (r"(?:succeeds|succeeded|succeds|will succeed|to succeed|"
+             r"succeed|takes over from|takes over|replaces|replaced)")
     successor_role = None
-    if sm:
-        _add_actor(sm.group(1))
-        if sm.group(3):
-            successor_role = sm.group(3).strip()
-            if actors:
-                actors[0]["role"] = successor_role
-        predecessors.append({"name": sm.group(2).strip(),
+    vm = re.search(
+        r"\b" + _VERB + r"\s+(" + _NAME + r")"
+        r"(?:\s+as\s+([A-Z][\w.'-][\w.' -]{1,29}?))?"
+        r"(?:[,.]|$|\s+(?:at|of|in|next|this|last)\b)",
+        headline, re.IGNORECASE)
+    if vm:
+        predecessor_name = vm.group(1).strip()
+        if vm.group(2):
+            successor_role = vm.group(2).strip()
+        successor = None
+        who = re.search(r"^Who\s+Is\s+([A-Z][\w.'-]+"
+                        r"(?: [A-Z][\w.'-]+){0,3}?)\s*[\?\.,]",
+                        headline)
+        if who:
+            successor = who.group(1).strip()
+        else:
+            prefix = headline[:vm.start()]
+            mw = re.search(r"([A-Z][\w.'-]+ [A-Z][\w.'-]+)"
+                           r",\s+Who\s+$", prefix) or re.search(
+                               r"([A-Z][\w.'-]+),\s+Who\s+$", prefix)
+            if mw:
+                # "<Name>, Who takes over from ..." — the name
+                # before the relative pronoun governs the verb.
+                successor = mw.group(1).strip()
+            else:
+                # The name immediately governing the verb is the
+                # trailing capitalized name in the prefix (last
+                # two tokens; a leading verb/org token among them
+                # is dropped). A prefix ending in a relative
+                # pronoun/adverb ("... Who Just <verb>") has NO
+                # adjacent governing name — leave it to
+                # headline_person_name rather than guessing.
+                _GOV_STOP = {"confirms", "names", "announces",
+                             "says", "said", "reports", "appoints",
+                             "appointed", "hires", "hired", "club",
+                             "board", "team", "the", "who", "just",
+                             "he", "she"}
+                words = re.findall(r"[A-Z][\w.'-]*", prefix)
+                if words and words[-1].lower() not in _GOV_STOP:
+                    cand = words[-2:] if len(words) >= 2 else words
+                    if cand[0].lower() in _GOV_STOP and len(cand) == 2:
+                        cand = cand[1:]
+                    if cand and cand[0].lower() not in _GOV_STOP:
+                        successor = " ".join(cand)
+        if successor:
+            _add_actor(successor, successor_role)
+        predecessors.append({"name": predecessor_name,
                              "role": successor_role})
 
     try:
@@ -339,6 +520,54 @@ def extract_event_record(article, use_llm=None):
             entity_names.append(str(e["name"]))
             _add_actor(e["name"], e.get("role"))
 
+    # ── surname-only headline subjects (fix 3) ──
+    # Tokens already part of a known actor's name are that actor's
+    # given name / surname, not a surname-only reference to someone
+    # else ("Mehta" in "Arjun Mehta" must not resolve to a
+    # different registry Mehta).
+    _actor_tokens = set()
+    for a in actors:
+        _actor_tokens |= _name_tokens(a["name"])
+    for p in predecessors:
+        _actor_tokens |= _name_tokens(p["name"])
+    for tm in re.finditer(r"([A-Z][a-z]+)(?:['’]s)?(?![a-z])", headline):
+        tok = tm.group(1)
+        if tok in _NAME_STOP or tok.lower() in _STOPWORDS \
+                or tok.lower() in _actor_tokens:
+            continue
+        canon = _resolve_surname(tok)
+        if canon:
+            _add_actor(canon, "headline subject")
+
+    # A surname-only actor (from image_entities or the headline)
+    # that uniquely resolves to a registry person becomes that
+    # person; duplicates created by the rename are dropped.
+    for a in actors:
+        if len(a["name"].split()) == 1:
+            canon = _resolve_surname(a["name"])
+            if canon:
+                a["name"] = canon
+    _deduped, _seen_names = [], set()
+    for a in actors:
+        if a["name"].lower() in _seen_names:
+            continue
+        _seen_names.add(a["name"].lower())
+        _deduped.append(a)
+    actors[:] = _deduped
+
+    # ── predecessor move (fix 2, second half) ──
+    # A predecessor listed in image_entities must never remain an
+    # actor: Narayen's photo matching him as an "actor" is exactly
+    # the Chakravarthy trap.
+    if predecessors:
+        kept = []
+        for a in actors:
+            if any(_names_match(a["name"], p["name"])
+                   for p in predecessors):
+                continue
+            kept.append(a)
+        actors[:] = kept
+
     # ── event type ──
     event_type = "general"
     low = (headline + " " + text[:600]).lower()
@@ -351,20 +580,62 @@ def extract_event_record(article, use_llm=None):
     if category in ("entertainment",) and event_type == "general":
         event_type = "performance"
 
-    # ── dates: body text ONLY, never published_at ──
+    # ── dates (Phase 1.5 fix 4): headline > body lead > most
+    # frequent body date; never published_at itself. The old
+    # first-date-anywhere rule took incidental dates (a future
+    # tariff effective date became one article's "event date").
+    # Guard: a body date more than 2 days AFTER published_at is
+    # an effective/future date, not the event — rejected unless
+    # the HEADLINE itself states it.
     body_text = _strip_html(" ".join(
         str(article.get(k) or "") for k in
         ("body", "content", "body_text", "summary", "description", "dek")))
-    dates, rng = _find_dates(body_text, default_year=_pub_year(article))
-    if not dates and not rng:
-        # Headline-stated dates count as confirmed article facts too
-        # (e.g. "Dec 16 match" in the headline); publication date
-        # still never does.
-        dates, rng = _find_dates(headline, default_year=_pub_year(article))
-    if rng:
-        d_start, d_end, precision = rng[0], rng[1], "range"
-    elif dates:
-        d_start, d_end, precision = dates[0], dates[0], "day"
+    pub = None
+    _pm = re.search(r"(20\d{2})-(\d{2})-(\d{2})",
+                    str(article.get("published_at")
+                        or article.get("published") or ""))
+    if _pm:
+        try:
+            pub = date(int(_pm.group(1)), int(_pm.group(2)),
+                       int(_pm.group(3)))
+        except ValueError:
+            pub = None
+
+    def _future(d):
+        return bool(pub and (d - pub).days > 2)
+
+    def _pick(text, headline_stated=False):
+        """(start, end, precision) from one text slice, or None."""
+        ds, rg = _find_dates(text, default_year=_pub_year(article))
+        if rg and (headline_stated or not _future(rg[0])):
+            return rg[0], rg[1], "range"
+        ok = [d for d in ds if headline_stated or not _future(d)]
+        if ok:
+            return ok[0], ok[0], "day"
+        return None
+
+    picked = _pick(headline, headline_stated=True)
+    if picked is None:
+        picked = _pick(body_text[:600])
+    if picked is None:
+        # Most frequently mentioned qualifying body date wins;
+        # ties break by first appearance.
+        all_dates, _r = _find_dates(body_text,
+                                    default_year=_pub_year(article))
+        counts, order = {}, []
+        for d in all_dates:
+            if _future(d):
+                continue
+            if d not in counts:
+                order.append(d)
+            counts[d] = counts.get(d, 0) + 1
+        if order:
+            best = max(order, key=lambda d: counts[d])
+            picked = (best, best, "day")
+    if picked is None and body_text:
+        picked = _pick(body_text)  # range-only body, guarded
+    if picked:
+        d_start, d_end, precision = picked
     else:
         d_start = d_end = None
         precision = "unknown"
@@ -506,8 +777,11 @@ def _candidate_text(candidate, skip=()):
 
 
 def _candidate_date(candidate):
-    for k in ("capture_date", "date_taken", "taken_at",
-              "upload_date", "date", "created_at"):
+    # Capture date ONLY (Phase 1.5 fix 6): an upload/creation
+    # timestamp is NOT a capture date — a file uploaded in 2026
+    # may depict 2015. upload_date stays on the candidate dict
+    # for callers; the classifier must not read it as capture.
+    for k in ("capture_date", "date_taken", "taken_at"):
         v = candidate.get(k)
         if v is None:
             continue
@@ -542,15 +816,36 @@ def _extract_person_names(text):
     return out
 
 
-def _candidate_persons(candidate, cand_text):
+def _candidate_persons(candidate, cand_text, verified_forms=(),
+                       context_text=""):
+    """Depicted/named persons in a candidate, TYPED (fix 1).
+
+    The explicit `person_name` field (person_profile route) is a
+    person by construction. A name extracted from candidate text
+    counts only when it is verified as a person: it matches an
+    event actor / alias / predecessor (`verified_forms`), or it
+    resolves via the registry / Wikidata to type "person".
+    Everything else extracted is returned separately by
+    _candidate_person_mentions as an unverified mention — it must
+    never produce the hard person-conflict."""
     persons = []
     pn = candidate.get("person_name")
     if pn:
         persons.append(str(pn))
     for nm in _extract_person_names(cand_text):
-        if nm not in persons:
+        if nm in persons:
+            continue
+        if any(_names_match(nm, f) for f in verified_forms) \
+                or _is_verified_person(nm, context_text):
             persons.append(nm)
     return persons
+
+
+def _candidate_person_mentions(candidate, cand_text, persons):
+    """Extracted name-like sequences that did NOT verify as
+    persons — evidence only, never conflicts."""
+    return [nm for nm in _extract_person_names(cand_text)
+            if nm not in persons]
 
 
 def _parse_event_date(s):
@@ -601,8 +896,17 @@ def classify_candidate(event_record, candidate, article=None):
     # Commons"), and a credit is provenance, not depiction — the
     # backtest corpus proved it blocks correct photos (and the
     # Diwan-i-Khas file) on the photographer's name alone.
+    _cand_text_noattr = _candidate_text(cand, skip=("attribution",))
     cand_persons = _candidate_persons(
-        cand, _candidate_text(cand, skip=("attribution",)))
+        cand, _cand_text_noattr,
+        verified_forms=all_actor_forms + predecessors,
+        context_text=(er.get("headline") or "") + " " + cand_text)
+    _unverified = _candidate_person_mentions(
+        cand, _cand_text_noattr, cand_persons)
+    if _unverified:
+        evidence.append(
+            f"unverified name-like mentions (not verified persons, "
+            f"no person conflict): {_unverified[:4]}")
     cand_date = _candidate_date(cand)
     ev_start = _parse_event_date(er.get("event_date_start"))
     ev_end = _parse_event_date(er.get("event_date_end")) or ev_start
