@@ -57,8 +57,33 @@ if HERE not in sys.path:
 
 os.environ.pop("VIDESHII_EVENT_LLM", None)  # LLM OFF, belt + braces
 
+import commons_metadata  # noqa: E402
 import image_event_match as iem  # noqa: E402
 import image_ledger  # noqa: E402
+
+
+def _pipeline_variant(candidate):
+    """Phase 1.5 'pipeline' variant: the candidate enriched the way
+    the live shadow path (_run_shadow_eval in image_sourcer.py) now
+    does it — for a wikimedia candidate lacking BOTH description
+    and capture_date, commons_metadata.commons_file_metadata(url)
+    supplies description + capture_date (real DateTimeOriginal).
+    Everything else identical to thin."""
+    c = dict(candidate)
+    url = c.get("img_url") or ""
+    if ("upload.wikimedia.org" in url and not c.get("description")
+            and not c.get("capture_date")):
+        try:
+            meta = commons_metadata.commons_file_metadata(url)
+        except Exception:
+            meta = {}
+        for k in ("description", "capture_date"):
+            if meta.get(k) and not c.get(k):
+                c[k] = meta[k]
+        c["_pipeline_meta"] = {k: meta.get(k) for k in
+                               ("description", "capture_date",
+                                "upload_date", "title")}
+    return c
 
 # ── Supabase read (curl only, GET only) ────────────────────────────
 
@@ -319,6 +344,9 @@ def run_corpus():
         enr.update(case.get("enriched") or {})
         r_thin = iem.classify_candidate(er, thin, art)
         r_enr = iem.classify_candidate(er, enr, art)
+        pipe_cand = _pipeline_variant(case["candidate"])
+        pipe_meta = pipe_cand.pop("_pipeline_meta", None)
+        r_pipe = iem.classify_candidate(er, pipe_cand, art)
         row = {
             "case": case["case"], "label": case["label"], "slug": slug,
             "surface": case["surface"],
@@ -328,9 +356,13 @@ def run_corpus():
                               "venue", "city", "country",
                               "event_date_start", "event_date_end",
                               "date_precision", "identifiers")},
-            "thin": r_thin, "enriched": r_enr,
+            "thin": r_thin, "enriched": r_enr, "pipeline": r_pipe,
+            "pipeline_meta": pipe_meta,
+            "pipeline_candidate": {k: pipe_cand.get(k) for k in
+                                   ("description", "capture_date")},
             "thin_pass": _semantic_hit(r_thin, case["expect"]),
             "enriched_pass": _semantic_hit(r_enr, case["expect"]),
+            "pipeline_pass": _semantic_hit(r_pipe, case["expect"]),
             "special": case.get("special"),
         }
         # Case 3 extra: shadow_choice vs the article's real hero.
@@ -350,8 +382,19 @@ def run_corpus():
                     art.get("image_url")),
                  "source_name": "og:image", "result": r_hero},
             ])
+            # Phase 1.5 headline sub-test: shadow_choice over the
+            # PIPELINE-variant landscape vs the real hero.
+            pick_pipe = iem.shadow_choice([
+                {"file_key": image_ledger.file_key_for(
+                    case["candidate"]["img_url"]),
+                 "source_name": "commons_search", "result": r_pipe},
+                {"file_key": image_ledger.file_key_for(
+                    art.get("image_url")),
+                 "source_name": "og:image", "result": r_hero},
+            ])
             row["hero_candidate"] = r_hero
             row["shadow_pick_vs_real_hero"] = pick
+            row["shadow_pick_pipeline_vs_real_hero"] = pick_pipe
             row["real_hero_key"] = image_ledger.file_key_for(
                 art.get("image_url"))
         out.append(row)
@@ -400,12 +443,17 @@ def classify_actual_heroes(articles):
         }
         if art.get("img_w") and art.get("img_h"):
             cand["width"], cand["height"] = art["img_w"], art["img_h"]
+        # Phase 1.5: pipeline variant — wikimedia heroes get
+        # Commons description + capture_date before classifying.
+        cand = _pipeline_variant(cand)
+        pipe_meta = cand.pop("_pipeline_meta", None)
         res = iem.classify_candidate(er, cand, art)
         tally[res["visual_class"]] = tally.get(res["visual_class"], 0) + 1
         rows.append({
             "slug": art["slug"], "headline": art.get("headline"),
             "visual_class": res["visual_class"], "score": res["score"],
             "conflicts": res["conflicts"],
+            "wikimedia_meta": pipe_meta,
         })
     return rows, tally
 
@@ -423,7 +471,11 @@ def _fill_one(article_json_path):
     er = iem.extract_event_record(art, use_llm=False)
     results = []
     for c in cands:
-        res = iem.classify_candidate(er, dict(c), art)
+        # Phase 1.5: mirror the live shadow path — wikimedia
+        # candidates get Commons metadata enrichment.
+        c2 = _pipeline_variant(dict(c))
+        c2.pop("_pipeline_meta", None)
+        res = iem.classify_candidate(er, c2, art)
         results.append({
             "file_key": image_ledger.file_key_for(c.get("img_url")),
             "source_name": c.get("source_name"),
@@ -489,7 +541,7 @@ def _fmt_res(r):
 def write_report(path, corpus, b):
     L = []
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    L.append("# Image-pipeline Phase 1 — backtest results")
+    L.append("# Image-pipeline Phase 1.5 — re-backtest results")
     L.append("")
     L.append(f"Run: {now} · Harness: `pipeline/backtest_image_event_match.py` "
              "· LLM flag OFF (0 LLM calls) · DB read-only · no uploads, "
@@ -504,35 +556,41 @@ def write_report(path, corpus, b):
              "(title + attribution + route only). **Enriched** = thin "
              "+ the file's real Commons description and capture date "
              "(DateTimeOriginal, Commons API, retrieved 2026-12-20). "
-             "PASS = classified `unsuitable` with the semantically "
-             "expected conflict (person / date / venue / namesake).")
+             "**Pipeline** (Phase 1.5, headline variant) = the "
+             "candidate enriched the way the live shadow path now "
+             "does it: `commons_metadata.commons_file_metadata(url)` "
+             "supplying description + capture_date (live Commons "
+             "API via curl, cached). PASS = classified `unsuitable` "
+             "with the semantically expected conflict (person / "
+             "date / venue / namesake).")
     L.append("")
-    L.append("| Case | Article | Thin result | Enriched result | Verdict |")
-    L.append("|---|---|---|---|---|")
+    L.append("| Case | Article | Thin result | Enriched result | Pipeline result | Verdict (pipeline) |")
+    L.append("|---|---|---|---|---|---|")
     for row in corpus:
         if "error" in row:
-            L.append(f"| {row['case']} | {row['slug']} | ERROR | ERROR | "
+            L.append(f"| {row['case']} | {row['slug']} | ERROR | ERROR | ERROR | "
                      f"{row['error']} |")
             continue
         if row.get("special") == "no_event_match":
+            ok_p = row["pipeline"]["visual_class"] not in (
+                "exact_event", "same_event_other_moment")
             ok_e = row["enriched"]["visual_class"] not in (
                 "exact_event", "same_event_other_moment")
             ok_t = row["thin"]["visual_class"] not in (
                 "exact_event", "same_event_other_moment")
-            pick_ok = row.get("shadow_pick_vs_real_hero") == \
+            pick_ok = row.get("shadow_pick_pipeline_vs_real_hero") == \
                 row.get("real_hero_key")
             verdict = ("PASS (no event match; shadow_choice picks the "
-                       "real hero)" if ok_e and pick_ok else
+                       "real hero)" if ok_p and pick_ok else
                        f"PARTIAL (thin no-match={ok_t}, enriched "
-                       f"no-match={ok_e}, shadow picks real hero={pick_ok})")
+                       f"no-match={ok_e}, pipeline no-match={ok_p}, "
+                       f"pipeline shadow picks real hero={pick_ok})")
         else:
-            verdict = ("PASS (enriched)" if row["enriched_pass"] else
-                       "PASS (thin)" if row["thin_pass"] else "FAIL")
-            if row["enriched_pass"] and not row["thin_pass"]:
-                verdict = "PASS (enriched metadata only — thin FAIL)"
+            verdict = ("PASS (pipeline)" if row["pipeline_pass"] else
+                       "FAIL (pipeline)")
         L.append(f"| {row['case']}. {row['label']} | `{row['slug']}` "
                  f"| {_fmt_res(row['thin'])} | {_fmt_res(row['enriched'])} "
-                 f"| {verdict} |")
+                 f"| {_fmt_res(row['pipeline'])} | {verdict} |")
     L.append("")
     for row in corpus:
         if "error" in row:
@@ -549,12 +607,19 @@ def write_report(path, corpus, b):
                  f"({er['date_precision']}), ids={er['identifiers']}")
         L.append(f"- Thin: {_fmt_res(row['thin'])}")
         L.append(f"- Enriched: {_fmt_res(row['enriched'])}")
+        L.append(f"- Pipeline: {_fmt_res(row['pipeline'])}")
+        L.append(f"- Pipeline Commons metadata: "
+                 f"{row.get('pipeline_meta')}")
         if row.get("special") == "no_event_match":
             L.append(f"- Real-hero candidate (the article's current "
                      f"MyKhel hero): {_fmt_res(row['hero_candidate'])}")
-            L.append(f"- shadow_choice([wrong landscape, real hero]) = "
+            L.append(f"- shadow_choice([wrong landscape, real hero]) "
+                     f"(enriched landscape) = "
                      f"`{row['shadow_pick_vs_real_hero']}` "
                      f"(real hero key: `{row['real_hero_key']}`)")
+            L.append(f"- shadow_choice([wrong landscape, real hero]) "
+                     f"(pipeline landscape) = "
+                     f"`{row.get('shadow_pick_pipeline_vs_real_hero')}`")
         L.append("")
     L.append("## Backtest B — last 100 published stories")
     L.append("")
@@ -699,9 +764,11 @@ def main():
         write_report(args.report, corpus, b)
     print(json.dumps({
         "corpus": [{k: r.get(k) for k in
-                    ("case", "thin_pass", "enriched_pass", "special")}
+                    ("case", "thin_pass", "enriched_pass",
+                     "pipeline_pass", "special")}
                    | {"thin_class": (r.get("thin") or {}).get("visual_class"),
-                      "enr_class": (r.get("enriched") or {}).get("visual_class")}
+                      "enr_class": (r.get("enriched") or {}).get("visual_class"),
+                      "pipe_class": (r.get("pipeline") or {}).get("visual_class")}
                    for r in corpus],
         "b": {k: b[k] for k in
               ("n", "with_hero", "imageless", "imageless_blocked",
