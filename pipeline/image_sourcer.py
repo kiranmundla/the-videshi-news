@@ -3050,7 +3050,9 @@ def score_image_candidate(url, source_name, width, height, upload_date=None):
 
 def _fetch_commons_with_date(search_query, headline="", max_results=5):
     """Search Commons and return candidates with upload dates.
-    Returns list of {url, title, upload_date} dicts.
+    Returns list of {url, title, upload_date, description,
+    capture_date} dicts (description/capture_date from extmetadata;
+    capture_date is DateTimeOriginal only, never the upload date).
     """
     if not search_query:
         return []
@@ -3061,7 +3063,11 @@ def _fetch_commons_with_date(search_query, headline="", max_results=5):
         "gsrsearch": search_query,
         "gsrlimit": str(max_results),
         "prop": "imageinfo",
-        "iiprop": "url|mime|size|timestamp",  # timestamp added for freshness scoring
+        # timestamp for freshness scoring; extmetadata (Phase 1.5)
+        # carries ImageDescription + DateTimeOriginal so candidates
+        # carry a real description and CAPTURE date — the timestamp
+        # stays upload_date only, never a capture date.
+        "iiprop": "url|mime|size|timestamp|extmetadata",
         "iiurlwidth": "1920",
     })
     url = f"https://commons.wikimedia.org/w/api.php?{params}"
@@ -3083,10 +3089,25 @@ def _fetch_commons_with_date(search_query, headline="", max_results=5):
                 continue
             img_url = ii.get("thumburl") or ii.get("url")
             if img_url:
+                # Phase 1.5 metadata enrichment: description +
+                # capture_date (DateTimeOriginal ONLY) from
+                # extmetadata, via commons_metadata's parsers.
+                _desc = None
+                _capture = None
+                try:
+                    import commons_metadata as _cm
+                    _parsed = _cm.parse_extmetadata(
+                        ii.get("extmetadata"))
+                    _desc = _parsed.get("description")
+                    _capture = _parsed.get("capture_date")
+                except Exception:
+                    pass
                 candidates.append({
                     "url": img_url,
                     "title": title,
                     "upload_date": _parse_upload_date(ii.get("timestamp")),
+                    "description": _desc,
+                    "capture_date": _capture,
                 })
     except Exception:
         pass
@@ -3253,6 +3274,11 @@ def _collect_hero_candidates(article, used_images=None):
                         # Commons file title is candidate-side
                         # evidence; previously collected then dropped.
                         "title": c.get("title", ""),
+                        # Phase 1.5: real Commons metadata through
+                        # (description + DateTimeOriginal capture
+                        # date), same treatment as the title.
+                        "description": c.get("description"),
+                        "capture_date": c.get("capture_date"),
                     })
         except:
             pass
@@ -3418,6 +3444,23 @@ def _run_shadow_eval(article, candidates, ranked, actual_url):
             c2 = dict(cand)
             if c2.get("img_url") in dims:
                 c2["width"], c2["height"] = dims[c2["img_url"]]
+            # Phase 1.5: enrich ONLY candidates actually being
+            # classified here (never at download/rank time on the
+            # operational path): a Commons candidate lacking BOTH
+            # description and capture_date gets them from the
+            # (cached) Commons metadata helper.
+            _u = c2.get("img_url") or ""
+            if ("upload.wikimedia.org" in _u
+                    and not c2.get("description")
+                    and not c2.get("capture_date")):
+                try:
+                    import commons_metadata
+                    _meta = commons_metadata.commons_file_metadata(_u)
+                    for _k in ("description", "capture_date"):
+                        if _meta.get(_k) and not c2.get(_k):
+                            c2[_k] = _meta[_k]
+                except Exception:
+                    pass
             res = image_event_match.classify_candidate(er, c2, article)
             results.append({
                 "url": c2.get("img_url"),
@@ -3449,6 +3492,119 @@ def _run_shadow_eval(article, candidates, ranked, actual_url):
             image_url=actual_url, extra=extra)
     except Exception:
         pass
+
+
+def _hero_blocked_file_keys(article):
+    """Phase 1.5 hero-route blocked set (audit hole (b)): the
+    canonical file keys this article's hero must never be.
+
+    Two sources, unioned:
+      1. entity_resolve.resolve(name, headline)["blocked_files"]
+         for every name in article["image_entities"] plus
+         headline_person_name(headline) when present — the
+         registry corpus blocklist the identity routes already
+         honor, which the hero route previously never consulted.
+      2. The per-article removed set: image_ledger records with
+         action="removed" for this article id/slug. This
+         reimplements article_picture_pass._removed_file_keys
+         from image_ledger's own helpers — importing the picture
+         pass here would be circular (it imports image_sourcer
+         as IS).
+
+    Canonicalization: entity_resolve.file_key (the convention
+    entry_blocks/blocked_file use — blocked_files entries are
+    compared as file_key(entry)), with image_ledger.file_key_for
+    as fallback; both implement the same algorithm.
+
+    Fail-open ONLY on infrastructure errors: if the registry /
+    ledger cannot be read at all, log and proceed with whatever
+    was gathered. A name whose resolution raises contributes no
+    blocks for that name — never a crash."""
+    blocked = set()
+
+    def _key(ref):
+        for _mod, _attr in (("entity_resolve", "file_key"),
+                            ("image_ledger", "file_key_for")):
+            try:
+                import importlib
+                k = getattr(importlib.import_module(_mod), _attr)(ref)
+                if k:
+                    return k
+            except Exception:
+                continue
+        return None
+
+    headline = (article or {}).get("headline", "")
+    names = []
+    for e in (article or {}).get("image_entities") or []:
+        if isinstance(e, str) and e.strip() and e not in names:
+            names.append(e)
+    try:
+        person = headline_person_name(headline)
+    except Exception:
+        person = None
+    if person and person not in names:
+        names.append(person)
+
+    try:
+        import entity_resolve
+    except Exception as e:
+        print(f"    ⚠ blocked screen: entity_resolve unavailable "
+              f"({e}); proceeding without registry blocks")
+        entity_resolve = None
+    if entity_resolve is not None:
+        for name in names:
+            try:
+                res = entity_resolve.resolve(name, headline)
+            except Exception:
+                continue  # resolution failure = no blocks for it
+            if not res:
+                continue
+            for b in res.get("blocked_files") or []:
+                k = _key(b)
+                if k:
+                    blocked.add(k)
+
+    # Per-article removed set (same lookup as
+    # article_picture_pass._removed_file_keys, via image_ledger).
+    try:
+        if (article or {}).get("id") or (article or {}).get("slug"):
+            import image_ledger
+            for r in image_ledger.read_ledger(
+                    article_id=article.get("id"),
+                    slug=article.get("slug")):
+                if r.get("action") == "removed" and r.get("file_key"):
+                    blocked.add(r["file_key"])
+    except Exception as e:
+        print(f"    ⚠ blocked screen: ledger unreadable ({e}); "
+              f"proceeding without per-article removed set")
+    return blocked
+
+
+def _hero_is_blocked(ref, blocked_keys, extra_ref=None):
+    """True when ref (or its alternate surface form extra_ref,
+    e.g. a candidate's Commons title) canonicalizes to a key in
+    blocked_keys. Comparison always on canonical file keys."""
+    if not ref or not blocked_keys:
+        return False
+    for text in (ref, extra_ref):
+        if not text:
+            continue
+        key = None
+        try:
+            import entity_resolve
+            key = entity_resolve.file_key(text)
+        except Exception:
+            key = None
+        if not key:
+            try:
+                import image_ledger
+                key = image_ledger.file_key_for(text)
+            except Exception:
+                key = None
+        if key and key in blocked_keys:
+            return True
+    return False
 
 
 def source_hero_image(article, used_images=None):
@@ -3483,8 +3639,29 @@ def source_hero_image(article, used_images=None):
     used = used_images or set()
     pexels_alt = None
 
+    # ── Phase 1.5: Hero-route blocked set (audit hole (b)) ───────────────
+    # Built BEFORE selecting a hero: registry blocked_files for the
+    # article's entities (+ headline person) union the per-article
+    # removed set. Every hero outcome below is screened against it.
+    blocked_keys = _hero_blocked_file_keys(article)
+    if blocked_keys:
+        print(f"    🚫 Blocked screen armed: {len(blocked_keys)} "
+              f"blocked file key(s) for this article")
+
     # ── Phase 1: Collect candidates from fast sources (parallel) ──────────
     candidates = _collect_hero_candidates(article, used)
+
+    # ── Phase 1.5(a): Drop blocked candidates right after collect ───────
+    if blocked_keys and candidates:
+        _before = len(candidates)
+        candidates = [c for c in candidates
+                      if not _hero_is_blocked(
+                          c.get("img_url"), blocked_keys,
+                          c.get("title"))]
+        _dropped = _before - len(candidates)
+        if _dropped:
+            print(f"    🚫 Blocked screen: dropped {_dropped} "
+                  f"blocked candidate(s) after collect")
 
     # ── Phase 2: Named-person identity filter ─────────────────────────────
     # "Wrong photo is worse than no photo." For named-person articles, only
@@ -3530,6 +3707,14 @@ def source_hero_image(article, used_images=None):
     winner_person = None
 
     for cand, score, cw, ch, cbytes in ranked:
+        # Phase 1.5(b): a blocked winner is skipped, never selected
+        # (belt-and-braces behind the post-collect filter — ranked
+        # lists can be built from candidates that bypassed it).
+        if _hero_is_blocked(cand.get("img_url"), blocked_keys,
+                            cand.get("title")):
+            print(f"    🚫 Blocked screen: skipping blocked ranked "
+                  f"winner {str(cand.get('img_url'))[:60]}")
+            continue
         # Near-square gate for publisher images (likely logos/placeholders)
         if cand["source_name"] in ("og:image", "rss_thumbnail") and cw > 0 and ch > 0:
             aspect = cw / ch
@@ -3558,6 +3743,10 @@ def source_hero_image(article, used_images=None):
                 off_img, off_attr = fetch_official_source_image(
                     headline, entities, search_query,
                     official_url=_writer_official_url)
+                if off_img and _hero_is_blocked(off_img, blocked_keys):
+                    print(f"    🚫 Blocked screen: official-source "
+                          f"pick blocked, not accepting")
+                    off_img = None
                 if off_img and off_img not in used:
                     ok, ctype, vw = verify_image_url(off_img)
                     if ok:
@@ -3574,6 +3763,10 @@ def source_hero_image(article, used_images=None):
             if prn_query and isinstance(prn_query, str):
                 try:
                     prn_img = fetch_prnewswire_image(prn_query)
+                    if prn_img and _hero_is_blocked(prn_img, blocked_keys):
+                        print(f"    🚫 Blocked screen: PR Newswire "
+                              f"pick blocked, not accepting")
+                        prn_img = None
                     if prn_img and prn_img not in used:
                         ok, ctype, vw = verify_image_url(prn_img)
                         if ok:
@@ -3607,6 +3800,10 @@ def source_hero_image(article, used_images=None):
             query = search_query or must_show or topic_tag or first_tag or headline[:40]
             try:
                 pexels_img, p_alt = fetch_pexels_image(query)
+                if pexels_img and _hero_is_blocked(pexels_img, blocked_keys):
+                    print(f"    🚫 Blocked screen: Pexels pick "
+                          f"blocked, not accepting")
+                    pexels_img = None
                 if pexels_img and pexels_img not in used:
                     ok, ctype, vw = verify_image_url(pexels_img)
                     if ok:
@@ -3628,6 +3825,10 @@ def source_hero_image(article, used_images=None):
         if not img_url and person:
             try:
                 wp_img = fetch_wikipedia_image(person, article_context=headline)
+                if wp_img and _hero_is_blocked(wp_img, blocked_keys):
+                    print(f"    🚫 Blocked screen: wikipedia headline-"
+                          f"guard pick blocked, not accepting")
+                    wp_img = None
                 if wp_img and wp_img not in used:
                     ok, ctype, vw = verify_image_url(wp_img)
                     if ok:
@@ -3649,6 +3850,14 @@ def source_hero_image(article, used_images=None):
     # ── No candidate left ───────────────────────────────────────────────
     if not img_url:
         print(f"    ✗ No image found — publishing without hero (better than broken)")
+        _run_shadow_eval(article, candidates, ranked, None)
+        return None, None, None, None
+
+    # Phase 1.5 final screen: a blocked file must never be
+    # returned as the hero, whatever route produced img_url.
+    if _hero_is_blocked(img_url, blocked_keys):
+        print(f"    🚫 Blocked screen: final pick blocked — "
+              f"publishing without hero")
         _run_shadow_eval(article, candidates, ranked, None)
         return None, None, None, None
 
