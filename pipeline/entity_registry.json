@@ -45,7 +45,8 @@
    "confusables": [],
    "blocked_files": [
     "armor and weapons in the national museum, new delhi - img 2245.jpg",
-    "calendula, lodhi gardens, delhi.jpg"
+    "calendula, lodhi gardens, delhi.jpg",
+    "delhi, india, diwan-i-khas.jpg"
    ],
    "notes": "primary topic by sitelinks (221 vs 3) | 2026-11-15: armor-exhibit file blocklisted — it is a depicts-pool file for Q987 but depicts a museum exhibit, not the city; placed as an inline in a U19 cricket article (Kiran flag)."
   },
@@ -120,7 +121,9 @@
      "why": "Label-exact Wikidata hit — 'a foreign company wholesaling computers in France'. The Indian IT company is Q26989 (44 sitelinks). Label-exact matching actively misleads; sitelink primacy over all hits is mandatory."
     }
    ],
-   "blocked_files": [],
+   "blocked_files": [
+    "equatex, vulkanstrasse 106 zurich (ank kumar).jpg"
+   ],
    "notes": "Label-exact item Q134655575 is 'a foreign company wholesaling computers in France'. The Indian IT company is Q26989 ('Infosys limited', 44 sitelinks), which HAS a P18 photo ('Infosys (4911287704).jpg'). Label-exact matching actively misleads; sitelink primacy over all hits fixes it."
   },
   {
@@ -164,7 +167,9 @@
    "p18_quality": 3596,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "mumbai bandra-worli sea link.jpg"
+   ],
    "notes": ""
   },
   {
@@ -249,7 +254,10 @@
      "why": "Entity 'Supreme Court' was served the US Supreme Court Building and the Darwin (Australia) Supreme Court building on an Indian firecracker-ruling story."
     }
    ],
-   "blocked_files": [],
+   "blocked_files": [
+    "ussupremecourtwestfacade.jpg",
+    "panorama of united states supreme court building at dusk.jpg"
+   ],
    "notes": "resolves to the generic concept item 'supreme court'; its P18 is the US Supreme Court building — wrong for our mostly-Indian court coverage"
   },
   {
@@ -368,7 +376,8 @@
    "confusables": [],
    "blocked_files": [
     "campers + clouds.jpg",
-    "cloudy + mountains.jpg"
+    "cloudy + mountains.jpg",
+    "buda de avukana - 02.jpg"
    ],
    "notes": "primary topic by sitelinks (309 vs 21)"
   },
@@ -696,7 +705,10 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 197.jpg"
+    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 197.jpg",
+    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 109.jpg",
+    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 148.jpg",
+    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 154.jpg"
    ],
    "notes": ""
   },
@@ -911,7 +923,9 @@
    "p18_quality": 1382,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "close wing position of loxura atymnus stoll, 1780 – yamfly.jpg"
+   ],
    "notes": "primary topic by sitelinks (158 vs 0)"
   },
   {
@@ -12309,7 +12323,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "250th united states army birthday parade in washington, d.c. on june 14, 2025 - 262.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Army Says Claim of 50-km Chinese Advance in Arunachal Is False   <div class=\"key-takeaways\"><ul>\n<li>The Indian Army has debunked social media claims that Chinese forces defeated Indian troops, advanced nearly 50 km into Arunachal Pradesh and established PLA control over Indian territory.</li>\n<li>Under the heading \"Coordinated Inauthentic Behaviour Exposed\", the Army identified six X accounts tha",
@@ -40032,7 +40048,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "20151104 oh h1013410 0003 (22461193847).jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Paavan Popat Receives OBE From King Charles at Windsor Castle   <div class=\"key-takeaways\"><ul><li>Paavan Popat, chief executive of TLC Care and Trulocom, has received an OBE from King Charles III at an investiture ceremony at Windsor Castle on Tuesday, 8 December 2026.</li><li>Popat was named in the King's New Year Honours List 2026 for services to intergenerational housing, according to The Lond",
@@ -40307,6 +40325,246 @@
    "resolved_confidence": "high",
    "resolved_context": "India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says   <div class=\"key-takeaways\"><ul><li>The India-EU free trade agreement signed on December 16 is expected to improve market access and strengthen supply chains for Swedish companies in India, Sweden's Trade Commissioner to India Erik Odar told PTI.</li><li>Business Sweden's latest survey found 73% of Swedish companies view India's b",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says   <div class=\"key-takeaways\"><ul><li>The India-EU free trade agreement signed on December 16 is expected to improve market access and'; description: parliament of the European Union directly elected by the citizens of the Union"
+  },
+  {
+   "name": "Karuna manor",
+   "aliases": [
+    "Karuna Manor",
+    "Karuna manor"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5409720",
+   "p18_file": "Karunan kartano.jpg",
+   "p18_quality": 4967,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Paavan Popat Receives OBE From King Charles at Windsor Castle PAAVAN POPAT RECEIVES OBE FROM KING CHARLES AT WINDSOR CASTLE Paavan Popat, chief executive of TLC Care and Trulocom, has received an OBE from King Charles III at Windsor Castle for services to intergenerational housing. Popat said he shared the honour with his care teams, residents and their families. An Indian-origin chief executive h",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Paavan Popat Receives OBE From King Charles at Windsor Castle PAAVAN POPAT RECEIVES OBE FROM KING CHARLES AT WINDSOR CASTLE Paavan Popat, chief executive of TLC Care and Trulocom, has received an OBE '; description: Manor in Sauvo, Finland"
+  },
+  {
+   "name": "DJ Snake",
+   "aliases": [
+    "DJ Snake"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q16728588",
+   "p18_file": "DJS-Presskit05 (cropped).jpg",
+   "p18_quality": 1262,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "DJ Snake Brings Karan Aujla On Stage for Surprise 'Ashke' Performance at Sunburn Mumbai   <div class=\"key-takeaways\"><ul><li>DJ Snake closed the second night of Sunburn Festival in Mumbai on Saturday, December 19, 2026, and brought Punjabi singer Karan Aujla on stage unannounced at Mahalaxmi Racecourse.</li><li>The two performed Aujla's Punjabi hit \"Ashke\" together; a video circulating on social m",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'DJ Snake Brings Karan Aujla On Stage for Surprise \\'Ashke\\' Performance at Sunburn Mumbai   <div class=\"key-takeaways\"><ul><li>DJ Snake closed the second night of Sunburn Festival in Mumbai on Saturday,'; description: French record producer (born 1986)"
+  },
+  {
+   "name": "Karan Aujla",
+   "aliases": [
+    "Karan Aujla",
+    "Jaskaran Singh Aujla"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q58008320",
+   "p18_file": "Karan Aujla in studio.jpg",
+   "p18_quality": 1125,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "DJ Snake Brings Karan Aujla On Stage for Surprise 'Ashke' Performance at Sunburn Mumbai   <div class=\"key-takeaways\"><ul><li>DJ Snake closed the second night of Sunburn Festival in Mumbai on Saturday, December 19, 2026, and brought Punjabi singer Karan Aujla on stage unannounced at Mahalaxmi Racecourse.</li><li>The two performed Aujla's Punjabi hit \"Ashke\" together; a video circulating on social m",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'DJ Snake Brings Karan Aujla On Stage for Surprise \\'Ashke\\' Performance at Sunburn Mumbai   <div class=\"key-takeaways\"><ul><li>DJ Snake closed the second night of Sunburn Festival in Mumbai on Saturday,'; description: Indian singer and rapper"
+  },
+  {
+   "name": "Quality Council of India",
+   "aliases": [
+    "Quality Council of India"
+   ],
+   "type": "org",
+   "wikidata_qid": "Q30646307",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "IRCTC Hires Quality Council for Nationwide Survey of Train Food   <div class=\"key-takeaways\"><ul>\n<li>IRCTC has signed a memorandum of understanding with the Quality Council of India (QCI) for an independent, third-party customer satisfaction survey of its catering and hospitality network across India.</li>\n<li>The survey will cover 631 pairs of trains — 149 pre-paid and 482 post-paid — and 488 st",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'IRCTC Hires Quality Council for Nationwide Survey of Train Food   <div class=\"key-takeaways\"><ul>\\n<li>IRCTC has signed a memorandum of understanding with the Quality Council of India (QCI) for an inde'; description: public private partnership model"
+  },
+  {
+   "name": "Uma Kashvi",
+   "aliases": [
+    "Uma Kashvi",
+    "Kashvi Kandikuppa"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q142553662",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "India's Under-19 Women Retain Asia Cup, Refuse Trophy From Naqvi   <div class=\"key-takeaways\"><ul>\n<li>India's Under-19 women beat Sri Lanka by 65 runs in Dubai on Sunday to retain the Women's U19 T20 Asia Cup, posting 172 for four and bowling Sri Lanka out of contention at 107 for nine.</li>\n<li>Openers Ira Jadhav (50 off 41 balls) and Deeya Yadav (40 off 34) put on 88 for the first wicket; Maitr",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'India\\'s Under-19 Women Retain Asia Cup, Refuse Trophy From Naqvi   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s Under-19 women beat Sri Lanka by 65 runs in Dubai on Sunday to retain the Women\\'s U19 T20'; description: Indian cricketer from Karnataka"
+  },
+  {
+   "name": "Form N-400",
+   "aliases": [
+    "Form N-",
+    "Form N-400",
+    "N-400"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q21070758",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "New Citizenship Form Asks for Five Years of Social Media and Family Details   <div class=\"key-takeaways\"><ul>\n<li>USCIS published a revised Form N-400, Application for Naturalization, on December 17, 2026 (edition date 01/30/26). From January 19, 2027, USCIS will accept only the new edition and will reject earlier editions filed electronically or postmarked on or after that date.</li>\n<li>The new ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'New Citizenship Form Asks for Five Years of Social Media and Family Details   <div class=\"key-takeaways\"><ul>\\n<li>USCIS published a revised Form N-400, Application for Naturalization, on December 17, '; description: United States Citizenship and Immigration Services application for naturalization"
+  },
+  {
+   "name": "The New Yorker",
+   "aliases": [
+    "New Yorker",
+    "The New Yorker",
+    "New Yorker magazine"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q217305",
+   "p18_file": "Original New Yorker cover.png",
+   "p18_quality": 1700,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January   <div class=\"key-takeaways\"><ul>\n<li>California Rep. Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will announce his decision in January, after discussing it with his family over Christmas.</li>\n<li>Khanna has not formally entered the race, but he is lining up staff in early primary states, and Axios r",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January   <div class=\"key-takeaways\"><ul>\\n<li>California Rep. Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will'; description: American weekly magazine since 1925"
+  },
+  {
+   "name": "Ron Klain",
+   "aliases": [
+    "Ron Klain",
+    "Ronald Alan Klain",
+    "Ronald Klain",
+    "Ron Alan Klain"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q649898",
+   "p18_file": "Ron Klain, White House Chief of Staff.jpg",
+   "p18_quality": 1200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January   <div class=\"key-takeaways\"><ul>\n<li>California Rep. Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will announce his decision in January, after discussing it with his family over Christmas.</li>\n<li>Khanna has not formally entered the race, but he is lining up staff in early primary states, and Axios r",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January   <div class=\"key-takeaways\"><ul>\\n<li>California Rep. Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will'; description: White House Chief of Staff from 2021 to 2023"
+  },
+  {
+   "name": "Bucks County",
+   "aliases": [
+    "Bucks County",
+    "Bucks County, Pennsylvania",
+    "Bucks County, PA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q494192",
+   "p18_file": "Bucks Courthouse.JPG",
+   "p18_quality": 3760,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January   <div class=\"key-takeaways\"><ul>\n<li>California Rep. Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will announce his decision in January, after discussing it with his family over Christmas.</li>\n<li>Khanna has not formally entered the race, but he is lining up staff in early primary states, and Axios r",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January   <div class=\"key-takeaways\"><ul>\\n<li>California Rep. Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will'; description: county in Pennsylvania, United States"
+  },
+  {
+   "name": "Shantanu Narayen",
+   "aliases": [
+    "Shantanu Narayen",
+    "Narayen"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q2622748",
+   "p18_file": "Adobe CEO Shantanu Narayen.jpg",
+   "p18_quality": 2100,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Who Is Anil Chakravarthy? The Varanasi-Trained, MIT-PhD Engineer Who Just Succeeded Shantanu Narayen as Adobe's CEO   <div class=\"key-takeaways\"><ul>\n<li>Anil Chakravarthy became president and chief executive officer of Adobe on December 1, 2026, and joined its board of directors, succeeding Shantanu Narayen, who led the company as CEO from 2007 and moved to executive chair, according to <a href=\"",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Who Is Anil Chakravarthy? The Varanasi-Trained, MIT-PhD Engineer Who Just Succeeded Shantanu Narayen as Adobe\\'s CEO   <div class=\"key-takeaways\"><ul>\\n<li>Anil Chakravarthy became president and chief e'; description: Indian-American business executive and CEO of Adobe"
+  },
+  {
+   "name": "Bachelor of Technology",
+   "aliases": [
+    "Bachelor of Technology",
+    "B.Tech",
+    "B. Tech",
+    "B.Tech.",
+    "BTech"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4838838",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Who Is Anil Chakravarthy? The Varanasi-Trained, MIT-PhD Engineer Who Just Succeeded Shantanu Narayen as Adobe's CEO   <div class=\"key-takeaways\"><ul>\n<li>Anil Chakravarthy became president and chief executive officer of Adobe on December 1, 2026, and joined its board of directors, succeeding Shantanu Narayen, who led the company as CEO from 2007 and moved to executive chair, according to <a href=\"",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Who Is Anil Chakravarthy? The Varanasi-Trained, MIT-PhD Engineer Who Just Succeeded Shantanu Narayen as Adobe\\'s CEO   <div class=\"key-takeaways\"><ul>\\n<li>Anil Chakravarthy became president and chief e'; description: undergraduate academic degree"
+  },
+  {
+   "name": "Alexandria Ocasio-Cortez",
+   "aliases": [
+    "Alexandria Ocasio-Cortez",
+    "Ocasio-Cortez",
+    "Alexandria Ocasio",
+    "Alexandria Ocasio Cortez",
+    "Ocasio Cortez",
+    "Alexandra Ocasio-Cortez",
+    "Sandy Ocasio",
+    "AOC"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q55223040",
+   "p18_file": "Alexandria Ocasio-Cortez Official Portrait.jpg",
+   "p18_quality": 3360,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January RO KHANNA LEANS TOWARD 2028 PRESIDENTIAL BID, DECISION DUE IN JANUARY Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will announce his decision in January, after discussing it with his family over Christmas. Ocasio-Cortez's Senate decision leaves him a greater burden to carry the progressive mantle. Khan",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January RO KHANNA LEANS TOWARD 2028 PRESIDENTIAL BID, DECISION DUE IN JANUARY Ro Khanna says he is \"strongly considering\" a 2028 president'; description: American politician (born 1989)"
   }
  ]
 }

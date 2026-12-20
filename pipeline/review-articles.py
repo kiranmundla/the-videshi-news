@@ -97,6 +97,105 @@ def sb_get(endpoint, params=None):
     return json.loads(body) if body.strip() else []
 
 
+def sb_patch(article_id, updates):
+    """PATCH one p2_articles row via curl. Returns True on HTTP 2xx."""
+    url = f"https://{SB_URL}/rest/v1/p2_articles?id=eq.{article_id}"
+    r = subprocess.run(
+        ["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
+         "-X", "PATCH", url,
+         "-H", f"apikey: {SB_KEY}",
+         "-H", f"Authorization: Bearer {SB_KEY}",
+         "-H", "Content-Type: application/json",
+         "-H", "Prefer: return=minimal",
+         "-d", json.dumps(updates)],
+        capture_output=True, text=True, timeout=30
+    )
+    return r.returncode == 0 and (r.stdout or "").strip()[:1] == "2"
+
+
+# ── Removal feedback (2026-12-20, image-pipeline Phase 1) ──────────
+# Every image this script nulls/removes for being wrong MUST be
+# recorded through image_ledger.record_removal (producer
+# "review-articles"), which also writes the file's canonical key
+# into the placing entity's registry blocked_files
+# (image_ledger._removal_feedback → entity_resolve.add_blocked_file).
+# Before this wiring the script had no strip path at all and no
+# ledger reference: strips happened only in the reviewer agent job
+# via direct Supabase PATCH, and removals were not reliably fed back
+# (2,104 placements vs 21 removals in the ledger as of 2026-12-20;
+# the Blinken farewell photo was placed/stripped 3× Dec 18–19).
+
+def record_image_removal(article, surface, removed_url, reason):
+    """Record one strip in the provenance ledger and verify the
+    record landed by reading the ledger back. Returns the ledger
+    record, or None on failure (a ledger failure never propagates,
+    matching image_ledger's best-effort doctrine — but the caller
+    logs the failure so a silent miss is visible in the run output).
+    """
+    if not removed_url:
+        return None
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import image_ledger
+        entities = article.get("image_entities") or []
+        entity = next((e for e in entities
+                       if isinstance(e, str) and e.strip()), None)
+        rec = image_ledger.record_removal(
+            article_id=article.get("id"),
+            slug=article.get("slug"),
+            surface=surface,
+            removed_url=removed_url,
+            producer="review-articles",
+            reason=reason,
+            entity=entity)
+        if rec is None:
+            print(f"     ⚠️  record_removal returned None for "
+                  f"{removed_url[:80]}")
+            return None
+        # Verify by reading the ledger back.
+        back = [r for r in image_ledger.read_ledger(
+                    article_id=article.get("id"))
+                if r.get("action") == "removed"
+                and r.get("file_key") == rec.get("file_key")]
+        if not back:
+            print(f"     ⚠️  removal NOT found on ledger read-back: "
+                  f"{removed_url[:80]}")
+            return None
+        print(f"     📒 Removal recorded in image ledger "
+              f"(file_key: {rec.get('file_key')})")
+        return rec
+    except Exception as e:
+        print(f"     ⚠️  record_removal failed for "
+              f"{removed_url[:80]}: {e}")
+        return None
+
+
+def strip_generic_stock_hero(article):
+    """Null a generic-stock hero (the check_hero_image defect class:
+    Pexels/Unsplash/Pixabay/Shutterstock) and record the removal.
+    Uses the intentional-null payload (image_backfill_blocked=true)
+    so the backfill cycle cannot re-apply the same photo. Returns
+    True when the hero was stripped and the removal recorded."""
+    img = article.get("image_url") or article.get("hero_image_url") or ""
+    if not img:
+        return False
+    if not any(s in img.lower() for s in
+               ["pexels.com", "unsplash.com", "pixabay.com",
+                "shutterstock.com"]):
+        return False
+    if not sb_patch(article["id"], {
+            "image_url": None, "image_caption": "",
+            "image_attribution": "", "image_backfill_blocked": True}):
+        print(f"     ❌ Hero strip PATCH failed for {article['id']}")
+        return False
+    rec = record_image_removal(
+        article, "hero", img,
+        "Generic stock hero image stripped by review-articles "
+        "(--strip-generic-heroes)")
+    print(f"     🗑  Stripped generic stock hero: {img[:80]}")
+    return rec is not None
+
+
 # ── Structural checks (no LLM) ──
 
 def check_duplicate_embeds(article):
@@ -670,6 +769,10 @@ def main():
     parser.add_argument("--article-ids", type=str, help="Comma-separated article IDs")
     parser.add_argument("--no-llm", action="store_true", help="Skip LLM review (structural only)")
     parser.add_argument("--apply", action="store_true", help="Save report to file")
+    parser.add_argument("--strip-generic-heroes", action="store_true",
+                        help="Also null generic-stock heroes (Pexels/Unsplash/"
+                             "Pixabay/Shutterstock) with image_backfill_blocked=true "
+                             "and record each removal via image_ledger.record_removal")
     args = parser.parse_args()
     
     print(f"═══ Article Quality Review ═══")
@@ -682,7 +785,7 @@ def main():
         for aid in ids:
             a = sb_get("p2_articles", {
                 "id": f"eq.{aid}",
-                "select": "id,headline,slug,category,article_type,body,social_embeds,image_url,image_caption,published_at"
+                "select": "id,headline,slug,category,article_type,body,social_embeds,image_url,image_caption,image_entities,published_at"
             })
             articles.extend(a)
     else:
@@ -690,7 +793,7 @@ def main():
         articles = sb_get("p2_articles", {
             "status": "eq.published",
             "published_at": f"gte.{cutoff}",
-            "select": "id,headline,slug,category,article_type,body,social_embeds,image_url,image_caption,published_at",
+            "select": "id,headline,slug,category,article_type,body,social_embeds,image_url,image_caption,image_entities,published_at",
             "order": "published_at.desc",
             "limit": str(args.max)
         })
@@ -716,6 +819,15 @@ def main():
         
         result = review_article(article, run_llm=not skip_llm)
         results.append(result)
+
+        # Removal-feedback wiring (2026-12-20): when this script
+        # itself strips an image, the strip is recorded through
+        # image_ledger.record_removal (see record_image_removal).
+        if args.strip_generic_heroes:
+            if strip_generic_stock_hero(article):
+                result["structural_issues"].append(
+                    "Generic stock hero stripped and removal recorded "
+                    "in image ledger")
         
         # Mark as reviewed if LLM ran successfully
         if not skip_llm and result.get("llm_review"):
