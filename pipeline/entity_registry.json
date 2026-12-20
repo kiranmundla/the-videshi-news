@@ -40621,6 +40621,28 @@
    "resolved_confidence": "low",
    "resolved_context": "An Estimated 13,000 to 14,000 Indian Tech Professionals Returned From the US in 2026   <div class=\"key-takeaways\"><ul>\n<li>An estimated 13,000 to 14,000 Indian technology professionals moved back from the United States to India through December 2026, according to hiring-firm estimates shared with ANI — industry estimates, not an official government count.</li>\n<li>TeamLease Digital chief executive",
    "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'An Estimated 13,000 to 14,000 Indian Tech Professionals Returned From the US in 2026   <div class=\"key-takeaways\"><ul>\\n<li>An estimated 13,000 to 14,000 Indian technology professionals moved back from'; description: researcher (ORCID 0000-0002-4457-5717)"
+  },
+  {
+   "name": "Anil Chakravarthy",
+   "aliases": [
+    "Anil Chakravarthy",
+    "Anil Srinivasa Chakravarthy",
+    "Chakravarthy"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q102351860",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "shantanu narayen - the ceo of adobe inc.jpg"
+   ],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Who Is Anil Chakravarthy? The Varanasi-Trained, MIT-PhD Engineer Who Just Succeeded Shantanu Narayen as Adobe's CEO (2026-12-20)",
+   "notes": "Added manually 2026-12-20 (image pipeline Phase 1.5): president and CEO of Adobe from 2026-12-01, succeeding Shantanu Narayen (predecessor, NOT the same depiction). Wikidata Q102351860: label Anil Srinivasa Chakravarthy, MIT PhD 1995, employer Adobe (Q11463). No P18 image on Wikidata."
   }
  ]
 }
