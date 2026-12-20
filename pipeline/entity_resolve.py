@@ -98,14 +98,39 @@ def _norm(name):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def _is_code_alias(raw):
+    """All-caps code form (airport/IATA/ICAO/ticker style): a single
+    token of 2–6 uppercase letters/digits with no lowercase, e.g.
+    'KELP', 'ELP', 'SEBI'. Such aliases collide with ordinary
+    English words when matching is case-insensitive — El Paso
+    International Airport's ICAO code KELP resolved the seaweed
+    'Kelp' to the airport on 2026-12-20 and the picture pass placed
+    a 1957 El Paso airport photo as a kelp inline."""
+    t = str(raw or "").strip()
+    return (2 <= len(t) <= 6 and " " not in t and t == t.upper()
+            and any(c.isalpha() for c in t)
+            and all(c.isalnum() for c in t))
+
+
+def _query_is_code_form(raw):
+    return _is_code_alias(raw)
+
+
 def _candidates(name, reg=None):
     reg = reg or load_registry()
     q = _norm(name)
     out = []
     for ent in reg.get("entities", []):
         names = [ent.get("name")] + list(ent.get("aliases") or [])
-        if any(_norm(n) == q for n in names if n):
+        for n in names:
+            if not n or _norm(n) != q:
+                continue
+            # A code alias matches only a query written as the code
+            # itself ('KELP'), never the ordinary word ('Kelp').
+            if _is_code_alias(n) and not _query_is_code_form(name):
+                continue
             out.append(ent)
+            break
     return out
 
 
@@ -399,6 +424,11 @@ def names_agree(query, resolved_name, aliases=None):
         return False
     q_nums = _numerals(query)
     for nm in [resolved_name] + list(aliases or []):
+        # Code-alias trap (2026-12-20, the KELP/Kelp collision): an
+        # all-caps code alias does not make a title-case ordinary
+        # word agree with the item that bears the code.
+        if _is_code_alias(nm) and not _query_is_code_form(query):
+            continue
         if q_nums and _numerals(nm) and _numerals(nm) != q_nums:
             continue
         n = _name_tokens(nm)

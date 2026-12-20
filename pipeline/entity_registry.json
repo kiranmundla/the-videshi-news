@@ -40565,6 +40565,62 @@
    "resolved_confidence": "high",
    "resolved_context": "Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January RO KHANNA LEANS TOWARD 2028 PRESIDENTIAL BID, DECISION DUE IN JANUARY Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will announce his decision in January, after discussing it with his family over Christmas. Ocasio-Cortez's Senate decision leaves him a greater burden to carry the progressive mantle. Khan",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Ro Khanna Leans Toward 2028 Presidential Bid, Decision Due in January RO KHANNA LEANS TOWARD 2028 PRESIDENTIAL BID, DECISION DUE IN JANUARY Ro Khanna says he is \"strongly considering\" a 2028 president'; description: American politician (born 1989)"
+  },
+  {
+   "name": "Ecological Applications",
+   "aliases": [
+    "Ecological Applications"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3047086",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Sea Urchins Spare Living Kelp Until Their Drifting Food Runs Low, Study Finds   <div class=\"key-takeaways\"><ul>\n<li>Sea urchins off California strongly prefer detached \"drift\" kelp and leave living kelp largely untouched while drift is plentiful, a study in Ecological Applications found.</li>\n<li>When drift kelp fell below roughly 1 gram for every 60 grams of living kelp, the urchins' preference s",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Sea Urchins Spare Living Kelp Until Their Drifting Food Runs Low, Study Finds   <div class=\"key-takeaways\"><ul>\\n<li>Sea urchins off California strongly prefer detached \"drift\" kelp and leave living ke'; description: scientific journal"
+  },
+  {
+   "name": "Hopkins Marine Station",
+   "aliases": [
+    "Hopkins Marine Station",
+    "Hopkins Seaside Laboratory",
+    "Hopkins Labratory"
+   ],
+   "type": "building",
+   "wikidata_qid": "Q14682339",
+   "p18_file": "Agassiz Building, Hopkins Marine Station.JPG",
+   "p18_quality": 3456,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Sea Urchins Spare Living Kelp Until Their Drifting Food Runs Low, Study Finds   <div class=\"key-takeaways\"><ul>\n<li>Sea urchins off California strongly prefer detached \"drift\" kelp and leave living kelp largely untouched while drift is plentiful, a study in Ecological Applications found.</li>\n<li>When drift kelp fell below roughly 1 gram for every 60 grams of living kelp, the urchins' preference s",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Sea Urchins Spare Living Kelp Until Their Drifting Food Runs Low, Study Finds   <div class=\"key-takeaways\"><ul>\\n<li>Sea urchins off California strongly prefer detached \"drift\" kelp and leave living ke'; description: marine research labratory"
+  },
+  {
+   "name": "Neeti Sharma",
+   "aliases": [
+    "Neeti Sharma"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q83864659",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "An Estimated 13,000 to 14,000 Indian Tech Professionals Returned From the US in 2026   <div class=\"key-takeaways\"><ul>\n<li>An estimated 13,000 to 14,000 Indian technology professionals moved back from the United States to India through December 2026, according to hiring-firm estimates shared with ANI — industry estimates, not an official government count.</li>\n<li>TeamLease Digital chief executive",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'An Estimated 13,000 to 14,000 Indian Tech Professionals Returned From the US in 2026   <div class=\"key-takeaways\"><ul>\\n<li>An estimated 13,000 to 14,000 Indian technology professionals moved back from'; description: researcher (ORCID 0000-0002-4457-5717)"
   }
  ]
 }

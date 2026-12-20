@@ -428,6 +428,28 @@ check("resolve() does not flag a person resolution",
       (er.resolve("Narendra Modi") or {}).get(
           "generic_concept") is False)
 
+# ── G. code-alias collision (2026-12-20) ─────────────────────────
+# El Paso International Airport's ICAO code 'KELP' is a registry
+# alias; case-insensitive matching resolved the seaweed 'Kelp' to
+# the airport and the picture pass placed a 1957 airport photo as a
+# kelp inline. Code aliases must match only code-form queries.
+print("code-alias collision guard")
+check("'Kelp' (the seaweed) does NOT resolve to El Paso airport",
+      all(e.get("wikidata_qid") != "Q1231062"
+          for e in er._candidates("Kelp")))
+check("'KELP' (code form) still finds El Paso airport",
+      any(e.get("wikidata_qid") == "Q1231062"
+          for e in er._candidates("KELP")))
+check("'El Paso International Airport' still resolves by name",
+      any(e.get("wikidata_qid") == "Q1231062"
+          for e in er._candidates("El Paso International Airport")))
+check("names_agree: 'Kelp' does not agree via the KELP code alias",
+      er.names_agree("Kelp", "El Paso International Airport",
+                     ["ELP", "KELP"]) is False)
+check("names_agree: 'SEBI' agrees via its code alias (code query)",
+      er.names_agree("SEBI", "Securities and Exchange Board of India",
+                     ["SEBI"]) is True)
+
 print()
 if FAILURES:
     print(f"{len(FAILURES)} FAILURE(S): {FAILURES}")
