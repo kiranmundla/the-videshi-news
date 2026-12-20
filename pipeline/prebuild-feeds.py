@@ -462,19 +462,49 @@ def map_row(row: dict) -> dict:
         "social_embeds": row.get("social_embeds") or [],
         "embed_captions": embed_captions_for(row),
         "data_cards": row.get("data_cards"),
+        # Canonical reading time, computed here when the row carries a body
+        # (per-article JSONs ship it; ArticlePage prefers it over recomputing).
+        "reading_time": compute_reading_time(row.get("body")) if row.get("body") else None,
     }
 
 
+def compute_reading_time(body) -> int:
+    """Canonical reading time in minutes — the ONE calculation every surface
+    uses. Mirrors readingTime() in src/lib/articles.ts exactly: JSON-block
+    bodies contribute only their text/content fields, markdown punctuation
+    is stripped, 225 wpm, round-half-up (JS Math.round semantics — Python's
+    round() does banker's rounding and must not be used here)."""
+    import math
+    text = (body or "").strip()
+    if text.startswith("["):
+        try:
+            blocks = json.loads(text)
+            if isinstance(blocks, list):
+                text = " ".join(
+                    (b.get("text") or b.get("content") or "")
+                    for b in blocks if isinstance(b, dict))
+        except Exception:
+            pass
+    text = re.sub(r'[#*_>`~{}\[\]\\-]+', '', text).strip()
+    words = len(text.split())
+    return max(1, math.floor(words / 225 + 0.5))
+
+
 def article_without_body(a: dict) -> dict:
-    """Return article dict without body (for homepage feed, saves size)."""
-    import re, math
-    body = a.get("body", "")
-    text = re.sub(r'[#*_>`~\-\[\]{}]+', '', body).strip()
-    words = len([w for w in text.split() if w])
-    reading_time = max(1, round(words / 225))
+    """Return article dict without body (for homepage feed, saves size).
+
+    reading_time: prefer the value stamped on the article dict (main()
+    stamps it from a with-body fetch via compute_reading_time). The listing
+    rows behind the homepage/category feeds are fetched WITHOUT body for
+    speed — computing from the (absent) body here is what shipped
+    reading_time=1 on every card while the article page showed the real
+    value from the body (reader report, 2026-12-20)."""
     out = {k: v for k, v in a.items() if k != "body"}
     out.pop("embed_captions", None)  # only the article page renders embeds
-    out["reading_time"] = reading_time
+    out["reading_time"] = (
+        a.get("reading_time")
+        or (compute_reading_time(a["body"]) if a.get("body") else 1)
+    )
     return out
 
 
@@ -833,18 +863,21 @@ def build_homepage_feed(articles: list[dict], url: str = "", key: str = "") -> d
 
 def _build_just_in(articles: list[dict], now: datetime,
                    exclude_ids: set | None = None) -> list[dict]:
-    """Build the 'Just In' strip: 8 most recent articles, purely chronological,
+    """Build the 'Just In' strip: most recent articles, purely chronological,
     across all categories. No scoring — just freshness. Excludes the featured
     article and carousel picks (exclude_ids): an article already shown in the
     Featured slot must not repeat in Just In (Kiran, 2026-10-20).
-    Uses event_at (when the event happened) instead of published_at (when we wrote it)."""
+    Window: published in the last 24h, by published_at (when it hit the
+    site). Was 48h keyed on event_at-or-published_at until 2026-12-20 —
+    that let ~2-day-old articles ride a rail named 'Just In' (reader
+    report). Honest-empty applies: fewer items beats stale backfill."""
     exclude = {i for i in (exclude_ids or set()) if i}
-    since_48h = (now - timedelta(hours=48)).isoformat()
+    since_24h = (now - timedelta(hours=24)).isoformat()
     recent = [a for a in articles
-              if (a.get("event_at") or a["published_at"]) >= since_48h
+              if a["published_at"] >= since_24h
               and a.get("hero_image_url")
               and a.get("id") not in exclude]
-    recent.sort(key=lambda a: a.get("event_at") or a["published_at"], reverse=True)
+    recent.sort(key=lambda a: a["published_at"], reverse=True)
 
     # Deduplicate headlines: skip articles whose first 6 headline words match an earlier one
     seen_prefixes: set[str] = set()
@@ -1120,6 +1153,20 @@ def main():
 
     articles = [map_row(r) for r in raw_rows]
 
+    # Reading-time stamp: the listing fetch above skips body for speed, but
+    # reading_time must come from the real body (compute_reading_time).
+    # Fetch bodies for the last 45 days — the widest window any body-less
+    # feed uses (category-rail backfill) — and stamp the mapped articles.
+    # Older movie reviews (the reviews feed has no recency cap) are stamped
+    # by ID in step 2b below.
+    rt_cutoff = (datetime.now(timezone.utc) - timedelta(days=45)).isoformat()
+    rt_rows = fetch_all_published(url, key, include_body=True, since=rt_cutoff)
+    rt_by_id = {r["id"]: compute_reading_time(r.get("body")) for r in rt_rows}
+    for a in articles:
+        if a["id"] in rt_by_id:
+            a["reading_time"] = rt_by_id[a["id"]]
+    print(f"  ✓ reading_time stamped from body for {len(rt_by_id)} recent articles")
+
     # 1. Build homepage feed
     print("  Building homepage-feed.json...")
     feed = build_homepage_feed(articles, url, key)
@@ -1191,6 +1238,16 @@ def main():
 
     reviews = [a for a in articles if is_movie_review(a)]
     reviews.sort(key=lambda a: a["published_at"], reverse=True)
+    # Reviews older than the 45-day stamp window above still need a real
+    # reading_time (this feed has no recency cap) — fetch their bodies by ID.
+    unstamped = [a for a in reviews if not a.get("reading_time")]
+    if unstamped:
+        old_rows = fetch_articles_by_ids(url, key, [a["id"] for a in unstamped])
+        old_rt = {r["id"]: compute_reading_time(r.get("body")) for r in old_rows}
+        for a in unstamped:
+            if a["id"] in old_rt:
+                a["reading_time"] = old_rt[a["id"]]
+        print(f"  ✓ reading_time stamped for {len(old_rt)} older reviews")
     reviews_path = DATA_DIR / "movie-reviews.json"
     reviews_path.write_text(json.dumps({
         "generated_at": now.isoformat(),

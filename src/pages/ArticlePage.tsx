@@ -590,7 +590,11 @@ export default function ArticlePage() {
     );
   }
 
-  const time = readingTime(article.body);
+  // Prefer the canonical reading_time baked by prebuild-feeds
+  // (compute_reading_time) so the article page always matches the homepage
+  // card; fall back to the local computation (identical algorithm) for
+  // articles loaded live from Supabase, whose rows carry no stamp.
+  const time = (article as any).reading_time ?? readingTime(article.body);
 
   return (
     <div className="min-h-screen flex flex-col">

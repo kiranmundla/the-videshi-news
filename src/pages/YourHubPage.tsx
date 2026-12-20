@@ -718,14 +718,18 @@ export default function YourHubPage() {
     let list = events.filter((e) => e.date >= friStr && e.date <= sunStr && e.date >= today);
     if (catSel) list = list.filter((e) => e.category === catSel);
     if (location) {
-      // Diaspora-first, then distance (Kiran, 2026-10-14) — same ordering
-      // as the Events page geo modes; desi_tier comes from events.json.
+      // Soonest first (2026-12-20, reader report) — same ordering as the
+      // Events page geo modes: date ascending primary; desi_tier, then
+      // distance, only break same-day ties. (Was tier → distance → date,
+      // which floated later diaspora events above today's.)
       list = [...list].sort((a, b) => {
+        const dateComp = a.date.localeCompare(b.date);
+        if (dateComp !== 0) return dateComp;
         const tierComp = (b.desi_tier ?? 0) - (a.desi_tier ?? 0);
         if (tierComp !== 0) return tierComp;
         const da = distanceFor(a, location) ?? Infinity;
         const db = distanceFor(b, location) ?? Infinity;
-        return da - db || a.date.localeCompare(b.date);
+        return da - db;
       });
     } else {
       list = [...list].sort((a, b) => a.date.localeCompare(b.date));

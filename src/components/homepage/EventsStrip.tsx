@@ -51,9 +51,15 @@ export default function EventsStrip({ events, userLat, userLng, userCity }: Prop
       const nearby = filtered.filter(
         (e) => e._dist !== null && e._dist <= MAX_DISTANCE_MI,
       );
+      // Soonest first (2026-12-20, reader report): distance was the
+      // primary key, so a February event a few miles away rendered above
+      // events happening today. Date ascending is primary; distance only
+      // breaks same-day ties.
       nearby.sort((a, b) => {
+        const dateComp = a.date.localeCompare(b.date);
+        if (dateComp !== 0) return dateComp;
         if (a._dist !== null && b._dist !== null) return a._dist - b._dist;
-        return a.date.localeCompare(b.date);
+        return 0;
       });
       return nearby.slice(0, 12);
     } else {
