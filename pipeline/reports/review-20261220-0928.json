@@ -1,0 +1,83 @@
+[
+  {
+    "id": "5bff93a3-8037-4f2f-b1d7-35e3a2c31a9e",
+    "headline": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes",
+    "slug": "air-india-mumbai-international-check-in-75-minutes-december-21",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Link directly to Air India\u2019s December 18 advisory and attribute the 48-hour web check-in opening and two-hour closing window to it; those details are useful but currently lack clear sourcing.",
+        "Clarify whether the 75-minute deadline also applies to baggage drop and document verification for passengers who checked in online. The article says those tasks happen at the counter but does not explicitly say when they must be completed.",
+        "Trim the repeated announcement and 10:00 a.m. example in the opening and \u201cWhat changes\u201d section; use the space to state plainly what passengers should do before the change takes effect on December 21."
+      ],
+      "embed_opportunities": [
+        "If available, embed Air India\u2019s December 18 passenger advisory or its official post announcing the Mumbai international check-in cut-off change."
+      ]
+    }
+  },
+  {
+    "id": "107b37ae-0c9a-4ef1-b1d6-ca290746bee0",
+    "headline": "Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him",
+    "slug": "vishal-sikka-ai-opportunity-indian-universities-worry",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Replace \u201con Friday\u201d with the event\u2019s calendar date, and identify the IndiaAI Mission event by its official name so readers can place the remarks in time and verify the setting.",
+        "Attribute and contextualise Sikka\u2019s estimates that fewer than 20 lakh people can build an AI application and fewer than 2.5 lakh can run one in production: say whether these are his estimates and provide any methodology or source he cited.",
+        "The opening summary repeats much of the following lead. Keep one concise opening, then move directly to the universities and workforce implications.",
+        "Fix the awkward \u201cIndia Business News reported .\u201d attribution: name the publication consistently, link to its report, and clarify which quoted claims come from that report versus the event."
+      ],
+      "embed_opportunities": [
+        "If available, embed the IndiaAI Mission or IIT Delhi recording of Sikka\u2019s remarks, especially the segment on university curricula and AI skills."
+      ]
+    }
+  },
+  {
+    "id": "32def032-f797-4d88-ad2d-f783d94e8276",
+    "headline": "India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says",
+    "slug": "india-eu-fta-swedish-firms-opportunities-trade-envoy",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Sweden's trade commissioner to India says the India-EU free trade agreement sign\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Resolve the duplicated opening: the first two sentences repeat the same claim and interview attribution, slowing the lead.",
+        "Clarify the $7.75 billion trade figure\u2019s period and basis. Since the article is dated December 2026, specify whether it covers calendar 2025, a fiscal year, or another reporting period, and attribute the figure directly.",
+        "Make the deal\u2019s status and next steps precise: identify the date it was signed, which approvals remain, and whether any expected timeline for entry into force has been announced. The headline\u2019s \u201copens new ground\u201d could otherwise imply benefits are already available.",
+        "The supplied text cuts off mid-sentence (\u201con the EU side a\u201d). Check the published version for a complete account of the services commitments and a clean ending. "
+      ],
+      "embed_opportunities": [
+        "Embed the European Commission\u2019s official announcement or explainer on the agreement\u2019s signature and required approval steps, so readers can verify its status and understand when provisions may take effect."
+      ]
+    }
+  },
+  {
+    "id": "b8202ff8-610e-4b89-97ed-c2b61bc6bfba",
+    "headline": "35 Bodies Recovered From Bengal Mine as Army Divers Join Final Search",
+    "slug": "bengal-chinakuri-mine-blast-35-bodies-recovered-army-divers",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the casualty and missing-person figures: explain how the initial estimate of about 60 trapped relates to ECL\u2019s 16 unaccounted for and the families\u2019 and unions\u2019 count of 20 or more. State how many workers were rescued or otherwise accounted for, if confirmed.",
+        "Distinguish clearly between the 35 bodies recovered and the seven located underground. Avoid presenting all 42 as confirmed dead unless officials have confirmed that; attribute the status of the seven and say whether recovery is still underway.",
+        "Add the year and exact date for the explosion and for the Sunday update, and give the timestamp or date of ECL\u2019s latest count. This would make the breaking-news timeline and the changing figures easier to assess.",
+        "The supplied copy ends mid-sentence at \u201cNationa\u201d and has stray spaces before punctuation. Check that the published article is complete and clean before release; also verify that \u201cfinal phase\u201d is supported by an official statement, since the search is still ongoing."
+      ],
+      "embed_opportunities": [
+        "If ECL has posted its latest rescue update publicly, embed that specific post so readers can check the recovery and missing-person figures against the company\u2019s timestamped statement."
+      ]
+    }
+  }
+]

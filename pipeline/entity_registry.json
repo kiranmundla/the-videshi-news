@@ -40267,6 +40267,46 @@
    "resolved_confidence": "high",
    "resolved_context": "Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket KOHLI PASSES VIV RICHARDS, JOINS ELITE 17,000-RUN CLUB IN LIST A CRICKET Virat Kohli became the fifth batter in history to score 17,000 runs in List A cricket, passing Viv Richards during the third ODI against Sri Lanka at the Narendra Modi Stadium in Ahmedabad. Kohli reached 17,000 in 347 innings, the fastest of anyone in th",
    "notes": "auto-resolved via wikidata-context (confidence high); context: 'Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket KOHLI PASSES VIV RICHARDS, JOINS ELITE 17,000-RUN CLUB IN LIST A CRICKET Virat Kohli became the fifth batter in history to scor'; description: page of a Wikimedia project with a list of something"
+  },
+  {
+   "name": "Vishal Sikka",
+   "aliases": [
+    "Vishal Sikka"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7935934",
+   "p18_file": "VishalSikkaSapphireOrlando2010.jpg",
+   "p18_quality": 3888,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him   <div class=\"key-takeaways\"><ul><li>Former Infosys CEO Vishal Sikka told an IndiaAI Mission event at IIT Delhi that AI can write much of today's software better and faster, reducing the number of developers projects need.</li><li>He called the implications for Indian universities more serious than for IT services and BPO",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him   <div class=\"key-takeaways\"><ul><li>Former Infosys CEO Vishal Sikka told an IndiaAI Mission event at IIT Delhi that AI can'; description: Chief Technology officer"
+  },
+  {
+   "name": "European Parliament",
+   "aliases": [
+    "European Parliament",
+    "Europarl",
+    "EU Parliament",
+    "Europarliament",
+    "Parliament of Europe"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q8889",
+   "p18_file": "Europa Parlament 1985.jpg",
+   "p18_quality": 4158,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says   <div class=\"key-takeaways\"><ul><li>The India-EU free trade agreement signed on December 16 is expected to improve market access and strengthen supply chains for Swedish companies in India, Sweden's Trade Commissioner to India Erik Odar told PTI.</li><li>Business Sweden's latest survey found 73% of Swedish companies view India's b",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says   <div class=\"key-takeaways\"><ul><li>The India-EU free trade agreement signed on December 16 is expected to improve market access and'; description: parliament of the European Union directly elected by the citizens of the Union"
   }
  ]
 }
