@@ -495,11 +495,33 @@ def llm_review(article, model="gpt-6-luna"):
     category = article.get("category", "")
     article_type = (article.get("article_type") or "").lower()
     body = article.get("body", "") or ""
-    # Truncate body for cost
-    body_preview = body[:3000] if len(body) > 3000 else body
-    # Strip HTML for cleaner prompt
-    body_text = re.sub(r'<[^>]+>', ' ', body_preview)
-    body_text = re.sub(r'\s+', ' ', body_text).strip()
+    # Strip HTML from the FULL body first, then take a cost excerpt cut at
+    # a sentence boundary. The old order (raw HTML truncated to 3000 chars,
+    # then only 2000 chars of text sent, mislabeled "first 3000 chars") cut
+    # the text mid-sentence — on the 2026-12-20 Ro Khanna article the cut
+    # landed exactly after "The Wall Street" and the reviewer LLM flagged
+    # its own truncated input as an article truncation defect (scored 4/10
+    # for a "critical structural defect" that did not exist). The excerpt
+    # is now labeled with its true extent and the prompts forbid flagging
+    # truncation based on where the excerpt ends.
+    # The related-coverage block is post-insert boilerplate, not article
+    # content — drop it before review so it neither inflates the excerpt
+    # budget nor gets reviewed as body text. It is always appended last.
+    body = body.split('<div class="related-coverage"')[0]
+    _full_text = re.sub(r'<[^>]+>', ' ', body)
+    _full_text = re.sub(r'\s+', ' ', _full_text).strip()
+    if len(_full_text) > 6000:
+        _cut = _full_text.rfind('. ', 0, 6000)
+        _excerpt = _full_text[:_cut + 1] if _cut > 1000 else _full_text[:6000]
+        body_text = (
+            _excerpt
+            + f"\n[EXCERPT ONLY: first {len(_excerpt)} of {len(_full_text)} "
+              "characters shown for review. The article continues beyond "
+              "this excerpt — do NOT flag truncation, a missing ending, or "
+              "missing content based on where the excerpt stops.]"
+        )
+    else:
+        body_text = _full_text
     
     has_yt = bool(re.search(r'<youtube>', body))
     has_tw = bool(re.search(r'x\.com/\w+/status/|twitter\.com/\w+/status/', body))
@@ -513,7 +535,7 @@ Article:
 Headline: {headline}
 Category: {category}
 Current embeds: {embeds_summary}
-Body (first 3000 chars): {body_text[:2000]}
+Body: {body_text}
 
 Respond as JSON: {{"quality_score": 1-10, "suggestions": ["specific suggestion 1", ...], "embed_opportunities": ["specific embed idea if any"]}}"""
     else:
@@ -555,7 +577,7 @@ Article:
 Headline: {headline}
 Category: {category}
 Current embeds: {embeds_summary}
-Body (first 3000 chars): {body_text[:2000]}
+Body: {body_text}
 
 Respond as JSON: {{"quality_score": 1-10, "suggestions": ["specific suggestion 1", ...], "embed_opportunities": ["specific embed idea if any"]}}"""
 
@@ -574,7 +596,7 @@ Respond as JSON: {{"quality_score": 1-10, "suggestions": ["specific suggestion 1
             "NRI property/investment angles on tragedy or disaster coverage. "
             "A well-attributed breaking wire with no diaspora angle is a 7-9, not a 4.\n\n"
             f"Article:\nHeadline: {headline}\nCategory: {category}\n"
-            f"Current embeds: {embeds_summary}\nBody (first 3000 chars): {body_text[:2000]}\n\n"
+            f"Current embeds: {embeds_summary}\nBody: {body_text}\n\n"
             'Respond as JSON: {"quality_score": 1-10, "suggestions": ["..."], '
             '"embed_opportunities": ["..."]}'
         )
