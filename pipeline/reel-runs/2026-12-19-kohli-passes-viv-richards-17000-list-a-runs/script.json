@@ -1,0 +1,36 @@
+{
+ "hook_line": "KOHLI PASSES VIV RICHARDS, JOINS ELITE 17,000-RUN CLUB IN LIST A CRICKET",
+ "hook_stat": {
+  "big": "17,000",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "List A runs reached by Virat Kohli in 347 innings"
+ },
+ "stats": [
+  {
+   "big": "347",
+   "label": "Innings to reach 17,000 List A runs, 119 fewer than Viv Richards"
+  },
+  {
+   "big": "107",
+   "label": "Kohli's unbeaten score as India won by nine wickets to seal the series 2-1"
+  },
+  {
+   "big": "5TH",
+   "label": "Batter in history to reach 17,000 List A runs, and the second Indian"
+  }
+ ],
+ "diaspora_bullets": [
+  "Kohli is the second Indian in the 17,000 club, after Sachin Tendulkar",
+  "Kohli reached the mark during the third ODI against Sri Lanka at the Narendra Modi Stadium in Ahmedabad"
+ ],
+ "key_entities": [
+  "Virat Kohli",
+  "Viv Richards",
+  "Sachin Tendulkar",
+  "Sri Lanka"
+ ],
+ "news_summary": "Virat Kohli became the fifth batter in history to score 17,000 runs in List A cricket, passing Viv Richards during the third ODI against Sri Lanka at the Narendra Modi Stadium in Ahmedabad.",
+ "payoff": "Kohli reached 17,000 in 347 innings, the fastest of anyone in the 17,000 club.",
+ "versus": "",
+ "story_mood": "celebratory"
+}

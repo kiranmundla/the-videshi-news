@@ -1,0 +1,84 @@
+[
+  {
+    "id": "690a01c4-0771-4141-92f5-616fbae0454e",
+    "headline": "Marriott Names Naveen Manga Executive Vice President and Chief Information and T",
+    "slug": "marriott-names-naveen-manga-chief-information-technology-officer",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated announcement: the opening paragraph and the next paragraph restate Manga\u2019s appointment, effective timing and new remit. Use the space to add distinct context instead.",
+        "Clarify the title change precisely. The article says Manga was Marriott\u2019s Global CIO and is now EVP and Chief Information & Technology Officer; explain what additional responsibilities or authority the expanded title represents, rather than leaving readers to infer the difference.",
+        "Identify who will lead the newly separate commercial organization, if Marriott has named someone, and specify when the reorganization takes effect. Those details would make the leadership change and reporting structure clearer.",
+        "Repair the attribution around \u201caccording to Marriott\u2019s announcement,\u201d and tie the key claims\u2014Manga\u2019s immediate appointment, Pinto\u2019s retirement and the split in responsibilities\u2014to the relevant announcement or company statement. The current phrasing also leaves the retirement timing unclear."
+      ],
+      "embed_opportunities": [
+        "If Marriott published a post announcing the appointment, embed that specific official Marriott post; it would let readers verify the announcement and title directly."
+      ]
+    }
+  },
+  {
+    "id": "f02b9e24-039e-4921-89f2-2463f98b3233",
+    "headline": "After 11 Years in US, Engineer Packs Life Into Four Suitcases",
+    "slug": "after-11-years-us-engineer-packs-life-four-suitcases-h1b",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify that the 60-day H-1B grace period is not guaranteed: USCIS may allow up to 60 consecutive days, or until the authorized stay expires, whichever is shorter. The current wording risks making it sound automatic.",
+        "Distinguish the layoff date from the end of employment. The article says the clock started \u201cimmediately,\u201d but does not establish when the friend\u2019s employment actually ended or when his authorized stay expired; explain that these dates determine the applicable deadline.",
+        "Add a brief explanation of what the approved I-140 did\u2014and did not\u2014mean for the friend\u2019s status. An approved petition alone does not grant H-1B status or work authorization, a key point for readers interpreting his options.",
+        "Keep the headline\u2019s vivid detail but attribute the account to Kheterpal, since the friend is unnamed and the details have not been independently verified. For example: \u201cFounder Says Laid-Off Engineer Returned to India After 11 Years in US.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed Kheterpal\u2019s original December 15 X post, labeling it as the source of the account and noting that the friend\u2019s details have not been independently verified."
+      ]
+    }
+  },
+  {
+    "id": "af1562f1-6c3d-4248-b755-76f62cb9f808",
+    "headline": "Paavan Popat Receives OBE From King Charles at Windsor Castle",
+    "slug": "paavan-popat-obe-king-charles-windsor-castle",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Paavan Popat received his OBE from King Charles III at an investiture held at Wi\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs restate Popat\u2019s role, honour, and reason for receiving it. Lead with the ceremony, then use the next paragraph for the Gazette\u2019s official citation.",
+        "Attribute the description of Karuna Manor as the UK\u2019s \u201cfirst purpose-built Asian vegetarian care home\u201d to a named source, or qualify it; \u201cdescribed by sources\u201d is too vague for a specific superlative.",
+        "Add a concise, sourced detail about what Popat\u2019s planning work on the Older People\u2019s Housing Taskforce report involved. The article names the report and his role but does not explain their connection to the honour."
+      ],
+      "embed_opportunities": [
+        "Embed Popat\u2019s entry in The London Gazette so readers can verify the official honour and its stated reason."
+      ]
+    }
+  },
+  {
+    "id": "6fa5556e-9660-43be-b8b5-c64916f6258c",
+    "headline": "Avengers: Doomsday Passes Nolan and Cameron Lifetime India Totals in Three Days",
+    "slug": "avengers-doomsday-passes-nolan-cameron-lifetime-india-totals-three-days",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Clarify the basis of the comparisons: verify that the opening-day figures for Baahubali 2, KGF: Chapter 2 and Dhurandhar: The Revenge use the same India net-collection measure as Doomsday, rather than gross or a different territory/format. The current wording risks comparing unlike figures.",
+        "Attribute the box-office numbers consistently and precisely. The opening paragraph cites Hindustan Times reporting Sacnilk, while the advance-booking figure is attributed to Bollywood Hungama; identify whether Rs. 266.35 crore refers to India or worldwide bookings and whether it is gross or net.",
+        "Remove the repeated summary in the opening paragraphs and fix the stray space in \u201cHindustan Times ,\u201d. Then continue the day-by-day account through the stated three-day total so readers can see how the Rs. 274.65 crore figure was reached."
+      ],
+      "embed_opportunities": [
+        "If Sacnilk has a dated day-wise India box-office post or chart for the film, embed it to let readers check the reported daily estimates and three-day total."
+      ]
+    }
+  }
+]

@@ -366,7 +366,10 @@
    "p18_quality": 3000,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "campers + clouds.jpg",
+    "cloudy + mountains.jpg"
+   ],
    "notes": "primary topic by sitelinks (309 vs 21)"
   },
   {
@@ -39931,6 +39934,339 @@
    "resolved_confidence": "low",
    "resolved_context": "Former Researchers Allege OpenAI and Anthropic Bent Safety Rules to Win, Lawsuit Filings Say   <div class=\"key-takeaways\"><ul>\n<li>Four state attorneys general have sued major AI companies, backed by sworn declarations from more than a dozen practitioners and researchers, NPR reported.</li>\n<li>Former Anthropic safeguards researcher Mrinank Sharma alleged the company relaxed part of its model-secu",
    "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Former Researchers Allege OpenAI and Anthropic Bent Safety Rules to Win, Lawsuit Filings Say   <div class=\"key-takeaways\"><ul>\\n<li>Four state attorneys general have sued major AI companies, backed by '; description: AI safety researcher at Anthropic"
+  },
+  {
+   "name": "Marriott International",
+   "aliases": [
+    "Marriott International",
+    "Marriott",
+    "Marriott International, Inc.",
+    "Marriott International Inc"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q1141173",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Marriott Names Naveen Manga Executive Vice President and Chief Information and Technology Officer   <div class=\"key-takeaways\"><ul><li>Marriott International announced on December 16, 2026 that Naveen Manga, its Global Chief Information Officer, has been named Executive Vice President and Chief Information &amp; Technology Officer.</li><li>Manga joins Marriott's Senior Leadership Team immediately ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Marriott Names Naveen Manga Executive Vice President and Chief Information and Technology Officer   <div class=\"key-takeaways\"><ul><li>Marriott International announced on December 16, 2026 that Naveen'; description: international hospitality company in Bethesda, Maryland, United States"
+  },
+  {
+   "name": "président-directeur général",
+   "aliases": [
+    "President and Chief Executive Officer",
+    "président-directeur général",
+    "president and chief executive officer",
+    "PDG",
+    "president and CEO"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q428322",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Marriott Names Naveen Manga Executive Vice President and Chief Information and Technology Officer   <div class=\"key-takeaways\"><ul><li>Marriott International announced on December 16, 2026 that Naveen Manga, its Global Chief Information Officer, has been named Executive Vice President and Chief Information &amp; Technology Officer.</li><li>Manga joins Marriott's Senior Leadership Team immediately ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Marriott Names Naveen Manga Executive Vice President and Chief Information and Technology Officer   <div class=\"key-takeaways\"><ul><li>Marriott International announced on December 16, 2026 that Naveen'; description: CEO position in France"
+  },
+  {
+   "name": "Education Times",
+   "aliases": [
+    "Education Times"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5340927",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "After 11 Years in US, Engineer Packs Life Into Four Suitcases   <div class=\"key-takeaways\"><ul><li>According to founder Gaurav Kheterpal, his unnamed college friend spent 11 years in the United States, worked as a Big Tech engineer and had an approved I-140 petition before he was laid off.</li><li>Kheterpal wrote that the layoff came in a five-minute HR call, the friend sold his car at a loss on d",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'After 11 Years in US, Engineer Packs Life Into Four Suitcases   <div class=\"key-takeaways\"><ul><li>According to founder Gaurav Kheterpal, his unnamed college friend spent 11 years in the United States'; description: newspaper"
+  },
+  {
+   "name": "Charles III",
+   "aliases": [
+    "King Charles",
+    "Charles III",
+    "His Majesty",
+    "Prince Charles",
+    "King Charles III",
+    "The Prince Charles Philip Arthur George, Prince of Wales",
+    "His Royal Highness Charles III of Great Britain",
+    "Prince Charles, Prince of Wales",
+    "HM King Charles III",
+    "Prince Charles, Duke of Rothesay",
+    "King of England",
+    "Charles III of England",
+    "C III",
+    "Prince Charles Philip Arthur George of Edinburgh",
+    "Charles the Third",
+    "His Majesty Charles the Third, by the Grace of God, of the United Kingdom of Great Britain and Northern Ireland and of His other Realms and Territories King, Head of the Commonwealth, Defender of the Faith",
+    "Charles Windsor",
+    "Charles Wales",
+    "The Prince Charles, Prince of Wales",
+    "Charles Philip Arthur George, Prince of Wales",
+    "Prince Charles of Edinburgh",
+    "His Majesty The King",
+    "Charles III of the United Kingdom",
+    "Charles Philip Arthur George Windsor",
+    "Prince Charles Philip Arthur George, Prince of Wales"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q43274",
+   "p18_file": "King Charles III (July 2023).jpg",
+   "p18_quality": 727,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Paavan Popat Receives OBE From King Charles at Windsor Castle   <div class=\"key-takeaways\"><ul><li>Paavan Popat, chief executive of TLC Care and Trulocom, has received an OBE from King Charles III at an investiture ceremony at Windsor Castle on Tuesday, 8 December 2026.</li><li>Popat was named in the King's New Year Honours List 2026 for services to intergenerational housing, according to The Lond",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Paavan Popat Receives OBE From King Charles at Windsor Castle   <div class=\"key-takeaways\"><ul><li>Paavan Popat, chief executive of TLC Care and Trulocom, has received an OBE from King Charles III at '; description: King of the United Kingdom since 2022 (born 1948)"
+  },
+  {
+   "name": "Windsor Castle",
+   "aliases": [
+    "Windsor Castle"
+   ],
+   "type": "event",
+   "wikidata_qid": "Q42646",
+   "p18_file": "Windsor Castle at Sunset - Nov 2006.jpg",
+   "p18_quality": 3990,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Paavan Popat Receives OBE From King Charles at Windsor Castle   <div class=\"key-takeaways\"><ul><li>Paavan Popat, chief executive of TLC Care and Trulocom, has received an OBE from King Charles III at an investiture ceremony at Windsor Castle on Tuesday, 8 December 2026.</li><li>Popat was named in the King's New Year Honours List 2026 for services to intergenerational housing, according to The Lond",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Paavan Popat Receives OBE From King Charles at Windsor Castle   <div class=\"key-takeaways\"><ul><li>Paavan Popat, chief executive of TLC Care and Trulocom, has received an OBE from King Charles III at '; description: historic castle, royal residence at Windsor in Berkshire, England, UK"
+  },
+  {
+   "name": "Converse",
+   "aliases": [
+    "Converse"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q319515",
+   "p18_file": "Converse One-Star.jpg",
+   "p18_quality": 1000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37 NIKE REVENUE FALLS 11% TO $11.0 BILLION, EPS DROPS TO $0.37 Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down 11 percent, for the quarter ended November 30, 2026, with net income down 31 percent to $543 million and diluted earnings per share of $0.37. Nike reaffirmed its fiscal 2027 guidance for adjusted dil",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37 NIKE REVENUE FALLS 11% TO $11.0 BILLION, EPS DROPS TO $0.37 Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down'; description: American shoe company and brand"
+  },
+  {
+   "name": "Elliott Hills",
+   "aliases": [
+    "Elliott Hill",
+    "Elliott Hills"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5365666",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37 NIKE REVENUE FALLS 11% TO $11.0 BILLION, EPS DROPS TO $0.37 Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down 11 percent, for the quarter ended November 30, 2026, with net income down 31 percent to $543 million and diluted earnings per share of $0.37. Nike reaffirmed its fiscal 2027 guidance for adjusted dil",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Nike Results: Revenue Falls 11% to $11.0 Billion, EPS Drops to $0.37 NIKE REVENUE FALLS 11% TO $11.0 BILLION, EPS DROPS TO $0.37 Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down'; description: "
+  },
+  {
+   "name": "Tamil",
+   "aliases": [
+    "Tamil",
+    "Tamil language"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5885",
+   "p18_file": "Word Tamil.svg",
+   "p18_quality": 800,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Claude Learns to Talk in Tamil, Telugu, Marathi, Kannada and Urdu CLAUDE LEARNS TO TALK IN TAMIL, TELUGU, MARATHI, KANNADA AND URDU",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Claude Learns to Talk in Tamil, Telugu, Marathi, Kannada and Urdu CLAUDE LEARNS TO TALK IN TAMIL, TELUGU, MARATHI, KANNADA AND URDU'; description: Dravidian language native to South India and Sri Lanka"
+  },
+  {
+   "name": "Telugu",
+   "aliases": [
+    "Telugu",
+    "Telugu language",
+    "Telungu",
+    "Andhra bhasha",
+    "Tenugu"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q8097",
+   "p18_file": "Telugu.svg",
+   "p18_quality": 383,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Claude Learns to Talk in Tamil, Telugu, Marathi, Kannada and Urdu CLAUDE LEARNS TO TALK IN TAMIL, TELUGU, MARATHI, KANNADA AND URDU",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Claude Learns to Talk in Tamil, Telugu, Marathi, Kannada and Urdu CLAUDE LEARNS TO TALK IN TAMIL, TELUGU, MARATHI, KANNADA AND URDU'; description: Dravidian language native to South India"
+  },
+  {
+   "name": "Greater Noida",
+   "aliases": [
+    "Greater Noida",
+    "Greater Noida City"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q2711899",
+   "p18_file": "Panoramic view of Greater Noida.jpg",
+   "p18_quality": 2592,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Essar Ports Wins Rs 8,000-Crore Bid for Dadri Logistics Hub in Greater Noida   <div class=\"key-takeaways\"><ul>\n<li>Essar Ports has received a Letter of Award to develop, operate and maintain a 769-acre integrated multi-modal logistics hub at Dadri, Greater Noida, with an estimated investment of about Rs 8,000 crore.</li>\n<li>The planned hub will handle 1.44 million TEUs of containers and 7.8 milli",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Essar Ports Wins Rs 8,000-Crore Bid for Dadri Logistics Hub in Greater Noida   <div class=\"key-takeaways\"><ul>\\n<li>Essar Ports has received a Letter of Award to develop, operate and maintain a 769-acr'; description: city in Gautam Buddha Nagar district, Uttar Pradesh, India"
+  },
+  {
+   "name": "Bank of Maharashtra",
+   "aliases": [
+    "Bank of Maharashtra"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q2004304",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Cyber Fraudsters Siphon Rs 92 Crore From Bank of Maharashtra Accounts   <div class=\"key-takeaways\"><ul>\n<li>Cyber fraudsters allegedly siphoned off Rs 92 crore from Bank of Maharashtra between December 14 and 17, Pune Police Commissioner Amitesh Kumar said on Saturday.</li>\n<li>Rs 3.5 crore was taken from a Board of Control for Cricket in India (BCCI) account and about Rs 88 crore from an account ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Cyber Fraudsters Siphon Rs 92 Crore From Bank of Maharashtra Accounts   <div class=\"key-takeaways\"><ul>\\n<li>Cyber fraudsters allegedly siphoned off Rs 92 crore from Bank of Maharashtra between Decembe'; description: Indian public sector bank"
+  },
+  {
+   "name": "Viv Richards",
+   "aliases": [
+    "Viv Richards",
+    "Isaac Vivian Alexander Richards",
+    "Sir Viv Richards",
+    "Sir Isaac Vivian Alexander Richards"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q738016",
+   "p18_file": "Vivian richards crop.jpg",
+   "p18_quality": 178,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket   <div class=\"key-takeaways\"><ul><li>Virat Kohli became the fifth batter in history to score 17,000 runs in List A cricket, passing Viv Richards (16,995) during the third ODI against Sri Lanka at the Narendra Modi Stadium in Ahmedabad.</li><li>Kohli reached the mark in 347 innings — 119 fewer than Richards needed — the fastes",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket   <div class=\"key-takeaways\"><ul><li>Virat Kohli became the fifth batter in history to score 17,000 runs in List A cricket, pas'; description: West Indian cricketer"
+  },
+  {
+   "name": "VIT-AP University",
+   "aliases": [
+    "VIT-AP University"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q60748108",
+   "p18_file": "AB2 VIT-AP.jpg",
+   "p18_quality": 3856,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Two VIT-AP Students Flag Critical NASA Flaw, Earn Letter of Recognition   <div class=\"key-takeaways\"><ul><li>Krishnab Sarkar, a second-year student, and Swarnim Bandekar, a third-year student at VIT-AP University in Amaravati, found and reported a critical Priority 1 (P1) remote code execution vulnerability in a NASA system.</li><li>They reported it through NASA's Vulnerability Disclosure Policy o",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Two VIT-AP Students Flag Critical NASA Flaw, Earn Letter of Recognition   <div class=\"key-takeaways\"><ul><li>Krishnab Sarkar, a second-year student, and Swarnim Bandekar, a third-year student at VIT-A'; description: VIT-AP University, also known as Vellore Institute of Technology, Andhra Pradesh or VIT University, Andhra Pradesh, is a state private university located in Inavolu, Amaravati, the capital of Andhra Pradesh, India."
+  },
+  {
+   "name": "Nitin Nabin",
+   "aliases": [
+    "Nitin Nabin",
+    "Nitin Nabin Sinha"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q28924924",
+   "p18_file": "Nitin nabin (1) (1).jpg",
+   "p18_quality": 144,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "BJP Adopts 10-Point Resolution, Sets Roadmap Toward Viksit Bharat 2047   <div class=\"key-takeaways\"><ul><li>The BJP's National Executive on Saturday adopted a 10-point socio-economic resolution, moved by J.P. Nadda, on the first day of its two-day meeting in New Delhi.</li><li>The 10 commitments run from Antyodaya and protecting the 'neo-middle class' from slipping back into poverty to women's emp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'BJP Adopts 10-Point Resolution, Sets Roadmap Toward Viksit Bharat 2047   <div class=\"key-takeaways\"><ul><li>The BJP\\'s National Executive on Saturday adopted a 10-point socio-economic resolution, moved'; description: Indian politician"
+  },
+  {
+   "name": "Wikimedia list article",
+   "aliases": [
+    "List",
+    "Wikimedia list article",
+    "list",
+    "list article",
+    "Wikipedia list article",
+    "WMF list article",
+    "article with list",
+    "Wikimedia list",
+    "Wikimedia list page",
+    "lists",
+    "list (Wikimedia)",
+    "list (Wikipedia)",
+    "WM list article",
+    "list (WM)",
+    "list (WP)",
+    "WM list",
+    "WP list article",
+    "WP list",
+    "WMF list",
+    "wikilist",
+    "Wikipedia list",
+    "Wikipedia list page"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q13406463",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket KOHLI PASSES VIV RICHARDS, JOINS ELITE 17,000-RUN CLUB IN LIST A CRICKET Virat Kohli became the fifth batter in history to score 17,000 runs in List A cricket, passing Viv Richards during the third ODI against Sri Lanka at the Narendra Modi Stadium in Ahmedabad. Kohli reached 17,000 in 347 innings, the fastest of anyone in th",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket KOHLI PASSES VIV RICHARDS, JOINS ELITE 17,000-RUN CLUB IN LIST A CRICKET Virat Kohli became the fifth batter in history to scor'; description: page of a Wikimedia project with a list of something"
   }
  ]
 }

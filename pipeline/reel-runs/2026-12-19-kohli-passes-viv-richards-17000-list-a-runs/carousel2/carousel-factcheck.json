@@ -1,0 +1,151 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "kohli-passes-viv-richards-17000-list-a-runs",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket",
+        "numbers": [
+          17000.0
+        ],
+        "entities": [
+          "Kohli Passes Viv Richards",
+          "Joins Elite",
+          "List A Cricket"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Kohli passed Richards and joined the 17,000-run club.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "Virat Kohli crossed 17,000 List A runs in his 347th innings during the Ahmedabad ODI, becoming only the fifth batter, and second Indian, to reach the mark.",
+        "numbers": [
+          347.0,
+          17000.0
+        ],
+        "entities": [
+          "Virat Kohli",
+          "List A",
+          "Ahmedabad ODI"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "All details about Kohli's achievement are present in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "Virat Kohli became the fifth batter in history to score 17,000 runs in List A cricket, passing Viv Richards",
+        "numbers": [
+          17000.0
+        ],
+        "entities": [
+          "Virat Kohli",
+          "List A",
+          "Viv Richards"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Kohli is the fifth batter to reach 17,000 runs, passing Richards.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "Kohli reached the mark in 347 innings, 119 fewer than Viv Richards needed",
+        "numbers": [
+          119.0,
+          347.0
+        ],
+        "entities": [
+          "Viv Richards"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Kohli's innings count and comparison to Richards are accurate.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "Kohli finished unbeaten on 107 as India won by nine wickets to seal the series 2-1",
+        "numbers": [
+          1.0,
+          2.0,
+          107.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Kohli's score and match outcome are confirmed in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket",
+        "numbers": [
+          17000.0
+        ],
+        "entities": [
+          "Kohli Passes Viv Richards",
+          "Joins Elite",
+          "List A Cricket"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This claim is identical to the first and is supported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000463,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

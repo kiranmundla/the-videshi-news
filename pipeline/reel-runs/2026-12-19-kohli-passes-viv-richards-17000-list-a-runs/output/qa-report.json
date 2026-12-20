@@ -1,0 +1,216 @@
+{
+  "qa": "reel_frame_qa.py",
+  "video": "reel-runs/2026-12-19-kohli-passes-viv-richards-17000-list-a-runs/output/kohli-passes-viv-richards-17000-list-a-runs.mp4",
+  "qa_passed": true,
+  "qa_score": 10.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 35.0,
+      "audio_streams": 1
+    },
+    "photo": {
+      "pass": true,
+      "measured_dims": [
+        1920,
+        1080
+      ],
+      "manifest_dims": [
+        1920,
+        1080
+      ],
+      "floor": [
+        1080,
+        600
+      ],
+      "center_sharpness_laplacian_var": 210.2,
+      "url": "https://newsy.in/wp-content/uploads/2026/12/kohli-17000-list-a-runs.webp"
+    }
+  },
+  "beats": [
+    {
+      "beat": "hook",
+      "t": 2.0,
+      "frame": "reel-runs/2026-12-19-kohli-passes-viv-richards-17000-list-a-runs/output/qa/frames/frame-hook.png",
+      "text_px_detected": 24277,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.84)",
+        "box": [
+          516,
+          192,
+          39,
+          47
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 0.0,
+        "delta": 253.9
+      }
+    },
+    {
+      "beat": "news",
+      "t": 7.0,
+      "frame": "reel-runs/2026-12-19-kohli-passes-viv-richards-17000-list-a-runs/output/qa/frames/frame-news.png",
+      "text_px_detected": 38796,
+      "edge": {
+        "pass": true,
+        "offending_px": 222,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.88)",
+        "box": [
+          532,
+          316,
+          28,
+          36
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.7,
+        "bg_luminance": 111.1,
+        "delta": 142.6
+      }
+    },
+    {
+      "beat": "hero",
+      "t": 13.0,
+      "frame": "reel-runs/2026-12-19-kohli-passes-viv-richards-17000-list-a-runs/output/qa/frames/frame-hero.png",
+      "text_px_detected": 24141,
+      "edge": {
+        "pass": true,
+        "offending_px": 74,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.61)",
+        "box": [
+          517,
+          866,
+          44,
+          52
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.5,
+        "bg_luminance": 109.0,
+        "delta": 143.5
+      }
+    },
+    {
+      "beat": "grid",
+      "t": 19.5,
+      "frame": "reel-runs/2026-12-19-kohli-passes-viv-richards-17000-list-a-runs/output/qa/frames/frame-grid.png",
+      "text_px_detected": 45962,
+      "edge": {
+        "pass": true,
+        "offending_px": 174,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.91)",
+        "box": [
+          482,
+          601,
+          163,
+          206
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 33.4,
+        "delta": 220.4
+      }
+    },
+    {
+      "beat": "diaspora",
+      "t": 26.5,
+      "frame": "reel-runs/2026-12-19-kohli-passes-viv-richards-17000-list-a-runs/output/qa/frames/frame-diaspora.png",
+      "text_px_detected": 41995,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.82)",
+        "box": [
+          475,
+          181,
+          45,
+          56
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 0.0,
+        "delta": 253.9
+      }
+    },
+    {
+      "beat": "payoff",
+      "t": 32.5,
+      "frame": "reel-runs/2026-12-19-kohli-passes-viv-richards-17000-list-a-runs/output/qa/frames/frame-payoff.png",
+      "text_px_detected": 25562,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "manifest-mapped",
+        "box": [
+          514,
+          167,
+          43,
+          51
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.7,
+        "bg_luminance": 0.0,
+        "delta": 253.7
+      }
+    }
+  ]
+}

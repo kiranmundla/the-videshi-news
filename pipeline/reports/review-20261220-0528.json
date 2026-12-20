@@ -1,0 +1,85 @@
+[
+  {
+    "id": "71baf952-2fab-47f8-ad5a-d808d4921504",
+    "headline": "Kohli Passes Viv Richards, Joins Elite 17,000-Run Club in List A Cricket",
+    "slug": "kohli-passes-viv-richards-17000-list-a-runs",
+    "category": "sports",
+    "structural_issues": [
+      "Inline caption names venue 'WACA Ground' not supported by the image file name (2015_CWC_I_v_UAE_02-28_Kohli_%2806%29.JPG\u2026) \u2014 verify the venue or reword",
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Kohli crossed 17,000 List A runs during the third ODI against Sri Lanka in Ahmed\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Add the match date and identify the series or competition. The article gives the venue and result but not when the milestone happened, making this breaking-news report difficult to place or verify.",
+        "Attribute the key records\u2014Kohli\u2019s 17,000-run total, the 347-innings claim and the all-time rankings\u2014to a clearly identified scorecard or statistical authority. The current reference to Crex supports only the milestone moment, not all the central figures.",
+        "Remove the repeated opening and the duplicated \u201cEight runs needed, done in the ninth over\u201d section. The repetition interrupts the progression and makes the article feel unfinished.",
+        "Clarify the leaderboard with the other four players\u2019 List A totals, and explain whether those totals are current career figures. That would substantiate the \u201cfifth\u201d ranking and give readers useful context."
+      ],
+      "embed_opportunities": [
+        "Embed the official BCCI match scorecard or match report for the third ODI, so readers can check Kohli\u2019s innings, the result and the milestone in one place."
+      ]
+    }
+  },
+  {
+    "id": "852adff4-afd6-4356-8c7c-ca405db9046d",
+    "headline": "Two VIT-AP Students Flag Critical NASA Flaw, Earn Letter of Recognition",
+    "slug": "vit-ap-students-nasa-critical-flaw-letter-of-recognition",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption names venue 'VIT-AP University' not supported by the image file name (AB2_VIT-AP.jpg\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "The opening repeats the same award, students and vulnerability details in two consecutive paragraphs. Keep one concise lead, then move directly to the discovery and response timeline.",
+        "Attribute the technical and policy claims precisely. The article says the flaw was P1, validated and fixed by NASA, and that accepted P1\u2013P4 reports earn a Letter of Recognition; link to NASA\u2019s disclosure-policy page or the students\u2019 letter, and make clear which details come from the university release versus NASA.",
+        "Add a brief status clarification: the affected NASA system is unnamed, so readers cannot assess what was exposed. State whether NASA or the university provided any further information about the system or potential impact; otherwise say explicitly that no impact details were disclosed.",
+        "The caption appears to cut off at \u201cworked under the mentorship of Dr.\u201d Complete it with the mentor\u2019s name and title, or remove the duplicated caption text if it is an editing artifact. "
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "8cc096d8-a325-49e3-b575-791469ef6e6d",
+    "headline": "BJP Adopts 10-Point Resolution, Sets Roadmap Toward Viksit Bharat 2047",
+    "slug": "bjp-adopts-10-point-resolution-viksit-bharat-2047-roadmap",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "The opening repeats the same core news in two consecutive paragraphs. Keep the sharper summary, then use the next paragraph for the meeting\u2019s date, venue and significance.",
+        "Attribute the resolution details more precisely: replace \u201cAccording to reports from the meeting\u201d with the named source, such as the party\u2019s resolution text or a specific briefing. That would let readers verify the 10-point list and who moved and seconded it.",
+        "Clarify whether the 10 commitments include measurable targets, timelines or proposed actions. As written, readers may mistake broad party commitments\u2014such as youth employment and last-mile delivery\u2014for specific new government policies.",
+        "Make the headline more distinctive by naming one or two of the resolution\u2019s central commitments, rather than relying on the broad \u201croadmap\u201d framing."
+      ],
+      "embed_opportunities": [
+        "Embed the BJP\u2019s official resolution or the official video of Ashwini Vaishnaw\u2019s briefing, so readers can check the full list of commitments against the article."
+      ]
+    }
+  },
+  {
+    "id": "7653200c-6d74-4c9b-b362-053cb02d5d99",
+    "headline": "Tampa Students Win US Coding Contest With App That Maps Shadier Walking Routes",
+    "slug": "tampa-students-umbra-app-shaded-walking-routes-wins-congressional-contest",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Revise the headline to make clear this is a district-level win, not a national contest victory\u2014for example: \u201cTampa Students Win Florida District App Challenge With Tool for Shadier Walks.\u201d The current wording can imply they won nationally.",
+        "Remove the repeated opening: the first paragraph already gives the winners, app, motivation and Capitol presentation, then the next paragraph restates the win. Lead with the district result and use the next section to explain how the app works.",
+        "Clarify whether Umbra is publicly available or only a student project, and link to a demo or project page if one exists. Also distinguish the app\u2019s modeled sun exposure from measured UV levels, since readers may otherwise assume it provides verified UV forecasts."
+      ],
+      "embed_opportunities": [
+        "Embed Rep. Kathy Castor\u2019s December 7 announcement or an official Congressional App Challenge page confirming the Florida 14th District result; a team demo of Umbra would also help readers see what the app can do."
+      ]
+    }
+  }
+]

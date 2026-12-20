@@ -1,0 +1,227 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "nike-results-revenue-falls-11-percent-eps-037-fiscal-2027-q2",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Nike",
+    "Greater China",
+    "Converse",
+    "Elliott Hill",
+    "North America",
+    "NIKE Brand Digital"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'NIKE Brand Digital' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Nike Campus, Beaverton - DPLA - ffa63f1bbaf5cd21aeada3d3978db2b0.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q483915)",
+      "verdict": "USED (news)",
+      "reason": "2000x1335, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:57th St 5th Av td (2022-04-04) 09 - Tiffany & Co. (PS 6453).jpg",
+      "route": "identity \u2014 depicts (P180=Q483915)",
+      "verdict": "USED (diaspora)",
+      "reason": "5472x3648, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Greater China.GIF",
+      "route": "identity \u2014 Wikidata P18 (Q1143195)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/gif)"
+    },
+    {
+      "candidate": "File:Proposed PRC national flags 054.svg",
+      "route": "identity \u2014 depicts (P180=Q1143195)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Converse One-Star.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q319515)",
+      "verdict": "rejected",
+      "reason": "resolution: 1000x1000 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Artistmac (Flickr username of photographed person), post-Christmas Party, 2011.jpg",
+      "route": "identity \u2014 depicts (P180=Q319515)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Band at Torque Fest, 2015.jpg",
+      "route": "identity \u2014 depicts (P180=Q319515)",
+      "verdict": "USED (hero)",
+      "reason": "3264x2448, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Buguma City Photo Walk 12.jpg",
+      "route": "identity \u2014 depicts (P180=Q319515)",
+      "verdict": "accepted",
+      "reason": "4016x6016, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:North America satellite orthographic.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q49)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:2006Sudanese exports.PNG",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:2017 Eclipse over North America 4k.webm",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (video/webm)"
+    },
+    {
+      "candidate": "File:2020-03-14 Surface Weather Map NOAA.png",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:20260291036 GOES19-ABI-CONUS-13-5000x3000.jpg",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "USED (grid)",
+      "reason": "5000x3000, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Blank orthographic world map with US state borders, centered on the geographic center of North America (48\u00b010' N, 100\u00b010' W).svg",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Canada-Kulhulmcilh (orthographic projection).svg",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Dobzhansky no Brasil em 1943.jpg",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "rejected",
+      "reason": "resolution: 1029x1365 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:E megalocyathus range.jpg",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Earth-DSCOVR-20150706-IFV.jpg",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "verdict": "accepted",
+      "reason": "1788x1756, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "nike-campus-beaverton-dpla-ffa63f1bbaf5cd21a",
+      "path": "nike-campus-beaverton-dpla-ffa63f1bbaf5cd21a.jpg",
+      "size": [
+        2000,
+        1335
+      ],
+      "role": "establishing",
+      "subject": "The Nike Campus in Beaverton.",
+      "route": "identity \u2014 Wikidata P18 (Q483915)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nike_Campus,_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nike_Campus%2C_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "artist": "Gary Halvorson, Oregon State Archives",
+      "entity": "Nike",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Nike",
+        "Nike Inc.",
+        "\u8010\u514b",
+        "Nike, Inc.",
+        "NKE",
+        "Blue Ribbon Sports"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "band-at-torque-fest-2015",
+      "path": "band-at-torque-fest-2015.jpg",
+      "size": [
+        3264,
+        2448
+      ],
+      "role": "establishing",
+      "subject": "Front to back, Vans Checkerboards, Converse All-Star low tops, white Vans Authentics.",
+      "route": "identity \u2014 depicts (P180=Q319515)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Band_at_Torque_Fest,_2015.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Band_at_Torque_Fest%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "artistmac",
+      "entity": "Converse",
+      "entity_type": "company",
+      "entity_aliases": []
+    },
+    {
+      "beat": "grid",
+      "label": "20260291036-goes19-abi-conus-13-5000x3000",
+      "path": "20260291036-goes19-abi-conus-13-5000x3000.jpg",
+      "size": [
+        5000,
+        3000
+      ],
+      "role": "establishing",
+      "subject": "Recording of CONUS in January 2026 during the North American winter storm by the GOES-19 satellite.",
+      "route": "identity \u2014 depicts (P180=Q49)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:20260291036_GOES19-ABI-CONUS-13-5000x3000.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/20260291036_GOES19-ABI-CONUS-13-5000x3000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "CIRA / NOAA / NESDIS Center for Satellite Applications and Research",
+      "entity": "North America",
+      "entity_type": "place",
+      "entity_aliases": [
+        "North America"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "57th-st-5th-av-td-2022-04-04-09-tiffany-co-p",
+      "path": "57th-st-5th-av-td-2022-04-04-09-tiffany-co-p.jpg",
+      "size": [
+        5472,
+        3648
+      ],
+      "role": "establishing",
+      "subject": "The former Niketown flagship store at 6 East 57th Street, at the southeast corner of 57th Street and 5th Avenue in Midtown Manhattan. Note that the building has since been taken over by the adjacent Tiffany & Co.",
+      "route": "identity \u2014 depicts (P180=Q483915)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:57th_St_5th_Av_td_(2022-04-04)_09_-_Tiffany_%26_Co._(PS_6453).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/57th_St_5th_Av_td_%282022-04-04%29_09_-_Tiffany_%26_Co._%28PS_6453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Tdorante10",
+      "entity": "Nike",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Nike",
+        "Nike Inc.",
+        "\u8010\u514b",
+        "Nike, Inc.",
+        "NKE",
+        "Blue Ribbon Sports"
+      ]
+    }
+  ]
+}

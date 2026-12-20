@@ -1,0 +1,44 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "nike-results-revenue-falls-11-percent-eps-037-fiscal-2027-q2",
+  "name": "nike-results-revenue-falls-11-percent-eps-037-fiscal-2027-q2",
+  "script": "reel-runs/2026-12-19-nike-results-revenue-falls-11-percent-eps-037-fiscal-2027-q2/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000717
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-19-nike-results-revenue-falls-11-percent-eps-037-fiscal-2027-q2/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "nike-campus-beaverton-dpla-ffa63f1bbaf5cd21a",
+      "hero": "band-at-torque-fest-2015",
+      "grid": "20260291036-goes19-abi-conus-13-5000x3000",
+      "diaspora": "57th-st-5th-av-td-2022-04-04-09-tiffany-co-p"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (NIKE Brand Digital) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 5,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:nike-campus-beaverton-dpla-ffa63f1bbaf5cd21a",
+      "extra:band-at-torque-fest-2015",
+      "extra:20260291036-goes19-abi-conus-13-5000x3000",
+      "extra:57th-st-5th-av-td-2022-04-04-09-tiffany-co-p"
+    ]
+  },
+  "detail": "only 5 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

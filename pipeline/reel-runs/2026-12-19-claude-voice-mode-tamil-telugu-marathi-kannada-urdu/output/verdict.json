@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "claude-voice-mode-tamil-telugu-marathi-kannada-urdu",
+  "name": "claude-voice-mode-tamil-telugu-marathi-kannada-urdu",
+  "script": "reel-runs/2026-12-19-claude-voice-mode-tamil-telugu-marathi-kannada-urdu/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "hook_stat.sub"
+    ],
+    "llm_cost_usd": 0.000652
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "kohli-passes-viv-richards-17000-list-a-runs",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "KOHLI PASSES VIV RICHARDS, JOINS ELITE 17,000-RUN CLUB IN LIST A CRICKET",
+      "numbers": [
+        17000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli passed Richards and joined the 17,000-run club.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Virat Kohli became the fifth batter in history to score 17,000 runs in List A cricket, passing Viv Richards during the third ODI against Sri Lanka at the Narendra Modi Stadium in Ahmedabad.",
+      "numbers": [
+        17000.0
+      ],
+      "entities": [
+        "Virat Kohli",
+        "List A",
+        "Viv Richards",
+        "Sri Lanka",
+        "Narendra Modi Stadium"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details about Kohli, Richards, and the match are accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "17,000",
+      "numbers": [
+        17000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli reached 17,000 List A runs.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "List A runs reached by Virat Kohli in 347 innings",
+      "numbers": [
+        347.0
+      ],
+      "entities": [
+        "List A",
+        "Virat Kohli"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli reached 17,000 runs in 347 innings.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "347",
+      "numbers": [
+        347.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli reached the milestone in 347 innings.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Innings to reach 17,000 List A runs, 119 fewer than Viv Richards",
+      "numbers": [
+        119.0,
+        17000.0
+      ],
+      "entities": [
+        "List A",
+        "Viv Richards"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli's innings count is 119 fewer than Richards'.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "107",
+      "numbers": [
+        107.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli finished unbeaten on 107 runs.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Kohli's unbeaten score as India won by nine wickets to seal the series 2-1",
+      "numbers": [
+        1.0,
+        2.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli's score and match result are accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "5TH",
+      "numbers": [
+        5.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli is the fifth batter to reach 17,000 runs.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Batter in history to reach 17,000 List A runs, and the second Indian",
+      "numbers": [
+        17000.0
+      ],
+      "entities": [
+        "List A"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli is the second Indian after Tendulkar.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Kohli is the second Indian in the 17,000 club, after Sachin Tendulkar",
+      "numbers": [
+        17000.0
+      ],
+      "entities": [
+        "Sachin Tendulkar"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli follows Tendulkar in the 17,000 club.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Kohli reached the mark during the third ODI against Sri Lanka at the Narendra Modi Stadium in Ahmedabad",
+      "numbers": [],
+      "entities": [
+        "Sri Lanka",
+        "Narendra Modi Stadium"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim matches the article's details.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Kohli reached 17,000 in 347 innings, the fastest of anyone in the 17,000 club.",
+      "numbers": [
+        347.0,
+        17000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli's speed to 17,000 runs is accurately stated.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Virat Kohli",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Viv Richards",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Sachin Tendulkar",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Sri Lanka",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000714,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+ "hook_line": "CLAUDE LEARNS TO TALK IN TAMIL, TELUGU, MARATHI, KANNADA AND URDU",
+ "hook_stat": {
+  "big": "60",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Dictation languages covered globally, up from 23"
+ },
+ "stats": [
+  {
+   "big": "50",
+   "label": "Languages voice mode now supports, up from 15"
+  },
+  {
+   "big": "10",
+   "label": "Indian languages dictation now covers"
+  },
+  {
+   "big": "5",
+   "label": "New Indian languages added to voice mode"
+  }
+ ],
+ "diaspora_bullets": [
+  "The new Indian languages are in beta and available on all plans, including the free tier",
+  "Live translation works in all 50 voice mode languages, including the five new Indian ones"
+ ],
+ "key_entities": [
+  "Claude",
+  "Anthropic",
+  "Tamil",
+  "Telugu",
+  "Irina Ghose"
+ ],
+ "news_summary": "Anthropic has added Tamil, Telugu, Marathi, Kannada and Urdu to Claude's voice mode, while dictation now covers 10 Indian languages and 60 languages globally, up from 23.",
+ "payoff": "No upgrade is needed: the beta is on every plan, including free.",
+ "versus": "",
+ "story_mood": "practical"
+}

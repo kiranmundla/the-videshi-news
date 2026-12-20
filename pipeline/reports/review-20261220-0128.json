@@ -1,0 +1,84 @@
+[
+  {
+    "id": "4e0ef212-9083-4353-9508-7c83939c95cf",
+    "headline": "Gill's 172 and Kohli's 107 Seal India's 2-1 ODI Series Win Over Sri Lanka",
+    "slug": "gill-kohli-india-sri-lanka-odi-series-win-ahmedabad",
+    "category": "sports",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Remove the unrelated fragment \u201ccampsite on peak of hawagala sri lanka.\u201d It appears to be stray text and undermines the article\u2019s credibility.",
+        "Delete the duplicated \u201cSri Lanka set 312\u201d section and check the copy for other repeated or broken text; the repeated passage interrupts the match recap.",
+        "Fix the attribution and citation formatting around the Reuters and ESPNcricinfo references, and attach each source clearly to the specific claim it supports.",
+        "Verify the match details and record claim against the official scorecard before publication, including the date, venue, series result and the 273-run partnership record."
+      ],
+      "embed_opportunities": [
+        "Add an official BCCI or ICC match-highlights video, if available, to show the chase and Gill\u2013Kohli partnership."
+      ]
+    }
+  },
+  {
+    "id": "2d2fe456-c45e-4301-a181-9e18689f8e2b",
+    "headline": "Essar Ports Wins Rs 8,000-Crore Bid for Dadri Logistics Hub in Greater Noida",
+    "slug": "essar-ports-rs-8000-crore-dadri-logistics-hub",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the investment figures: the headline and opening say Rs 8,000 crore, while the cited earlier bidding coverage gives Rs 8,345 crore split between the concessionaire and the authority. Explain what each figure covers and attribute both figures clearly.",
+        "Clarify the award\u2019s status and timeline. The article says Essar received a Letter of Award, but does not give the award date, when the concession agreement is expected, or when construction and operations are due to begin; include confirmed dates or state that they have not been announced.",
+        "Remove the duplicated \u201cWhat was awarded\u201d passage and the apparent image-caption text (\u201cview of greater noida\u2026\u201d), then organize the story so the award, project terms and planned capacity appear once in a clear sequence.",
+        "Attribute the capacity, storage and 20,000-employment projections to the company or the relevant project announcement, and distinguish projections from independently confirmed figures."
+      ],
+      "embed_opportunities": [
+        "Embed the official DMIC IITGNL or Essar Ports announcement of the Letter of Award, if available, to let readers verify the award and its stated project details."
+      ]
+    }
+  },
+  {
+    "id": "aeae402c-60b1-488a-a3e0-4c274a912053",
+    "headline": "Cyber Fraudsters Siphon Rs 92 Crore From Bank of Maharashtra Accounts",
+    "slug": "bank-of-maharashtra-rs-92-crore-cyber-fraud-bcci",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening summary: the first paragraph and the later introduction repeat the same allegation and account breakdown. Use the space to move directly into the timeline and investigation.",
+        "Add the calendar date and year for \u201cSaturday\u201d and for the December 14\u201317 transfer window; relative dates make a breaking-news report hard to interpret later.",
+        "Clarify the amounts: Rs 3.5 crore plus about Rs 88 crore totals Rs 91.5 crore, so explain that Rs 92 crore is a rounded figure. Also state whether police or the bank have said any funds were recovered or frozen.",
+        "Make the customer impact explicit: the bank says it expects no material impact on operations or business continuity, but the excerpt does not say whether customer accounts or services were affected or whether customers need to take any action. Attribute any such update to the bank."
+      ],
+      "embed_opportunities": [
+        "Embed Bank of Maharashtra\u2019s stock-exchange disclosure about the incident, so readers can check the bank\u2019s own preliminary assessment and any subsequent updates."
+      ]
+    }
+  },
+  {
+    "id": "b799e2ea-15fb-42d9-a930-b41c710b4e44",
+    "headline": "He Arrived in the US With $8 in 1976. He Now Runs 22 Hotels",
+    "slug": "vimal-kolappa-8-dollars-22-hotels-north-carolina",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the financial claims: the opening says the 22 properties have combined assets exceeding $1 billion, while the Times of India is cited as putting the group\u2019s \u201cvalue\u201d at $1 billion. Specify what each figure measures and attribute each figure directly to its source.",
+        "Remove the repeated opening: the first two paragraphs both recount Kolappa\u2019s 1976 arrival with $8. Use the space to identify East Coast Hospitality and clarify whether it owns, operates, or manages all 22 properties.",
+        "Strengthen the appointment details with a link or direct citation to the North Carolina-India Trade Commission\u2019s announcement, and clarify Kolappa\u2019s role on the commission and the stated start and end dates of his term.",
+        "Tighten the headline\u2019s claim that he \u201cruns 22 hotels\u201d: the article describes a company he owns with his wife and a portfolio of properties. Consider naming the company or specifying that it owns or operates 22 properties."
+      ],
+      "embed_opportunities": [
+        "Embed the North Carolina-India Trade Commission\u2019s official appointment announcement, if it has a public post, to substantiate the appointment and term dates."
+      ]
+    }
+  }
+]

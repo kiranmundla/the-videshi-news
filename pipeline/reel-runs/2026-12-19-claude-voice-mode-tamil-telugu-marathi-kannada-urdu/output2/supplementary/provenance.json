@@ -1,0 +1,80 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "claude-voice-mode-tamil-telugu-marathi-kannada-urdu",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Claude",
+    "Anthropic",
+    "Tamil",
+    "Telugu",
+    "Irina Ghose",
+    "Kannada and Urdu"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "non-visual: 'Tamil' is a language name \u2014 languages are never picture subjects"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "non-visual: 'Telugu' is a language name \u2014 languages are never picture subjects"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Irina Ghose' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Kannada and Urdu' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Claude Opus 4.1 output example screenshot.webp",
+      "route": "identity \u2014 Wikidata P18 (Q118876059)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/webp)"
+    },
+    {
+      "candidate": "File:AI-assisted patrolling - Bridging Pywikibot, Discord and LLMs to fight vandalism on small wikis.pdf",
+      "route": "identity \u2014 depicts (P180=Q118876059)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (application/pdf)"
+    },
+    {
+      "candidate": "File:Claude icon.png",
+      "route": "identity \u2014 depicts (P180=Q118876059)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Claude ru wiki.png",
+      "route": "identity \u2014 depicts (P180=Q118876059)",
+      "verdict": "rejected",
+      "reason": "resolution: 776x595 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Robin Hood on a Horse.jpg",
+      "route": "identity \u2014 depicts (P180=Q118876059)",
+      "verdict": "rejected",
+      "reason": "resolution: 530x448 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Anthropic corporate structure.svg",
+      "route": "identity \u2014 depicts (P180=Q116758847)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    }
+  ],
+  "extras": []
+}
