@@ -3249,13 +3249,38 @@ def _collect_hero_candidates(article, used_images=None):
                         "attribution": "Wikimedia Commons",
                         "source_name": "commons_search",
                         "upload_date": c["upload_date"],
+                        # Additive (Phase 1 shadow matching): the
+                        # Commons file title is candidate-side
+                        # evidence; previously collected then dropped.
+                        "title": c.get("title", ""),
                     })
         except:
             pass
         return results
 
+    def _try_unsplash():
+        """Unsplash generic/context candidates (Phase 1). Behind
+        IMAGE_UNSPLASH=1, default OFF. The adapter itself hard-refuses
+        named-person / specific-event records, so this only ever
+        yields file_context stock for generic topics."""
+        results = []
+        if os.environ.get("IMAGE_UNSPLASH") != "1":
+            return results
+        try:
+            import image_event_match
+            import unsplash_source
+            er = image_event_match.extract_event_record(article)
+            query = search_query or must_show or headline[:60]
+            cand, _reason = unsplash_source.fetch_unsplash_image(
+                query, event_record=er)
+            if cand and cand["img_url"] not in used:
+                results.append(cand)
+        except Exception:
+            pass
+        return results
+
     # Run fast sources in parallel (I/O-bound curl subprocesses)
-    with concurrent.futures.ThreadPoolExecutor(max_workers=7) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
         future_map = {
             ex.submit(_try_og): "og",
             ex.submit(_try_person_cache): "cache",
@@ -3264,6 +3289,7 @@ def _collect_hero_candidates(article, used_images=None):
             ex.submit(_try_brand): "brand",
             ex.submit(_try_wikipedia): "wikipedia",
             ex.submit(_try_commons): "commons",
+            ex.submit(_try_unsplash): "unsplash",
         }
         for fut in concurrent.futures.as_completed(future_map):
             try:
@@ -3368,6 +3394,61 @@ def _apply_official_precedence(candidates):
               f"candidate present")
         return kept
     return candidates
+
+
+def _run_shadow_eval(article, candidates, ranked, actual_url):
+    """Phase 1 SHADOW evaluation (Master Brief §2): classify the
+    collected candidates against the article's event record and
+    write ONE ledger record (action="shadow_eval", extra={...})
+    saying what the new logic WOULD have picked vs what current
+    logic did. LOG-ONLY — gated behind IMAGE_SHADOW_MATCH=1
+    (default OFF) and fail-silent: any exception here is swallowed
+    and can never affect sourcing."""
+    if os.environ.get("IMAGE_SHADOW_MATCH") != "1":
+        return
+    try:
+        import image_event_match
+        import image_ledger
+        dims = {}
+        for cand, _score, w, h, _b in (ranked or []):
+            dims[cand.get("img_url")] = (w, h)
+        er = image_event_match.extract_event_record(article)
+        results = []
+        for cand in candidates or []:
+            c2 = dict(cand)
+            if c2.get("img_url") in dims:
+                c2["width"], c2["height"] = dims[c2["img_url"]]
+            res = image_event_match.classify_candidate(er, c2, article)
+            results.append({
+                "url": c2.get("img_url"),
+                "file_key": image_ledger.file_key_for(c2.get("img_url")),
+                "source_name": c2.get("source_name"),
+                "visual_class": res["visual_class"],
+                "score": res["score"],
+                "components": res["components"],
+                "conflicts": res["conflicts"],
+                "_res": res,
+            })
+        shadow = image_event_match.shadow_choice([
+            {"file_key": r["file_key"], "source_name": r["source_name"],
+             "result": r["_res"]} for r in results])
+        actual_key = image_ledger.file_key_for(actual_url) if actual_url else None
+        extra = {
+            "event_record": er,
+            "candidates": [{k: r[k] for k in
+                            ("url", "file_key", "visual_class",
+                             "score", "conflicts")} for r in results],
+            "shadow_choice": shadow,
+            "actual_choice": actual_key,
+            "agree": (shadow == actual_key),
+        }
+        image_ledger.record_provenance(
+            article_id=article.get("id"), slug=article.get("slug"),
+            surface="hero", action="shadow_eval",
+            producer="image_sourcer_shadow", source_route="other",
+            image_url=actual_url, extra=extra)
+    except Exception:
+        pass
 
 
 def source_hero_image(article, used_images=None):
@@ -3568,6 +3649,7 @@ def source_hero_image(article, used_images=None):
     # ── No candidate left ───────────────────────────────────────────────
     if not img_url:
         print(f"    ✗ No image found — publishing without hero (better than broken)")
+        _run_shadow_eval(article, candidates, ranked, None)
         return None, None, None, None
 
     # Ensure we have bytes and dimensions (slow-source path may not have them)
@@ -3575,6 +3657,7 @@ def source_hero_image(article, used_images=None):
         raw_bytes = download_image(img_url)
         if not raw_bytes:
             print(f"    ✗ Download failed: {img_url[:60]}")
+            _run_shadow_eval(article, candidates, ranked, None)
             return None, None, None, None
         w, h = get_image_dimensions(raw_bytes)
 
@@ -3619,6 +3702,7 @@ def source_hero_image(article, used_images=None):
         caption = entities[0]
     
     print(f"    ✅ Hero image ready: {source_name} → {final_url[-60:]}")
+    _run_shadow_eval(article, candidates, ranked, final_url)
     return final_url, attribution, caption, source_name
 
 
