@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-20T00:35:08.936369+00:00",
+  "last_updated": "2026-12-20T12:35:05.733000+00:00",
   "indices": [
     {
       "symbol": "GOLD",
       "name": "Gold",
       "flag": "\u2728",
       "value": 3677.9,
-      "change": -11.7,
-      "change_pct": -0.32
+      "change": -60.2,
+      "change_pct": -1.61
     },
     {
       "symbol": "SILVER",
       "name": "Silver",
       "flag": "\ud83e\ude99",
       "value": 43.14,
-      "change": 1.41,
-      "change_pct": 3.38
+      "change": 0.2,
+      "change_pct": 0.47
     },
     {
       "symbol": "USDINR",
