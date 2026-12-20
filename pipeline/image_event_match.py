@@ -489,10 +489,12 @@ _NAME_STOP = {
 }
 
 
-def _candidate_text(candidate):
+def _candidate_text(candidate, skip=()):
     parts = []
     for k in ("title", "caption", "alt", "alt_text", "description",
               "attribution", "person_name", "file_name", "filename"):
+        if k in skip:
+            continue
         v = candidate.get(k)
         if isinstance(v, str) and v:
             parts.append(v)
@@ -594,7 +596,13 @@ def classify_candidate(event_record, candidate, article=None):
                     if p.get("name")]
 
     # ── candidate-side facts ──
-    cand_persons = _candidate_persons(cand, cand_text)
+    # Person extraction must NOT read the attribution field: it
+    # carries the photographer's credit ("Photo: X via Wikimedia
+    # Commons"), and a credit is provenance, not depiction — the
+    # backtest corpus proved it blocks correct photos (and the
+    # Diwan-i-Khas file) on the photographer's name alone.
+    cand_persons = _candidate_persons(
+        cand, _candidate_text(cand, skip=("attribution",)))
     cand_date = _candidate_date(cand)
     ev_start = _parse_event_date(er.get("event_date_start"))
     ev_end = _parse_event_date(er.get("event_date_end")) or ev_start
