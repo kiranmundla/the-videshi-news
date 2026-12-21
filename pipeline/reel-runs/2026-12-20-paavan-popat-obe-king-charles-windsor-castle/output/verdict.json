@@ -1,0 +1,48 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "paavan-popat-obe-king-charles-windsor-castle",
+  "name": "paavan-popat-obe-king-charles-windsor-castle",
+  "script": "reel-runs/2026-12-20-paavan-popat-obe-king-charles-windsor-castle/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000659
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-20-paavan-popat-obe-king-charles-windsor-castle/output/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "windsor-castle-at-sunset-nov-2006",
+      "diaspora": "cambio-de-la-guardia-del-castillo-de-windsor"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Paavan Popat, King Charles III, TLC Care, King Charles) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 2,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "King Charles III",
+      "King Charles"
+    ],
+    "reason": "v8 distinct-image hold: 2 distinct usable images for 6 scenes",
+    "result": "v7 render failed: Inter cannot fit 'THE YEAR OF OUR FUTURE HOMES, THE GOVERNMENT TASKFORCE REPORT WHOSE PLANNING CHAPTER POPAT CO-LED'"
+  },
+  "detail": "only 2 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

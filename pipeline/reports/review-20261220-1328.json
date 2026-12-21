@@ -1,0 +1,82 @@
+[
+  {
+    "id": "797cc6f2-c636-4e93-82ba-65efcef6b195",
+    "headline": "DJ Snake Brings Karan Aujla On Stage for Surprise 'Ashke' Performance at Sunburn",
+    "slug": "dj-snake-karan-aujla-sunburn-mumbai-ashke",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "The opening repeats the next paragraph\u2019s account of the surprise appearance almost point for point. Keep the concise event summary in the lede, then use the next section for verified details about the performance or audience reaction.",
+        "Tighten attribution for the set details: \u201creports from the festival\u201d does not identify a source. Name the outlet or point to direct footage for the flag-waving, crowd remarks and reported Dhurandhar remix; distinguish what the video shows from what a report says.",
+        "The Richard Mille claim is peripheral and attributed only to Punjabi Mania. Either verify the watch and its reported value with a clear source, or remove it so the story stays focused on the performance."
+      ],
+      "embed_opportunities": [
+        "Embed the original video of Aujla joining DJ Snake for \u201cAshke,\u201d if its source and date can be verified; it would directly substantiate the article\u2019s central claim."
+      ]
+    }
+  },
+  {
+    "id": "a500598c-1016-4ca4-8e84-426f790c6d8f",
+    "headline": "Delhi's South Indian Restaurants Move Beyond Dosa to Micro-Regional Menus",
+    "slug": "delhi-south-indian-restaurants-beyond-dosa-micro-regional",
+    "category": "food",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Specify what the 3,500-sadya figure covers\u2014such as the date range and whether it refers to meals served at Mahabelly\u2014and attribute the statistic directly to the restaurant or its records.",
+        "Give readers a concrete example of what makes each named restaurant region-specific; the opening list currently names six restaurants without saying which cuisines or signature dishes distinguish them.",
+        "Clarify the basis and date for the Rs 1,500 meal-for-two estimate, including whether it is a current menu price and what it covers.",
+        "Attribute the claim that Delhi\u2019s restaurant scene has moved beyond fusion experiments to regional kitchens to a specific source or explain the reporting behind that trend."
+      ],
+      "embed_opportunities": [
+        "Embed a recent post from Mahabelly\u2019s official account showing a sadya, alongside the claim about its 2026 service numbers."
+      ]
+    }
+  },
+  {
+    "id": "f13b4d1f-4094-45da-b935-12c2b2a2ecf1",
+    "headline": "US Proposes Ending Deference to Prior Visa Approvals for H-1B, L-1 Extensions",
+    "slug": "us-proposes-ending-deference-prior-visa-approvals-h1b-extensions",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify what \u201cestablish eligibility again from the start\u201d means. The proposal would remove deference to an earlier approval when the facts are unchanged; it would not create a new eligibility standard or automatically invalidate an existing approval. Avoid implying that extensions are currently granted without an eligibility review.",
+        "Support or qualify the prediction of \u201cmore evidence requests.\u201d Attribute it to DHS\u2019s stated rationale or to identified immigration experts, and distinguish likely effects from provisions the proposed rule would actually require.",
+        "Add the proposal\u2019s concrete next step and timing: the comment period closed November 13, 2026, and no final-rule date is stated. Explain that the existing deference rule remains in effect unless and until DHS issues a final rule, and specify whether any transition provision would apply to petitions filed before that date if the notice addresses it.",
+        "The headline is clear but could be more precise about the scope: consider \u201cDHS Proposes Ending Deference in Certain I-129 Extensions and Amendments,\u201d rather than suggesting all H-1B and L-1 extensions are necessarily covered in the same way. Verify the covered classifications against the notice."
+      ],
+      "embed_opportunities": [
+        "Embed the Federal Register notice for \u201cRemoving Deference to Prior USCIS Determinations of Eligibility\u201d so readers can check the proposed text and comment-period details directly."
+      ]
+    }
+  },
+  {
+    "id": "f0c8b9af-009b-4f5f-a73b-9250f4c84120",
+    "headline": "Air India Files Police Case Over Alleged Theft of Safety-Critical Aircraft Parts",
+    "slug": "air-india-police-case-alleged-theft-aircraft-parts-delhi",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify whether any of the allegedly stolen components were installed on aircraft or whether inspections found any aircraft unairworthy. That is the key unresolved safety question; attribute the answer to Air India or the regulator, or state explicitly that it was not available.",
+        "Give examples of the components involved, if the complaint identifies them, and explain what the inventory discrepancy means: 66 of 75 components on one document were missing, but the excerpt does not say whether that was the full suspected loss or one instance.",
+        "Tighten the opening\u2019s sourcing: specify which details come from the complaint seen by Reuters and which come from The Hindu BusinessLine\u2019s reporting, so readers can distinguish the underlying allegation from reported FIR details."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

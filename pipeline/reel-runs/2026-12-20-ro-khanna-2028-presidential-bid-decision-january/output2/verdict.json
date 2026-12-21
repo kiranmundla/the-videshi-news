@@ -1,0 +1,52 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "ro-khanna-2028-presidential-bid-decision-january",
+  "name": "ro-khanna-2028-presidential-bid-decision-january",
+  "script": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.00073
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "ro-khanna-official-portrait-115th-congress",
+      "payoff": "alexandria-ocasio-cortez-official-portrait"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Ro Khanna, Alexandria Ocasio-Cortez, Ron Klain, Presidential Bid) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:ro-khanna-official-portrait-115th-congress",
+      "extra:alexandria-ocasio-cortez-official-portrait"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Ro Khanna",
+      "Alexandria Ocasio-Cortez",
+      "Ron Klain"
+    ],
+    "reason": "v8 distinct-image hold: 3 distinct usable images for 6 scenes",
+    "qa_score": 7.0,
+    "qa_passed": false,
+    "result": "v7 fallback QA 7.0 < 10.0 \u2014 hold stands"
+  },
+  "detail": "only 3 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

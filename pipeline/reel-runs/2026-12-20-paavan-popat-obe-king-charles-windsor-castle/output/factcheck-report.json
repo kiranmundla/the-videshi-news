@@ -1,0 +1,240 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "paavan-popat-obe-king-charles-windsor-castle",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "PAAVAN POPAT RECEIVES OBE FROM KING CHARLES AT WINDSOR CASTLE",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Popat received an OBE from King Charles at Windsor Castle.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Paavan Popat, chief executive of TLC Care and Trulocom, has received an OBE from King Charles III at Windsor Castle for services to intergenerational housing.",
+      "numbers": [],
+      "entities": [
+        "Paavan Popat",
+        "TLC Care",
+        "King Charles III",
+        "Windsor Castle"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details about Popat's OBE and services are present in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "2026",
+      "numbers": [
+        2026.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026
+        ]
+      },
+      "llm_reason": "The article states the honour was announced in 2026.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "The King's New Year Honours List in which Popat was named for services to intergenerational housing",
+      "numbers": [],
+      "entities": [
+        "King's New Year Honours List"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Popat was named in the King's New Year Honours List for this service.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "2024",
+      "numbers": [
+        2024.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2024
+        ]
+      },
+      "llm_reason": "The article mentions the report was published in 2024.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "The year of Our Future Homes, the government taskforce report whose planning chapter Popat co-led",
+      "numbers": [],
+      "entities": [
+        "Our Future Homes"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Popat co-led the planning chapter of the 2024 report.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "FIRST",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Karuna Manor is described as the UK's first purpose-built Asian vegetarian care home.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Karuna Manor in Harrow is described as the UK's first purpose-built Asian vegetarian care home",
+      "numbers": [],
+      "entities": [
+        "Karuna Manor"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms this description of Karuna Manor.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "An Indian-origin chief executive honoured by King Charles III at Windsor Castle",
+      "numbers": [],
+      "entities": [
+        "King Charles III",
+        "Windsor Castle"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Popat is identified as an Indian-origin chief executive receiving the honour.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "His work champions care for older people that respects faith, culture and family",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Popat's work respects faith, culture, and family.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Popat said he shared the honour with his care teams, residents and their families.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Popat expressed sharing the honour with his teams and families.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Paavan Popat",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "King Charles III",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Windsor Castle",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "TLC Care",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Karuna Manor",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000659,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

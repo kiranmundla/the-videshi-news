@@ -1,0 +1,22 @@
+{
+ "hook_line": "GILL'S 172 AND KOHLI'S 107 SEAL INDIA'S 2-1 ODI SERIES WIN OVER SRI LANKA",
+ "hook_stat": {
+  "big": "273",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Unbroken partnership by Gill and Kohli, India's highest in an ODI run chase"
+ },
+ "stats": [
+  {"big": "172", "label": "Gill's unbeaten score off 157 balls in the Ahmedabad decider"},
+  {"big": "107", "label": "Kohli's unbeaten score, his 57th ODI hundred"},
+  {"big": "320", "label": "Runs by Rohit Sharma, named Player of the Series"}
+ ],
+ "diaspora_bullets": [
+  "India won by nine wickets, chasing 312 to finish on 314/1 in 47.2 overs",
+  "The T20I series against Sri Lanka starts December 22 in Rajkot"
+ ],
+ "key_entities": ["Shubman Gill", "Virat Kohli", "Sri Lanka", "Rohit Sharma"],
+ "news_summary": "India beat Sri Lanka by nine wickets in the third ODI in Ahmedabad on December 19, chasing 312 to finish on 314/1 in 47.2 overs and win the series 2-1, as Shubman Gill and Virat Kohli added an unbroken 273 runs.",
+ "payoff": "Their 273-run stand was India's highest partnership in an ODI run chase.",
+ "versus": "",
+ "story_mood": "celebratory"
+}

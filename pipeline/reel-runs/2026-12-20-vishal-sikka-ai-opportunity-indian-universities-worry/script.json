@@ -1,0 +1,33 @@
+{
+ "hook_line": "VISHAL SIKKA SEES ENORMOUS AI OPPORTUNITY, BUT INDIAN UNIVERSITIES WORRY HIM",
+ "hook_stat": {
+  "big": "2.5 lakh",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "Fewer than this many people worldwide can run an AI application in production, by Sikka's estimate"
+ },
+ "stats": [
+  {
+   "big": "20 lakh",
+   "label": "Fewer than this many people worldwide can build an AI application, Sikka estimated"
+  },
+  {
+   "big": "POWER BI",
+   "label": "Dashboards Sikka said AI can now produce at very low cost, questioning degrees built on that skill"
+  }
+ ],
+ "diaspora_bullets": [
+  "The former Infosys CEO says AI can write much of today's software better and faster",
+  "He says Indian universities worry him more than IT services and BPO"
+ ],
+ "key_entities": [
+  "Vishal Sikka",
+  "Infosys",
+  "IIT Delhi",
+  "IndiaAI Mission",
+  "Vianai Systems"
+ ],
+ "news_summary": "Former Infosys CEO Vishal Sikka told an IndiaAI Mission event at IIT Delhi that AI offers an enormous opportunity, but warned that Indian universities are still awarding degrees for skills AI can already perform.",
+ "payoff": "Sikka's message for students and early-career engineers was to learn to build and run AI systems.",
+ "versus": "",
+ "story_mood": "tense"
+}

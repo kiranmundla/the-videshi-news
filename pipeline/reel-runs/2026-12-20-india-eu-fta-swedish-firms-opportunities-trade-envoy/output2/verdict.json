@@ -1,0 +1,40 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "india-eu-fta-swedish-firms-opportunities-trade-envoy",
+  "name": "india-eu-fta-swedish-firms-opportunities-trade-envoy",
+  "script": "reel-runs/2026-12-20-india-eu-fta-swedish-firms-opportunities-trade-envoy/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000613
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-20-india-eu-fta-swedish-firms-opportunities-trade-envoy/output2/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "070-malm-centralstation",
+      "hero": "alley-in-gamla-stan-stockholm"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Erik Odar) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:070-malm-centralstation",
+      "extra:alley-in-gamla-stan-stockholm"
+    ]
+  },
+  "detail": "only 3 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

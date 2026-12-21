@@ -1,0 +1,218 @@
+{
+  "qa": "reel_frame_qa.py",
+  "video": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/ro-khanna-2028-presidential-bid-decision-january.mp4",
+  "qa_passed": false,
+  "qa_score": 7.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [
+    "edge_overflow:payoff"
+  ],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 35.0,
+      "audio_streams": 1
+    },
+    "photo": {
+      "pass": true,
+      "measured_dims": [
+        1600,
+        1007
+      ],
+      "manifest_dims": [
+        1600,
+        1007
+      ],
+      "floor": [
+        1080,
+        600
+      ],
+      "center_sharpness_laplacian_var": 52.6,
+      "url": "https://nation-press.s3.ap-south-1.amazonaws.com/ro_khanna_edges_closer_to_2028_white_house_bid_banner_3a886c59_cc09_4ec7_a3b6_c4c4c48eb650_ced886d803.webp"
+    }
+  },
+  "beats": [
+    {
+      "beat": "hook",
+      "t": 2.0,
+      "frame": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/qa/frames/frame-hook.png",
+      "text_px_detected": 29103,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.93)",
+        "box": [
+          428,
+          211,
+          139,
+          200
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 0.0,
+        "delta": 253.9
+      }
+    },
+    {
+      "beat": "news",
+      "t": 7.0,
+      "frame": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/qa/frames/frame-news.png",
+      "text_px_detected": 41686,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.91)",
+        "box": [
+          346,
+          384,
+          381,
+          441
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 62.9,
+        "delta": 191.0
+      }
+    },
+    {
+      "beat": "hero",
+      "t": 13.0,
+      "frame": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/qa/frames/frame-hero.png",
+      "text_px_detected": 28184,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.94)",
+        "box": [
+          416,
+          208,
+          163,
+          245
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.6,
+        "bg_luminance": 0.0,
+        "delta": 252.6
+      }
+    },
+    {
+      "beat": "grid",
+      "t": 19.5,
+      "frame": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/qa/frames/frame-grid.png",
+      "text_px_detected": 51074,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.93)",
+        "box": [
+          507,
+          206,
+          180,
+          275
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 0.0,
+        "delta": 253.9
+      }
+    },
+    {
+      "beat": "diaspora",
+      "t": 26.5,
+      "frame": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/qa/frames/frame-diaspora.png",
+      "text_px_detected": 31569,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.93)",
+        "box": [
+          282,
+          208,
+          184,
+          270
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 0.0,
+        "delta": 253.9
+      }
+    },
+    {
+      "beat": "payoff",
+      "t": 32.5,
+      "frame": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/qa/frames/frame-payoff.png",
+      "text_px_detected": 31701,
+      "edge": {
+        "pass": false,
+        "offending_px": 136,
+        "clusters": 1,
+        "largest_cluster": 101
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.76)",
+        "box": [
+          361,
+          579,
+          432,
+          466
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 11.6,
+        "delta": 242.3
+      }
+    }
+  ]
+}

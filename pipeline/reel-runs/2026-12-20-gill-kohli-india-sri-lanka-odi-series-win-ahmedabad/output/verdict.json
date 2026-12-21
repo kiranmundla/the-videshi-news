@@ -1,0 +1,65 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v7.py",
+    "stage_color": "black",
+    "via": "v7 fallback \u2014 named-person distinct-image hold (Kiran 2026-11-22)"
+  },
+  "article_slug": "gill-kohli-india-sri-lanka-odi-series-win-ahmedabad",
+  "name": "gill-kohli-india-sri-lanka-odi-series-win-ahmedabad",
+  "script": "reel-runs/2026-12-20-gill-kohli-india-sri-lanka-odi-series-win-ahmedabad/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000694
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-20-gill-kohli-india-sri-lanka-odi-series-win-ahmedabad/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "2015-cwc-i-v-uae-02-28-kohli-06",
+      "hero": "2015-cwc-i-v-uae-02-28-kohli-10",
+      "grid": "2015-cwc-i-v-uae-02-28-sharma-01-cropped",
+      "diaspora": "ancient-kurundi-viharaya"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Shubman Gill, Virat Kohli, Rohit Sharma, Jasprit Bumrah) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 5,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:2015-cwc-i-v-uae-02-28-kohli-06",
+      "extra:2015-cwc-i-v-uae-02-28-kohli-10",
+      "extra:2015-cwc-i-v-uae-02-28-sharma-01-cropped",
+      "extra:ancient-kurundi-viharaya"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Shubman Gill",
+      "Virat Kohli",
+      "Rohit Sharma",
+      "Jasprit Bumrah"
+    ],
+    "reason": "v8 distinct-image hold: 5 distinct usable images for 6 scenes",
+    "qa_score": 10.0,
+    "qa_passed": true,
+    "result": "ready (QA 10.0)"
+  },
+  "manifest": "reel-runs/2026-12-20-gill-kohli-india-sri-lanka-odi-series-win-ahmedabad/output/render-manifest.json",
+  "video": "reel-runs/2026-12-20-gill-kohli-india-sri-lanka-odi-series-win-ahmedabad/output/gill-kohli-india-sri-lanka-odi-series-win-ahmedabad.mp4",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-20-gill-kohli-india-sri-lanka-odi-series-win-ahmedabad/output/tiktok-caption.txt"
+}

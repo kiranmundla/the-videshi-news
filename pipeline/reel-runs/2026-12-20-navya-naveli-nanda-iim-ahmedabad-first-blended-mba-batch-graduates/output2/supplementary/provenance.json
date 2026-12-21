@@ -1,0 +1,140 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "navya-naveli-nanda-iim-ahmedabad-first-blended-mba-batch-graduates",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Navya Naveli Nanda",
+    "IIM Ahmedabad",
+    "MBA-BPGP",
+    "Blended",
+    "Batch",
+    "Indian Express"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'MBA-BPGP' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Blended' named 'blended learning', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Batch' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "outlet: 'Indian Express' is a news outlet \u2014 outlets are sources, never picture subjects; never queried"
+    },
+    {
+      "candidate": "File:Navya-Naveli-Nanda-snapped-at-Sanjay-Kapoor\u2019s-house-in-Juhu-3.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Bachchan's grace Vogue Beauty Awards 2017.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Navya-Naveli-Nanda-snapped-at-Sanjay-Kapoor\u2019s-house-in-Juhu-1.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Navya-Naveli-Nanda-snapped-at-Sanjay-Kapoor\u2019s-house-in-Juhu-2.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Navya-Naveli-Nanda-snapped-at-Sanjay-Kapoor\u2019s-house-in-Juhu-4.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Navya Naveli Nanda.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Navya Naveli Nanda snapped at the clinic-1.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Navya Naveli Nanda snapped at the clinic-2.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Navya Naveli Nanda snapped at the clinic-3.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Shweta Bachchan, Navya Naveli Nanda at Akash Ambani and Shloka Mehta\u2019s engagement party.jpg",
+      "route": "identity \u2014 depicts (P180=Q56701844)",
+      "verdict": "rejected",
+      "reason": "resolution: 480x360 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ahmedabad Inner Ring Road Skyline.jpg",
+      "route": "identity \u2014 depicts (P180=Q46027)",
+      "verdict": "rejected",
+      "reason": "resolution: 1280x546 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:JSW School of Public Policy (JSW-SPP), Indian Institute of Management, Ahmedabad.png",
+      "route": "identity \u2014 depicts (P180=Q46027)",
+      "verdict": "USED (news)",
+      "reason": "1688x1125, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "jsw-school-of-public-policy-jsw-spp-indian-i",
+      "path": "jsw-school-of-public-policy-jsw-spp-indian-i.png",
+      "size": [
+        1688,
+        1125
+      ],
+      "role": "establishing",
+      "subject": "JSW School of Public Policy (JSW-SPP), Indian Institute of Management, Ahmedabad",
+      "route": "identity \u2014 depicts (P180=Q46027)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:JSW_School_of_Public_Policy_(JSW-SPP),_Indian_Institute_of_Management,_Ahmedabad.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/JSW_School_of_Public_Policy_%28JSW-SPP%29%2C_Indian_Institute_of_Management%2C_Ahmedabad.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "JSW Group",
+      "entity": "IIM Ahmedabad",
+      "entity_type": "other",
+      "entity_aliases": [
+        "IIM Ahmedabad",
+        "Indian Institute of Management Ahmedabad",
+        "IIMA"
+      ]
+    }
+  ]
+}

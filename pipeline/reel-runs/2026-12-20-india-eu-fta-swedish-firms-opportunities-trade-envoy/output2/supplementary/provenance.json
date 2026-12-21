@@ -1,0 +1,115 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "india-eu-fta-swedish-firms-opportunities-trade-envoy",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "India-EU free trade agreement",
+    "Sweden",
+    "Erik Odar",
+    "India-EU",
+    "Trade",
+    "Swedish"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'India-EU free trade agreement' named 'India-EU free trade agreement threatens access to generic drugs, MSF warns', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Erik Odar' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'India-EU' named 'India\u2013European Union Free Trade Agreement', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Trade' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Swedish' named 'Sweden', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:Sweden - Location Map (2013) - SWE - UNOCHA.svg",
+      "route": "identity \u2014 Wikidata P18 (Q34)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:070 Malm\u00f6 centralstation.JPG",
+      "route": "identity \u2014 depicts (P180=Q34)",
+      "verdict": "USED (news)",
+      "reason": "4928x3264, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Alley in Gamla Stan, Stockholm.jpg",
+      "route": "identity \u2014 depicts (P180=Q34)",
+      "verdict": "USED (hero)",
+      "reason": "4000x6000, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "070-malm-centralstation",
+      "path": "070-malm-centralstation.jpg",
+      "size": [
+        4928,
+        3264
+      ],
+      "role": "establishing",
+      "subject": "Malm\u00f6 Central Station, Sweden",
+      "route": "identity \u2014 depicts (P180=Q34)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:070_Malm%C3%B6_centralstation.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/070_Malm%C3%B6_centralstation.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Sanyam Bahga",
+      "entity": "Sweden",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Kingdom of Sweden",
+        "se",
+        "Swedish Kingdom"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "alley-in-gamla-stan-stockholm",
+      "path": "alley-in-gamla-stan-stockholm.jpg",
+      "size": [
+        4000,
+        6000
+      ],
+      "role": "establishing",
+      "subject": "A row of brightly painted houses, close together in an alley in Gamla Stan, the old town of Stockholm, Sweden.",
+      "route": "identity \u2014 depicts (P180=Q34)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Alley_in_Gamla_Stan,_Stockholm.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "artist": "OleNeitzel",
+      "entity": "Sweden",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Kingdom of Sweden",
+        "se",
+        "Swedish Kingdom"
+      ]
+    }
+  ]
+}

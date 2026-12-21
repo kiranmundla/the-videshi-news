@@ -1,0 +1,381 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "navya-naveli-nanda-iim-ahmedabad-first-blended-mba-batch-graduates",
+ "article_slug": "navya-naveli-nanda-iim-ahmedabad-first-blended-mba-batch-graduates",
+ "article_id": "9c01dba2-e656-4599-8484-1657b4d6e896",
+ "category": "Nri World",
+ "video": "reel-runs/2026-12-20-navya-naveli-nanda-iim-ahmedabad-first-blended-mba-batch-graduates/output2/navya-naveli-nanda-iim-ahmedabad-first-blended-mba-batch-graduates.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://images.indianexpress.com/2026/12/iima-blended-navya-nanda.jpg",
+  "local_path": "reel-runs/2026-12-20-navya-naveli-nanda-iim-ahmedabad-first-blended-mba-batch-graduates/output2/hero.jpg",
+  "width": 1600,
+  "height": 900,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "yunet (score 0.86)",
+  "has_face": true,
+  "box_source": [
+   1379,
+   114,
+   39,
+   49
+  ],
+  "box_bg": [
+   805,
+   215,
+   20,
+   26
+  ],
+  "chin_bg": 241,
+  "anchor": [
+   0.874,
+   0.153
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   468
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": null,
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 264,
+   "block_top": 990,
+   "block_bottom": 1254,
+   "text_bbox": [
+    70,
+    990,
+    930,
+    1254
+   ],
+   "texts": [
+    "Nri World",
+    "NAVYA NAVELI NANDA GRADUATES IN IIM AHMEDABAD'S FIRST BLENDED MBA BATCH"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.521,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.52125,
+     "window": [
+      0,
+      0,
+      1600,
+      897
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 403,
+   "block_top": 920,
+   "block_bottom": 1323,
+   "text_bbox": [
+    70,
+    920,
+    930,
+    1323
+   ],
+   "texts": [
+    "What Happened",
+    "Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad's first MBA-BPGP batch, a two-year blended programme for working professionals that she joined in 2024."
+   ],
+   "v7": {
+    "image_source": "extra:jsw-school-of-public-policy-jsw-spp-indian-i",
+    "track": "backdrop",
+    "render_scale": 0.494,
+    "photo_px": [
+     1688,
+     1125
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.4940758293838863,
+     "window": [
+      0,
+      178,
+      1688,
+      1125
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.71x \u2014 demoted to backdrop (never upscale)",
+    "provenance": {
+     "subject": "JSW School of Public Policy (JSW-SPP), Indian Institute of Management, Ahmedabad",
+     "route": "identity \u2014 depicts (P180=Q46027)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:JSW_School_of_Public_Policy_(JSW-SPP),_Indian_Institute_of_Management,_Ahmedabad.png",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/JSW_School_of_Public_Policy_%28JSW-SPP%29%2C_Indian_Institute_of_Management%2C_Ahmedabad.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 2.0",
+     "artist": "JSW Group"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 438,
+   "block_top": 903,
+   "block_bottom": 1341,
+   "text_bbox": [
+    70,
+    903,
+    930,
+    1341
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "136",
+    "Graduates in IIM Ahmedabad's first MBA-BPGP batch"
+   ],
+   "v7": {
+    "image_source": "inline:1",
+    "track": "backdrop",
+    "render_scale": 0.494,
+    "photo_px": [
+     1688,
+     1125
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.4940758293838863,
+     "window": [
+      0,
+      178,
+      1688,
+      1125
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.71x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 535,
+   "block_top": 854,
+   "block_bottom": 1389,
+   "text_bbox": [
+    70,
+    854,
+    930,
+    1389
+   ],
+   "texts": [
+    "By The Numbers",
+    "181",
+    "Graduates received degrees and diplomas across two blended programmes",
+    "45",
+    "Graduates of the ePGD-ABA analytics diploma at the same convocation"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "backdrop",
+    "render_scale": 0.592,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.5923295454545454,
+     "window": [
+      192,
+      0,
+      1600,
+      790
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 477,
+   "block_top": 883,
+   "block_bottom": 1360,
+   "text_bbox": [
+    70,
+    883,
+    930,
+    1360
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Nanda chose entrepreneurship over films, launching Project Naveli in 2021 against gender inequality",
+    "The MBA-BPGP is designed for working professionals who continue in their roles while studying"
+   ],
+   "v7": {
+    "image_source": "hero-win:left",
+    "track": "backdrop",
+    "render_scale": 0.652,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "left",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.6515625,
+     "window": [
+      138,
+      0,
+      1418,
+      718
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 325,
+   "block_top": 697,
+   "block_bottom": 1022,
+   "text_bbox": [
+    70,
+    697,
+    930,
+    1022
+   ],
+   "texts": [
+    "The Takeaway",
+    "For IIMA, the convocation closes the first full cycle of a degree designed to reach professionals who cannot relocate for two years.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/emotional-inspiring-inspiring-uplifting.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 101.0,
+ "mp4_bytes": 11505762
+}

@@ -1,0 +1,235 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "vishal-sikka-ai-opportunity-indian-universities-worry",
+  "verdict": "fail",
+  "held_claims": [
+    "stats[1].label"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "VISHAL SIKKA SEES ENORMOUS AI OPPORTUNITY, BUT INDIAN UNIVERSITIES WORRY HIM",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Sikka expressed concern about universities while discussing AI opportunities.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Former Infosys CEO Vishal Sikka told an IndiaAI Mission event at IIT Delhi that AI offers an enormous opportunity, but warned that Indian universities are still awarding degrees for skills AI can already perform.",
+      "numbers": [],
+      "entities": [
+        "Former Infosys CEO Vishal Sikka",
+        "IndiaAI Mission",
+        "IIT Delhi"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This accurately reflects Sikka's statements at the event.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "2.5 lakh",
+      "numbers": [
+        2.5,
+        250000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Sikka estimated fewer than 2.5 lakh can run an AI application in production.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Fewer than this many people worldwide can run an AI application in production, by Sikka's estimate",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is directly stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "20 lakh",
+      "numbers": [
+        20.0,
+        2000000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Sikka estimated fewer than 20 lakh can build an AI application.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Fewer than this many people worldwide can build an AI application, Sikka estimated",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is directly stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "IIT DELHI",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Sikka spoke at an IndiaAI Mission event at IIT Delhi.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Where Sikka spoke, at an IndiaAI Mission event at the institute",
+      "numbers": [],
+      "entities": [
+        "Where Sikka",
+        "IndiaAI Mission"
+      ],
+      "deterministic": "fail",
+      "detail": {
+        "ungrounded_entities": [
+          "Where Sikka"
+        ]
+      },
+      "llm_reason": "This accurately describes the event location.",
+      "verdicts": {
+        "deterministic": "fail",
+        "llm": "supported"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The former Infosys CEO says AI can write much of today's software better and faster",
+      "numbers": [],
+      "entities": [
+        "Infosys CEO"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Sikka stated AI can write software better and faster.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "He says Indian universities worry him more than IT services and BPO",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Sikka expressed greater concern for universities than IT services.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Sikka's message for students and early-career engineers was to learn to build and run AI systems.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This reflects Sikka's advice to students and engineers.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Vishal Sikka",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Infosys",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "IIT Delhi",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "IndiaAI Mission",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Vianai Systems",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000609,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

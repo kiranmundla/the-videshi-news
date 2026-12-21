@@ -1,0 +1,107 @@
+{
+ "id": "107b37ae-0c9a-4ef1-b1d6-ca290746bee0",
+ "topic_id": "d16c4c82-f64c-40fe-be7e-ea35bcc387d8",
+ "headline": "Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him",
+ "subheadline": "At an IndiaAI Mission event at IIT Delhi, the former Infosys CEO said AI can replace much of today's mechanical software work \u2014 and that courses teaching skills AI already performs are the more serious problem.",
+ "body": "<div class=\"key-takeaways\"><ul><li>Former Infosys CEO Vishal Sikka told an IndiaAI Mission event at IIT Delhi that AI can write much of today's software better and faster, reducing the number of developers projects need.</li><li>He called the implications for Indian universities more serious than for IT services and BPO, questioning degrees built on skills such as administering Cisco routers and building Power BI dashboards.</li><li>For students and early-career engineers, his message was to learn to build and run AI systems: he estimated fewer than 20 lakh people worldwide can build an AI application and fewer than 2.5 lakh can run one in production.</li><li>Sikka also warned organisations not to put core sensitive data into frontier models, and to consider open-weight models on private infrastructure instead.</li></ul></div>\n<p>Artificial intelligence offers an enormous opportunity and enough work for everybody to transform the world, former Infosys chief executive Vishal Sikka said at an IndiaAI Mission event at IIT Delhi on Friday \u2014 but what keeps him awake at night, he said, is that universities in India are still awarding degrees for skills AI can already perform better at almost no cost.</p>\n<p>Sikka, founder and chief executive of Vianai Systems, described much of today's software development as mechanical. \"You don't need that many software developers, and AI can do a better job of writing this kind of software,\" he said, arguing that software development in its current form \"deserves to be replaced\" and that the work is shifting toward defining specifications and checking and verifying what AI produces, <a href=\"https://indiabn.com/news/sikka-ai-it-developer-demand\" target=\"_blank\" rel=\"noopener\">India Business News reported</a>.</p>\n<blockquote class=\"pull-quote\"><p>\"That keeps me awake at night... this is a very serious problem, and it requires a very big transformation.\"</p><cite>\u2014 Vishal Sikka, former CEO, Infosys</cite></blockquote>\n<h2>Universities worry him more than IT services</h2>\n<p>Sikka said AI would have a very serious effect on India's IT services and business process outsourcing sectors, but that the implication for universities was even more serious. He cited courses on administering Cisco routers and creating Power BI dashboards, questioning the value of degrees focused on those skills when AI can produce dashboards at very low cost, and worried that universities would still be offering Java programming courses two years from now, <a href=\"https://passionategeekz.com/vishal-sikka-ai-software-jobs-university-courses-india/\" target=\"_blank\" rel=\"noopener\">according to reports of the address</a>. IITs sit at the top of India's higher-education system, he said, while many other institutions continue to train students in specific technical tasks AI tools can increasingly perform.</p>\n\n<figure style=\"margin:28px auto;text-align:center\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/22/IIT_Delhi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\" alt=\"IIT Delhi main building.\" style=\"max-width:100%;border-radius:8px\" loading=\"lazy\"><figcaption style=\"font-size:0.85rem;color:#666;margin-top:8px\">IIT Delhi main building.</figcaption></figure>\n\n<h2>The work question behind the productivity gains</h2>\n<p>Sikka said he had seen productivity improvements of 30 to 60 times on projects with large companies, and framed the employment challenge with a hypothetical: if 10 people using AI can do the work currently done by 100, society must find a way for the remaining 90 to make a living. People were already being displaced and \"fundamentally shut out of the economy,\" he said. Asked whether AI would cause widespread job losses, he said the outcome was \"entirely up to us,\" and argued AI could create enough work for people to transform industries and develop new products.</p>\n\n<figure style=\"margin:28px auto;text-align:center\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Iit_Delhi_campus.jpg/1920px-Iit_Delhi_campus.jpg\" alt=\"iit Delhi campus. IIT Delhi main building.\" style=\"max-width:100%;border-radius:8px\" loading=\"lazy\"><figcaption style=\"font-size:0.85rem;color:#666;margin-top:8px\">iit Delhi campus. IIT Delhi main building.</figcaption></figure>\n\n<h2>Learn to build it \u2014 and keep sensitive data private</h2>\n<p>The first step, Sikka argued, is to learn AI and learn to build AI. He estimated that fewer than 20 lakh people worldwide could build an AI application such as a forecasting or machine-failure prediction system, fewer than 2.5 lakh could run such systems in production, and only about 5,000 could build frontier AI models. He also urged organisations to keep core sensitive data out of frontier models \u2014 \"For your core sensitive data, don't use the frontier models\" \u2014 and to consider running open-weight models on private infrastructure, while acknowledging that private deployments are expensive at present. He predicted AI advances in science and research would become more visible in 2027 as models gain the ability to verify their own outputs and iterate at machine speed.</p>\n<div class=\"related-coverage\"><div class=\"related-coverage-title\">Related coverage</div><a class=\"related-item\" href=\"/articles/narayana-murthy-ai-job-creator-it-firms-lecture\"><span class=\"related-item-title\">Narayana Murthy to IT Firms: Turn AI From a Job Eliminator Into a Job Creator</span><span class=\"related-item-meta\">Technology \u00b7 2026-12-06</span></a><a class=\"related-item\" href=\"/articles/infosys-six-hour-office-attendance-rule-january-2027\"><span class=\"related-item-title\">Infosys Raises Office Attendance Bar to Six Hours a Day From January 1</span><span class=\"related-item-meta\">Technology \u00b7 2026-12-16</span></a></div>",
+ "diaspora_angle": "Sikka's warning lands directly on Indian students and early-career engineers, in India and abroad, whose degrees and first jobs are built on routine coding skills.",
+ "vertical": "technology",
+ "tags": [
+  "vishal-sikka",
+  "ai",
+  "infosys",
+  "iit-delhi",
+  "it-jobs",
+  "universities"
+ ],
+ "urgency": null,
+ "sources": [
+  {
+   "url": "https://indiabn.com/news/sikka-ai-it-developer-demand",
+   "name": "India Business News \u2014 Vishal Sikka warns of AI impact at IIT Delhi"
+  },
+  {
+   "url": "https://passionategeekz.com/vishal-sikka-ai-software-jobs-university-courses-india/",
+   "name": "Passionate Geekz \u2014 Vishal Sikka Warns AI Could Reshape Software Jobs and University Courses in India"
+  },
+  {
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/vishal-sikka-sees-enormous-opportunity-with-ai-and-that-there-is-enough-work-for-everybody-to-transform-the-world-as-we-know-it-but-says-what-keeps-him-awake-at-night-is-that-universities-in-india-are-/articleshow/136890367.cms",
+   "name": "The Times of India \u2014 Vishal Sikka sees enormous opportunity with AI"
+  }
+ ],
+ "slug": "vishal-sikka-ai-opportunity-indian-universities-worry",
+ "word_count": 637,
+ "status": "published",
+ "is_featured": false,
+ "reviewed_at": null,
+ "published_at": "2026-12-20T08:46:34.085453+00:00",
+ "created_at": "2026-12-20T08:46:35.673674+00:00",
+ "updated_at": "2026-12-20T09:14:08.272772+00:00",
+ "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/VishalSikkaSapphireOrlando2010.jpg/3840px-VishalSikkaSapphireOrlando2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "category": "technology",
+ "image_attribution": "Wikimedia Commons",
+ "image_entities": [
+  "Universities",
+  "Vishal Sikka"
+ ],
+ "image_must_show": "Must show: Universities; Vishal Sikka (headline subjects)",
+ "image_search_query": "Universities",
+ "score_total": 0,
+ "gallery_images": null,
+ "image_caption": "Archival photograph: Vishal Sikka, pictured in 2010. The former Infosys chief executive told an IndiaAI Mission event at IIT Delhi that AI can replace much of today's mechanical software work.",
+ "tweeted_at": null,
+ "instagrammed_at": null,
+ "is_editorial": false,
+ "newslettered_at": null,
+ "data_cards": [
+  {
+   "type": "checklist",
+   "items": [
+    {
+     "note": "30 to 60 times",
+     "text": "Productivity improvements Sikka said he had seen on projects with large companies"
+    },
+    {
+     "note": "Fewer than 20 lakh",
+     "text": "People worldwide who can build an AI application"
+    },
+    {
+     "note": "Fewer than 2.5 lakh",
+     "text": "People who can run AI systems in production"
+    },
+    {
+     "note": "About 5,000",
+     "text": "People who can build frontier AI models"
+    }
+   ],
+   "title": "AI Skills in Short Supply"
+  }
+ ],
+ "key_takeaways": [
+  "Vishal Sikka says AI can write much current software better and faster, reducing demand for developers.",
+  "He says the impact on Indian universities could be more serious than on IT services and BPO.",
+  "Sikka urges students to learn to build and operate AI systems.",
+  "He warns organisations to keep core sensitive data out of frontier models.",
+  "Sikka says AI\u2019s effect on jobs depends on how society responds to productivity gains."
+ ],
+ "enriched_at": "2026-12-20T09:14:06+00:00",
+ "cards_rendered_at": null,
+ "newsworthiness": null,
+ "diaspora_impact": null,
+ "prominence": null,
+ "display_score": null,
+ "article_type": "breaking",
+ "focal_x": 0.5,
+ "focal_y": 0.5,
+ "img_w": null,
+ "img_h": null,
+ "event_at": null,
+ "google_cluster_size": 0,
+ "signal_count": 0,
+ "llm_score": 4,
+ "social_embeds": [],
+ "reactions": {},
+ "kids_relevant": false,
+ "image_backfill_blocked": false,
+ "is_visual_story": false
+}

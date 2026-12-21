@@ -40643,6 +40643,630 @@
    "resolved_confidence": "high",
    "resolved_context": "Who Is Anil Chakravarthy? The Varanasi-Trained, MIT-PhD Engineer Who Just Succeeded Shantanu Narayen as Adobe's CEO (2026-12-20)",
    "notes": "Added manually 2026-12-20 (image pipeline Phase 1.5): president and CEO of Adobe from 2026-12-01, succeeding Shantanu Narayen (predecessor, NOT the same depiction). Wikidata Q102351860: label Anil Srinivasa Chakravarthy, MIT PhD 1995, employer Adobe (Q11463). No P18 image on Wikidata."
+  },
+  {
+   "name": "Antony Blinken",
+   "aliases": [
+    "Antony Blinken",
+    "Antony John Blinken",
+    "Antony J. Blinken",
+    "Tony Blinken",
+    "ABlinken"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7821917",
+   "p18_file": "Secretary Blinken's Official Department Photo.jpg",
+   "p18_quality": 6336,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objections Antony Blinken farewell at the U.S. State Department in Washington, D.C. on January 17 2025 - 197.jpg Photo: U.S. Department of State via Wikimedia Commons (Public domain) Antony Blinken farewell at the U.S. State Department in Washington%2C D.C. on January 17 2025 197.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objections Antony Blinken farewell at the U.S. State Department in Washington, D.C. on January 17 2025 - 197.jpg Photo: U.S. De'; description: American lawyer and diplomat (born 1962) and former United States Secretary of State (2021–2025)"
+  },
+  {
+   "name": "Chuck Kennedy",
+   "aliases": [
+    "Chuck Kennedy"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q29043032",
+   "p18_file": "Chuck Kennedy (2020) (cropped).jpg",
+   "p18_quality": 1385,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objections Antony Blinken farewell at the U.S. State Department in Washington, D.C. on January 17 2025 - 197.jpg Secretary Antony J. Blinken attends a C Street gathering of staff on Jan 17 2025 (Official State Department photo by Chuck Kennedy) Photo: U.S. Department of State via Wikimedia Commons (Public domain) Antony Blink",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'US Moves Ahead With Nearly $7 Billion in Arms for Israel Over Democratic Objections Antony Blinken farewell at the U.S. State Department in Washington, D.C. on January 17 2025 - 197.jpg Secretary Anto'; description: American photographer"
+  },
+  {
+   "name": "Westport Township",
+   "aliases": [
+    "Westport Township"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1893323",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Paavan Popat Receives OBE From King Charles at Windsor Castle 20151104 OH H1013410 0003 (22461193847).jpg Prince Charles talks with NZDF personnel on exercise. His Royal Highness Prince Charles Philip Arthur George, Prince of Wales visit to Wesport. The Prince visited NZDF Exercise Southern Katipo 2015 and Westport Township. 7. Nov. 2015 Photo: New Zealand Defence Force from Wellington, New Zealan",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Paavan Popat Receives OBE From King Charles at Windsor Castle 20151104 OH H1013410 0003 (22461193847).jpg Prince Charles talks with NZDF personnel on exercise. His Royal Highness Prince Charles Philip'; description: township in Dickinson County, Iowa"
+  },
+  {
+   "name": "City Bird Sanctuary",
+   "aliases": [
+    "Bird Sanctuary",
+    "City Bird Sanctuary",
+    "Bird Sanctuary Union Territory",
+    "City Birds Wildlife Sanctuary",
+    "Parrot Bird Sanctuary Chandigarh"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q21997171",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "low",
+   "resolved_context": "35 Bodies Recovered From Bengal Mine as Army Divers Join Final Search Close wing position of Loxura atymnus Stoll, 1780 – Yamfly.jpg This picture was taken during the project Wiki Loves Butterfly in Chintamoni Kar Bird Sanctuary,Kolkata,West Bengal,India. Close wing position of Loxura atymnus Stoll, 1780 – Yamfly. Photo: Atudu via Wikimedia Commons (CC BY 3.0) Close wing position of Loxura atymnus",
+   "notes": "auto-resolved via wikidata-context (confidence low); context: '35 Bodies Recovered From Bengal Mine as Army Divers Join Final Search Close wing position of Loxura atymnus Stoll, 1780 – Yamfly.jpg This picture was taken during the project Wiki Loves Butterfly in C'; description: bird sanctuary in Chandigarh, India"
+  },
+  {
+   "name": "Loxura atymnus continentalis",
+   "aliases": [
+    "Continental Yamfly",
+    "Loxura atymnus continentalis"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q21364137",
+   "p18_file": "Close wing position of Loxura atymnus Stoll, 1780 – Yamfly.jpg",
+   "p18_quality": 3600,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "35 Bodies Recovered From Bengal Mine as Army Divers Join Final Search Close wing position of Loxura atymnus Stoll, 1780 – Yamfly.jpg This picture was taken during the project Wiki Loves Butterfly in Chintamoni Kar Bird Sanctuary,Kolkata,West Bengal,India.Close wing position of Loxura atymnus Stoll, 1780 – Yamfly. Subspecies: Loxura atymnus continentalis Fruhstorfer, 1912 – Continental Yamfly Photo",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: '35 Bodies Recovered From Bengal Mine as Army Divers Join Final Search Close wing position of Loxura atymnus Stoll, 1780 – Yamfly.jpg This picture was taken during the project Wiki Loves Butterfly in C'; description: subspecies of insect"
+  },
+  {
+   "name": "Sea Link",
+   "aliases": [
+    "Sea Link"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q136399838",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: proposed HVDC submarine power cable"
+  },
+  {
+   "name": "Western Freeway",
+   "aliases": [
+    "Western Freeway"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2542032",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: freeway in Victoria"
+  },
+  {
+   "name": "Nariman Point",
+   "aliases": [
+    "Nariman Point"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3632268",
+   "p18_file": "Mumbai skyline.jpg",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: business district in Downtown Mumbai"
+  },
+  {
+   "name": "Swami Vivekananda Airport",
+   "aliases": [
+    "Swami Vivekananda",
+    "Swami Vivekananda Airport",
+    "Raipur Airport",
+    "RPR",
+    "VARP",
+    "RAIPUR"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1595087",
+   "p18_file": "Swami Vivekananda Airport Raipur.JPG",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: airport in Chhattisgarh, India"
+  },
+  {
+   "name": "state highway",
+   "aliases": [
+    "State Road",
+    "state highway",
+    "state road",
+    "state route",
+    "provincial highway",
+    "provincial road",
+    "provincial route",
+    "territorial highway",
+    "territorial road",
+    "territorial route",
+    "subnational highway",
+    "subnational road",
+    "subnational route"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1788582",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: highway which is part of a subnational highway network; often described as a state highway network, provincial highway network, or similar"
+  },
+  {
+   "name": "development corporation",
+   "aliases": [
+    "Development Corporation",
+    "development corporation",
+    "development firm"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5266682",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: organisation to foster urban development"
+  },
+  {
+   "name": "municipal corporation",
+   "aliases": [
+    "Municipal Corporation",
+    "municipal corporation"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2097994",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: legal term for a local governing body"
+  },
+  {
+   "name": "Hindustan Construction Company",
+   "aliases": [
+    "Hindustan Construction",
+    "Hindustan Construction Company",
+    "HCC"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q12460488",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: construction and civil engineering company in India"
+  },
+  {
+   "name": "Coastal Road",
+   "aliases": [
+    "Coastal Road"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q30689530",
+   "p18_file": "Coastal Road, Mumbai, November 2025 (cropped).jpg",
+   "p18_quality": 3498,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: under construction freeway in Mumbai connecting Marine Lines to Kandivali"
+  },
+  {
+   "name": "Princess Street",
+   "aliases": [
+    "Princess Street",
+    "Princess Street, Manchester"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7244836",
+   "p18_file": "View along Princess Street, Manchester - geograph.org.uk - 1450706.jpg",
+   "p18_quality": 640,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: street in Manchester, United Kingdom"
+  },
+  {
+   "name": "Marine Drive",
+   "aliases": [
+    "Marine Drive",
+    "Netaji Subhash Chandra Bose Road",
+    "Sonapur",
+    "Bose Road",
+    "Mareens (Aliya)",
+    "Queen's Necklace",
+    "Subhash Chandra Bose Road"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q985828",
+   "p18_file": "Mumbai 03-2016 46 evening at Marine Drive.jpg",
+   "p18_quality": 5386,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: scenic road and promenade in Mumbai, India"
+  },
+  {
+   "name": "Worli Fort",
+   "aliases": [
+    "Worli Fort"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5218318",
+   "p18_file": "Worli Fort Mumbai.jpg",
+   "p18_quality": 4395,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: fort in Mumbai"
+  },
+  {
+   "name": "Mahim Beach",
+   "aliases": [
+    "Mahim Beach"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q117512273",
+   "p18_file": "Mahim Beach, India.jpg",
+   "p18_quality": 3872,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: "
+  },
+  {
+   "name": "cleaning",
+   "aliases": [
+    "Clean Up",
+    "cleaning",
+    "purification",
+    "clean-up",
+    "clean up",
+    "cleaning up",
+    "cleanup",
+    "cleansing"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q12773274",
+   "p18_file": "Уборка.jpg",
+   "p18_quality": 208,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-stayed bridge is a remarkable technical feat, the first of its kind built over open seas in India. To Mumbai’s elite, the Sea Link epitomises connectivity and a jet-setting lifestyle. To the city’s asp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Air India Moves Mumbai International Check-In Cut-Off to 75 Minutes Mumbai Bandra-Worli Sea Link.jpg The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. The 5.6-kilometre cable-s'; description: activity that purifies people, animals, objects or environments of unwanted particles or materials"
+  },
+  {
+   "name": "Nikhil Nanda",
+   "aliases": [
+    "Nikhil Nanda"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q2763206",
+   "p18_file": "Nikhil Nanda.jpg",
+   "p18_quality": 852,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Navya Naveli Nanda Graduates in IIM Ahmedabad's First Blended MBA Batch Graduates of IIM Ahmedabad's MBA-BPGP and ePGD-ABA programmes pose at the Convocation 2026 ceremony, with Navya Naveli Nanda, holding her degree alongside her father Nikhil Nanda and grandmother Jaya Bachchan, shown in the inset. indianexpress.com iima blended navya nanda.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Navya Naveli Nanda Graduates in IIM Ahmedabad's First Blended MBA Batch Graduates of IIM Ahmedabad's MBA-BPGP and ePGD-ABA programmes pose at the Convocation 2026 ceremony, with Navya Naveli Nanda, ho\"; description: Indian businessman"
+  },
+  {
+   "name": "Army General Staff",
+   "aliases": [
+    "Army Staff",
+    "Army General Staff",
+    "Estado Mayor General del Ejército",
+    "Argentine Army Staff",
+    "Argentine Army Command in Chief",
+    "Army General Command",
+    "Argentine Army General Command",
+    "EMGE"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q88969819",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline President Droupadi Murmu with Chief of Army Staff General Dhiraj Seth at Army House in New Delhi, where she inaugurated PRATHAM during the Vijay Diwas reception. The Army announced the sovereign military AI model, built by Neuralix AI, on December 17, 2026. inc42.com President Launch Pratham SM.png",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline President Droupadi Murmu with Chief of Army Staff General Dhiraj Seth at Army House in New Delhi, where she inaugurated'; description: Argentine Army's supreme authority"
+  },
+  {
+   "name": "Croatian House",
+   "aliases": [
+    "Army House",
+    "Croatian House",
+    "Hrvatski Dom"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q51749558",
+   "p18_file": "Zgrade, Ruma 010.jpg",
+   "p18_quality": 4272,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline President Droupadi Murmu with Chief of Army Staff General Dhiraj Seth at Army House in New Delhi, where she inaugurated PRATHAM during the Vijay Diwas reception. The Army announced the sovereign military AI model, built by Neuralix AI, on December 17, 2026. inc42.com President Launch Pratham SM.png",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline President Droupadi Murmu with Chief of Army Staff General Dhiraj Seth at Army House in New Delhi, where she inaugurated'; description: community centre in Ruma, Serbia"
+  },
+  {
+   "name": "Vijay Dibos",
+   "aliases": [
+    "Vijay Diwas",
+    "Vijay Dibos",
+    "Bijoy Dibos"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7929138",
+   "p18_file": "1971 Instrument of Surrender WaPo.jpg",
+   "p18_quality": 3000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline President Droupadi Murmu with Chief of Army Staff General Dhiraj Seth at Army House in New Delhi, where she inaugurated PRATHAM during the Vijay Diwas reception. The Army announced the sovereign military AI model, built by Neuralix AI, on December 17, 2026. inc42.com President Launch Pratham SM.png",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Indian Army Launches Pratham, a Rs 50 Crore AI Model Built to Work Fully Offline President Droupadi Murmu with Chief of Army Staff General Dhiraj Seth at Army House in New Delhi, where she inaugurated'; description: Victory day of Bangladeshi Allied Forces in the Liberation War of 1971"
+  },
+  {
+   "name": "Hardeep Singh",
+   "aliases": [
+    "Hardeep Singh"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q23664777",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India Aims to Export Green Jet Fuel as First SAF Flight Reaches London Civil Aviation Minister Kinjarapu Ram Mohan Naidu speaks at the launch of India's first international commercial flight powered by indigenously produced sustainable aviation fuel in New Delhi on December 18, 2026, with Petroleum Minister Hardeep Singh Puri seated to his left. At the event, the government set out its plan for In",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"India Aims to Export Green Jet Fuel as First SAF Flight Reaches London Civil Aviation Minister Kinjarapu Ram Mohan Naidu speaks at the launch of India's first international commercial flight powered b\"; description: Indian wrestler"
+  },
+  {
+   "name": "English Wikipedia",
+   "aliases": [
+    "English Wikipedia",
+    "Wikipedia in English",
+    "Wikipedia (English)",
+    "enwiki"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q328",
+   "p18_file": "English Wikipedia screenshot.png",
+   "p18_quality": 1903,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Air India's First A350-1000 Circles the Taj Mahal on Commemorative Flight The Taj Mahal in Agra, Uttar Pradesh. Taj Mahal, Agra . FP on the English Wikipedia . Wikimedia Commons Taj Mahal %28Edited%29.jpeg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Air India's First A350-1000 Circles the Taj Mahal on Commemorative Flight The Taj Mahal in Agra, Uttar Pradesh. Taj Mahal, Agra . FP on the English Wikipedia . Wikimedia Commons Taj Mahal %28Edited%29\"; description: English-language edition of Wikipedia"
+  },
+  {
+   "name": "housing market",
+   "aliases": [
+    "Housing Market",
+    "housing market"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1496089",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "US Homebuilder Confidence Falls to 24, Lowest Since April 2012 Workers build a single-family home under construction. Builder confidence in the US fell to 24 in December, the lowest reading since April 2012, according to the NAHB/Wells Fargo Housing Market Index. bloomberg.com 1200x800.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'US Homebuilder Confidence Falls to 24, Lowest Since April 2012 Workers build a single-family home under construction. Builder confidence in the US fell to 24 in December, the lowest reading since Apri'; description: place where supply and demand of the commodity apartment take place"
+  },
+  {
+   "name": "Aloe vera",
+   "aliases": [
+    "Aloe Vera",
+    "Aloe vera"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q80079",
+   "p18_file": "Starr 011104-0040 Aloe vera.jpg",
+   "p18_quality": 1200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "DJ Snake Brings Karan Aujla On Stage for Surprise 'Ashke' Performance at Sunburn Mumbai The primary measure is avoiding further exposure to the sun . The best treatment for most sunburns is time. Most sunburns heal completely within a few weeks. Non-steroidal anti-inflammatory drugs (such as ibuprofen or naproxen ), and aspirin may decrease redness and pain. Local anesthetics such as benzocaine, h",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"DJ Snake Brings Karan Aujla On Stage for Surprise 'Ashke' Performance at Sunburn Mumbai The primary measure is avoiding further exposure to the sun . The best treatment for most sunburns is time. Most\"; description: species of plant, herb"
+  },
+  {
+   "name": "Cesare Maccari",
+   "aliases": [
+    "Cesare Maccari"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q1056862",
+   "p18_file": "Cesare Maccari.jpg",
+   "p18_quality": 221,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Senate Bill Would Write OPT Into Law and Let F-1 Students Pursue Green Cards A fresco by Cesare Maccari (1840-1919) depicting Roman senator Cicero (106-43 BCE) denouncing Catiline's conspiracy to overthrow the Republic in the Roman senate. (Palazzo Madama, Rome). Wikimedia Commons Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Senate Bill Would Write OPT Into Law and Let F-1 Students Pursue Green Cards A fresco by Cesare Maccari (1840-1919) depicting Roman senator Cicero (106-43 BCE) denouncing Catiline's conspiracy to over\"; description: Italian painter and sculptor (1840-1919)"
+  },
+  {
+   "name": "Palazzo Madama",
+   "aliases": [
+    "Palazzo Madama"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1755046",
+   "p18_file": "Palazzo Madama (Roma).jpg",
+   "p18_quality": 7444,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Senate Bill Would Write OPT Into Law and Let F-1 Students Pursue Green Cards A fresco by Cesare Maccari (1840-1919) depicting Roman senator Cicero (106-43 BCE) denouncing Catiline's conspiracy to overthrow the Republic in the Roman senate. (Palazzo Madama, Rome). Wikimedia Commons Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: \"Senate Bill Would Write OPT Into Law and Let F-1 Students Pursue Green Cards A fresco by Cesare Maccari (1840-1919) depicting Roman senator Cicero (106-43 BCE) denouncing Catiline's conspiracy to over\"; description: seat of the Senate of the Italian Republic"
+  },
+  {
+   "name": "The Indian Express",
+   "aliases": [
+    "Indian Express",
+    "The Indian Express",
+    "indianexpress.com"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1954843",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Navya Naveli Nanda Graduates in IIM Ahmedabad's First Blended MBA Batch NAVYA NAVELI NANDA GRADUATES IN IIM AHMEDABAD'S FIRST BLENDED MBA BATCH Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad's first MBA-BPGP batch, a two-year blended programme for working professionals that she joined in 2024. For IIMA, the convocation closes the first full cycle of a degree designed to reach prof",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Navya Naveli Nanda Graduates in IIM Ahmedabad's First Blended MBA Batch NAVYA NAVELI NANDA GRADUATES IN IIM AHMEDABAD'S FIRST BLENDED MBA BATCH Navya Naveli Nanda was among the 136 graduates of IIM Ah\"; description: daily broadsheet newspaper in India"
+  },
+  {
+   "name": "Sweden",
+   "aliases": [
+    "Sweden",
+    "Kingdom of Sweden",
+    "se",
+    "Swedish Kingdom"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q34",
+   "p18_file": "Sweden - Location Map (2013) - SWE - UNOCHA.svg",
+   "p18_quality": 251,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says INDIA-EU TRADE DEAL OPENS NEW GROUND FOR SWEDISH FIRMS, ENVOY SAYS The India-EU free trade agreement signed on December 16 is expected to improve market access and strengthen supply chains for Swedish companies in India, Sweden's Trade Commissioner to India Erik Odar told PTI. The agreement is signed but not yet in force — European",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says INDIA-EU TRADE DEAL OPENS NEW GROUND FOR SWEDISH FIRMS, ENVOY SAYS The India-EU free trade agreement signed on December 16 is expecte'; description: country in Northern Europe"
   }
  ]
 }

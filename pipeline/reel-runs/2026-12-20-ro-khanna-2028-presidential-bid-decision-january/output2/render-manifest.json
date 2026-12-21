@@ -1,0 +1,412 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "ro-khanna-2028-presidential-bid-decision-january",
+ "article_slug": "ro-khanna-2028-presidential-bid-decision-january",
+ "article_id": "893d0929-6e5b-4920-bbf3-7943c9ae1298",
+ "category": "Nri World",
+ "video": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/ro-khanna-2028-presidential-bid-decision-january.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://nation-press.s3.ap-south-1.amazonaws.com/ro_khanna_edges_closer_to_2028_white_house_bid_banner_3a886c59_cc09_4ec7_a3b6_c4c4c48eb650_ced886d803.webp",
+  "local_path": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/output2/hero.webp",
+  "width": 1600,
+  "height": 1007,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "yunet (score 0.93)",
+  "has_face": true,
+  "box_source": [
+   655,
+   110,
+   273,
+   382
+  ],
+  "box_bg": [
+   427,
+   213,
+   142,
+   199
+  ],
+  "chin_bg": 412,
+  "anchor": [
+   0.494,
+   0.297
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   524
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 744,
+   "zone_h": 812,
+   "scale": 1.0,
+   "content_h": 300,
+   "block_top": 1000,
+   "block_bottom": 1300,
+   "text_bbox": [
+    70,
+    1000,
+    930,
+    1300
+   ],
+   "texts": [
+    "Nri World",
+    "RO KHANNA LEANS TOWARD 2028 PRESIDENTIAL BID, DECISION DUE IN JANUARY"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.521,
+    "photo_px": [
+     1600,
+     1007
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 524,
+     "scale": 0.52125,
+     "window": [
+      0,
+      0,
+      1600,
+      1005
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.91x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 914,
+   "zone_h": 666,
+   "scale": 1.0,
+   "content_h": 413,
+   "block_top": 1167,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1167,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Ro Khanna says he is \"strongly considering\" a 2028 presidential run and will announce his decision in January, after discussing it with his family over Christmas."
+   ],
+   "v7": {
+    "image_source": "extra:ro-khanna-official-portrait-115th-congress",
+    "track": "full-bleed",
+    "render_scale": 0.418,
+    "photo_px": [
+     3054,
+     4588
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.4184829991281604,
+     "window": [
+      244,
+      0,
+      2824,
+      4588
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Official portrait of U.S. Congressman Ro Khanna",
+     "route": "identity \u2014 Wikidata P18 (Q7339221)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Ro_Khanna,_official_portrait,_115th_Congress.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ro_Khanna%2C_official_portrait%2C_115th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "Public domain",
+     "artist": "U.S. Congress/Eric Connolly"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 744,
+   "zone_h": 812,
+   "scale": 1.0,
+   "content_h": 438,
+   "block_top": 931,
+   "block_bottom": 1369,
+   "text_bbox": [
+    70,
+    931,
+    930,
+    1369
+   ],
+   "texts": [
+    "ELECTIONS 2028",
+    "2028",
+    "Presidential race Khanna says he is strongly considering entering"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "backdrop",
+    "render_scale": 0.592,
+    "photo_px": [
+     1600,
+     1007
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 524,
+     "scale": 0.5923295454545454,
+     "window": [
+      86,
+      0,
+      1494,
+      884
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.91x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 744,
+   "zone_h": 812,
+   "scale": 1.0,
+   "content_h": 788,
+   "block_top": 756,
+   "block_bottom": 1544,
+   "text_bbox": [
+    70,
+    756,
+    930,
+    1544
+   ],
+   "texts": [
+    "By The Numbers",
+    "50",
+    "Khanna's age as he weighs a presidential run",
+    "$25",
+    "Hourly minimum wage in the agenda he is preparing",
+    "17TH",
+    "California congressional district Khanna has represented since 2017"
+   ],
+   "v7": {
+    "image_source": "hero-win:left",
+    "track": "backdrop",
+    "render_scale": 0.652,
+    "photo_px": [
+     1600,
+     1007
+    ],
+    "region": "left",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 524,
+     "scale": 0.6515625,
+     "window": [
+      0,
+      0,
+      1280,
+      804
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.91x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 744,
+   "zone_h": 812,
+   "scale": 1.0,
+   "content_h": 393,
+   "block_top": 953,
+   "block_bottom": 1346,
+   "text_bbox": [
+    70,
+    953,
+    930,
+    1346
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Khanna's parents emigrated from India in the 1970s",
+    "He would be one of the first Indian-American contenders in a Democratic presidential primary if he runs"
+   ],
+   "v7": {
+    "image_source": "hero-win:right",
+    "track": "backdrop",
+    "render_scale": 0.652,
+    "photo_px": [
+     1600,
+     1007
+    ],
+    "region": "right",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 524,
+     "scale": 0.6515625,
+     "window": [
+      320,
+      0,
+      1600,
+      804
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.91x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 1135,
+   "zone_h": 445,
+   "scale": 1.0,
+   "content_h": 385,
+   "block_top": 1195,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1195,
+    930,
+    1580
+   ],
+   "texts": [
+    "The Takeaway",
+    "Ocasio-Cortez's Senate decision leaves him a greater burden to carry the progressive mantle.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "extra:alexandria-ocasio-cortez-official-portrait",
+    "track": "full-bleed",
+    "render_scale": 0.457,
+    "photo_px": [
+     3360,
+     4200
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.45714285714285713,
+     "window": [
+      527,
+      0,
+      2889,
+      4200
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Photo of Rep. Alexandria Ocasio-Cortez (D-NY14)",
+     "route": "identity \u2014 Wikidata P18 (Q55223040)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "Public domain",
+     "artist": "Franmarie Metzler; U.S. House Office of Photography"
+    }
+   }
+  }
+ },
+ "music": {
+  "path": "music/pixabay-breaking-full.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 137.9,
+ "mp4_bytes": 11152313
+}

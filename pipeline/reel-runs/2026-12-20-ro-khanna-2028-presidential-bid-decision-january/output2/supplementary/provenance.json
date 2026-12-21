@@ -1,0 +1,112 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "ro-khanna-2028-presidential-bid-decision-january",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Ro Khanna",
+    "Alexandria Ocasio-Cortez",
+    "Ron Klain",
+    "Khanna",
+    "Presidential Bid",
+    "New Yorker"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Presidential Bid' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Ro Khanna, official portrait, 115th Congress.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q7339221)",
+      "verdict": "USED (news)",
+      "reason": "3054x4588, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2019 - Centre Stage - Day 2 CG1 9882 (49023692692).jpg",
+      "route": "identity \u2014 depicts (P180=Q7339221)",
+      "verdict": "accepted",
+      "reason": "4701x2905, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Alexandria Ocasio-Cortez Official Portrait.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q55223040)",
+      "verdict": "USED (payoff)",
+      "reason": "3360x4200, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:10.02.2023 - Audi\u00eancia com Deputados do Partido Democrata (52681263425).jpg",
+      "route": "identity \u2014 depicts (P180=Q55223040)",
+      "verdict": "accepted",
+      "reason": "4283x3894, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Ron Klain, White House Chief of Staff.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q649898)",
+      "verdict": "accepted",
+      "reason": "1200x1500, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Cabinet members of Joe Biden.jpg",
+      "route": "identity \u2014 depicts (P180=Q649898)",
+      "verdict": "accepted",
+      "reason": "3000x1835, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "ro-khanna-official-portrait-115th-congress",
+      "path": "ro-khanna-official-portrait-115th-congress.jpg",
+      "size": [
+        3054,
+        4588
+      ],
+      "role": "portrait",
+      "subject": "Official portrait of U.S. Congressman Ro Khanna",
+      "route": "identity \u2014 Wikidata P18 (Q7339221)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ro_Khanna,_official_portrait,_115th_Congress.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ro_Khanna%2C_official_portrait%2C_115th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "U.S. Congress/Eric Connolly",
+      "entity": "Ro Khanna",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Ro Khanna",
+        "Rohit Khanna"
+      ]
+    },
+    {
+      "beat": "payoff",
+      "label": "alexandria-ocasio-cortez-official-portrait",
+      "path": "alexandria-ocasio-cortez-official-portrait.jpg",
+      "size": [
+        3360,
+        4200
+      ],
+      "role": "portrait",
+      "subject": "Photo of Rep. Alexandria Ocasio-Cortez (D-NY14)",
+      "route": "identity \u2014 Wikidata P18 (Q55223040)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "Franmarie Metzler; U.S. House Office of Photography",
+      "entity": "Alexandria Ocasio-Cortez",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Ocasio-Cortez",
+        "Alexandria Ocasio",
+        "Alexandria Ocasio Cortez",
+        "Ocasio Cortez",
+        "Alexandra Ocasio-Cortez",
+        "Sandy Ocasio",
+        "AOC"
+      ]
+    }
+  ]
+}

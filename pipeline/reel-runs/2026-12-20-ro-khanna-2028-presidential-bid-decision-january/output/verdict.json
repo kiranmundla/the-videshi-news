@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "ro-khanna-2028-presidential-bid-decision-january",
+  "name": "ro-khanna-2028-presidential-bid-decision-january",
+  "script": "reel-runs/2026-12-20-ro-khanna-2028-presidential-bid-decision-january/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "news_summary"
+    ],
+    "llm_cost_usd": 0.000741
+  }
+}

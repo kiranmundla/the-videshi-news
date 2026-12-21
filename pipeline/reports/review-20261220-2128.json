@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dad6bd59-0c40-4b88-835e-98f4e61e4fd7",
+    "headline": "Sea Urchins Spare Living Kelp Until Their Drifting Food Runs Low, Study Finds",
+    "slug": "sea-urchins-living-kelp-drift-kelp-threshold-study",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the central threshold: the article says grazing shifts when drift kelp falls to about 1 gram per 60 grams of living kelp, but later says equal amounts of drift and kelp nearly prevent grazing. Specify what each ratio measures and verify both against the paper; as written, they appear to conflict.",
+        "Remove the repeated material: the opening summary is followed by a second version of the same account, and the sentence about reefs shifting to urchin barrens appears twice in succession.",
+        "Clarify the experimental setup behind the ratios. State whether kelp amounts refer to biomass, how they were measured, and whether the threshold describes a change in feeding rate or a sharp behavioural switch; that distinction matters to the article\u2019s main claim.",
+        "Change the category from \u201ctechnology\u201d to a relevant science or environment category, if available. The story reports an ecological field experiment, not a technology development. "
+      ],
+      "embed_opportunities": [
+        "Consider embedding the Ecological Society of America\u2019s December 2026 research-roundup post highlighting this study, if it has a public post; it would let readers check the study\u2019s source and context."
+      ]
+    }
+  },
+  {
+    "id": "d80fe8e0-68c8-47f1-9f88-bac55fdeaa46",
+    "headline": "An Estimated 13,000 to 14,000 Indian Tech Professionals Returned From the US in ",
+    "slug": "estimated-13000-14000-indian-tech-professionals-returned-us-2026-h1b",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the headline estimate with TeamLease\u2019s own trend line: the article says 2025 returns were about 15,100, above the 2026 estimate of 13,000\u201314,000. State clearly whether the figures use the same method and period, and avoid implying a continuing rise if they do not.",
+        "Give CIEL HR\u2019s exact eight-month observation period and explain what counts as an \u201cemployment transition.\u201d That would let readers judge how it compares with TeamLease\u2019s estimate without mistaking either firm\u2019s records for a migration count.",
+        "Update and link the status of the $100,000 H-1B payment and the extension-deference proposal as of the publication date. The article calls both contested or moving through courts and rulemaking, but does not identify the latest court or agency action; that context matters because readers may otherwise infer the rules are currently changing.",
+        "Remove the repeated opening estimate in the second paragraph, fix the lowercase subheading and stray spaces before punctuation, and verify the direct quote\u2019s wording or mark any edits. These cleanup changes would make a dense breaking-news article easier to scan and strengthen confidence in its attribution."
+      ],
+      "embed_opportunities": [
+        "Embed the relevant USCIS announcement or official post about the September 2025 proclamation, with a caption clarifying which petitions the payment applies to and linking to the current legal-status update."
+      ]
+    }
+  }
+]

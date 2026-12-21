@@ -1,0 +1,234 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "navya-naveli-nanda-iim-ahmedabad-first-blended-mba-batch-graduates",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "NAVYA NAVELI NANDA GRADUATES IN IIM AHMEDABAD'S FIRST BLENDED MBA BATCH",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Nanda graduated in IIM Ahmedabad's first blended MBA batch.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Navya Naveli Nanda was among the 136 graduates of IIM Ahmedabad's first MBA-BPGP batch, a two-year blended programme for working professionals that she joined in 2024.",
+      "numbers": [
+        136.0,
+        2024.0
+      ],
+      "entities": [
+        "Navya Naveli Nanda",
+        "IIM Ahmedabad's"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2024
+        ]
+      },
+      "llm_reason": "All details about Nanda's graduation and program are accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "136",
+      "numbers": [
+        136.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states there were 136 graduates in the first MBA-BPGP batch.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Graduates in IIM Ahmedabad's first MBA-BPGP batch",
+      "numbers": [],
+      "entities": [
+        "IIM Ahmedabad's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim accurately reflects the number of graduates in the batch.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "181",
+      "numbers": [
+        181.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions a total of 181 graduates conferred degrees.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Graduates received degrees and diplomas across two blended programmes",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms degrees were conferred across two blended programmes.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "45",
+      "numbers": [
+        45.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states there were 45 graduates from the ePGD-ABA diploma.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Graduates of the ePGD-ABA analytics diploma at the same convocation",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim is supported by the article's details on the convocation.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Nanda chose entrepreneurship over films, launching Project Naveli in 2021 against gender inequality",
+      "numbers": [
+        2021.0
+      ],
+      "entities": [
+        "Project Naveli"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2021
+        ]
+      },
+      "llm_reason": "The article confirms Nanda's entrepreneurial focus and Project Naveli's launch.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The MBA-BPGP is designed for working professionals who continue in their roles while studying",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article describes the MBA-BPGP's design for working professionals.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "For IIMA, the convocation closes the first full cycle of a degree designed to reach professionals who cannot relocate for two years.",
+      "numbers": [],
+      "entities": [
+        "For IIMA"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the convocation marks the first full cycle of the degree.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Navya Naveli Nanda",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "IIM Ahmedabad",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "MBA-BPGP",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000635,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

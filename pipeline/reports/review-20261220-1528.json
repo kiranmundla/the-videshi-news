@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fb716cc5-9856-4afb-ba49-b9554ec9398e",
+    "headline": "Who Is Anil Chakravarthy? The Varanasi-Trained, MIT-PhD Engineer Who Just Succee",
+    "slug": "who-is-anil-chakravarthy-varanasi-mit-adobe-ceo-narayen-successor",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Make the NRI relevance explicit: add a short section connecting Chakravarthy\u2019s Varanasi-to-MIT path and rise through U.S. tech leadership to Indian-origin professionals, including the exact institution name and degree timeline so readers can understand the route he took.",
+        "Clarify the leadership handover\u2019s practical significance. The article gives Adobe\u2019s revenue figures, but should explain what changes\u2014or is expected to change\u2014for the company\u2019s products, AI strategy, or customers under Chakravarthy, rather than leaving the reader with biographical details alone.",
+        "Tighten the headline: it is long, and \u201cjust\u201d will date quickly. For example: \u201cAnil Chakravarthy Takes Over as Adobe CEO: From Varanasi Engineering to MIT and Silicon Valley.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed Adobe\u2019s official December 1 CEO-transition announcement, which directly verifies the succession and Narayen\u2019s move to executive chair."
+      ]
+    }
+  }
+]

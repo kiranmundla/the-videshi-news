@@ -1,0 +1,281 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "gill-kohli-india-sri-lanka-odi-series-win-ahmedabad",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "GILL'S 172 AND KOHLI'S 107 SEAL INDIA'S 2-1 ODI SERIES WIN OVER SRI LANKA",
+      "numbers": [
+        1.0,
+        2.0,
+        107.0,
+        172.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Both scores and series result are confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "India beat Sri Lanka by nine wickets in the third ODI in Ahmedabad on December 19, chasing 312 to finish on 314/1 in 47.2 overs and win the series 2-1, as Shubman Gill and Virat Kohli added an unbroken 273 runs.",
+      "numbers": [
+        1.0,
+        2.0,
+        19.0,
+        47.2,
+        273.0,
+        312.0,
+        314.0
+      ],
+      "entities": [
+        "Sri Lanka",
+        "Shubman Gill",
+        "Virat Kohli"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details about the match and scores are accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "273",
+      "numbers": [
+        273.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The partnership of 273 runs is mentioned in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Unbroken partnership by Gill and Kohli, India's highest in an ODI run chase",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states this partnership is India's highest in an ODI chase.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "172",
+      "numbers": [
+        172.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Gill's score of 172 not out is confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Gill's unbeaten score off 157 balls in the Ahmedabad decider",
+      "numbers": [
+        157.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies Gill's score and balls faced.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "107",
+      "numbers": [
+        107.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Kohli's score of 107 not out is confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Kohli's unbeaten score, his 57th ODI hundred",
+      "numbers": [
+        57.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Both Kohli's score and century count are mentioned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "320",
+      "numbers": [
+        320.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Rohit Sharma's total runs of 320 are confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Runs by Rohit Sharma, named Player of the Series",
+      "numbers": [],
+      "entities": [
+        "Rohit Sharma"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Rohit Sharma's runs and award are mentioned in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "India won by nine wickets, chasing 312 to finish on 314/1 in 47.2 overs",
+      "numbers": [
+        1.0,
+        47.2,
+        312.0,
+        314.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This match outcome and score are confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The T20I series against Sri Lanka starts December 22 in Rajkot",
+      "numbers": [
+        20.0,
+        22.0
+      ],
+      "entities": [
+        "Sri Lanka"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The start date and location of the T20I series are mentioned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Their 273-run stand was India's highest partnership in an ODI run chase.",
+      "numbers": [
+        273.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms this as India's highest ODI chase partnership.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Shubman Gill",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Virat Kohli",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Sri Lanka",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Rohit Sharma",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000694,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "paavan-popat-obe-king-charles-windsor-castle",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Paavan Popat",
+    "King Charles III",
+    "Windsor Castle",
+    "TLC Care",
+    "Karuna Manor",
+    "King Charles"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Paavan Popat' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'TLC Care' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Karuna Manor' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "File:King Charles III (July 2023).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q43274)",
+      "verdict": "rejected",
+      "reason": "resolution: 727x1025 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:20151104 OH H1013410 0003 (22461193847).jpg",
+      "route": "identity \u2014 depicts (P180=Q43274)",
+      "verdict": "accepted",
+      "reason": "1800x1198, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:20151107 PH C1033116 0003 (22890658741).jpg",
+      "route": "identity \u2014 depicts (P180=Q43274)",
+      "verdict": "rejected",
+      "reason": "given-name: the file's evidence names multiple people (flickreviewr charles, force flickr, new defence, new flickr \u2026) including a different person sharing the surname 'charles', and never names 'King Charles III' in full \u2014 surname-only agreement is not identity (the Kevin Cramer NASA photo placed for Jim Cramer); fail closed"
+    },
+    {
+      "candidate": "File:Buckingham Palace reception (52873658433).jpg",
+      "route": "identity \u2014 depicts (P180=Q43274)",
+      "verdict": "accepted",
+      "reason": "6000x4000, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Windsor Castle at Sunset - Nov 2006.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q42646)",
+      "verdict": "USED (news)",
+      "reason": "3990x2659, CC BY 2.5, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Cambio de la Guardia del Castillo de Windsor, Inglaterra, 2014-08-12, DD 08.JPG",
+      "route": "identity \u2014 depicts (P180=Q42646)",
+      "verdict": "USED (diaspora)",
+      "reason": "4870x2536, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:CHOGM Commonwealth Big Lunch on April 17, 2018 - 044.jpg",
+      "route": "identity \u2014 depicts (P180=Q43274)",
+      "verdict": "accepted",
+      "reason": "5760x3840, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "windsor-castle-at-sunset-nov-2006",
+      "path": "windsor-castle-at-sunset-nov-2006.jpg",
+      "size": [
+        3990,
+        2659
+      ],
+      "role": "establishing",
+      "subject": "Windsor Castle at sunset as viewed from the Long Walk in Windsor, England. Taken by myself with a Canon 5D and 70-200mm f/2.8L lens at 200mm.",
+      "route": "identity \u2014 Wikidata P18 (Q42646)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Windsor_Castle_at_Sunset_-_Nov_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.5",
+      "artist": "Diliff",
+      "entity": "Windsor Castle",
+      "entity_type": "event",
+      "entity_aliases": [
+        "Windsor Castle"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "cambio-de-la-guardia-del-castillo-de-windsor",
+      "path": "cambio-de-la-guardia-del-castillo-de-windsor.jpg",
+      "size": [
+        4870,
+        2536
+      ],
+      "role": "establishing",
+      "subject": "Changing of the Guard of the Windsor Castle, England",
+      "route": "identity \u2014 depicts (P180=Q42646)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cambio_de_la_Guardia_del_Castillo_de_Windsor,_Inglaterra,_2014-08-12,_DD_08.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cambio_de_la_Guardia_del_Castillo_de_Windsor%2C_Inglaterra%2C_2014-08-12%2C_DD_08.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Diego Delso",
+      "entity": "Windsor Castle",
+      "entity_type": "event",
+      "entity_aliases": [
+        "Windsor Castle"
+      ]
+    }
+  ]
+}

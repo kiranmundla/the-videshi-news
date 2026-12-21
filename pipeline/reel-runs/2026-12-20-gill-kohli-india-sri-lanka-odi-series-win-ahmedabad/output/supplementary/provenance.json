@@ -1,0 +1,209 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "gill-kohli-india-sri-lanka-odi-series-win-ahmedabad",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Shubman Gill",
+    "Virat Kohli",
+    "Sri Lanka",
+    "Rohit Sharma",
+    "Sri Lanka's",
+    "Jasprit Bumrah"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of \"Sri Lanka's\" named 'UTC+05:30', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:Shubman Gill 2023 (cropped).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q28840013)",
+      "verdict": "rejected",
+      "reason": "resolution: 220x249 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Shubman Gill.jpg",
+      "route": "identity \u2014 depicts (P180=Q28840013)",
+      "verdict": "rejected",
+      "reason": "resolution: 1054x935 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Shubman Gill 2023.jpg",
+      "route": "identity \u2014 depicts (P180=Q28840013)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x929 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Virat Kohli in PMO New Delhi.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q213854)",
+      "verdict": "rejected",
+      "reason": "resolution: 552x742 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:2015 CWC I v UAE 02-28 Kohli (03) (cropped).JPG",
+      "route": "identity \u2014 depicts (P180=Q213854)",
+      "verdict": "rejected",
+      "reason": "resolution: 747x792 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:2015 CWC I v UAE 02-28 Kohli (06).JPG",
+      "route": "identity \u2014 depicts (P180=Q213854)",
+      "verdict": "USED (news)",
+      "reason": "3563x2356, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2015 CWC I v UAE 02-28 Kohli (10).JPG",
+      "route": "identity \u2014 depicts (P180=Q213854)",
+      "verdict": "USED (hero)",
+      "reason": "4928x3264, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Topography Sri Lanka.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q854)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:00004000164CeylonkaartNationaalArchiefKalpitiya.jpg",
+      "route": "identity \u2014 depicts (P180=Q854)",
+      "verdict": "rejected",
+      "reason": "resolution: 1074x1151 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:02 Galle AmbalangodaUC.jpg",
+      "route": "identity \u2014 depicts (P180=Q854)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Ancient Kurundi Viharaya.png",
+      "route": "identity \u2014 depicts (P180=Q854)",
+      "verdict": "USED (diaspora)",
+      "reason": "1200x900, CC0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Batwadana Nilame flag.svg",
+      "route": "identity \u2014 depicts (P180=Q854)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Boxcar at Ambewela Railway Station.jpg",
+      "route": "identity \u2014 depicts (P180=Q854)",
+      "verdict": "accepted",
+      "reason": "6976x4652, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Rohit Sharma in PMO New Delhi.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q3520045)",
+      "verdict": "rejected",
+      "reason": "resolution: 643x751 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:2015 CWC I v UAE 02-28 Sharma (01) (cropped).JPG",
+      "route": "identity \u2014 depicts (P180=Q3520045)",
+      "verdict": "USED (grid)",
+      "reason": "1258x993, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2015 CWC I v UAE 02-28 Sharma (02).JPG",
+      "route": "identity \u2014 depicts (P180=Q3520045)",
+      "verdict": "accepted",
+      "reason": "3493x2311, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "2015-cwc-i-v-uae-02-28-kohli-06",
+      "path": "2015-cwc-i-v-uae-02-28-kohli-06.jpg",
+      "size": [
+        3563,
+        2356
+      ],
+      "role": "establishing",
+      "subject": "Virat Kohli batting for India against United Arab Emirates during their 2015 Cricket World Cup match at the WACA Ground in Perth, Australia.",
+      "route": "identity \u2014 depicts (P180=Q213854)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Kohli_(06).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/2015_CWC_I_v_UAE_02-28_Kohli_%2806%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Bahnfrend",
+      "entity": "Virat Kohli",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Virat Kohli",
+        "Kohli"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "2015-cwc-i-v-uae-02-28-kohli-10",
+      "path": "2015-cwc-i-v-uae-02-28-kohli-10.jpg",
+      "size": [
+        4928,
+        3264
+      ],
+      "role": "establishing",
+      "subject": "Virat Kohli batting for India against United Arab Emirates during their 2015 Cricket World Cup match at the WACA Ground in Perth, Australia. The UAE wicketkeeper is Swapnil Patil .",
+      "route": "identity \u2014 depicts (P180=Q213854)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Kohli_(10).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/2015_CWC_I_v_UAE_02-28_Kohli_%2810%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Bahnfrend",
+      "entity": "Virat Kohli",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Virat Kohli",
+        "Kohli"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "2015-cwc-i-v-uae-02-28-sharma-01-cropped",
+      "path": "2015-cwc-i-v-uae-02-28-sharma-01-cropped.jpg",
+      "size": [
+        1258,
+        993
+      ],
+      "role": "establishing",
+      "subject": "Rohit Sharma batting for India against United Arab Emirates during their 2015 Cricket World Cup match at the WACA Ground in Perth, Australia.",
+      "route": "identity \u2014 depicts (P180=Q3520045)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Sharma_(01)_(cropped).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/2015_CWC_I_v_UAE_02-28_Sharma_%2801%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Bahnfrend",
+      "entity": "Rohit Sharma",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Rohit Sharma"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "ancient-kurundi-viharaya",
+      "path": "ancient-kurundi-viharaya.png",
+      "size": [
+        1200,
+        900
+      ],
+      "role": "establishing",
+      "subject": "Ancient Kurundi Viharaya",
+      "route": "identity \u2014 depicts (P180=Q854)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ancient_Kurundi_Viharaya.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ancient_Kurundi_Viharaya.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "artist": "Wijaya Kumara",
+      "entity": "Sri Lanka",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Sri Lanka"
+      ]
+    }
+  ]
+}

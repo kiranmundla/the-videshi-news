@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "india-eu-fta-swedish-firms-opportunities-trade-envoy",
+  "name": "india-eu-fta-swedish-firms-opportunities-trade-envoy",
+  "script": "reel-runs/2026-12-20-india-eu-fta-swedish-firms-opportunities-trade-envoy/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "hook_stat.sub"
+    ],
+    "llm_cost_usd": 0.000611
+  }
+}
