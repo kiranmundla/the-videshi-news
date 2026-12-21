@@ -1,0 +1,374 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "corporate-loans-pay-banks-almost-as-much-as-home-loans-india",
+ "article_slug": "corporate-loans-pay-banks-almost-as-much-as-home-loans-india",
+ "article_id": "108a2308-652f-464d-8b34-2004772ecf27",
+ "category": "Markets Finance",
+ "video": "reel-runs/2026-12-20-corporate-loans-pay-banks-almost-as-much-as-home-loans-india/output/corporate-loans-pay-banks-almost-as-much-as-home-loans-india.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-63500,resizemode-75,msid-136907507/markets/stocks/news/corporate-lending-gets-the-shine-as-yields-catch-up-to-home-rates.jpg",
+  "local_path": "reel-runs/2026-12-20-corporate-loans-pay-banks-almost-as-much-as-home-loans-india/output/hero.jpg",
+  "width": 1200,
+  "height": 900,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.599,0.464) damped=(0.549,0.482)",
+  "has_face": false,
+  "box_source": [
+   323,
+   235,
+   672,
+   360
+  ],
+  "box_bg": [
+   310,
+   319,
+   467,
+   250
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.547,
+   0.49
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   625
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": null,
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 294,
+   "block_top": 1053,
+   "block_bottom": 1347,
+   "text_bbox": [
+    70,
+    1053,
+    930,
+    1347
+   ],
+   "texts": [
+    "Markets Finance",
+    "CORPORATE LOANS NOW PAY BANKS ALMOST AS MUCH AS HOME LOANS IN INDIA"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.695,
+    "photo_px": [
+     1200,
+     900
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.695,
+     "window": [
+      0,
+      0,
+      1200,
+      899
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 388,
+   "block_top": 1006,
+   "block_bottom": 1394,
+   "text_bbox": [
+    70,
+    1006,
+    930,
+    1394
+   ],
+   "texts": [
+    "What Happened",
+    "Banks earned an average yield of 7.5% on fresh loans to large industries in September 2026, just 20 basis points below the 7.7% yield on housing loans, according to The Economic Times."
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "backdrop",
+    "render_scale": 0.79,
+    "photo_px": [
+     1200,
+     900
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.7897727272727273,
+     "window": [
+      129,
+      45,
+      1185,
+      836
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 394,
+   "block_top": 1003,
+   "block_bottom": 1397,
+   "text_bbox": [
+    70,
+    1003,
+    930,
+    1397
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "20 BP",
+    "Gap between corporate loan yields and housing loan yields \u2014 down from 100 basis points six years ago"
+   ],
+   "v7": {
+    "image_source": "hero-win:left",
+    "track": "backdrop",
+    "render_scale": 0.869,
+    "photo_px": [
+     1200,
+     900
+    ],
+    "region": "left",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.86875,
+     "window": [
+      35,
+      81,
+      995,
+      800
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 517,
+   "block_top": 942,
+   "block_bottom": 1459,
+   "text_bbox": [
+    70,
+    942,
+    930,
+    1459
+   ],
+   "texts": [
+    "By The Numbers",
+    "7.5%",
+    "Average yield on fresh loans to large industries in September 2026, against 7.7% on housing loans",
+    "18.1%",
+    "Industrial credit growth in October, nearly double the 9.9% pace a year earlier"
+   ],
+   "v7": {
+    "image_source": "hero-win:right",
+    "track": "backdrop",
+    "render_scale": 0.869,
+    "photo_px": [
+     1200,
+     900
+    ],
+    "region": "right",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.86875,
+     "window": [
+      240,
+      81,
+      1200,
+      800
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 845,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 354,
+   "block_top": 1023,
+   "block_bottom": 1377,
+   "text_bbox": [
+    70,
+    1023,
+    930,
+    1377
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "For diaspora investors holding Indian bank stocks, the shift matters because corporate lending has historically meant accepting lower returns than retail lending",
+    "Housing loan growth moderated to 10.1% from 10.9% a year earlier"
+   ],
+   "v7": {
+    "image_source": "hero-win:bottom",
+    "track": "backdrop",
+    "render_scale": 0.939,
+    "photo_px": [
+     1200,
+     900
+    ],
+    "region": "bottom",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 625,
+     "scale": 0.9391891891891891,
+     "window": [
+      213,
+      235,
+      1101,
+      900
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 325,
+   "block_top": 697,
+   "block_bottom": 1022,
+   "text_bbox": [
+    70,
+    697,
+    930,
+    1022
+   ],
+   "texts": [
+    "The Takeaway",
+    "The narrower gap means a corporate-led credit expansion would be less margin-dilutive for banks than in previous lending cycles.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/breaking-news-newer-wave.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 116.9,
+ "mp4_bytes": 4796305
+}

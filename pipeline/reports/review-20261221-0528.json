@@ -1,0 +1,60 @@
+[
+  {
+    "id": "a1e8b321-3b08-4e20-ae98-740f7406204b",
+    "headline": "Asian Stocks Edge Higher as US Inflation Test Looms for a Hawkish Fed",
+    "slug": "asian-stocks-edge-higher-us-inflation-test-fed",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 3,
+      "suggestions": [
+        "Verify and correct the claim that Anthropic shares rose 13% and the company is joining the Nasdaq 100. Anthropic is a private company, so this appears to be a serious factual error\u2014possibly a mix-up with another company.",
+        "Reconcile the Asia-Pacific index figures: the opening says MSCI\u2019s index outside Japan rose 0.2%, while the body cites Bloomberg/CNBC TV18 reporting the MSCI Asia Pacific index up 0.6%. Identify each index precisely and give the same measurement time, or explain the difference.",
+        "Add the publication date and the year for the Wednesday PCE release and January 27 Fed meeting. Without those, readers cannot tell when the market data was current or which events are upcoming; also specify the source and timestamp for the 83% rate-hike probability.",
+        "Remove the repeated market-summary paragraph and the stray image-caption text embedded in the copy. The duplicates interrupt the article, and captions such as \u201cA view toward Wall Street during the Great Blizzard of 1888\u201d need to be clearly attached to the relevant image or removed. "
+      ],
+      "embed_opportunities": [
+        "Embed a dated CME FedWatch snapshot or official CME post showing the market-implied probability of a January rate hike, with the capture time stated so readers can assess the 83% figure."
+      ]
+    }
+  },
+  {
+    "id": "108a2308-652f-464d-8b34-2004772ecf27",
+    "headline": "Corporate Loans Now Pay Banks Almost as Much as Home Loans in India",
+    "slug": "corporate-loans-pay-banks-almost-as-much-as-home-loans-india",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Fresh loans to large industries yielded 7.5% in September 2026, close to the 7.7\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph repeats the key figures and conclusion that appear again in \u201cThe numbers behind the shift.\u201d Use the space to explain the data instead.",
+        "Give exact publication dates for the Economic Times and BusinessLine reports and identify the RBI data series and reference periods behind the credit-growth figures. Also clarify that \u201cindustrial credit\u201d growth and private corporate-sector lending growth measure different categories, so readers do not mistake 18.1% and 25.1% as conflicting figures.",
+        "Qualify the claim that the narrowing yield gap makes corporate lending less margin-dilutive. Loan yields alone do not establish profitability: briefly note that funding costs, credit risk and provisioning also affect margins, and attribute the margin conclusion clearly to the named analysts.",
+        "Replace \u201cearlier this month\u201d and \u201con Monday\u201d with calendar dates, and state the year for November bond issuance figures so the time frame remains clear in a fast-moving market story."
+      ],
+      "embed_opportunities": [
+        "Link or embed the relevant RBI data release/table for the September loan-yield figures and October credit-growth data, if publicly available, so readers can verify the underlying series."
+      ]
+    }
+  },
+  {
+    "id": "a5aec88b-ae43-4d78-b621-62ec3562f34b",
+    "headline": "36 Bodies Recovered From Chinakuri Mine as Flooding Stalls Search for Missing Mi",
+    "slug": "chinakuri-mine-36-bodies-recovered-flooding-stalls-search",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the recovery figures in a clear, dated status line: 36 bodies have been brought to the surface, 50 have reportedly been located, and about 60 workers were trapped. Explain what is known about the remaining workers and whether the counts are provisional.",
+        "Add the year to \u201cDecember 13\u201d and clarify the timeline. The opening repeats the Monday recovery and ninth-day details already given immediately afterward, making the update feel duplicated.",
+        "Make the cause and casualty statements precise: the explosion was \u201cpossibly\u201d linked to methane, while families were told toxic gases and flooding may have been fatal. Keep those as attributed possibilities, not established findings, and clarify who gave the estimate that about 60 workers were trapped."
+      ],
+      "embed_opportunities": [
+        "If available, embed a dated official NDRF or Eastern Coalfields update on the rescue operation, especially one confirming the latest counts and the status of water testing."
+      ]
+    }
+  }
+]

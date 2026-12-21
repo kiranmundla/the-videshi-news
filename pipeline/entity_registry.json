@@ -3204,7 +3204,9 @@
    "p18_quality": 5387,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "delhi, india, interiors of red fort.jpg"
+   ],
    "notes": "Curated 2026-10-31 from corpus-replay-live.json curation list: single-token place eligibility generally (#23 was served via its person subject regardless). P18 is the Red Fort (5387px); its license is the Free Art License — recorded as a curation fact; it sits outside the CC0/PD/BY/BY-SA set the depicts route filters by."
   },
   {
@@ -6518,7 +6520,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "a view toward wall street during the great blizzard of 1888.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "What the Midterms Could Mean for Markets, Debt and AI Stocks   Wall Street anticipates a divided government after the November 3 midterms.   \n Wall Street's base case for the November 3 midterms is divided government: forecasters expect Democrats to win the House, with the Senate less clear. \n History favours stocks after midterms — Edward Jones data shows the S&amp;P 500 rose an average of 1.7% i",
@@ -41267,6 +41271,244 @@
    "resolved_confidence": "high",
    "resolved_context": "India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says INDIA-EU TRADE DEAL OPENS NEW GROUND FOR SWEDISH FIRMS, ENVOY SAYS The India-EU free trade agreement signed on December 16 is expected to improve market access and strengthen supply chains for Swedish companies in India, Sweden's Trade Commissioner to India Erik Odar told PTI. The agreement is signed but not yet in force — European",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India-EU Trade Deal Opens New Ground for Swedish Firms, Envoy Says INDIA-EU TRADE DEAL OPENS NEW GROUND FOR SWEDISH FIRMS, ENVOY SAYS The India-EU free trade agreement signed on December 16 is expecte'; description: country in Northern Europe"
+  },
+  {
+   "name": "Marshall Islands",
+   "aliases": [
+    "Marshall",
+    "Marshall Islands",
+    "Republic of the Marshall Islands",
+    "mh"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q709",
+   "p18_file": "Marshall Islands - Location Map (2013) - MHL - UNOCHA.svg",
+   "p18_quality": 250,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "bikini atoll nuclear test site-115009.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD\"; description: country near the equator in the Pacific Ocean"
+  },
+  {
+   "name": "career",
+   "aliases": [
+    "Career",
+    "career",
+    "career statement"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q282049",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Delhi Plans Career Centres and Overseas Job-Market Training for Youth",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Delhi Plans Career Centres and Overseas Job-Market Training for Youth'; description: individual's journey through learning, work, and other aspects of life, usually referring to matters relating to professional employment"
+  },
+  {
+   "name": "Genuine Parts Company",
+   "aliases": [
+    "Genuine Parts",
+    "Genuine Parts Company"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q5533818",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Apple Brings Self Service Repair and Genuine Parts to India via Servify",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Apple Brings Self Service Repair and Genuine Parts to India via Servify'; description: auto/industrial/electronic parts"
+  },
+  {
+   "name": "Servify",
+   "aliases": [
+    "Servify"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q104853771",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Apple Brings Self Service Repair and Genuine Parts to India via Servify",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Apple Brings Self Service Repair and Genuine Parts to India via Servify'; description: device management platform"
+  },
+  {
+   "name": "Apple Store",
+   "aliases": [
+    "Apple Store",
+    "Apple Retail Store"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q421253",
+   "p18_file": "Apple Village Pointe 2024.jpg",
+   "p18_quality": 8056,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Apple Brings Self Service Repair and Genuine Parts to India via Servify   <div class=\"key-takeaways\"><ul>\n<li>Apple has launched Self Service Repair and Genuine Parts Distributor in India, giving individuals and independent repair providers access to genuine parts, tools and manuals, the company announced.</li>\n<li>Both programmes run through Servify at trustedspareparts.com; customers can order t",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Apple Brings Self Service Repair and Genuine Parts to India via Servify   <div class=\"key-takeaways\"><ul>\\n<li>Apple has launched Self Service Repair and Genuine Parts Distributor in India, giving indi'; description: retail store chain for Apple products"
+  },
+  {
+   "name": "Harvard University Faculty of Arts and Sciences",
+   "aliases": [
+    "Harvard FAS",
+    "Harvard University Faculty of Arts and Sciences",
+    "Harvard Faculty of Arts & Sciences",
+    "Harvard Faculty of Arts and Sciences"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5676392",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD   <div class=\"key-takeaways\"><ul>\n<li>Shriya Bhat, an Indian American senior at Harvard from Plano, Texas, has been named a 2027 Marshall Scholar, according to the Marshall Aid Commemoration Commission.</li>\n<li>She will pursue a Ph.D. in biological sciences at the University of Cambridge, studying how machine learning can advanc",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Plano\\'s Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD   <div class=\"key-takeaways\"><ul>\\n<li>Shriya Bhat, an Indian American senior at Harvard from Plano, Texas, has been named a 2027 Ma'; description: largest of the twelve faculties that constitute Harvard University"
+  },
+  {
+   "name": "Harvard College",
+   "aliases": [
+    "Harvard College",
+    "Harvard"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q49123",
+   "p18_file": "HarvardYard.jpg",
+   "p18_quality": 790,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD   <div class=\"key-takeaways\"><ul>\n<li>Shriya Bhat, an Indian American senior at Harvard from Plano, Texas, has been named a 2027 Marshall Scholar, according to the Marshall Aid Commemoration Commission.</li>\n<li>She will pursue a Ph.D. in biological sciences at the University of Cambridge, studying how machine learning can advanc",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Plano\\'s Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD   <div class=\"key-takeaways\"><ul>\\n<li>Shriya Bhat, an Indian American senior at Harvard from Plano, Texas, has been named a 2027 Ma'; description: undergraduate college of Harvard University in Cambridge, Massachusetts"
+  },
+  {
+   "name": "flood",
+   "aliases": [
+    "Flooding",
+    "flood",
+    "flooding",
+    "floodwater"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q8068",
+   "p18_file": "KatrinaNewOrleansFlooded edit2.jpg",
+   "p18_quality": 1153,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "36 Bodies Recovered From Chinakuri Mine as Flooding Stalls Search for Missing Miners",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: '36 Bodies Recovered From Chinakuri Mine as Flooding Stalls Search for Missing Miners'; description: overflow of water that submerges land that is usually dry"
+  },
+  {
+   "name": "Marshall Scholarship",
+   "aliases": [
+    "Marshall Scholarship"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4442635",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD PLANO'S SHRIYA BHAT WINS 2027 MARSHALL SCHOLARSHIP FOR CAMBRIDGE PHD Shriya Bhat, an Indian American senior at Harvard from Plano, Texas, has been named a 2027 Marshall Scholar and will pursue a Ph.D. in biological sciences at the University of Cambridge. At Cambridge, Bhat will study how machine learning can advance understandin",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD PLANO'S SHRIYA BHAT WINS 2027 MARSHALL SCHOLARSHIP FOR CAMBRIDGE PHD Shriya Bhat, an Indian American senior at Harvard from Plano, \"; description: scholarships for Americans to study in the UK, named in honor of George Marshall and the Marshall Plan"
+  },
+  {
+   "name": "Broad Institute",
+   "aliases": [
+    "Broad Institute",
+    "Eli and Edythe L. Broad Institute of MIT and Harvard"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4971893",
+   "p18_file": "MIT Broad Institute.jpg",
+   "p18_quality": 3871,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD PLANO'S SHRIYA BHAT WINS 2027 MARSHALL SCHOLARSHIP FOR CAMBRIDGE PHD Shriya Bhat, an Indian American senior at Harvard from Plano, Texas, has been named a 2027 Marshall Scholar and will pursue a Ph.D. in biological sciences at the University of Cambridge. At Cambridge, Bhat will study how machine learning can advance understandin",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD PLANO'S SHRIYA BHAT WINS 2027 MARSHALL SCHOLARSHIP FOR CAMBRIDGE PHD Shriya Bhat, an Indian American senior at Harvard from Plano, \"; description: biomedical and genomic research center"
+  },
+  {
+   "name": "Lifetime",
+   "aliases": [
+    "Lifetime"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1319610",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Prem Chand Jain, Who Arrived in California With $7, Wins Lifetime Achievement Honour",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Prem Chand Jain, Who Arrived in California With $7, Wins Lifetime Achievement Honour'; description: American cable and satellite television station"
+  },
+  {
+   "name": "Representation of the People Act 1832",
+   "aliases": [
+    "Representation of the People Act",
+    "Representation of the People Act 1832",
+    "Great Reform Act",
+    "First Reform Act",
+    "Reform Act 1832",
+    "Great Reform Act 1832"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1619120",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Delhi Police Files FIR Against Sonia Gandhi Over 1980 Electoral Roll Entry   <div class=\"key-takeaways\"><ul>\n<li>Delhi Police registered an FIR against Congress leader Sonia Gandhi on Saturday, hours after a Delhi court directed an investigation into allegations that her name was fraudulently included in the 1980 electoral roll.</li>\n<li>The complaint alleges her name appeared in the New Delhi rol",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Delhi Police Files FIR Against Sonia Gandhi Over 1980 Electoral Roll Entry   <div class=\"key-takeaways\"><ul>\\n<li>Delhi Police registered an FIR against Congress leader Sonia Gandhi on Saturday, hours '; description: UK law reforming the electoral system of England and Wales"
   }
  ]
 }

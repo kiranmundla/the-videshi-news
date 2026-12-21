@@ -1,0 +1,62 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "corporate-loans-pay-banks-almost-as-much-as-home-loans-india",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Indian banks",
+    "corporate lending",
+    "housing loans",
+    "Corporate",
+    "Banks",
+    "Home Loans"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Indian banks' named \"Indian Banks' Association\", which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'corporate lending' named 'Corporate Lending in Overdraft Mode: Determination of Limit and Criteria for Economic Justification', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'housing loans' named 'Housing Loans Insurance Corporation (Transfer of Assets and Abolition) Act 1996', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Corporate' named 'headquarters', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Banks' named 'Banksy', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Home Loans' named 'Carlos Scarpero', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity extraction)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "no extracted entity carried a verified identity \u2014 nothing sourceable"
+    }
+  ],
+  "extras": []
+}

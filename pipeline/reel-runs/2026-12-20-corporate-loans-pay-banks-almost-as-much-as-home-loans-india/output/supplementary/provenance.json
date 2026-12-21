@@ -1,0 +1,56 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "corporate-loans-pay-banks-almost-as-much-as-home-loans-india",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Economic Times",
+    "Bernstein",
+    "Geofin Capital",
+    "Corporate",
+    "Banks",
+    "Home Loans"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Bernstein' named 'Bernstein im Burgenland', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Geofin Capital' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Corporate' named 'headquarters', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Banks' named 'Banksy', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Home Loans' named 'Carlos Scarpero', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:The Economic Times logo.svg",
+      "route": "identity \u2014 depicts (P180=Q1954757)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    }
+  ],
+  "extras": []
+}

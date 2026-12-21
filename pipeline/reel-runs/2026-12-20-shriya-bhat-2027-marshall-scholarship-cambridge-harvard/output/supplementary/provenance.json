@@ -1,0 +1,130 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "shriya-bhat-2027-marshall-scholarship-cambridge-harvard",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Shriya Bhat",
+    "Marshall Scholarship",
+    "University of Cambridge",
+    "Harvard University",
+    "Broad Institute",
+    "Marshall"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Shriya Bhat' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Marshall Scholarship 2024 orientation for the latest cohort of Marshall Scholars - 10.jpg",
+      "route": "identity \u2014 depicts (P180=Q4442635)",
+      "verdict": "USED (diaspora)",
+      "reason": "3936x2624, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Marshall Scholarship 2024 orientation for the latest cohort of Marshall Scholars - 11.jpg",
+      "route": "identity \u2014 depicts (P180=Q4442635)",
+      "verdict": "accepted",
+      "reason": "2624x3936, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:St John's College Second Court, Cambridge, UK - Diliff.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q35794)",
+      "verdict": "USED (news)",
+      "reason": "4759x5000, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2017 08 11d Sask Science Center 40 (36311395880).jpg",
+      "route": "identity \u2014 depicts (P180=Q35794)",
+      "verdict": "USED (grid)",
+      "reason": "2448x3264, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Sanders theater 2009y.JPG",
+      "route": "identity \u2014 Wikidata P18 (Q13371)",
+      "verdict": "accepted",
+      "reason": "3209x2084, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "st-john-s-college-second-court-cambridge-uk",
+      "path": "st-john-s-college-second-court-cambridge-uk.jpg",
+      "size": [
+        4759,
+        5000
+      ],
+      "role": "establishing",
+      "subject": "The tower of the Second Court, leading towards the Third Court of St John's College, Cambridge, England. Statue of Mary Talbot, Countess of Shrewsbury (1556\u20131632) the wife of Gilbert Talbot, 7th Earl of Shrewsbury . A white marble copy of t",
+      "route": "identity \u2014 Wikidata P18 (Q35794)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:St_John%27s_College_Second_Court,_Cambridge,_UK_-_Diliff.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/St_John%27s_College_Second_Court%2C_Cambridge%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Diliff",
+      "entity": "University of Cambridge",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Cambridge",
+        "University of Cambridge",
+        "Cambridge University",
+        "Universitas Cantabrigiensis",
+        "The Chancellor, Masters, and Scholars of the University of Cambridge",
+        "The University of Cambridge"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "2017-08-11d-sask-science-center-40-363113958",
+      "path": "2017-08-11d-sask-science-center-40-363113958.jpg",
+      "size": [
+        3264,
+        2448
+      ],
+      "role": "establishing",
+      "subject": "2017 08 11d Sask Science Center 40",
+      "route": "identity \u2014 depicts (P180=Q35794)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2017_08_11d_Sask_Science_Center_40_(36311395880).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2017_08_11d_Sask_Science_Center_40_%2836311395880%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "artist": "Blake Handley from Victoria, Canada",
+      "entity": "University of Cambridge",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Cambridge",
+        "University of Cambridge",
+        "Cambridge University",
+        "Universitas Cantabrigiensis",
+        "The Chancellor, Masters, and Scholars of the University of Cambridge",
+        "The University of Cambridge"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "marshall-scholarship-2024-orientation-for-th",
+      "path": "marshall-scholarship-2024-orientation-for-th.jpg",
+      "size": [
+        3936,
+        2624
+      ],
+      "role": "interior",
+      "subject": "Marshall Scholarship 2024 orientation for the latest cohort of Marshall Scholars",
+      "route": "identity \u2014 depicts (P180=Q4442635)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Marshall_Scholarship_2024_orientation_for_the_latest_cohort_of_Marshall_Scholars_-_10.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Marshall_Scholarship_2024_orientation_for_the_latest_cohort_of_Marshall_Scholars_-_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "UKinUSA",
+      "entity": "Marshall Scholarship",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Marshall Scholarship"
+      ]
+    }
+  ]
+}

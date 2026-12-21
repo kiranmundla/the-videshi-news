@@ -1,0 +1,42 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "shriya-bhat-2027-marshall-scholarship-cambridge-harvard",
+  "name": "shriya-bhat-2027-marshall-scholarship-cambridge-harvard",
+  "script": "reel-runs/2026-12-20-shriya-bhat-2027-marshall-scholarship-cambridge-harvard/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000661
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-20-shriya-bhat-2027-marshall-scholarship-cambridge-harvard/output/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "st-john-s-college-second-court-cambridge-uk",
+      "grid": "2017-08-11d-sask-science-center-40-363113958",
+      "diaspora": "marshall-scholarship-2024-orientation-for-th"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Shriya Bhat) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "extra:2017-08-11d-sask-science-center-40-363113958",
+      "extra:marshall-scholarship-2024-orientation-for-th"
+    ]
+  },
+  "detail": "only 4 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

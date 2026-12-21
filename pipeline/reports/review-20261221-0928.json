@@ -1,0 +1,81 @@
+[
+  {
+    "id": "b09ec117-c9e4-4a0e-92f4-fc3fbef04536",
+    "headline": "About 42% of Young Women in India Are Neither Learning Nor Earning",
+    "slug": "india-young-women-neet-plfs-2025-42-percent",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the sourcing: the story attributes the analysis to The Hindu but ends with \u201cSources: Civilsdaily.\u201d Name and link the original analysis, and cite the specific PLFS 2025 report or tables behind the figures so readers can verify them.",
+        "Clarify the definition and denominators. \u201cAbout 90% of NEET women\u201d and \u201cabout 68% of NEET men\u201d need to say these are shares of NEET youth, not all young women and men. Also avoid describing NEET people as doing no \u201cproductive economic work\u201d: the article itself says many women are doing domestic work, which is unpaid and excluded from the employment measure.",
+        "Add the survey period and specify which PLFS measure underlies the headline figures. The article says the report provides both usual-status and current-weekly-status estimates, but does not say which one the 42% and 8% figures use.",
+        "The headline\u2019s \u201cneither learning nor earning\u201d risks making unpaid domestic and care work invisible. Consider a more precise headline that signals the statistic is about NEET status and foregrounds the gender gap."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "6d12e728-e841-43e6-9ca6-2cbca7f2b7e5",
+    "headline": "India and Canada Agree to Link UPI With Canada's Payment System",
+    "slug": "india-canada-link-upi-payment-system-cepa",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'India and Canada have agreed to link UPI with Canada's payment system under thei\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the legal status throughout: the article says the linkage is \u201cfinalised,\u201d but also says CEPA negotiations have concluded and the agreement will be signed in 2027. State whether this is a commitment in the concluded draft text or a binding agreement, and attribute that distinction to an official document or statement.",
+        "Resolve the repeated, inconsistent framing in the opening. The first paragraph says the systems have been agreed to link, while later passages describe work still to come. Lead with the precise status, then give the December 18 statement and the December 15 ministry statement once each.",
+        "Verify and attribute the claim that UPI operates in 11 countries, including whether that means live payments, merchant acceptance or a formal linkage; these are not necessarily the same. The article\u2019s claim that Canada would be the 12th country depends on that definition.",
+        "Trim the $250 billion investment commitment and Canadian FDI statistics, or clearly label them as separate CEPA provisions. They distract from the payment news and need direct sourcing and context, including what the investment figure represents."
+      ],
+      "embed_opportunities": [
+        "Embed Piyush Goyal\u2019s December 18 official post or the Finance Ministry\u2019s December 15 statement on the payment-system commitment; either would let readers check the exact wording and status."
+      ]
+    }
+  },
+  {
+    "id": "99196764-226a-4d3d-9955-6f4a00cb74c2",
+    "headline": "Delhi Police Files FIR Against Sonia Gandhi Over 1980 Electoral Roll Entry",
+    "slug": "delhi-police-fir-sonia-gandhi-1980-electoral-roll",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Delhi Police registered an FIR against her after a court ordered an investigatio\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Remove the stray text \u201cThe new Delhi Police banner released amid the COVID-19 pandemic\u2026\u201d and \u201cMughal Indo-Islamic art ornaments\u2026\u201d; they appear to be unrelated image captions or page artifacts. Also delete the repeated opening and duplicated court-order paragraph.",
+        "Clarify the legal basis for listing IPC sections in a newly registered FIR. The article should explain whether the police are applying those provisions because the alleged conduct dates to 1980, and verify the section numbers and penalty descriptions against the FIR or court order.",
+        "Strengthen attribution for the central claims: identify the court order and the police action-taken report as the sources for the electoral-roll entry and citizenship date, and name the source for the claim that Gandhi may seek to quash the FIR. Make clear that these are allegations, not findings of guilt."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "428b15f2-e4cd-403e-a489-22101185449f",
+    "headline": "Prem Chand Jain, Who Arrived in California With $7, Wins Lifetime Achievement Ho",
+    "slug": "prem-chand-jain-arrived-7-dollars-gopio-lifetime-achievement",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both recount Jain\u2019s $7 arrival, Cisco career, Pensando sale and GOPIO honour. Keep one concise lead, then move into the career timeline.",
+        "Fix the broken convention paragraph: \u201cy convention\u201d appears to be a truncated phrase. Also clarify whether GOPIO announced Jain as a recipient before the convention or presented the award during the December 18\u201320 event.",
+        "Make the sourcing traceable. The closing \u201cSources: GOPIO via IndiaLife\u201d does not identify or link the GOPIO announcement, UC Davis profile or Times of India report; add links and attribute the award details directly to GOPIO.",
+        "Check and standardize the award wording and event details against GOPIO\u2019s announcement, including the award\u2019s exact title and whether Jain was one of two recipients. The article currently alternates between \u201cLifetime Achievement Honour\u201d and \u201cLifetime Achievement Award.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed GOPIO\u2019s official announcement or convention post naming Jain and Lord Rami Ranger as the Lifetime Achievement recipients."
+      ]
+    }
+  }
+]

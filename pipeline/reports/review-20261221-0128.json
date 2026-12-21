@@ -1,0 +1,63 @@
+[
+  {
+    "id": "4f4423b1-bcef-4a46-ac21-ee194b28923f",
+    "headline": "Apple Brings Self Service Repair and Genuine Parts to India via Servify",
+    "slug": "apple-self-service-repair-genuine-parts-india-servify",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Add the announcement\u2019s exact date and link directly to Apple\u2019s India newsroom release. \u201cThe week before the announcement\u201d is hard to verify without a date, especially in breaking coverage.",
+        "Remove the repeated opening: the launch and Servify details appear twice, and the standalone \u201cLaunched \u2014 now operating\u201d line repeats them again. Use one concise lead, then move to eligibility and ordering steps.",
+        "Tighten attribution for device compatibility. The model ranges are attributed through a chain of Business Standard and iTechTimes; link to the catalogue or cite the original reporting clearly, and distinguish reported catalogue coverage from Apple-confirmed compatibility.",
+        "Clarify the ordering and repair-completion steps with a direct Servify portal link and the relevant Apple repair-manual or Repair Assistant instructions. The current \u201cprocess described in launch coverage\u201d does not identify that coverage. The headline is specific, but \u201cBrings \u2026 to India via Servify\u201d could be more direct: \u201cApple Launches Self-Service Repair and Genuine Parts Sales in India.\u201d"
+      ],
+      "embed_opportunities": [
+        "If Apple India published a social post announcing the launch, embed that specific post; otherwise, the existing YouTube embed is sufficient and no additional social embed is needed."
+      ]
+    }
+  },
+  {
+    "id": "71a6ba0f-6985-490f-ab53-a6c744a6dd48",
+    "headline": "Delhi Plans Career Centres and Overseas Job-Market Training for Youth",
+    "slug": "delhi-career-centres-overseas-job-training-youth-pkvk",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the Rs 20.1 crore first-year estimate with the itemised figures: seven PKVKs at about Rs 35 lakh each, seven MCCs at about Rs 75 lakh each, and a PMU at about Rs 3.5 crore annually total roughly Rs 11.2 crore. Explain what accounts for the remaining amount or clarify which costs are excluded.",
+        "Make the rollout date explicit: because the article is dated December 20, 2026, say the government aims to begin in February 2027, if that is what the source confirms. Attribute the centre costs and other key details to the relevant official rather than using \u201can official\u201d without further identification.",
+        "Remove the repeated opening and duplicated approval/timeline details. The article states the plan and its status several times; one concise lead followed by training, centres, costs and timeline would improve clarity.",
+        "Clarify whether the language and destination-country list is final or illustrative, and identify which destinations are currently planned. Readers cannot tell from \u201ckey destination countries\u201d how the listed languages map to actual course offerings. "
+      ],
+      "embed_opportunities": [
+        "If available, embed the Delhi government\u2019s or Labour Minister Kapil Mishra\u2019s official post announcing Cabinet approval or the February 2027 rollout; it would let readers verify the latest status and any subsequent centre or enrolment details."
+      ]
+    }
+  },
+  {
+    "id": "8cab25f8-36ec-4150-a0c0-348eaa11700d",
+    "headline": "Plano's Shriya Bhat Wins 2027 Marshall Scholarship for Cambridge PhD",
+    "slug": "shriya-bhat-2027-marshall-scholarship-cambridge-harvard",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the stray \u201cBikini Atoll Nuclear Test Site (Marshall Islands)\u201d line; it is unrelated to Bhat and appears to be an accidental caption. Check the Cambridge image caption as well, and identify the image source if it is retained.",
+        "Delete the repeated opening: the first paragraph duplicates the announcement, degree, and research summary in the next paragraphs. A single, concise lead would make the news clearer and reduce repetition.",
+        "Rework \u201cThat work resulted in her being named a Goldwater Scholar\u201d unless the source explicitly establishes that causal link. Attribute the award and publications separately to avoid overstating why she received the scholarship.",
+        "Add a brief, sourced explanation of what the Marshall Scholarship covers and for how long, if those terms are confirmed for the 2027 class; readers currently learn what she will study but not the practical scope of the award."
+      ],
+      "embed_opportunities": [
+        "Embed the Marshall Aid Commemoration Commission\u2019s official announcement or 2027 scholar list, linking directly to Bhat\u2019s profile if available."
+      ]
+    }
+  }
+]

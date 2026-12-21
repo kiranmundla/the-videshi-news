@@ -1,0 +1,257 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "shriya-bhat-2027-marshall-scholarship-cambridge-harvard",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "PLANO'S SHRIYA BHAT WINS 2027 MARSHALL SCHOLARSHIP FOR CAMBRIDGE PHD",
+      "numbers": [
+        2027.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "Bhat is named a 2027 Marshall Scholar for a Cambridge PhD.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Shriya Bhat, an Indian American senior at Harvard from Plano, Texas, has been named a 2027 Marshall Scholar and will pursue a Ph.D. in biological sciences at the University of Cambridge.",
+      "numbers": [
+        2027.0
+      ],
+      "entities": [
+        "Shriya Bhat",
+        "Indian American",
+        "Marshall Scholar"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "All details about Bhat's scholarship and studies are accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "3",
+      "numbers": [
+        3.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Bhat is one of three Harvard students in the 2027 class.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Harvard College students in the 2027 Marshall class \u2014 Bhat is one of them",
+      "numbers": [
+        2027.0
+      ],
+      "entities": [
+        "Harvard College"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "Bhat is confirmed as a Harvard student in the 2027 class.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "2027",
+      "numbers": [
+        2027.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article states Bhat is a 2027 Marshall Scholar.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Marshall Scholar \u2014 will pursue a Ph.D. in biological sciences at the University of Cambridge",
+      "numbers": [],
+      "entities": [
+        "Marshall Scholar"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Bhat's scholarship and study plans are accurately described.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "BADLOCK",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Bhat led the development of BADLOCK at the Broad Institute.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Rapid, low-cost CRISPR diagnostic for bloodstream infections she led development of at the Broad Institute",
+      "numbers": [],
+      "entities": [
+        "Broad Institute"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article details Bhat's work on BADLOCK accurately.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "An Indian American senior at Harvard from Plano, Texas",
+      "numbers": [],
+      "entities": [
+        "Indian American"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Bhat's identity and background are correctly stated.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "A Goldwater Scholar who conducted research at the Broad Institute of MIT and Harvard",
+      "numbers": [],
+      "entities": [
+        "Goldwater Scholar",
+        "Broad Institute"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Bhat is identified as a Goldwater Scholar and her research location is accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "At Cambridge, Bhat will study how machine learning can advance understanding of biological systems, starting with bacteria.",
+      "numbers": [],
+      "entities": [
+        "At Cambridge"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Bhat's study focus at Cambridge is clearly outlined in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Shriya Bhat",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Marshall Scholarship",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "University of Cambridge",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Harvard University",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Broad Institute",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000661,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}
