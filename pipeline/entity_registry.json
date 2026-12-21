@@ -7521,7 +7521,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "mandrem beach, goa, india, bollywood movie.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Anuv Jain Says Independent Music Lets Him Wait for Right Bollywood Project   <div class=\"key-takeaways\"><ul><li>Singer-songwriter Anuv Jain told IANS in Mumbai on November 4 that he has had a few offers from Bollywood and is waiting for the right project, describing himself as \"quite selective.\"</li><li>He credited his independent releases with building the financial and audience foundation that g",
@@ -41509,6 +41511,107 @@
    "resolved_confidence": "medium",
    "resolved_context": "Delhi Police Files FIR Against Sonia Gandhi Over 1980 Electoral Roll Entry   <div class=\"key-takeaways\"><ul>\n<li>Delhi Police registered an FIR against Congress leader Sonia Gandhi on Saturday, hours after a Delhi court directed an investigation into allegations that her name was fraudulently included in the 1980 electoral roll.</li>\n<li>The complaint alleges her name appeared in the New Delhi rol",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Delhi Police Files FIR Against Sonia Gandhi Over 1980 Electoral Roll Entry   <div class=\"key-takeaways\"><ul>\\n<li>Delhi Police registered an FIR against Congress leader Sonia Gandhi on Saturday, hours '; description: UK law reforming the electoral system of England and Wales"
+  },
+  {
+   "name": "Unified Payments Interface",
+   "aliases": [
+    "UPI",
+    "Unified Payments Interface"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q24949969",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "India and Canada Agree to Link UPI With Canada's Payment System INDIA AND CANADA AGREE TO LINK UPI WITH CANADA'S PAYMENT SYSTEM",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: \"India and Canada Agree to Link UPI With Canada's Payment System INDIA AND CANADA AGREE TO LINK UPI WITH CANADA'S PAYMENT SYSTEM\"; description: digital payment system for inter-bank transfer in India"
+  },
+  {
+   "name": "Nikkei 225",
+   "aliases": [
+    "Nikkei",
+    "Nikkei 225",
+    "Nikkei Stock Average",
+    "Nikkei index"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q507338",
+   "p18_file": "Nikkei 225(1970-).svg",
+   "p18_quality": 700,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Asian Stocks Edge Higher as US Inflation Test Looms for a Hawkish Fed ASIAN STOCKS EDGE HIGHER AS US INFLATION TEST LOOMS FOR A HAWKISH FED Asian shares edged higher on Monday, tracking Wall Street's Friday gains, as a US inflation report due this week is likely to underline the risk of higher Federal Reserve rates. Analysts expect core PCE to rise 0.2% in November, lifting the annual rate to 3.4%",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Asian Stocks Edge Higher as US Inflation Test Looms for a Hawkish Fed ASIAN STOCKS EDGE HIGHER AS US INFLATION TEST LOOMS FOR A HAWKISH FED Asian shares edged higher on Monday, tracking Wall Street's \"; description: Japanese stock market index"
+  },
+  {
+   "name": "wax museum",
+   "aliases": [
+    "Wax Museum",
+    "wax museum",
+    "waxworks"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q667018",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Madame Tussauds London Opens K3G at 25 With Six Bollywood Figures Wax Museum of Madame Tussauds, London Wikimedia Commons WaxMuseumMadameTussaudsLondon.JPG",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Madame Tussauds London Opens K3G at 25 With Six Bollywood Figures Wax Museum of Madame Tussauds, London Wikimedia Commons WaxMuseumMadameTussaudsLondon.JPG'; description: museum displaying a collection of wax representations of famous people"
+  },
+  {
+   "name": "Swiggy",
+   "aliases": [
+    "Swiggy"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q65944364",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "₹45,756 in Diwali Sweets: How India Ordered on Swiggy in 2026",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '₹45,756 in Diwali Sweets: How India Ordered on Swiggy in 2026'; description: Indian food delivery app"
+  },
+  {
+   "name": "Annex to the Convention on International Civil Aviation",
+   "aliases": [
+    "ICAO Annex",
+    "Annex to the Convention on International Civil Aviation",
+    "Annex",
+    "Annex to the Chicago Convention",
+    "Annexes to the Convention on International Civil Aviation",
+    "Annexes to the Chicago Convention"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q47399893",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India AI-171 Crash Report Will Be Made Public After Probe Ends   <div class=\"key-takeaways\"><ul><li>The Centre told the Rajya Sabha on Monday, December 21, 2026, that the final investigation report into the Air India Flight AI-171 crash will be made public and published on the AAIB website once the investigation is complete.</li><li>No release date was given. The government said the draft fina",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India AI-171 Crash Report Will Be Made Public After Probe Ends   <div class=\"key-takeaways\"><ul><li>The Centre told the Rajya Sabha on Monday, December 21, 2026, that the final investigation repor'; description: "
   }
  ]
 }
