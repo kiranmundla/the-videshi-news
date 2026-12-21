@@ -1,0 +1,51 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "asian-stocks-edge-higher-us-inflation-test-fed",
+  "name": "asian-stocks-edge-higher-us-inflation-test-fed",
+  "script": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000722
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/output/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "grid": "north-sea-oil-img-0569-ekofisk"
+    }
+  },
+  "stock": {
+    "eligible": true,
+    "reason": "concept entity 'Nikkei' has no identity to photograph",
+    "scenes": 3,
+    "provenance": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/output/stock/provenance.json"
+  },
+  "distinct_images": {
+    "usable": 6,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "extra:north-sea-oil-img-0569-ekofisk",
+      "stock:37899504",
+      "stock:32261878",
+      "stock:30981181"
+    ]
+  },
+  "manifest": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/output/render-manifest.json",
+  "video": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/output/asian-stocks-edge-higher-us-inflation-test-fed.mp4",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/output/tiktok-caption.txt"
+}

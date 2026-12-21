@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "nearly-14000-indian-tech-professionals-returned-us-2026-h1b",
+  "name": "nearly-14000-indian-tech-professionals-returned-us-2026-h1b",
+  "script": "reel-runs/2026-12-21-nearly-14000-indian-tech-professionals-returned-us-2026-h1b/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "hook_line"
+    ],
+    "llm_cost_usd": 0.000738
+  }
+}

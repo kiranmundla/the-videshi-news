@@ -1,0 +1,405 @@
+{
+ "renderer": "reel_renderer_v8.py (Reels v8 \u2014 GPT-benchmark chrome, distinct photo per scene, PRODUCTION 2026-11-11)",
+ "design_system": "GPT-benchmark professional style (masthead + footer chrome, big-stat scenes, credited topical stock for concept/policy stories)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "asian-stocks-edge-higher-us-inflation-test-fed",
+ "article_slug": "asian-stocks-edge-higher-us-inflation-test-fed",
+ "article_id": "a1e8b321-3b08-4e20-ae98-740f7406204b",
+ "category": "Markets Finance",
+ "video": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/output/asian-stocks-edge-higher-us-inflation-test-fed.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-242746,resizemode-75,msid-136907602/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains.jpg",
+  "local_path": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/output/hero.jpg",
+  "width": 1200,
+  "height": 900,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "yunet (score 0.85)",
+  "has_face": true,
+  "box_source": [
+   749,
+   347,
+   84,
+   109
+  ],
+  "box_bg": [
+   619,
+   571,
+   56,
+   73
+  ],
+  "chin_bg": 644,
+  "anchor": [
+   0.5,
+   0.5
+  ]
+ },
+ "composition": {
+  "model": "per-scene distinct photo (never re-cropped), full-bleed cover or face-demoted backdrop, benchmark chrome baked into every background, xfade joins over the global Ken Burns phase",
+  "distinct_images": 6,
+  "footer_source": "Source: Reuters \u2022 21 DEC 2026",
+  "footer_credit": "Stock imagery: Pexels"
+ },
+ "grade": {
+  "mode": "native-resolution (v7 grade)"
+ },
+ "safe_zone": {
+  "x": [
+   80,
+   940
+  ],
+  "y": [
+   126,
+   1420
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 1001,
+   "zone_h": 419,
+   "scale": 1.0,
+   "content_h": 419,
+   "block_top": 1001,
+   "block_bottom": 1420,
+   "text_bbox": [
+    80,
+    1001,
+    940,
+    1420
+   ],
+   "texts": [
+    "Markets Finance",
+    "ASIAN STOCKS EDGE HIGHER AS US INFLATION TEST LOOMS FOR A HAWKISH FED"
+   ],
+   "v8": {
+    "image_source": "hero",
+    "image_kind": "hero",
+    "track": "backdrop-demoted",
+    "photo_px": [
+     1200,
+     900
+    ],
+    "placement": {
+     "mode": "backdrop-demoted",
+     "x": 160,
+     "y": 340,
+     "w": 760,
+     "h": 600,
+     "scale": 0.6666666666666666,
+     "window": [
+      60,
+      0,
+      1200,
+      900
+     ]
+    },
+    "provenance": {
+     "route": "article hero"
+    },
+    "kicker": "TOP STORY"
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 1074,
+   "zone_h": 346,
+   "scale": 1.0,
+   "content_h": 346,
+   "block_top": 1074,
+   "block_bottom": 1420,
+   "text_bbox": [
+    80,
+    1074,
+    940,
+    1420
+   ],
+   "texts": [
+    "What Happened",
+    "Asian shares edged higher on Monday, tracking Wall Street's Friday gains, as a US inflation report due this week is likely to underline the risk of higher Federal Reserve rates."
+   ],
+   "v8": {
+    "image_source": "inline:1",
+    "image_kind": "inline",
+    "track": "backdrop-demoted",
+    "photo_px": [
+     2048,
+     1198
+    ],
+    "placement": {
+     "mode": "backdrop-demoted",
+     "x": 160,
+     "y": 340,
+     "w": 760,
+     "h": 600,
+     "scale": 0.5009887936717206,
+     "window": [
+      108,
+      0,
+      1625,
+      1197
+     ]
+    },
+    "provenance": {
+     "route": "article inline"
+    },
+    "kicker": "WHAT'S NEW"
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 826,
+   "zone_h": 594,
+   "scale": 1.0,
+   "content_h": 594,
+   "block_top": 826,
+   "block_bottom": 1420,
+   "text_bbox": [
+    80,
+    826,
+    940,
+    1420
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "83%",
+    "Chance markets imply the Fed hikes again at its January 27 meeting"
+   ],
+   "v8": {
+    "image_source": "extra:north-sea-oil-img-0569-ekofisk",
+    "image_kind": "extra",
+    "track": "cover",
+    "photo_px": [
+     1260,
+     3693
+    ],
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.8571428571428571,
+     "window": [
+      0,
+      770,
+      1260,
+      3010
+     ]
+    },
+    "provenance": {
+     "subject": "North Sea Oil from the Norwegian continental shelf. This oil is from the Ekofisk field. API value = 36.0. Viscosity at 50 degrees Celsius = 25.0 c/p.",
+     "route": "identity \u2014 Wikidata P18 (Q1270246)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:North_Sea_Oil_IMG_0569_Ekofisk.JPG",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/North_Sea_Oil_IMG_0569_Ekofisk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 3.0",
+     "artist": "Bjoertvedt"
+    },
+    "kicker": "BY THE NUMBERS"
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 681,
+   "zone_h": 739,
+   "scale": 1.0,
+   "content_h": 739,
+   "block_top": 681,
+   "block_bottom": 1420,
+   "text_bbox": [
+    80,
+    681,
+    940,
+    1420
+   ],
+   "texts": [
+    "By The Numbers",
+    "1.5%",
+    "Japan's Nikkei rose on Monday",
+    "3.4%",
+    "Annual core PCE rate analysts expect for November",
+    "$90.77",
+    "Brent crude a barrel, up 0.8%"
+   ],
+   "v8": {
+    "image_source": "stock:37899504",
+    "image_kind": "stock",
+    "track": "cover",
+    "photo_px": [
+     7533,
+     5022
+    ],
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.38243626062322944,
+     "window": [
+      3669,
+      0,
+      6493,
+      5022
+     ]
+    },
+    "provenance": {
+     "route": "stock \u2014 Pexels topical scenes, per-beat matched (reels only, 2026-11-11)",
+     "pexels_id": 37899504,
+     "size": [
+      7533,
+      5022
+     ],
+     "query": "taj mahal india travel",
+     "beat": "grid",
+     "page": "https://www.pexels.com/photo/majestic-view-of-the-taj-mahal-in-agra-37899504/",
+     "photographer": "Mahmut Y\u0131lmaz",
+     "license": "Pexels License (free use); credited in the reel footer"
+    },
+    "kicker": "BY THE NUMBERS"
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 1194,
+   "zone_h": 226,
+   "scale": 1.0,
+   "content_h": 226,
+   "block_top": 1194,
+   "block_bottom": 1420,
+   "text_bbox": [
+    80,
+    1194,
+    940,
+    1420
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Markets are fully priced for a further 25 basis points by June",
+    "Gold gained 0.5% to $3,675 an ounce"
+   ],
+   "v8": {
+    "image_source": "stock:32261878",
+    "image_kind": "stock",
+    "track": "cover",
+    "photo_px": [
+     6720,
+     4480
+    ],
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.42857142857142855,
+     "window": [
+      2126,
+      0,
+      4646,
+      4480
+     ]
+    },
+    "provenance": {
+     "route": "stock \u2014 Pexels topical scenes, per-beat matched (reels only, 2026-11-11)",
+     "pexels_id": 32261878,
+     "size": [
+      6720,
+      4480
+     ],
+     "query": "taj mahal india travel",
+     "beat": "diaspora",
+     "page": "https://www.pexels.com/photo/taj-mahal-under-clear-skies-agra-india-32261878/",
+     "photographer": "urtimud.89",
+     "license": "Pexels License (free use); credited in the reel footer"
+    },
+    "kicker": "WHAT IT MEANS FOR YOU"
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 932,
+   "zone_h": 488,
+   "scale": 1.0,
+   "content_h": 488,
+   "block_top": 932,
+   "block_bottom": 1420,
+   "text_bbox": [
+    80,
+    932,
+    940,
+    1420
+   ],
+   "texts": [
+    "The Takeaway",
+    "Analysts expect core PCE to rise 0.2% in November, lifting the annual rate to 3.4%, further from the Federal Reserve's 2% target.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v8": {
+    "image_source": "stock:30981181",
+    "image_kind": "stock",
+    "track": "cover",
+    "photo_px": [
+     6240,
+     4160
+    ],
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.46153846153846156,
+     "window": [
+      2243,
+      0,
+      4583,
+      4160
+     ]
+    },
+    "provenance": {
+     "route": "stock \u2014 Pexels topical scenes, per-beat matched (reels only, 2026-11-11)",
+     "pexels_id": 30981181,
+     "size": [
+      6240,
+      4160
+     ],
+     "query": "traveler with suitcase airport",
+     "beat": "payoff",
+     "page": "https://www.pexels.com/photo/traveler-with-luggage-in-airport-corridor-30981181/",
+     "photographer": "Jake Ryan",
+     "license": "Pexels License (free use); credited in the reel footer"
+    },
+    "kicker": "THE TAKEAWAY"
+   }
+  }
+ },
+ "music": {
+  "path": "music/pixabay-breaking-full.mp3",
+  "treatment": "bed: atrim 35s + fades (v6/v7 produce recipe)"
+ },
+ "render_seconds": 274.2,
+ "mp4_bytes": 19816954
+}

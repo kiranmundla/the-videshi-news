@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2430c873-7bb6-4344-a39c-b6ffd97e0f05",
+    "headline": "Ravi Shastri Calls for Stricter IPL Rules After Overseas Player Pullouts",
+    "slug": "ravi-shastri-stricter-ipl-rules-overseas-pullouts",
+    "category": "sports",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 3,
+      "suggestions": [
+        "Resolve the contradictory Marsh figures before publication: the article calls the reported $8.4 million deal three years, then says $2.8 million a year, but compares the full $8.4 million with a $1.8 million squad purse and later says it is 11 times Babar Azam and Shaheen Afridi\u2019s earnings. Specify the currency, period and source for each comparison, and distinguish Shastri\u2019s claims from independently verified figures.",
+        "Verify the central withdrawal and legal-action claims with dates and named sources. The article says Punjab Kings have decided to sue Marco Jansen and that the BCCI is considering a permanent ban, but gives no direct club or board confirmation, policy details, or response from Jansen and the other players. Attribute these as reported claims if they cannot be confirmed.",
+        "Remove the stray image-caption text embedded in the story (\u201cDistribution of HBL PSL Hamaray Heroes Award 2022\u2026\u201d and \u201cThe second semifinal of the 2008 IPL\u2026\u201d), and delete the repeated media-rights paragraph. These appear to be publishing artifacts and interrupt the story.",
+        "Tighten the structure by removing the duplicated opening summary and clarifying the timeline: identify which players withdrew, when they withdrew, whether they were retained or auctioned, and when the PSL deals were reported. This would let readers assess the distinction Shastri makes between pre-auction exits and post-retention withdrawals."
+      ],
+      "embed_opportunities": [
+        "Embed Shastri\u2019s original Times of India interview or a verified clip of the relevant remarks; it would let readers check the quotes and context directly."
+      ]
+    }
+  },
+  {
+    "id": "71987db3-f784-4c5b-b34f-dfc8666b6154",
+    "headline": "Comedian Pravit Arora Apologises After Interrupting Bharatanatyam Recital in Ben",
+    "slug": "pravit-arora-apologises-interrupting-bharatanatyam-bengaluru",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the timeline: the article says the recital began about 15 minutes late and was due to finish at 8:45 p.m., but Arora says he called at 9:20 p.m. and was told it would continue another 15\u201320 minutes. State when he actually went on stage and distinguish the scheduled end time from the curator\u2019s reported estimate.",
+        "Make the sourcing transparent. The body relies on NDTV, Indulge Express and Deccan Herald, but the source line names only The Daily Jagran. Add the relevant links or accurately list the sources, and attribute the viral video and online reactions to identifiable posts or reporting.",
+        "Add the date and auditorium name, if confirmed. Those details would help readers identify the incident and assess the competing accounts; if they remain unverified, say so.",
+        "Trim the repeated opening: the first paragraph and the next paragraph both recap the interruption and apology. Use the space for the unresolved schedule details or a clearer account of who booked the venue and set the timing."
+      ],
+      "embed_opportunities": [
+        "Embed Arora\u2019s Instagram apology video, clearly labelled as his account of the scheduling dispute."
+      ]
+    }
+  },
+  {
+    "id": "273a830e-77f0-46b5-bb9a-9777c7f30a0b",
+    "headline": "\"We Want Answers, Not Food\": Chinakuri Miners' Families Clash With Police in Asa",
+    "slug": "chinakuri-mine-blast-families-clash-police-asansol",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Rework the headline or add the exact source for \u201cWe Want Answers, Not Food.\u201d The body quotes a relative saying \u201cWe don't want compensation. We want information,\u201d but does not mention food, so the headline currently implies a quote or incident that the article does not substantiate.",
+        "Remove the repeated opening: the first paragraph and the next paragraph both describe families clashing with police and demanding information. Use the space to clarify the sequence of the protest and rescue update.",
+        "Make the casualty count explicit and consistent throughout: distinguish the 36 bodies recovered, six more bodies located but still underground, and 20 additional workers feared trapped. State that these figures are as of the dated 8:30 a.m. bulletin, rather than leaving readers to reconcile them across paragraphs.",
+        "Clarify the timing of the handover: the article says it was set to begin Monday afternoon, while the later paragraph says hospitals were still completing identity-document and death-certificate formalities. Specify whether any bodies had actually been handed over by publication time."
+      ],
+      "embed_opportunities": [
+        "If available, embed Eastern Coalfields Ltd's December 21 rescue-operation bulletin or official briefing that gives the 8:30 a.m. recovery figures and explains the waterlogging and pump-restoration status."
+      ]
+    }
+  },
+  {
+    "id": "0e30ce22-8c41-4836-b63a-db17054542fd",
+    "headline": "Hail Mary \u2013 Kunchacko Boban, Suraj Venjaramoodu Trailer Out",
+    "slug": "hail-mary-kunchacko-boban-suraj-venjaramoodu-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the release information: attribute the December 24 Netflix India premiere date to a source, since the cited YouTube channel appears to support the trailer announcement but not necessarily the streaming details.",
+        "Fix the film-information section: \u201cMovie Type\u201d currently contains a date, and the director and cast details need clearer labels and complete attribution.",
+        "Remove the repeated trailer announcement and tighten the copy; the December 21 release date is stated twice.",
+        "Verify the film title and synopsis wording against the official trailer or a production source."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

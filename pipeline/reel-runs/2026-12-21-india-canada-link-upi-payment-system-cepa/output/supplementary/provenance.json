@@ -1,0 +1,143 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "india-canada-link-upi-payment-system-cepa",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "UPI",
+    "Canada",
+    "Piyush Goyal",
+    "Mark Carney",
+    "CEPA",
+    "NPCI"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "outlet: 'UPI' is a news outlet \u2014 outlets are sources, never picture subjects; never queried"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'CEPA' named 'cephalexin', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:NASA astronaut Scott Kelly took this aurora image over Canada on Jan. 21, 2016 01.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q16)",
+      "verdict": "USED (news)",
+      "reason": "4928x3280, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2016-09 Rue Price Chicoutimi 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q16)",
+      "verdict": "USED (hero)",
+      "reason": "5836x3891, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Piyush Goyal (cropped).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q7199798)",
+      "verdict": "rejected",
+      "reason": "resolution: 622x865 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:3rd EU-India Trade and Technology Council (TTC) Ministerial meeting (P-070263-00-42).jpg",
+      "route": "identity \u2014 depicts (P180=Q7199798)",
+      "verdict": "accepted",
+      "reason": "6000x4000, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:G20 Summit, Gurugram 2023 - Piyush Goyal (Union Minister, India).jpg",
+      "route": "identity \u2014 depicts (P180=Q7199798)",
+      "verdict": "USED (grid)",
+      "reason": "6720x4480, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Mark Carney Argentina v Spain 19 July 2026-303 (3x4 close up cropped).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q192533)",
+      "verdict": "accepted",
+      "reason": "1998x2664, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2017 G20 Family picture (02).jpg",
+      "route": "identity \u2014 depicts (P180=Q192533)",
+      "verdict": "accepted",
+      "reason": "4420x2137, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "nasa-astronaut-scott-kelly-took-this-aurora",
+      "path": "nasa-astronaut-scott-kelly-took-this-aurora.jpg",
+      "size": [
+        4928,
+        3280
+      ],
+      "role": "establishing",
+      "subject": "NASA astronaut Scott Kelly took this aurora image over Canada on Jan. 21, 2016",
+      "route": "identity \u2014 Wikidata P18 (Q16)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Scott_Kelly_took_this_aurora_image_over_Canada_on_Jan._21,_2016_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/NASA_astronaut_Scott_Kelly_took_this_aurora_image_over_Canada_on_Jan._21%2C_2016_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "NASA",
+      "entity": "Canada",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Canada",
+        "CA",
+        "CAN"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "2016-09-rue-price-chicoutimi-02",
+      "path": "2016-09-rue-price-chicoutimi-02.jpg",
+      "size": [
+        5836,
+        3891
+      ],
+      "role": "establishing",
+      "subject": "Price road in Chicoutimi , Quebec, Canada.",
+      "route": "identity \u2014 depicts (P180=Q16)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2016-09_Rue_Price_Chicoutimi_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/2016-09_Rue_Price_Chicoutimi_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "0x010C",
+      "entity": "Canada",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Canada",
+        "CA",
+        "CAN"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "g20-summit-gurugram-2023-piyush-goyal-union",
+      "path": "g20-summit-gurugram-2023-piyush-goyal-union.jpg",
+      "size": [
+        6720,
+        4480
+      ],
+      "role": "establishing",
+      "subject": "Piyush Goyal at the Startup20 Summit in Gurugram, India, 2023.",
+      "route": "identity \u2014 depicts (P180=Q7199798)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:G20_Summit,_Gurugram_2023_-_Piyush_Goyal_(Union_Minister,_India).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/G20_Summit%2C_Gurugram_2023_-_Piyush_Goyal_%28Union_Minister%2C_India%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Shariquejamalworld",
+      "entity": "Piyush Goyal",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Piyush Goyal",
+        "Piyush Vedprakash Goyal"
+      ]
+    }
+  ]
+}

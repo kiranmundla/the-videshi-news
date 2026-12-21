@@ -1525,5 +1525,18 @@
     "factcheck_verdict": "pass",
     "qa_score": 9.5,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "QsVU661Mpqo",
+    "article_slug": "asian-stocks-edge-higher-us-inflation-test-fed",
+    "article_id": "a1e8b321-3b08-4e20-ae98-740f7406204b",
+    "title": "Asian Stocks Edge Higher as US Inflation Test Looms for a Hawkish Fed #Shorts #Markets",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T11:17:21.074348+00:00",
+    "video_path": "reel-runs/2026-12-21-asian-stocks-edge-higher-us-inflation-test-fed/output/asian-stocks-edge-higher-us-inflation-test-fed.mp4",
+    "video_sha256": "63a4b1d852aebf4d7de2606de1ae1cadcb93e418cc96c04b7f7074ac4bea74b6",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]

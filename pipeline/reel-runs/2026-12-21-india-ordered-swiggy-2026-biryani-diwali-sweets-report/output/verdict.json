@@ -1,0 +1,42 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "india-ordered-swiggy-2026-biryani-diwali-sweets-report",
+  "name": "india-ordered-swiggy-2026-biryani-diwali-sweets-report",
+  "script": "reel-runs/2026-12-21-india-ordered-swiggy-2026-biryani-diwali-sweets-report/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.0008
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-21-india-ordered-swiggy-2026-biryani-diwali-sweets-report/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "diwali-india-2019-01",
+      "hero": "crackers-at-diwali-in-guntur",
+      "grid": "india-habitat-centre-delhi"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (India Swiggy'd) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:diwali-india-2019-01",
+      "extra:crackers-at-diwali-in-guntur",
+      "extra:india-habitat-centre-delhi"
+    ]
+  },
+  "detail": "only 4 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

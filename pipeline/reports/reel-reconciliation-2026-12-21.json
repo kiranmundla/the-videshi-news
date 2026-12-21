@@ -1,11 +1,11 @@
 {
   "counts": {
-    "channel_videos": 301,
-    "db_rows": 234,
-    "db_rows_with_yt_id": 204,
+    "channel_videos": 302,
+    "db_rows": 235,
+    "db_rows_with_yt_id": 205,
     "legacy_log_entries": 205,
-    "publish_log_entries": 116,
-    "in_sync": 183,
+    "publish_log_entries": 117,
+    "in_sync": 184,
     "unknown_legacy_logged": 101,
     "unknown_no_record": 17,
     "ghost_db_rows": 16,
@@ -1294,6 +1294,13 @@
       "privacy": "public",
       "video_id": "5t0gwzk-3fY",
       "record": "prebuilt_reels:a840bc1a-5aab-4d48-8b98-9178b3f85020"
+    },
+    {
+      "title": "Asian Stocks Edge Higher as US Inflation Test Looms for a Hawkish Fed #Shorts #Markets",
+      "published_at": "2026-12-21T11:17:49Z",
+      "privacy": "public",
+      "video_id": "QsVU661Mpqo",
+      "record": "prebuilt_reels:01afc2a3-c2c7-42a9-ae81-708272a218cc"
     }
   ],
   "unknown_legacy_logged": [
@@ -4303,5 +4310,5 @@
     }
   ],
   "phase2_uploads_now_public": [],
-  "generated_at": "2026-12-21T05:19:19+00:00"
+  "generated_at": "2026-12-21T17:11:48+00:00"
 }

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "f34f1b45-844a-461e-8216-75c4bb891ec2",
+    "headline": "\u20b945,756 in Diwali Sweets: How India Ordered on Swiggy in 2026",
+    "slug": "india-ordered-swiggy-2026-biryani-diwali-sweets-report",
+    "category": "food",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Biryani was the most-ordered dish on Swiggy in 2026, with 106.8 million orders b\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Make the time period explicit in the headline and opening: the figures cover orders only through November 15, not the full year. For example: \u201cSwiggy\u2019s 2026 Order Data Through Nov. 15: \u20b945,756 Diwali Sweets Bill, 106.8 Million Biryanis.\u201d",
+        "Link to Swiggy\u2019s original report and identify when it was released. The article relies almost entirely on company-reported figures, and the final reference to BW Disrupt does not make clear which claims it independently reported.",
+        "Clarify that \u20b93,00,500 is a single Dineout meal spend and \u20b945,756 is a food-delivery order; the current \u201clargest transactions\u201d framing could leave readers unsure how these records were defined or compared.",
+        "Trim the repeated biryani summary and the concluding interpretation, which restate earlier figures and delay the report\u2019s scope and key findings. Also remove the unsupported reader-audience aside so the article stays focused on the data."
+      ],
+      "embed_opportunities": [
+        "Embed Swiggy\u2019s official \u201cHow India Swiggy\u2019d 2026\u201d report or its official announcement post, linking readers directly to the source data."
+      ]
+    }
+  },
+  {
+    "id": "94fb5278-12ee-4f14-99e8-edc1578cc8f3",
+    "headline": "Madame Tussauds London Opens K3G at 25 With Six Bollywood Figures",
+    "slug": "madame-tussauds-london-k3g-at-25-six-bollywood-figures",
+    "category": "travel",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the stray image-caption text (\u201cA group of movie producers\u2026\u201d) and the repeated, cut-off paragraph beginning \u201cThe official page records\u2026\u201d; both interrupt the article and make it look unfinished.",
+        "Make the visit details more precise: give the stated end date for the 12-month run, and verify the \u00a327 online/\u00a339 walk-up prices against Madame Tussauds\u2019 own booking page. If those prices come from London x London, label them clearly as third-party figures and include when they were checked.",
+        "Tighten attribution throughout. Replace vague references such as \u201cthe announcement\u201d and \u201cthe official page\u201d with links or clear source names, especially for the launch details, filming locations and box-office claims; check the quoted remarks against the original source."
+      ],
+      "embed_opportunities": [
+        "Embed Madame Tussauds London\u2019s official launch post or video showing Karan Johar unveiling the experience and the six figures together."
+      ]
+    }
+  },
+  {
+    "id": "f3ad8e8b-2ea8-4e6b-bf09-8c64611a71fc",
+    "headline": "Nearly 14,000 Indian Tech Professionals Returned From US in 2026, Recruiters Est",
+    "slug": "nearly-14000-indian-tech-professionals-returned-us-2026-h1b",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Remove the duplicated opening and repair the broken fragment beginning \u201cEastern on September 21, 2025\u2026\u201d; it interrupts the article and repeats the lead\u2019s estimate. The fragment also appears to be an incomplete or misplaced quotation, so verify its source and restore the missing context or delete it.",
+        "Reconcile the legal-status explanation. The article says the court vacated the implementing guidance and the First Circuit denied a stay, but later calls the payment \u201clive litigation\u201d and says the next step will decide whether it returns. State plainly what is currently in force, what was vacated, and what the administration\u2019s September 2027 extension refers to; link each claim to the relevant order or official notice.",
+        "Tighten broad claims about who is affected. \u201cIt changes nothing for visa holders\u201d overstates the narrower point that the payment does not apply to specified renewals, extensions and granted status changes. Replace it with that precise qualification, and distinguish the 50\u201360% estimate for returns attributed jointly to restrictions and layoffs from any claim about the payment\u2019s specific effect.",
+        "Clarify the salary comparison: identify the source and basis for the US and India figures, and say whether they are annual salaries for comparable roles. As written, readers cannot tell how the $105,000 US figure relates to the Rs 19\u201330 lakh India range or the \u201ctop 1 per cent\u201d qualification."
+      ],
+      "embed_opportunities": [
+        "Consider embedding an official USCIS post or video explaining which H-1B petitions are subject to the $100,000 payment, alongside the linked USCIS FAQ. It would help readers verify the article\u2019s central policy distinction."
+      ]
+    }
+  },
+  {
+    "id": "248154ef-98c8-4f73-bbdb-5ef3cb550250",
+    "headline": "Air India AI-171 Crash Report Will Be Made Public After Probe Ends",
+    "slug": "air-india-ai171-crash-report-public-after-probe",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the casualty breakdown with an authoritative source. The article says 229 passengers and 12 crew died; verify those figures against the AAIB or another primary record and distinguish people aboard from people on the ground.",
+        "Clarify that the Solicitor General\u2019s \u201ctwo to three weeks\u201d refers to submitting the report to the Supreme Court, not to public release. The article\u2019s current account could leave readers thinking a public release is imminent, despite the government giving no publication date.",
+        "Link directly to the Rajya Sabha written reply and the Supreme Court order or hearing record. These primary documents would let readers check the government\u2019s stated publication process and the Court\u2019s directions, rather than relying mainly on secondhand reports.",
+        "Remove the repeated opening summary and clean up the stray spaces before punctuation and the duplicated \u201cRead its coverage\u201d prompt; the article currently repeats key points and reads partly like an unfinished link draft."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

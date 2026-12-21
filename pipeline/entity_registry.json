@@ -41612,6 +41612,168 @@
    "resolved_confidence": "low",
    "resolved_context": "Air India AI-171 Crash Report Will Be Made Public After Probe Ends   <div class=\"key-takeaways\"><ul><li>The Centre told the Rajya Sabha on Monday, December 21, 2026, that the final investigation report into the Air India Flight AI-171 crash will be made public and published on the AAIB website once the investigation is complete.</li><li>No release date was given. The government said the draft fina",
    "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India AI-171 Crash Report Will Be Made Public After Probe Ends   <div class=\"key-takeaways\"><ul><li>The Centre told the Rajya Sabha on Monday, December 21, 2026, that the final investigation repor'; description: "
+  },
+  {
+   "name": "TeamLease",
+   "aliases": [
+    "TeamLease"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q123190817",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Nearly 14,000 Indian Tech Professionals Returned From US in 2026, Recruiters Estimate   TeamLease estimates 13,000–14,000 Indian tech professionals returned from the US through December 2026; this is not an official count.   \n An estimated 13,000-14,000 Indian technology professionals moved back from the US to India through December 2026, according to TeamLease Digital data reported on December 20",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Nearly 14,000 Indian Tech Professionals Returned From US in 2026, Recruiters Estimate   TeamLease estimates 13,000–14,000 Indian tech professionals returned from the US through December 2026; this is '; description: human resource company in India"
+  },
+  {
+   "name": "family",
+   "aliases": [
+    "Families",
+    "family",
+    "families",
+    "a family"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q8436",
+   "p18_file": "Inupiat Family from Noatak, Alaska, 1929, Edward S. Curtis (restored).jpg",
+   "p18_quality": 3751,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "\"We Want Answers, Not Food\": Chinakuri Miners' Families Clash With Police in Asansol",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '\"We Want Answers, Not Food\": Chinakuri Miners\\' Families Clash With Police in Asansol'; description: group of people affiliated by consanguinity, law, affinity, or co-residence"
+  },
+  {
+   "name": "Asansol",
+   "aliases": [
+    "Asansol"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q202139",
+   "p18_file": "Asansol skyline.jpg",
+   "p18_quality": 300,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "\"We Want Answers, Not Food\": Chinakuri Miners' Families Clash With Police in Asansol",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: '\"We Want Answers, Not Food\": Chinakuri Miners\\' Families Clash With Police in Asansol'; description: City in West Bengal, India"
+  },
+  {
+   "name": "Bharatanatyam",
+   "aliases": [
+    "Bharatanatyam",
+    "Bharata Natyam",
+    "Bharathanatyam",
+    "Bharathanatiyam",
+    "Bharat Natyam",
+    "Sadir"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q334156",
+   "p18_file": "Bharata Natyam Performance DS.jpg",
+   "p18_quality": 1500,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Comedian Pravit Arora Apologises After Interrupting Bharatanatyam Recital in Bengaluru",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Comedian Pravit Arora Apologises After Interrupting Bharatanatyam Recital in Bengaluru'; description: Indian classical dance"
+  },
+  {
+   "name": "Ravi Shastri",
+   "aliases": [
+    "Ravi Shastri",
+    "Ravi Sastry",
+    "Ravi Shastry",
+    "Ravi Sastri",
+    "Ravishankar Jayadritha Shastri"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3518502",
+   "p18_file": "Ravi Shastri (1).jpg",
+   "p18_quality": 460,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ravi Shastri Calls for Stricter IPL Rules After Overseas Player Pullouts",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ravi Shastri Calls for Stricter IPL Rules After Overseas Player Pullouts'; description: Indian cricket coach, former player and commentator"
+  },
+  {
+   "name": "Pakistan Super League",
+   "aliases": [
+    "Pakistan Super League",
+    "PSL",
+    "PSL Twenty20",
+    "PSL T20",
+    "Pakistan Super League T20"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3267414",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "hbl psl hamaray heroes award 2022.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ravi Shastri Calls for Stricter IPL Rules After Overseas Player Pullouts   <div class=\"key-takeaways\"><ul><li>Former India captain and coach Ravi Shastri has called for stricter IPL regulations — tougher exit clauses, financial penalties, mandatory notice periods and compensation tied to contract value — after a series of overseas players pulled out of IPL commitments to sign Pakistan Super League",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ravi Shastri Calls for Stricter IPL Rules After Overseas Player Pullouts   <div class=\"key-takeaways\"><ul><li>Former India captain and coach Ravi Shastri has called for stricter IPL regulations — toug'; description: professional Twenty20 cricket league in Pakistan, contested between six franchises comprising cricketers from Pakistan and around the world"
+  },
+  {
+   "name": "biryani",
+   "aliases": [
+    "biryani"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q271555",
+   "p18_file": "Biryani Home.jpg",
+   "p18_quality": 1600,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "₹45,756 in Diwali Sweets: How India Ordered on Swiggy in 2026 INDIA ORDERED 106.8 MILLION BIRYANIS Swiggy's annual How India Swiggy'd 2026 report counted more than 106.8 million biryanis ordered between January 1 and November 15, keeping biryani the platform's most-ordered dish. Everyday staples held the top spots by volume, while growth came from newer items such as Dubai chocolate and matcha. Bi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"₹45,756 in Diwali Sweets: How India Ordered on Swiggy in 2026 INDIA ORDERED 106.8 MILLION BIRYANIS Swiggy's annual How India Swiggy'd 2026 report counted more than 106.8 million biryanis ordered betwe\"; description: rice dish from the Indian subcontinent"
+  },
+  {
+   "name": "Dubai chocolate",
+   "aliases": [
+    "Dubai chocolate"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q130571534",
+   "p18_file": "Dubai chocolate on a plate 02.jpg",
+   "p18_quality": 4624,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "₹45,756 in Diwali Sweets: How India Ordered on Swiggy in 2026 INDIA ORDERED 106.8 MILLION BIRYANIS Swiggy's annual How India Swiggy'd 2026 report counted more than 106.8 million biryanis ordered between January 1 and November 15, keeping biryani the platform's most-ordered dish. Everyday staples held the top spots by volume, while growth came from newer items such as Dubai chocolate and matcha. Bi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"₹45,756 in Diwali Sweets: How India Ordered on Swiggy in 2026 INDIA ORDERED 106.8 MILLION BIRYANIS Swiggy's annual How India Swiggy'd 2026 report counted more than 106.8 million biryanis ordered betwe\"; description: chocolate tablet filled with battered dough and pistachio"
   }
  ]
 }

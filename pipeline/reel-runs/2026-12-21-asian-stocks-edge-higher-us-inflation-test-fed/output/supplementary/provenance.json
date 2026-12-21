@@ -1,0 +1,151 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "asian-stocks-edge-higher-us-inflation-test-fed",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Nikkei",
+    "Kospi",
+    "Federal Reserve",
+    "MSCI",
+    "Brent crude",
+    "Asian"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Nikkei' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Kospi' named 'Cospicua', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'MSCI' named 'MSCI Merval', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Asian' named 'Asia', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 04.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 05.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 06.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen, David Romer 07.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester, Janet Yellen 03.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester 01.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Janet Yellen 22.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "blocklist: this file is on the entity's corpus blocklist \u2014 proven wrong for 'Federal Reserve' in a prior run"
+    },
+    {
+      "candidate": "File:ASSA 2026 - Janet Yellen 23.jpg",
+      "route": "identity \u2014 depicts (P180=Q53536)",
+      "verdict": "rejected",
+      "reason": "blocklist: this file is on the entity's corpus blocklist \u2014 proven wrong for 'Federal Reserve' in a prior run"
+    },
+    {
+      "candidate": "File:North Sea Oil IMG 0569 Ekofisk.JPG",
+      "route": "identity \u2014 Wikidata P18 (Q1270246)",
+      "verdict": "USED (grid)",
+      "reason": "1260x3693, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Oil prices.webp",
+      "route": "identity \u2014 depicts (P180=Q1270246)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/webp)"
+    },
+    {
+      "candidate": "File:Ropa-brent-hormuz-2026.png",
+      "route": "identity \u2014 depicts (P180=Q1270246)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Ropa-brent-wti-cena.png",
+      "route": "identity \u2014 depicts (P180=Q1270246)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "grid",
+      "label": "north-sea-oil-img-0569-ekofisk",
+      "path": "north-sea-oil-img-0569-ekofisk.jpg",
+      "size": [
+        1260,
+        3693
+      ],
+      "role": "establishing",
+      "subject": "North Sea Oil from the Norwegian continental shelf. This oil is from the Ekofisk field. API value = 36.0. Viscosity at 50 degrees Celsius = 25.0 c/p.",
+      "route": "identity \u2014 Wikidata P18 (Q1270246)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:North_Sea_Oil_IMG_0569_Ekofisk.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/North_Sea_Oil_IMG_0569_Ekofisk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Bjoertvedt",
+      "entity": "Brent crude",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Brent crude",
+        "Brent Crude"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "india-canada-link-upi-payment-system-cepa",
+  "name": "india-canada-link-upi-payment-system-cepa",
+  "script": "reel-runs/2026-12-21-india-canada-link-upi-payment-system-cepa/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000712
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-21-india-canada-link-upi-payment-system-cepa/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "nasa-astronaut-scott-kelly-took-this-aurora",
+      "hero": "2016-09-rue-price-chicoutimi-02",
+      "grid": "g20-summit-gurugram-2023-piyush-goyal-union"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Piyush Goyal, Mark Carney) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:nasa-astronaut-scott-kelly-took-this-aurora",
+      "extra:2016-09-rue-price-chicoutimi-02",
+      "extra:g20-summit-gurugram-2023-piyush-goyal-union"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Piyush Goyal",
+      "Mark Carney"
+    ],
+    "reason": "v8 distinct-image hold: 4 distinct usable images for 6 scenes",
+    "result": "v7 render failed: Inter cannot fit 'CANADIAN FOREIGN DIRECT INVESTMENT CANADA HAS COMMITTED IN INDIA OVER 15 YEARS UNDER THE AGREEMENT'"
+  },
+  "detail": "only 4 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

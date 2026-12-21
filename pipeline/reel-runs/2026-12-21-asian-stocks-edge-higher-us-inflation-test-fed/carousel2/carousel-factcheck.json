@@ -1,0 +1,148 @@
+{
+  "quote_present": false,
+  "verbatim_quote": null,
+  "speaker_grounded": null,
+  "role_grounded": null,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "asian-stocks-edge-higher-us-inflation-test-fed",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "Asian Stocks Edge Higher as US Inflation Test Looms for a Hawkish Fed",
+        "numbers": [],
+        "entities": [
+          "Asian Stocks Edge Higher",
+          "US Inflation Test Looms",
+          "Hawkish Fed"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article discusses Asian stocks rising amid inflation concerns.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "The Nikkei rose 1.5% and the Kospi 1.0% following Wall Street's gains, but Wednesday's core PCE reading \u2014 expected at 3.4% annually \u2014 could reinforce expectations of a January Fed rate hike.",
+        "numbers": [
+          1.0,
+          1.5,
+          3.4
+        ],
+        "entities": [
+          "Wall Street's",
+          "January Fed"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Both stock increases and core PCE expectations are mentioned in the article.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "Japan's Nikkei rose 1.5% and South Korean stocks increased 1.0%",
+        "numbers": [
+          1.0,
+          1.5
+        ],
+        "entities": [
+          "Japan's Nikkei",
+          "South Korean"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states the Nikkei rose 1.5% and Kospi gained 1.0%.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "Markets imply an 83% chance the Fed hikes again at its January 27 meeting and are fully priced for a further 25 basis points by June",
+        "numbers": [
+          25.0,
+          27.0,
+          83.0
+        ],
+        "entities": [],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms an 83% chance of a rate hike and pricing details.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "Analysts expect core PCE to rise 0.2% in November, lifting the annual rate to 3.4%, further from the Federal Reserve's 2% target",
+        "numbers": [
+          0.2,
+          2.0,
+          3.4
+        ],
+        "entities": [
+          "Federal Reserve's"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article includes expectations for core PCE and its implications.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "Asian Stocks Edge Higher as US Inflation Test Looms for a Hawkish Fed",
+        "numbers": [],
+        "entities": [
+          "Asian Stocks Edge Higher",
+          "US Inflation Test Looms",
+          "Hawkish Fed"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "This is a repetition of the hook line, which is supported.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000496,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}
