@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "current_month": 12,
   "current_year": 2026,
   "destination_count": 50,
@@ -2903,7 +2903,7 @@
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
         "weeks": null,
-        "as_of": "2026-12-20",
+        "as_of": "2026-12-21",
         "cadence": "daily"
       },
       "fares_by_origin": {
@@ -2915,7 +2915,7 @@
           "date_range": "Feb 23 \u2192 Mar 15",
           "duration_days": 20,
           "weeks": null,
-          "as_of": "2026-12-20",
+          "as_of": "2026-12-21",
           "cadence": "daily"
         }
       },
@@ -5632,10 +5632,30 @@
       "dest_metro": "Delhi",
       "date_range": "Feb 23 \u2192 Mar 15",
       "duration_days": 20,
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "cadence": "daily"
     },
     "fares_by_origin": {
+      "JFK": {
+        "price_min": 846,
+        "route": "JFK-DEL",
+        "origin_metro": "New York",
+        "dest_metro": "Delhi",
+        "date_range": "Feb 23 \u2192 Mar 17",
+        "duration_days": 22,
+        "as_of": "2026-12-21",
+        "cadence": "daily"
+      },
+      "SEA": {
+        "price_min": 1030,
+        "route": "SEA-DEL",
+        "origin_metro": "Seattle",
+        "dest_metro": "Delhi",
+        "date_range": "Feb 23 \u2192 Mar 17",
+        "duration_days": 22,
+        "as_of": "2026-12-21",
+        "cadence": "daily"
+      },
       "SFO": {
         "price_min": 965,
         "route": "SFO-DEL",
@@ -5643,19 +5663,8 @@
         "dest_metro": "Delhi",
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
-        "as_of": "2026-12-20",
+        "as_of": "2026-12-21",
         "cadence": "daily"
-      },
-      "ORD": {
-        "price_min": 963,
-        "route": "ORD-BLR",
-        "origin_metro": "Chicago",
-        "dest_metro": "Bengaluru",
-        "date_range": "Jan 26 \u2192 Feb 15",
-        "duration_days": 20,
-        "as_of": "2026-12-20",
-        "cadence": "weekly",
-        "indicative": true
       },
       "DFW": {
         "price_min": 974,
@@ -5664,7 +5673,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-20",
+        "as_of": "2026-12-21",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5675,29 +5684,7 @@
         "dest_metro": "Bengaluru",
         "date_range": "Feb 23 \u2192 Mar 17",
         "duration_days": 22,
-        "as_of": "2026-12-20",
-        "cadence": "weekly",
-        "indicative": true
-      },
-      "SEA": {
-        "price_min": 1043,
-        "route": "SEA-BLR",
-        "origin_metro": "Seattle",
-        "dest_metro": "Bengaluru",
-        "date_range": "Feb 23 \u2192 Mar 15",
-        "duration_days": 20,
-        "as_of": "2026-12-20",
-        "cadence": "weekly",
-        "indicative": true
-      },
-      "JFK": {
-        "price_min": 856,
-        "route": "JFK-HYD",
-        "origin_metro": "New York",
-        "dest_metro": "Hyderabad",
-        "date_range": "Jan 26 \u2192 Feb 15",
-        "duration_days": 20,
-        "as_of": "2026-12-20",
+        "as_of": "2026-12-21",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5708,7 +5695,18 @@
         "dest_metro": "Hyderabad",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-20",
+        "as_of": "2026-12-21",
+        "cadence": "weekly",
+        "indicative": true
+      },
+      "ORD": {
+        "price_min": 963,
+        "route": "ORD-BLR",
+        "origin_metro": "Chicago",
+        "dest_metro": "Bengaluru",
+        "date_range": "Jan 26 \u2192 Feb 15",
+        "duration_days": 20,
+        "as_of": "2026-12-21",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5719,7 +5717,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-20",
+        "as_of": "2026-12-21",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5730,7 +5728,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Feb 9 \u2192 Mar 1",
         "duration_days": 20,
-        "as_of": "2026-12-20",
+        "as_of": "2026-12-21",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5741,7 +5739,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-20",
+        "as_of": "2026-12-21",
         "cadence": "weekly",
         "indicative": true
       }
@@ -5776,7 +5774,7 @@
           "id": "fare_drop",
           "points": 30,
           "max": 30,
-          "reason": "Fares down 31.5% on SFO-BOM ($2317 \u2192 $1587) vs 2026-12-01"
+          "reason": "Fares down 36.3% on BOS-HYD ($2614 \u2192 $1666) vs 2026-12-01"
         }
       ]
     },
