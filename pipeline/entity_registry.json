@@ -10707,7 +10707,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "2017 cdc update for pre-exposure prophylaxis for hiv prevention.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "US Measles Cases Pass 5,182, Highest in Decades, as Deaths Rise Nationwide   <div class=\"key-takeaways\"><ul><li>The CDC reported 5,182 confirmed US measles cases as of November 5, 2026, up 330 in a week and more than double the 2,289 cases in all of 2025.</li><li>Of this year's cases, 562 people, or 11%, were hospitalised, and 96% of infections were in people who were unvaccinated or whose vaccina",
@@ -23840,7 +23842,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "2017 cdc update for pre-exposure prophylaxis for hiv prevention.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "US Loses Measles Elimination Status After 26 Years as Cases Pass 5,400 US LOSES MEASLES ELIMINATION STATUS AFTER 26 YEARS AS CASES PASS 5,400 The Pan American Health Organization announced on November 17 that the United States has lost the measles elimination status it held since 2000, after the virus circulated uninterrupted for more than a year. A country must stop ongoing outbreaks and then sho",
@@ -41774,6 +41778,77 @@
    "resolved_confidence": "high",
    "resolved_context": "₹45,756 in Diwali Sweets: How India Ordered on Swiggy in 2026 INDIA ORDERED 106.8 MILLION BIRYANIS Swiggy's annual How India Swiggy'd 2026 report counted more than 106.8 million biryanis ordered between January 1 and November 15, keeping biryani the platform's most-ordered dish. Everyday staples held the top spots by volume, while growth came from newer items such as Dubai chocolate and matcha. Bi",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"₹45,756 in Diwali Sweets: How India Ordered on Swiggy in 2026 INDIA ORDERED 106.8 MILLION BIRYANIS Swiggy's annual How India Swiggy'd 2026 report counted more than 106.8 million biryanis ordered betwe\"; description: chocolate tablet filled with battered dough and pistachio"
+  },
+  {
+   "name": "taxi",
+   "aliases": [
+    "Taxi",
+    "taxi",
+    "cab",
+    "taxicab",
+    "taxi transportation",
+    "taxis",
+    "cabs",
+    "taxicabs"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q82650",
+   "p18_file": "Cabs.jpg",
+   "p18_quality": 1001,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing\"; description: type of vehicle for hire with a driver"
+  },
+  {
+   "name": "Bhairavi Desai",
+   "aliases": [
+    "Bhairavi Desai"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q4900804",
+   "p18_file": "Bhairavi Desai on October 20, 2011.jpg",
+   "p18_quality": 1524,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing   <div class=\"key-takeaways\"><ul><li>The New York Taxi Workers Alliance, led by executive director Bhairavi Desai and representing close to 30,000 taxi, livery and app-based drivers, is setting up a driver-owned insurance cooperative — and more than 3,000 drivers signed up in its initial organising push.</li><li>At a founding co",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'New York Taxi Drivers Launch Own Insurance Co-Op With Mayor\\'s Backing   <div class=\"key-takeaways\"><ul><li>The New York Taxi Workers Alliance, led by executive director Bhairavi Desai and representing'; description: American labor union leader"
+  },
+  {
+   "name": "United States House of Representatives",
+   "aliases": [
+    "US House of Representatives",
+    "United States House of Representatives",
+    "House of Representatives of the United States",
+    "U.S. House",
+    "House",
+    "US HOR",
+    "USHOR",
+    "HOR",
+    "house.gov",
+    "U.S. House of Representatives",
+    "United States Congress House"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q11701",
+   "p18_file": "United States House of Representatives chamber.jpg",
+   "p18_quality": 1080,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "US House Unanimously Adopts Resolution Honouring Indian-American Contributions   <div class=\"key-takeaways\"><ul><li>The US House of Representatives on Monday, December 21, 2026, unanimously adopted by voice vote a resolution recognising the contributions of Indian Americans, according to IANS reporting of the House Clerk's proceedings.</li><li>H.Res. 1705, sponsored by Rep. Raja Krishnamoorthi of ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'US House Unanimously Adopts Resolution Honouring Indian-American Contributions   <div class=\"key-takeaways\"><ul><li>The US House of Representatives on Monday, December 21, 2026, unanimously adopted by'; description: lower house of the United States Congress"
   }
  ]
 }
