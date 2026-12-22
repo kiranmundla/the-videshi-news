@@ -26,8 +26,17 @@ report to pipeline/.state/image-pipeline-v2-shadow/<slug>.json:
      as candidates with permission_granted rights (shadow only)
   6. Scoring — image_event_match.classify_candidate (Phase 1
      rubric, REUSED — no second scorer)
+  6b. Hygiene (round 2, 2026-12-22 — from VALIDATION.md):
+     every candidate is download-verified (real bytes, PIL-
+     valid, real dimensions, md5) BEFORE it can rank; logos,
+     branded share-cards and flat graphics are rejected on
+     URL/text patterns + pixel flatness signals; within a
+     batch run the same file (md5) cannot be the top pick
+     for two articles.
   7. Rights — per-candidate status from image_source_routes +
-     registry facts; the best RIGHTS-CLEARED candidate is the
+     registry facts; the best RIGHTS-CLEARED candidate that
+     ALSO passes a relevance floor (class/score minimums —
+     rights alone never promotes a 0-match asset) is the
      shadow pick. Wikimedia/Unsplash are never fetched or
      selected: if nothing clears, a last_resort marker is
      recorded instead (spec §7 — explicit human decision only).
@@ -342,9 +351,207 @@ def _enrich_commons(cand):
     return cand
 
 
+# ── candidate hygiene (round 2 — VALIDATION.md fixes) ───────────
+# Round-1 validation proved the runner ranked candidates it had
+# never downloaded (two 0-byte URLs scored as usable), let logos
+# and branded share-cards through og:image, crowned the same
+# generic file for two articles, and promoted rights-cleared
+# junk (a DHS logo banner, a 0-match video thumbnail) because
+# the cleared-pick gate had no relevance floor. The functions
+# below are the fixes. HONEST LIMITS: pixel flatness catches
+# near-solid logos/banners and many designed cards, but it
+# cannot reliably detect a small corner WATERMARK on a real
+# photo (the HT-watermarked biryani photo passes these signals
+# — documented in VALIDATION-ROUND2.md), and text-heavy
+# infographics with photographic backgrounds can slip the
+# flatness test. Pattern + pixel signals are a screen, not
+# proof; visual review remains the backstop.
+
+import hashlib
+import io
+import tempfile
+from collections import Counter
+
+# URL / filename / text tokens that mark an asset as a designed
+# graphic rather than an editorial photograph. Applied to ALL
+# stages (Stage B's _JUNK_RE only guards page inspection; the
+# IRCTC logo arrived via og:image with an innocuous name, and
+# the DHS banner is literally named "og-image").
+_HYGIENE_PATTERNS = (
+    "logo", "tg-share", "/share/", "-share.", "_share", "share-",
+    "sharecard", "share-card", "social-share", "og-image",
+    "og_image", "diagram", "infographic", "infograph",
+)
+
+
+def _fetch_image_bytes(url, max_time=15):
+    """Download via curl to a temp file. Returns (data, http).
+    Wikimedia gets the house UA (AGENTS.md); never HEAD."""
+    ua = "TheVideshi/1.0" if "wikimedia.org" in (url or "") else _UA
+    fd, path = tempfile.mkstemp(prefix="shadow-dl-", suffix=".bin")
+    os.close(fd)
+    try:
+        r = subprocess.run(
+            ["curl", "-sSL", "--max-time", str(max_time),
+             "--max-filesize", "12000000", "-A", ua,
+             "-o", path, "-w", "%{http_code}", url],
+            capture_output=True, text=True, timeout=max_time + 10)
+        http = int(r.stdout.strip()) if r.stdout.strip().isdigit() else None
+        with open(path, "rb") as f:
+            data = f.read()
+        return data, http
+    except Exception:
+        return b"", None
+    finally:
+        try:
+            os.unlink(path)
+        except OSError:
+            pass
+
+
+def verify_download(cand, fetcher=None):
+    """Download-verify one candidate (WS1a). Returns a dict:
+    {ok, error, http, bytes, md5, width, height, format}.
+    ok=False for non-200, empty bodies, HTML error pages and
+    anything PIL cannot open as an image. `fetcher` is the
+    test seam: fetcher(url) -> (data_bytes, http_code)."""
+    url = cand.get("img_url") or cand.get("url") or ""
+    out = {"ok": False, "error": None, "http": None, "bytes": 0,
+           "md5": None, "width": None, "height": None, "format": None}
+    if not url:
+        out["error"] = "no_url"
+        return out
+    fetcher = fetcher or _fetch_image_bytes
+    try:
+        data, http = fetcher(url)
+    except Exception as e:
+        out["error"] = f"fetch_error:{e}"
+        return out
+    out["http"] = http
+    out["bytes"] = len(data or b"")
+    if http is not None and http != 200:
+        out["error"] = f"http_{http}"
+        return out
+    if not data:
+        out["error"] = "empty_body"
+        return out
+    head = data[:64].lstrip().lower()
+    if head.startswith(b"<!doctype") or head.startswith(b"<html"):
+        out["error"] = "html_not_image"
+        return out
+    out["md5"] = hashlib.md5(data).hexdigest()
+    try:
+        from PIL import Image
+        im = Image.open(io.BytesIO(data))
+        im.verify()
+        im2 = Image.open(io.BytesIO(data))
+        out["width"], out["height"] = im2.size
+        out["format"] = im2.format
+    except Exception:
+        out["error"] = "not_an_image"
+        out["md5"] = None
+        return out
+    out["ok"] = True
+    return out
+
+
+def _pixel_signals(data):
+    """Cheap flatness signals from the downloaded bytes:
+    dominant colour fraction + colour diversity on a 96px
+    thumbnail, colours quantised to 4 bits/channel so JPEG
+    noise doesn't fake diversity. Returns {} on failure."""
+    try:
+        from PIL import Image
+        im = Image.open(io.BytesIO(data))
+        im.load()
+        small = im.convert("RGB")
+        small.thumbnail((96, 96))
+        px = list(small.getdata())
+        if not px:
+            return {}
+        q = Counter((r >> 4, g >> 4, b >> 4) for r, g, b in px)
+        top = q.most_common(1)[0][1] / len(px)
+        return {"dominant_color_frac": round(top, 3),
+                "color_buckets": len(q)}
+    except Exception:
+        return {}
+
+
+def hygiene_screen(cand, dl, pixel_data=None):
+    """Logo / share-card / branded-graphic screen (WS1b).
+    Returns {"rejected": bool, "reasons": [...], "signals": {...}}.
+    Signals: (1) URL/text patterns — the asset's own filename or
+    page text calls it a logo/share/diagram asset; (2) pixel
+    flatness — near-solid colour (logos on white, blank
+    banners) or very low colour diversity at high dominance
+    (designed cards/infographics). Watermarks on real photos
+    are NOT detectable by these signals — see header note."""
+    reasons = []
+    hay = " ".join(str(cand.get(k) or "") for k in
+                   ("img_url", "url", "title", "caption")).lower()
+    for pat in _HYGIENE_PATTERNS:
+        if pat in hay:
+            reasons.append(f"pattern:{pat}")
+            break
+    signals = {}
+    if dl.get("ok") and pixel_data is not None:
+        signals = _pixel_signals(pixel_data)
+        dom = signals.get("dominant_color_frac")
+        buckets = signals.get("color_buckets")
+        if dom is not None and dom >= 0.80:
+            reasons.append(f"pixel:near_solid_flat:{dom}")
+        elif dom is not None and buckets is not None \
+                and dom >= 0.45 and buckets <= 24:
+            reasons.append(f"pixel:flat_graphic:{dom}/{buckets}")
+    return {"rejected": bool(reasons), "reasons": reasons,
+            "signals": signals}
+
+
+# Relevance floor for rights-cleared picks (WS1d): clearance is
+# a legal property, not an editorial one. A cleared pick must
+# ALSO be a real match — a strong class at a sane score, or a
+# file_context with a non-trivial score AND real (non-
+# provenance) match components. The round-1 failures this
+# kills: DHS logo banner (file_context/3, provenance only) and
+# the PB-SHABD NEET thumbnail (file_context/3, every match
+# component 0).
+_STRONG_CLASSES = ("exact_event", "same_event_other_moment", "portrait")
+
+
+def _select_ranked(pool, batch_seen, slug, class_order, skipped_log):
+    """Best entry from `pool` by (class, -score), skipping any
+    whose md5 an earlier article in this batch already claimed
+    (WS1c cross-article dedup). Skips are appended to
+    skipped_log. Returns the entry or None."""
+    for s in sorted(pool, key=lambda s: (
+            class_order.get(s["visual_class"], 9), -s["score"])):
+        md5 = (s.get("download") or {}).get("md5")
+        owner = batch_seen.get(md5) if md5 else None
+        if owner and owner != slug:
+            skipped_log.append({"url": s["url"], "md5": md5,
+                                "claimed_by": owner})
+            continue
+        return s
+    return None
+
+
+def meets_relevance_floor(entry):
+    if not entry:
+        return False
+    cls = entry.get("visual_class")
+    score = entry.get("score") or 0
+    if cls in _STRONG_CLASSES:
+        return score >= 10
+    if cls == "file_context":
+        comp = entry.get("components") or {}
+        non_prov = sum(v for k, v in comp.items() if k != "provenance")
+        return score >= 15 and non_prov >= 5
+    return False
+
+
 # ── per-article shadow run ───────────────────────────────────────
 
-def run_article(article, fast=False):
+def run_article(article, fast=False, batch_seen=None):
     import image_event_match
     import image_ledger
     import image_rights
@@ -422,6 +629,18 @@ def run_article(article, fast=False):
         _enrich_commons(c)
         res = image_event_match.classify_candidate(er, c, article)
         rights = derive_rights(c)
+        # WS1a/b: download-verify + hygiene screen BEFORE the
+        # candidate may rank. Bytes are fetched once (via the
+        # capturing fetcher) and reused for the pixel signals.
+        _captured = {}
+        def _cap_fetcher(url, _c=_captured):
+            data, http = _fetch_image_bytes(url)
+            _c["data"] = data
+            return data, http
+        dl = verify_download(c, fetcher=_cap_fetcher)
+        hyg = hygiene_screen(
+            c, dl,
+            pixel_data=_captured.get("data") if dl.get("ok") else None)
         scored.append({
             "url": c.get("img_url"),
             "file_key": image_ledger.file_key_for(c.get("img_url")),
@@ -432,6 +651,8 @@ def run_article(article, fast=False):
             "components": res["components"],
             "conflicts": res["conflicts"],
             "rights_status": rights,
+            "download": dl,
+            "hygiene": hyg,
             # upload.wikimedia.org is the file host for Commons —
             # the route table keys on commons.wikimedia.org, so
             # match the registrable hosts directly here.
@@ -458,27 +679,43 @@ def run_article(article, fast=False):
                 "visual_class": lres["visual_class"],
                 "conflicts": lres["conflicts"]}
 
-    # Shadow pick: best non-unsuitable, non-last-resort candidate
-    # whose rights are positively cleared (spec §9/§16: discovery
-    # is not clearance).
-    cleared = [s for s in scored
-               if s["visual_class"] != "unsuitable"
-               and not s["last_resort"]
-               and s["rights_status"] in image_rights.CLEARED_STATUSES]
+    # Ranking pool (WS1): a candidate may rank only if it is
+    # not unsuitable, its download verified (real image bytes),
+    # and it passed the hygiene screen. Within a batch run the
+    # same file (md5) cannot lead two articles (WS1c) — later
+    # articles fall to their next candidate.
     _CLASS_ORDER = {"exact_event": 0, "same_event_other_moment": 1,
                     "portrait": 2, "file_context": 3,
                     "original_graphic": 4, "official_embed": 5}
-    pick = None
-    if cleared:
-        pick = sorted(cleared,
-                      key=lambda s: (_CLASS_ORDER.get(s["visual_class"], 9),
-                                     -s["score"]))[0]
-    best_any = None
-    non_unsuit = [s for s in scored if s["visual_class"] != "unsuitable"]
-    if non_unsuit:
-        best_any = sorted(non_unsuit,
-                          key=lambda s: (_CLASS_ORDER.get(s["visual_class"], 9),
-                                         -s["score"]))[0]
+    if batch_seen is None:
+        batch_seen = {}
+    dedup_skipped = []
+
+    eligible = [s for s in scored
+                if s["visual_class"] != "unsuitable"
+                and s["download"]["ok"]
+                and not s["hygiene"]["rejected"]]
+    best_any = _select_ranked(eligible, batch_seen, slug,
+                              _CLASS_ORDER, dedup_skipped)
+
+    # Shadow pick: best eligible, non-last-resort candidate
+    # whose rights are positively cleared (spec §9/§16:
+    # discovery is not clearance) AND that meets the relevance
+    # floor (WS1d — clearance alone never promotes junk).
+    cleared = [s for s in eligible
+               if not s["last_resort"]
+               and s["rights_status"] in image_rights.CLEARED_STATUSES
+               and meets_relevance_floor(s)]
+    pick = _select_ranked(cleared, batch_seen, slug,
+                          _CLASS_ORDER, dedup_skipped)
+
+    claimed = []
+    for lead in (best_any, pick):
+        if lead:
+            md5 = (lead.get("download") or {}).get("md5")
+            if md5 and batch_seen.get(md5) in (None, slug):
+                batch_seen[md5] = slug
+                claimed.append(md5)
 
     last_resort = None
     if not pick:
@@ -503,6 +740,14 @@ def run_article(article, fast=False):
         "best_candidate_regardless_of_rights": best_any,
         "would_change_hero": bool(
             pick and (not live or pick["file_key"] != live["file_key"])),
+        "hygiene_summary": {
+            "download_failed": sum(
+                1 for s in scored if not s["download"]["ok"]),
+            "hygiene_rejected": sum(
+                1 for s in scored if s["hygiene"]["rejected"]),
+            "batch_dedup_skipped": dedup_skipped,
+            "batch_claimed_md5": claimed,
+        },
         "last_resort": last_resort,
         "processing_seconds": round(time.time() - t0, 1),
     }
@@ -559,8 +804,9 @@ def main(argv):
         print("no articles to process")
         return 1
     n_pick = n_change = 0
+    batch_seen = {}  # WS1c: md5 -> slug, shared across the batch
     for a in articles:
-        rep = run_article(a, fast=fast)
+        rep = run_article(a, fast=fast, batch_seen=batch_seen)
         pick = rep["shadow_pick"]
         if pick:
             n_pick += 1
