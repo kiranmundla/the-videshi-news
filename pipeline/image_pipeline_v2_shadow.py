@@ -425,8 +425,21 @@ def verify_download(cand, fetcher=None):
     try:
         data, http = fetcher(url)
     except Exception as e:
+        data, http = None, 0
         out["error"] = f"fetch_error:{e}"
-        return out
+    if http == 0:
+        # Transport-level failure (timeout / empty reply —
+        # pib.gov.in does this routinely): ONE retry before the
+        # candidate is discarded. Real HTTP answers (4xx/5xx)
+        # are not retried — they are answers, not noise.
+        time.sleep(2)
+        try:
+            data, http = fetcher(url)
+            out["retried"] = True
+            out.pop("error", None)
+        except Exception as e:
+            out["error"] = f"fetch_error:{e}"
+            return out
     out["http"] = http
     out["bytes"] = len(data or b"")
     if http is not None and http != 200:
@@ -551,6 +564,69 @@ def meets_relevance_floor(entry):
 
 # ── per-article shadow run ───────────────────────────────────────
 
+def stage_f_pib(vsr):
+    """Stage F (WS4): PIB Photo Division adapter (pib_source.py).
+    Discovers the latest gallery sets + RSS releases (cached
+    30 min), keyword-matches them against the article (same
+    generic-guard discipline as Stage E), and emits gallery
+    hi-res originals + up to 3 photos from up to 2 matched
+    releases. Candidates carry the adapter's per-asset rights
+    basis (_rights=permission_granted — PIB publishes these
+    photos expressly for media dissemination, registry
+    rehost_ok with 'PIB' credit; the §9 human-review gate in
+    image_rights.is_publishable still applies downstream and
+    is untouched). Page-discovered pib.gov.in og:images (Stage
+    C) keep the conservative pending_review derivation — only
+    adapter-fetched assets with Photo ID / release provenance
+    carry the granted basis."""
+    import pib_source
+    query = " ".join(
+        list(vsr.get("people") or [])
+        + list(vsr.get("organizations") or [])
+        + list(vsr.get("search_keywords") or [])
+        + [vsr.get("event_name") or "", vsr.get("headline") or ""])
+    out = []
+    try:
+        res = pib_source.discover_recent(limit=20)
+    except Exception:
+        return out
+    for item, _terms in pib_source.match_items(
+            res["gallery"], query, text_key="caption"):
+        if not item.get("hires_url"):
+            continue
+        out.append({
+            "img_url": item["hires_url"],
+            "source_name": "pib_gallery",
+            "source_page_url": item["source_page_url"],
+            "title": item["caption"], "caption": item["caption"],
+            "description": item["caption"],
+            "attribution": "PIB",
+            "capture_date": item.get("date"),
+            "_rights": "permission_granted", "_stage": "F_pib",
+            "_pib_photo_id": item["photo_id"]})
+    fetched = 0
+    for rel, _terms in pib_source.match_items(
+            res["releases"], query, text_key="title"):
+        if fetched >= 2:
+            break
+        full = pib_source.fetch_release(rel["prid"])
+        fetched += 1
+        if not full:
+            continue
+        for u in full["photos"][:3]:
+            out.append({
+                "img_url": u,
+                "source_name": "pib_release",
+                "source_page_url": full["url"],
+                "title": full["title"], "caption": full["title"],
+                "description": full["title"],
+                "attribution": "PIB",
+                "capture_date": full.get("date"),
+                "_rights": "permission_granted", "_stage": "F_pib",
+                "_pib_prid": full["prid"]})
+    return out[:6]
+
+
 def run_article(article, fast=False, batch_seen=None):
     import image_event_match
     import image_ledger
@@ -611,6 +687,14 @@ def run_article(article, fast=False, batch_seen=None):
             candidates += stage_e_pbshabd(vsr)
         except Exception as e:
             print(f"    ⚠ stage E failed (fail-soft): {e}")
+
+    # Stage F — PIB Photo Division adapter (WS4; same India-gov
+    # applicability gate as Stage E; see stage_f_pib)
+    if _pbshabd_applies(vsr):
+        try:
+            candidates += stage_f_pib(vsr)
+        except Exception as e:
+            print(f"    ⚠ stage F failed (fail-soft): {e}")
 
     embeds = stage_d_embeds(article)
 

@@ -200,6 +200,16 @@ SOCIAL_EMBED_ONLY = [
 # named_sources_for_category().
 
 NAMED_SOURCES = [
+    {"domain": "pib.gov.in", "handle": "PIBPhotoDivision",
+     "name": "PIB Photo Division (adapter: pib_source.py)",
+     "rights": "rehost_ok",
+     "categories": ["news", "immigration", "nri-world"],
+     "notes": "Government of India publicity photos with Photo "
+              "IDs, published for media dissemination; credit "
+              "'PIB'. Adapter fetches gallery sets + release "
+              "photos and writes per-asset rights records; the "
+              "pib.gov.in domain route also exists under INDIA_GOV "
+              "for page-level og:image discovery."},
     {"domain": "x.com", "handle": "PBSHABD",
      "name": "PB-SHABD (Prasar Bharati news wire) on X",
      "rights": "rehost_ok",
