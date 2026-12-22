@@ -192,6 +192,32 @@ SOCIAL_EMBED_ONLY = [
      "notes": "Embed only."},
 ]
 
+# ── named sources (handle/account-based, not domain routes) ────
+# These are specific ACCOUNTS whose posts carry their own rights
+# basis. They are NOT domain routes: route_for_domain("x.com")
+# stays embed_only for X in general. Consumers that can work with
+# a named account (pbshabd_source.py) look these up via
+# named_sources_for_category().
+
+NAMED_SOURCES = [
+    {"domain": "x.com", "handle": "PBSHABD",
+     "name": "PB-SHABD (Prasar Bharati news wire) on X",
+     "rights": "rehost_ok",
+     "categories": ["news", "nri-world", "immigration", "sports",
+                    "entertainment"],
+     "notes": ("Owner decision 2026-12-22: downloading and using "
+               "images/videos posted by @PBSHABD is approved for "
+               "The Videshi (rights-store status: "
+               "permission_granted; evidence recorded per asset "
+               "by pbshabd_source.py). PB-SHABD publishes logo-free "
+               "with no credit required for media use; direct "
+               "platform registration is closed to us (India-based "
+               "publisher documents required), so the social-post "
+               "route is the approved channel. This exception is "
+               "for @PBSHABD ONLY — every other X account remains "
+               "embed_only (see SOCIAL_EMBED_ONLY).")},
+]
+
 LAST_RESORT = [
     {"domain": "commons.wikimedia.org", "name": "Wikimedia Commons (general)",
      "rights": "rehost_ok",
@@ -223,13 +249,23 @@ _ALL_GROUPS = [INDIA_GOV, INTERNATIONAL_GOV, IMMIGRATION, AVIATION,
                DIASPORA_COMMUNITY, SOCIAL_EMBED_ONLY, LAST_RESORT]
 
 
+def named_sources_for_category(category):
+    """Named (account-based) sources routed to a category."""
+    return [s for s in NAMED_SOURCES
+            if category in (s.get("categories") or [])]
+
+
 def routes_for_category(category):
     """Ordered route list for a site category (deduplicated by
-    domain, first occurrence wins)."""
+    domain — or by handle for named sources — first occurrence
+    wins). Named sources for the category are appended after the
+    domain routes."""
     seen, out = set(), []
-    for r in CATEGORY_ROUTES.get(category or "", []):
-        if r["domain"] not in seen:
-            seen.add(r["domain"])
+    for r in list(CATEGORY_ROUTES.get(category or "", [])) \
+            + named_sources_for_category(category or ""):
+        key = r.get("handle") or r["domain"]
+        if key not in seen:
+            seen.add(key)
             out.append(r)
     return out
 

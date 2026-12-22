@@ -20,6 +20,10 @@ report to pipeline/.state/image-pipeline-v2-shadow/<slug>.json:
      _bing_site_search) over the category routes, og:image only
   5. Stage D — social posts in the body recorded as EMBED-ONLY
      candidates (never downloaded, never scored as files)
+  5b. Stage E — PB-SHABD (@PBSHABD) social discovery for
+     India-gov/politics/news articles (owner-approved source,
+     2026-12-22): matched posts' photos/video-posters recorded
+     as candidates with permission_granted rights (shadow only)
   6. Scoring — image_event_match.classify_candidate (Phase 1
      rubric, REUSED — no second scorer)
   7. Rights — per-candidate status from image_source_routes +
@@ -235,6 +239,60 @@ def stage_d_embeds(article):
     return out[:10]
 
 
+# ── Stage E: PB-SHABD (@PBSHABD) social discovery ───────────────
+# Owner decision 2026-12-22: @PBSHABD posts are approved for
+# download+use (see pbshabd_source.py header and
+# image_source_routes.NAMED_SOURCES). SHADOW ONLY: this stage
+# records candidates WITH their permission_granted rights basis;
+# it downloads nothing and applies nothing. Actual downloads +
+# per-asset rights records happen in editor-assisted
+# pbshabd_source runs.
+
+def _pbshabd_applies(vsr):
+    """Stage E gate: India-government / politics / news articles —
+    category `news`, or any article sourced from an Indian
+    government domain."""
+    if (vsr.get("category") or "") == "news":
+        return True
+    for su in vsr.get("source_urls") or []:
+        host = _host(su)
+        if host.endswith(".gov.in") or host.endswith(".nic.in"):
+            return True
+    return False
+
+
+def stage_e_pbshabd(vsr):
+    import pbshabd_source
+    res = pbshabd_source.discover_recent(limit=20)
+    query = " ".join(
+        list(vsr.get("people") or [])
+        + list(vsr.get("organizations") or [])
+        + list(vsr.get("search_keywords") or [])
+        + [vsr.get("event_name") or "", vsr.get("headline") or ""])
+    hits = pbshabd_source.match_posts(res["posts"], query,
+                                      min_overlap=1)
+    out = []
+    for post, _terms in hits:
+        assets = [(ph["orig_url"], "photo") for ph in post["photos"]]
+        assets += [(v["poster_orig_url"], "video_poster")
+                   for v in post["videos"] if v["poster_orig_url"]]
+        for url, kind in assets:
+            out.append({
+                "img_url": url, "url": url,
+                "source_name": "pbshabd_x",
+                "source_page_url": post["url"],
+                "title": (post.get("text") or "")[:120],
+                "caption": (post.get("text") or "")[:300],
+                "description": "",
+                "attribution": "PB-SHABD",
+                "capture_date": post.get("created_date"),
+                "_rights": "permission_granted",
+                "_stage": "E_pbshabd",
+                "_media_kind": kind,
+            })
+    return out[:5]
+
+
 # ── rights derivation for discovered candidates ──────────────────
 
 def derive_rights(cand):
@@ -325,8 +383,9 @@ def run_article(article, fast=False):
                 kw = " ".join((vsr.get("headline") or "").split()[:4])
             tried = 0
             for r in routes.routes_for_category(vsr.get("category") or ""):
-                if r["rights"] == "embed_only" or tried >= 3:
-                    continue
+                if r["rights"] == "embed_only" or r.get("handle") \
+                        or tried >= 3:
+                    continue  # named sources are Stage E's job
                 pages = image_sourcer._bing_site_search(
                     r["domain"], kw, max_results=3)
                 tried += 1
@@ -337,6 +396,14 @@ def run_article(article, fast=False):
                             candidates.append(c)
         except Exception as e:
             print(f"    ⚠ stage C failed (fail-soft): {e}")
+
+    # Stage E — PB-SHABD social discovery (owner-approved source,
+    # shadow candidates only; see stage_e_pbshabd)
+    if _pbshabd_applies(vsr):
+        try:
+            candidates += stage_e_pbshabd(vsr)
+        except Exception as e:
+            print(f"    ⚠ stage E failed (fail-soft): {e}")
 
     embeds = stage_d_embeds(article)
 
