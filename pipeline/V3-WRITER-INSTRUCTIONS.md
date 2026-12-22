@@ -335,6 +335,19 @@ Insert with `status="published"`. Required fields:
 
 **RELATED COVERAGE — in-body links to our own articles:** Choose by subject and reader intent. A linked article must be about the same subject, the same people, or the same decision the reader is facing — sharing a category or being recent is NOT relevance. If fewer than two of our articles genuinely qualify, link fewer, or none. Never pad related links with unrelated stories.
 
+### 3e0. AGENTIC CLAIM VERIFICATION — PILOT (2026-12-22, Kiran's go) — before insert, no exceptions
+
+The draft is NOT inserted until it passes this loop. This replaces the old write-then-let-the-reviewer-catch-it flow for the pilot window (Dec 22–29); the reviewer still scores after publish, which is how the pilot is measured.
+
+1. **Extract the load-bearing claims** from your draft: every number, date, score/result, named appointment/role change, quote, and "first/only/biggest" superlative. List them.
+2. **Verify each claim against the source texts you actually read in §3b** — not the headline, not your memory of the story. A claim is SUPPORTED only if you can point to the sentence in a read source that states it.
+3. **Repair or remove:** an unsupported claim is either (a) rewritten to exactly what the source supports, or (b) deleted. Never soften a fabrication into a vaguer claim that is still unsupported. Estimates stay labelled as estimates.
+4. **Loop:** after repairs, re-extract and re-verify. Maximum 2 repair rounds. If a load-bearing claim (the story's central fact) still cannot be supported after round 2 → **HOLD the article**: do not insert, do not mark the topic written, report it held with the unsupported claim named.
+5. **Log it:** append one JSON line per article to `pipeline/.state/agentic-pilot-log.jsonl`:
+   `{"ts": "<UTC ISO>", "slug": "<slug>", "stage": "claims", "claims_checked": N, "claims_repaired": N, "claims_dropped": N, "rounds": N, "outcome": "pass|held", "held_reason": "<claim or null>"}`
+
+Why this exists: Dec 20–22 the reviewer caught, AFTER publish, an article fabricating a listed-company move for a private company (3/10), a cricket retrospective with unverifiable results/leadership claims (4/10), and multiple 4/10s with duplicated or unsupported passages. Every one of those passed the old pre-insert claim sweep because the sweep was a self-check with no verify-against-source loop. This step is that loop.
+
 **Pre-insert checks (mandatory):** Before inserting, verify:
 1. Count your external `<a href="https://...">` links — do you meet the category minimum?
 2. Every external URL must be a page you actually saw in your sources — no invented URLs
@@ -584,6 +597,23 @@ cd ~/workspace/the-videshi-news/pipeline
 python3 -u image_sourcer.py --backfill --hours 3 --apply 2>&1
 ```
 
+## Step 4.4 — AGENTIC IMAGE VERIFICATION LOOP — PILOT (2026-12-22, Kiran's go)
+
+Runs AFTER Step 4.3 (hero backfill) and BEFORE Step 5 (feeds). Nothing reaches the feeds until every image on this run's articles passes this loop. Pilot window Dec 22–29, measured against downstream reviewer strips.
+
+For EACH article published in this run:
+
+1. **View every image** — the hero AND every inline `<figure>` the enrichment steps placed. Download, validate with PIL (skip-and-strip if corrupt), and actually look at each one with the read tool.
+2. **Check depiction against the article:** does the image show the article's actual subject — right person (exact identity), right event/venue, right era/date, right place? A generic or merely-adjacent image (a Street View car on an India AI story, a 2011 match photo in a 2026 passage, a file photo captioned as current coverage) is WRONG, not "close enough."
+3. **On a wrong image — repair loop (max 2 attempts):**
+   - Hero: null it with the intentional-null payload (`image_backfill_blocked: true`), record the removal in the image ledger (`image_ledger.py record-removal` with `--entity`, verify `blocked_file()` = True), then ONE re-source attempt via `source-image.py` with a corrected, more specific query/Wikipedia page. View the replacement and re-check from step 2. If the replacement also fails → leave the honest null.
+   - Inline: strip the `<figure>` block, record the removal in the ledger the same way. Do NOT re-place an inline in this loop — a missing inline costs nothing; a wrong one costs trust.
+4. **Caption check:** the caption must describe what is actually in the frame (subject named) — if the caption splices file-title fragments or describes something not visible, fix the caption or strip the image.
+5. **Log it:** append one JSON line per article to `pipeline/.state/agentic-pilot-log.jsonl`:
+   `{"ts": "<UTC ISO>", "slug": "<slug>", "stage": "images", "images_checked": N, "heroes_replaced": N, "heroes_nulled": N, "inlines_stripped": N, "outcome": "pass|honest-null"}`
+
+Why this exists: the one-shot sourcer/picture-pass keeps placing wrong images that the reviewer then strips downstream (Dec 20–22 alone: predecessor's photo as hero, a Tallinn Street View car, a 2011 World Cup stadium shot, a beach film-shoot photo, a foreign airport as kelp). Viewing-and-retrying at publish time stops them before a reader sees them.
+
 ## Step 5 — Rebuild feeds
 ```
 cd ~/workspace/the-videshi-news/pipeline && python3 -u prebuild-feeds.py 2>&1
@@ -595,6 +625,7 @@ cd ~/workspace/the-videshi-news && git add -A && git commit -m "V3 pipeline arti
 ```
 
 ## RULES
+- **PILOT reporting (Dec 22–29):** your run report MUST include the agentic pilot summary — per article: claims checked/repaired/dropped, image-loop outcome, and any article HELD by §3e0 with the unsupported claim named.
 - Write ONLY candidates from the JSON. No extras.
 - Skip any candidate that duplicates an existing article.
 - If `coverage` is "update" but dedup shows we already covered the SAME new development, skip.
