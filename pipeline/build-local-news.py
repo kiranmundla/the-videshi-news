@@ -28,10 +28,10 @@ under a per-cluster and a global RSS budget; a cluster whose fetch
 phase doesn't complete keeps its RSS items from the previous output
 (carry-over), and an early own-articles write lands before the RSS
 phase — a slow or killed run degrades, it never vanishes (2026-10-15).
-The budgets are sized so a full run finishes inside the enricher's
-patience (~5 min worst case), and the cluster processing order
-rotates each run so carry-over doesn't starve the same tail clusters
-on every run (2026-12-17).
+The budgets bound the RSS fetch loop to ~120s worst case (retuned
+2026-12-22, Phase 2 #4 — see GLOBAL_RSS_BUDGET_S), and the cluster
+processing order rotates each run so carry-over doesn't starve the
+same tail clusters on every run (2026-12-17).
 
 Run: python3 -u pipeline/build-local-news.py [--no-rss]
 """
@@ -354,7 +354,17 @@ RSS_DELAY_S = 2
 FETCH_CONNECT_TIMEOUT_S = 10
 FETCH_MAX_TIME_S = 15
 CLUSTER_RSS_BUDGET_S = 60
-GLOBAL_RSS_BUDGET_S = 270
+# Retuned 2026-12-22 (Phase 2 hardening #4): enricher runs Dec 20–22
+# still stalled on this script — a 270s RSS budget plus the ~35s
+# article scan plus inter-cluster sleeps pushed worst-case runtime
+# past the enricher's patience, and the metro index went stale. The
+# global RSS budget is now 120s: the fetch loop's worst case is
+# ~120s + one in-flight fetch (<= FETCH_MAX_TIME_S), clusters that
+# don't get fresh RSS carry over their previous items (shape_output),
+# and main() always reaches its final write and exits 0 — degraded,
+# never hung, never failed. Cluster rotation (above) spreads which
+# clusters carry over across runs.
+GLOBAL_RSS_BUDGET_S = 120
 
 STATE_NAMES = {
     "NY": "New York", "CA": "California", "IL": "Illinois", "TX": "Texas",
