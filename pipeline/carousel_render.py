@@ -32,7 +32,7 @@ Usage:
       --hero hero.jpg --outdir <dir> [--no-llm]
 Exit codes: 0 ready · 1 held · 4 input error.
 """
-import argparse, json, sys
+import argparse, json, math, sys, warnings
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
@@ -43,6 +43,61 @@ from reel_renderer import (NAVY, GOLD, RED, WHITE, OFFWHITE, TEXT_SHADOW,
                            MIN_PHOTO_W, MIN_PHOTO_H, TextFitError,
                            PhotoTooSmallError, enhance_raw,
                            detect_face_box, text_width, _wrap)
+
+# ── Oversized-image guard (2026-12-22, Phase 2 hardening #8) ─────────────
+# A hero whose pixel count exceeds PIL's Image.MAX_IMAGE_PIXELS makes
+# PIL raise DecompressionBombError at open/load — a 3840px-wide map
+# hero crashed the quote-card render in circle_photo and killed the
+# whole carousel. Guard: downscale a COPY to at most GUARD_MAX_DIM px
+# on the long side (and under the pixel limit) BEFORE any processing;
+# never crash. Applied at the hero open in main() and defensively at
+# the photo functions (circle_photo / cover_crop), with face boxes
+# scaled by the same factor so face-aware crops stay aligned.
+GUARD_MAX_DIM = 2000
+
+
+def _pixel_limit():
+    return Image.MAX_IMAGE_PIXELS or 89_478_485
+
+
+def guard_image_size(img, face=None):
+    """Return (img, face) with img downscaled iff its pixel count
+    exceeds PIL's MAX_IMAGE_PIXELS. Images under the limit are
+    returned untouched (never upscaled, never re-encoded)."""
+    limit = _pixel_limit()
+    w, h = img.size
+    if w * h <= limit:
+        return img, face
+    scale = min(GUARD_MAX_DIM / max(w, h), math.sqrt(limit / (w * h)))
+    if scale >= 1:
+        return img, face
+    img = img.resize((max(1, int(w * scale)), max(1, int(h * scale))),
+                     Image.LANCZOS)
+    if face is not None:
+        face = tuple(v * scale for v in face)
+    return img, face
+
+
+def open_image_guarded(path):
+    """Image.open + load that survives oversized heroes: on
+    DecompressionBombError, retry with the PIL pixel limit briefly
+    lifted, then downscale via guard_image_size."""
+    try:
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", Image.DecompressionBombWarning)
+            img = Image.open(path)
+            img.load()
+    except Image.DecompressionBombError:
+        prev = Image.MAX_IMAGE_PIXELS
+        Image.MAX_IMAGE_PIXELS = None
+        try:
+            img = Image.open(path)
+            img.load()
+        finally:
+            Image.MAX_IMAGE_PIXELS = prev
+    img, _ = guard_image_size(img)
+    return img
+
 
 CW, CH = 1080, 1350               # 4:5 IG portrait
 MARGIN = 72
@@ -150,6 +205,7 @@ def gradient_card(img, amax=178, t0=0.22):
 def cover_crop(enh, face_enh):
     """Face-aware cover-fill crop of the enhanced photo to 1080x1350.
     Returns (card_img, face_box_in_card)."""
+    enh, face_enh = guard_image_size(enh, face_enh)
     s = max(CW / enh.width, CH / enh.height)
     sw, sh = round(enh.width * s), round(enh.height * s)
     img = enh.resize((sw, sh), Image.LANCZOS)
@@ -163,6 +219,7 @@ def cover_crop(enh, face_enh):
 
 def circle_photo(enh, face_enh, diameter=300):
     """Face-aware circular crop (gold-ringed by the caller)."""
+    enh, face_enh = guard_image_size(enh, face_enh)
     fx, fy, fw, fh = face_enh
     side = max(fw, fh) * 2.3
     cx, cy = fx + fw / 2, fy + fh / 2
@@ -510,7 +567,7 @@ def main():
              else "; facts-led set (no quote in spec)"))
 
     print("── render + gate 2/2: card QA")
-    src = Image.open(args.hero).convert("RGB")
+    src = open_image_guarded(args.hero).convert("RGB")
     if src.width < MIN_PHOTO_W or src.height < MIN_PHOTO_H:
         verdict["stage"] = "photo_floor"
         verdict["detail"] = f"{src.width}x{src.height}"

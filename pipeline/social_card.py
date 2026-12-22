@@ -77,6 +77,45 @@ for _p in (HERE / ".pylibs",):
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps  # noqa: E402
 
+# ── Oversized-image guard (2026-12-22, Phase 2 hardening #8) ─────────
+# Same guard as carousel_render.py: a hero over PIL's MAX_IMAGE_PIXELS
+# raises DecompressionBombError at open/load and kills the render.
+# Downscale a copy to <=2000px on the long side before processing;
+# images under the limit are returned untouched (never upscaled).
+_GUARD_MAX_DIM = 2000
+
+
+def _guard_image_size(img):
+    limit = Image.MAX_IMAGE_PIXELS or 89_478_485
+    w, h = img.size
+    if w * h <= limit:
+        return img
+    scale = min(_GUARD_MAX_DIM / max(w, h), (limit / (w * h)) ** 0.5)
+    if scale >= 1:
+        return img
+    return img.resize((max(1, int(w * scale)), max(1, int(h * scale))),
+                      Image.LANCZOS)
+
+
+def _open_image_guarded(raw: bytes):
+    """Open image bytes, surviving DecompressionBombError by briefly
+    lifting the PIL pixel limit, then applying _guard_image_size."""
+    import warnings as _warnings
+    try:
+        with _warnings.catch_warnings():
+            _warnings.simplefilter("ignore", Image.DecompressionBombWarning)
+            img = Image.open(io.BytesIO(raw))
+            img.load()
+    except Image.DecompressionBombError:
+        prev = Image.MAX_IMAGE_PIXELS
+        Image.MAX_IMAGE_PIXELS = None
+        try:
+            img = Image.open(io.BytesIO(raw))
+            img.load()
+        finally:
+            Image.MAX_IMAGE_PIXELS = prev
+    return _guard_image_size(img)
+
 try:
     from reel_produce import original_url as _original_url
 except Exception as _e:  # pragma: no cover - env guard
@@ -455,7 +494,7 @@ def fetch_image(image_url):
             if not dest.exists():
                 _curl_download(url, dest)
             raw = dest.read_bytes()
-            img = Image.open(io.BytesIO(raw))
+            img = _open_image_guarded(raw)
             img = ImageOps.exif_transpose(img).convert("RGB")
             img.load()
             return img, url, raw
@@ -470,7 +509,7 @@ def fetch_image(image_url):
 
 def load_local_image(image_path):
     raw = Path(image_path).read_bytes()
-    img = Image.open(io.BytesIO(raw))
+    img = _open_image_guarded(raw)
     img = ImageOps.exif_transpose(img).convert("RGB")
     img.load()
     return img, raw
