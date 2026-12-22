@@ -34,6 +34,7 @@ PUBLISH_NOW = "--publish-now" in sys.argv
 STAGE = not PUBLISH_NOW
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import flag_quarantine  # noqa: E402  (flagged-article exclusion)
 import social_queue  # noqa: E402
 
 SUPABASE_URL = os.environ["SUPABASE_URL"]
@@ -99,6 +100,16 @@ def pick_article(posted):
     preferred = {"immigration", "news", "nri-world", "entertainment",
                  "markets-finance", "technology"}
     candidates = [r for r in rows if r.get("slug") not in posted]
+    # Flag quarantine (2026-12-22): never stage/amplify an article
+    # whose most recent review score is < 5.
+    kept = []
+    for r in candidates:
+        if flag_quarantine.is_flagged(slug=r.get("slug"),
+                                      article_id=r.get("id")):
+            print(f"  SKIP flagged score<5: {r.get('slug')}")
+        else:
+            kept.append(r)
+    candidates = kept
     if not candidates:
         return None
     for r in candidates:

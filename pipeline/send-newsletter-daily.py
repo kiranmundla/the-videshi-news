@@ -30,6 +30,9 @@ from urllib.parse import quote
 
 import requests
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import flag_quarantine  # noqa: E402  (flagged-article exclusion)
+
 # ── Config ──────────────────────────────────────────────────────────────────
 
 SUPABASE_URL = "https://lboecaekpynbpyijrbfz.supabase.co"
@@ -713,6 +716,13 @@ def main():
     print("📥 Fetching articles…")
     articles = fetch_daily_articles(since_iso)
     print(f"   Found {len(articles)} published articles in the past 24h")
+
+    # Flag quarantine (2026-12-22): never amplify an article whose
+    # most recent review score is < 5 — it stays live on the site
+    # pending Kiran's pull-or-clean call, but not in the briefing.
+    if isinstance(articles, list):
+        articles = flag_quarantine.filter_unflagged(
+            articles, context="newsletter")
 
     if not articles:
         print("⚠ No articles in the past 24h — skipping daily briefing.")

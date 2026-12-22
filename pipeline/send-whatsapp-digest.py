@@ -198,6 +198,14 @@ def main():
     articles = fetch_digest_articles(since_iso)
     print(f"   Found {len(articles)} unused articles in the past 24h")
 
+    # Flag quarantine (2026-12-22): flagged articles (most recent
+    # review score < 5) stay live on the site but are never amplified
+    # in the digest. (_news is send-newsletter-daily, which imports
+    # flag_quarantine at module level.)
+    if isinstance(articles, list):
+        articles = _news.flag_quarantine.filter_unflagged(
+            articles, context="whatsapp-digest")
+
     if not articles:
         print("⚠ No unused articles in the past 24h — nothing to digest.")
         sys.exit(0)

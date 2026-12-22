@@ -51,6 +51,7 @@ PUBLISH_NOW = "--publish-now" in sys.argv
 STAGE = not PUBLISH_NOW
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import flag_quarantine  # noqa: E402  (flagged-article exclusion)
 import social_queue  # noqa: E402
 
 SUPABASE_URL = os.environ["SUPABASE_URL"]
@@ -371,6 +372,13 @@ def stage_main():
     candidates = {s: link for s, link in picks.items()
                   if s not in posted and s not in pending
                   and s not in abandoned and s not in staged}
+    # Flag quarantine (2026-12-22): never mirror an article whose
+    # most recent review score is < 5, even when its FB pick was
+    # staged/posted before the flag landed.
+    for slug in sorted(list(candidates)):
+        if flag_quarantine.is_flagged(slug=slug):
+            print(f"  SKIP flagged score<5: {slug}")
+            del candidates[slug]
     if not candidates:
         print("Threads mirror is up to date.")
         return
