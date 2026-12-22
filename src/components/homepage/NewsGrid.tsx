@@ -59,9 +59,16 @@ export default function NewsGrid({
                 <Link
                   key={a.id}
                   to={`/articles/${a.slug}`}
-                  className="group block flex-shrink-0 v2-ribbon-landscape"
+                  className={`group flex-shrink-0 v2-ribbon-landscape ${
+                    img ? "block" : "flex flex-col h-full rounded-lg p-4"
+                  }`}
+                  style={
+                    img
+                      ? undefined
+                      : { background: "rgba(11,29,58,0.05)", borderTop: `3px solid ${borderColor}` }
+                  }
                 >
-                  {img ? (
+                  {img && (
                     <div className="w-full bg-neutral-100 overflow-hidden rounded-lg mb-2" style={{ aspectRatio: "16/10" }}>
                       <HeroImage zoomable={false}
                         src={a.hero_image_url}
@@ -72,17 +79,22 @@ export default function NewsGrid({
                         className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
                       />
                     </div>
-                  ) : null}
+                  )}
                   <p
                     className="text-[10px] font-bold tracking-[1.2px] uppercase mb-1"
                     style={{ color: borderColor }}
                   >
                     {a.tags?.[0] ?? categoryLabel(a.category)}
                   </p>
-                  <h4 className="font-serif text-[15px] font-bold leading-snug group-hover:text-primary transition-colors line-clamp-2">
+                  <h4 className={`font-serif text-[15px] font-bold leading-snug group-hover:text-primary transition-colors ${img ? "line-clamp-2" : "line-clamp-3"}`}>
                     {a.title}
                   </h4>
-                  <p className="text-xs text-muted-foreground mt-1">
+                  {!img && a.excerpt && (
+                    <p className="text-[13px] text-muted-foreground leading-relaxed mt-1.5 line-clamp-3">
+                      {a.excerpt}
+                    </p>
+                  )}
+                  <p className={`text-xs text-muted-foreground ${img ? "mt-1" : "mt-auto pt-2"}`}>
                     {timeAgo(a.published_at)}
                   </p>
                 </Link>
@@ -99,9 +111,16 @@ export default function NewsGrid({
               <Link
                 key={a.id}
                 to={`/articles/${a.slug}`}
-                className="group block"
+                className={`group ${
+                  img ? "block" : "flex flex-col h-full rounded-lg p-4"
+                }`}
+                style={
+                  img
+                    ? undefined
+                    : { background: "rgba(11,29,58,0.05)", borderTop: `3px solid ${borderColor}` }
+                }
               >
-                {img ? (
+                {img && (
                   <div className="w-full bg-neutral-100 overflow-hidden rounded-lg mb-2" style={{ aspectRatio: "16/10" }}>
                     <HeroImage zoomable={false}
                       src={a.hero_image_url}
@@ -112,17 +131,22 @@ export default function NewsGrid({
                       className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
                     />
                   </div>
-                ) : null}
+                )}
                 <p
                   className="text-[10px] font-bold tracking-[1.2px] uppercase mb-1"
                   style={{ color: borderColor }}
                 >
                   {a.tags?.[0] ?? categoryLabel(a.category)}
                 </p>
-                <h4 className="font-serif text-[15px] font-bold leading-snug group-hover:text-primary transition-colors line-clamp-2">
+                <h4 className={`font-serif text-[15px] font-bold leading-snug group-hover:text-primary transition-colors ${img ? "line-clamp-2" : "line-clamp-3"}`}>
                   {a.title}
                 </h4>
-                <p className="text-xs text-muted-foreground mt-1">
+                {!img && a.excerpt && (
+                  <p className="text-[13px] text-muted-foreground leading-relaxed mt-1.5 line-clamp-3">
+                    {a.excerpt}
+                  </p>
+                )}
+                <p className={`text-xs text-muted-foreground ${img ? "mt-1" : "mt-auto pt-2"}`}>
                   {timeAgo(a.published_at)}
                 </p>
               </Link>

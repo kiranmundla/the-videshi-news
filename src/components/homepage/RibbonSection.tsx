@@ -64,9 +64,16 @@ export default function RibbonSection({
                 <Link
                   key={a.id}
                   to={`/articles/${a.slug}`}
-                  className={`group block flex-shrink-0 ${isPortrait ? 'v2-ribbon-portrait' : 'v2-ribbon-landscape'}`}
+                  className={`group flex-shrink-0 ${isPortrait ? 'v2-ribbon-portrait' : 'v2-ribbon-landscape'} ${
+                    img ? "block" : "flex flex-col h-full rounded-lg p-4"
+                  }`}
+                  style={
+                    img
+                      ? undefined
+                      : { background: "rgba(11,29,58,0.05)", borderTop: `3px solid ${borderColor}` }
+                  }
                 >
-                  {img ? (
+                  {img && (
                     <div
                       className="w-full bg-neutral-100 overflow-hidden rounded-lg mb-2.5"
                       style={{ aspectRatio: isPortrait ? "3/4" : "16/10" }}
@@ -80,17 +87,22 @@ export default function RibbonSection({
                         className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
                       />
                     </div>
-                  ) : null}
+                  )}
                   <p
                     className="text-[10px] font-bold tracking-[1.2px] uppercase mb-1"
                     style={{ color: borderColor }}
                   >
                     {categoryLabel(a.category)}
                   </p>
-                  <h4 className="font-serif text-[14px] font-bold leading-snug group-hover:text-primary transition-colors line-clamp-2">
+                  <h4 className={`font-serif text-[14px] font-bold leading-snug group-hover:text-primary transition-colors ${img ? "line-clamp-2" : "line-clamp-3"}`}>
                     {a.title}
                   </h4>
-                  <p className="text-xs text-muted-foreground mt-1">
+                  {!img && a.excerpt && (
+                    <p className="text-[13px] text-muted-foreground leading-relaxed mt-1.5 line-clamp-3">
+                      {a.excerpt}
+                    </p>
+                  )}
+                  <p className={`text-xs text-muted-foreground ${img ? "mt-1" : "mt-auto pt-2"}`}>
                     {timeAgo(a.published_at)}
                   </p>
                 </Link>
@@ -107,9 +119,16 @@ export default function RibbonSection({
               <Link
                 key={a.id}
                 to={`/articles/${a.slug}`}
-                className="group block"
+                className={`group ${
+                  img ? "block" : "flex flex-col h-full rounded-lg p-4"
+                }`}
+                style={
+                  img
+                    ? undefined
+                    : { background: "rgba(11,29,58,0.05)", borderTop: `3px solid ${borderColor}` }
+                }
               >
-                {img ? (
+                {img && (
                   <div
                     className="w-full bg-neutral-100 overflow-hidden rounded-lg mb-2.5"
                     style={{ aspectRatio: isPortrait ? "3/4" : "16/10" }}
@@ -123,17 +142,22 @@ export default function RibbonSection({
                       className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
                     />
                   </div>
-                ) : null}
+                )}
                 <p
                   className="text-[10px] font-bold tracking-[1.2px] uppercase mb-1"
                   style={{ color: borderColor }}
                 >
                   {categoryLabel(a.category)}
                 </p>
-                <h4 className="font-serif text-[14px] font-bold leading-snug group-hover:text-primary transition-colors line-clamp-2">
+                <h4 className={`font-serif text-[14px] font-bold leading-snug group-hover:text-primary transition-colors ${img ? "line-clamp-2" : "line-clamp-3"}`}>
                   {a.title}
                 </h4>
-                <p className="text-xs text-muted-foreground mt-1">
+                {!img && a.excerpt && (
+                  <p className="text-[13px] text-muted-foreground leading-relaxed mt-1.5 line-clamp-3">
+                    {a.excerpt}
+                  </p>
+                )}
+                <p className={`text-xs text-muted-foreground ${img ? "mt-1" : "mt-auto pt-2"}`}>
                   {timeAgo(a.published_at)}
                 </p>
               </Link>

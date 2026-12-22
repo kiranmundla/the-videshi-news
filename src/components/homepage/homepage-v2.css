@@ -347,6 +347,12 @@
   transform: translateY(-3px);
   box-shadow: 0 8px 24px rgba(0,0,0,0.3);
 }
+/* Imageless immigration card: filled text panel (lighter navy + gold
+   top rule) instead of an empty image box */
+.v2-imm-card--text {
+  background: #16305c;
+  border-top: 2px solid #D4A843;
+}
 .v2-imm-card img {
   width: 100%;
   height: 100%;
@@ -1014,17 +1020,69 @@
   font-weight: 400;
 }
 
-/* Horizontal scroll rail */
+/* Horizontal scroll rail — all viewports (desktop used to switch to a
+   multi-row grid, which listed every profile down the page; Kiran,
+   2026-12-22: one rail tall, scroll on desktop like mobile). */
+.whos-x-rail {
+  position: relative;
+}
 .whos-x-scroll {
   display: flex;
   gap: 16px;
   overflow-x: auto;
-  scroll-snap-type: x mandatory;
+  /* proximity + start-align, per the site-wide rail rule (never
+     mandatory/center — it fights the swipe) */
+  scroll-snap-type: x proximity;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
   padding-bottom: 4px;
 }
 .whos-x-scroll::-webkit-scrollbar { display: none; }
+
+/* Scroll signal: counter pill + arrows (no edge-fade gradients — banned) */
+.whos-x-counter {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  background: rgba(11, 29, 58, 0.72);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 4px 10px;
+  border-radius: 999px;
+  pointer-events: none;
+  letter-spacing: 0.02em;
+}
+.whos-x-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: background 0.15s, box-shadow 0.15s;
+}
+.whos-x-arrow:hover {
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+}
+.whos-x-arrow--left { left: -18px; }
+.whos-x-arrow--right { right: -18px; }
+@media (min-width: 768px) {
+  .whos-x-arrow { display: flex; }
+}
 
 /* Shared card base */
 .whos-x-card {
@@ -1121,39 +1179,8 @@
   opacity: 0.8;
 }
 
-/* Desktop: multi-column grid instead of horizontal scroll */
-@media (min-width: 768px) {
-  .whos-x-scroll {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    overflow-x: visible;
-    scroll-snap-type: none;
-    padding-bottom: 0;
-  }
-  .whos-x-card--featured,
-  .whos-x-card--compact {
-    width: auto;
-  }
-  .whos-x-card--featured .whos-x-photo {
-    height: 210px;
-  }
-  .whos-x-card--compact .whos-x-photo {
-    height: 190px;
-  }
-}
-
-@media (min-width: 1024px) {
-  .whos-x-scroll {
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
-
-@media (min-width: 1280px) {
-  .whos-x-scroll {
-    grid-template-columns: repeat(5, 1fr);
-  }
-}
+/* Desktop: same horizontal rail as mobile — fixed card widths keep the
+   section one rail tall; cards peek at the edge as a scroll cue. */
 
 /* Mobile */
 @media (max-width: 640px) {

@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef, useCallback } from "react";
 import { Link } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import HeroImage, { isValidImage } from "@/components/HeroImage";
@@ -41,6 +41,48 @@ export function getSpotlightIds(): string[] {
 export default function WhosXSpotlight() {
   const [articles, setArticles] = useState<SpotlightArticle[]>([]);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const [canLeft, setCanLeft] = useState(false);
+  const [canRight, setCanRight] = useState(false);
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  /* Rail scroll signal: counter pill + arrows (same pattern as
+     PhotoScrollStrip). rAF-throttled so scrolling stays smooth. */
+  const rafRef = useRef(0);
+  const updateScrollState = useCallback(() => {
+    if (rafRef.current) return;
+    rafRef.current = requestAnimationFrame(() => {
+      rafRef.current = 0;
+      const el = scrollRef.current;
+      if (!el) return;
+      setCanLeft(el.scrollLeft > 10);
+      setCanRight(el.scrollLeft < el.scrollWidth - el.clientWidth - 10);
+      let idx = 0;
+      const kids = el.children;
+      for (let i = 0; i < kids.length; i++) {
+        if ((kids[i] as HTMLElement).offsetLeft <= el.scrollLeft + 12) idx = i;
+        else break;
+      }
+      setCurrentIndex(idx);
+    });
+  }, []);
+
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    updateScrollState();
+    el.addEventListener("scroll", updateScrollState, { passive: true });
+    window.addEventListener("resize", updateScrollState);
+    return () => {
+      el.removeEventListener("scroll", updateScrollState);
+      window.removeEventListener("resize", updateScrollState);
+    };
+  }, [articles.length, updateScrollState]);
+
+  const scrollRail = (dir: -1 | 1) => {
+    const el = scrollRef.current;
+    if (!el) return;
+    el.scrollBy({ left: dir * el.clientWidth * 0.75, behavior: "smooth" });
+  };
 
   useEffect(() => {
     (async () => {
@@ -119,8 +161,36 @@ export default function WhosXSpotlight() {
           </div>
         )}
 
-        {/* ── Mobile (always) or Desktop with 3+ profiles: card grid/scroll ── */}
-        <div className={`whos-x-scroll ${isFew ? "md:hidden" : ""}`} ref={scrollRef}>
+        {/* ── Horizontal scroll rail (mobile + desktop) ── */}
+        <div className={`whos-x-rail ${isFew ? "md:hidden" : ""}`}>
+          {articles.length > 1 && (
+            <div className="whos-x-counter" aria-hidden>
+              {currentIndex + 1} / {articles.length}
+            </div>
+          )}
+          {canLeft && (
+            <button
+              onClick={() => scrollRail(-1)}
+              className="whos-x-arrow whos-x-arrow--left"
+              aria-label="Scroll left"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+          )}
+          {canRight && (
+            <button
+              onClick={() => scrollRail(1)}
+              className="whos-x-arrow whos-x-arrow--right"
+              aria-label="Scroll right"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="9 6 15 12 9 18" />
+              </svg>
+            </button>
+          )}
+          <div className="whos-x-scroll" ref={scrollRef}>
           {articles.map((article, idx) => {
             const personName = extractName(article.headline);
             const tagline = extractTagline(article);
@@ -155,6 +225,7 @@ export default function WhosXSpotlight() {
               </Link>
             );
           })}
+          </div>
         </div>
       </div>
     </section>

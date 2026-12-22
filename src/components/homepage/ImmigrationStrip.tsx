@@ -69,10 +69,13 @@ export default function ImmigrationStrip({ articles }: Props) {
                 <Link
                   key={a.id}
                   to={`/articles/${a.slug}`}
-                  className="v2-imm-card group block"
+                  className={`v2-imm-card group block ${img ? "" : "v2-imm-card--text"}`}
                 >
-                  <div className="w-full bg-white/[0.08] overflow-hidden" style={{ aspectRatio: "16/10" }}>
-                    {img ? (
+                  {/* Image block only when a hero exists — an imageless
+                      article renders as a filled text card (gold rule +
+                      excerpt), never an empty image box. */}
+                  {img && (
+                    <div className="w-full bg-white/[0.08] overflow-hidden" style={{ aspectRatio: "16/10" }}>
                       <HeroImage zoomable={false}
                         src={a.hero_image_url}
                         alt={a.title}
@@ -81,8 +84,8 @@ export default function ImmigrationStrip({ articles }: Props) {
                         focalY={a.focal_y}
                         className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
                       />
-                    ) : null}
-                  </div>
+                    </div>
+                  )}
                   <div className="p-3.5 pb-4">
                     <p
                       className="text-[10px] font-bold tracking-[1.2px] uppercase mb-2"
@@ -93,6 +96,11 @@ export default function ImmigrationStrip({ articles }: Props) {
                     <h3 className="font-serif text-[15px] font-bold leading-snug text-white line-clamp-3">
                       {a.title}
                     </h3>
+                    {!img && a.excerpt && (
+                      <p className="text-[13px] leading-relaxed mt-2 line-clamp-3" style={{ color: "rgba(255,255,255,0.6)" }}>
+                        {a.excerpt}
+                      </p>
+                    )}
                     <p className="text-xs mt-2" style={{ color: "rgba(255,255,255,0.5)" }}>
                       {(a as any).reading_time ?? 5} min read · {timeAgo(a.published_at)}
                     </p>
@@ -110,11 +118,16 @@ export default function ImmigrationStrip({ articles }: Props) {
               <Link
                 key={a.id}
                 to={`/articles/${a.slug}`}
-                className="group block rounded-xl overflow-hidden"
-                style={{ background: "rgba(255,255,255,0.05)" }}
+                className="group flex flex-col h-full rounded-xl overflow-hidden"
+                style={{
+                  background: img ? "rgba(255,255,255,0.05)" : "rgba(255,255,255,0.09)",
+                  borderTop: img ? undefined : "2px solid #D4A843",
+                }}
               >
-                <div className="w-full bg-white/[0.08] overflow-hidden" style={{ aspectRatio: "16/10" }}>
-                  {img ? (
+                {/* Image block only when a hero exists — imageless articles
+                    render as filled text cards, never an empty image box. */}
+                {img && (
+                  <div className="w-full bg-white/[0.08] overflow-hidden" style={{ aspectRatio: "16/10" }}>
                     <HeroImage zoomable={false}
                       src={a.hero_image_url}
                       alt={a.title}
@@ -123,8 +136,8 @@ export default function ImmigrationStrip({ articles }: Props) {
                       focalY={a.focal_y}
                       className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
                     />
-                  ) : null}
-                </div>
+                  </div>
+                )}
                 <div className="p-3.5 pb-4">
                   <p
                     className="text-[10px] font-bold tracking-[1.2px] uppercase mb-2"
@@ -135,6 +148,11 @@ export default function ImmigrationStrip({ articles }: Props) {
                   <h3 className="font-serif text-[15px] font-bold leading-snug text-white line-clamp-3">
                     {a.title}
                   </h3>
+                  {!img && a.excerpt && (
+                    <p className="text-[13px] leading-relaxed mt-2 line-clamp-3" style={{ color: "rgba(255,255,255,0.6)" }}>
+                      {a.excerpt}
+                    </p>
+                  )}
                   <p className="text-xs mt-2" style={{ color: "rgba(255,255,255,0.5)" }}>
                     {(a as any).reading_time ?? 5} min read · {timeAgo(a.published_at)}
                   </p>
