@@ -30,6 +30,63 @@ interface StreamingData {
   picks: StreamingPick[];
 }
 
+/* Theatrical titles from /data/movies.json (same week) used to
+   widen the rail when the editorial streaming list is short. */
+interface MovieLite {
+  title: string;
+  slug: string | null;
+  poster_url: string | null;
+  language: string | null;
+  genre: string | null;
+  year: number | null;
+  release_date: string | null;
+  star_rating: number | null;
+  india_net_crore: number | null;
+  is_indian: boolean;
+}
+
+const TARGET_COUNT = 8;
+
+function normTitle(t: string): string {
+  return t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+/* Rank theatrical titles by the week's existing signals: our star
+   rating first, then India net box office, then newest release. */
+function rankMovies(movies: MovieLite[]): MovieLite[] {
+  return [...movies].sort((a, b) => {
+    const ra = a.star_rating ?? -1;
+    const rb = b.star_rating ?? -1;
+    if (rb !== ra) return rb - ra;
+    const ba = a.india_net_crore ?? -1;
+    const bb = b.india_net_crore ?? -1;
+    if (bb !== ba) return bb - ba;
+    return (b.release_date ?? "").localeCompare(a.release_date ?? "");
+  });
+}
+
+function movieToPick(m: MovieLite): StreamingPick {
+  return {
+    title: m.title,
+    slug: m.slug ?? "",
+    platform: "In Theatres",
+    platform_icon: "",
+    genre: m.genre ?? "",
+    year: m.year ?? 0,
+    poster_url: m.poster_url ?? "",
+    backdrop_url: "",
+    trailer_url: "",
+    synopsis: "",
+    cast: [],
+    director: "",
+    why_watch: "",
+    is_indian: m.is_indian,
+    watch_url: "",
+    language: m.language ?? "",
+    trending: false,
+  };
+}
+
 const PLATFORM_COLORS: Record<string, string> = {
   netflix: "#E50914",
   prime: "#00A8E1",
@@ -218,6 +275,7 @@ function PosterCard({ pick, onClick }: { pick: StreamingPick; onClick: () => voi
 /* ── Main component ── */
 export default function StreamingPicks() {
   const [data, setData] = useState<StreamingData | null>(null);
+  const [movies, setMovies] = useState<MovieLite[]>([]);
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -230,9 +288,34 @@ export default function StreamingPicks() {
         if (d?.picks?.length) setData(d);
       })
       .catch(() => {});
+    fetch("/data/movies.json")
+      .then((r) => {
+        if (!r.ok) throw new Error(r.statusText);
+        return r.json();
+      })
+      .then((d: { movies?: MovieLite[] }) => {
+        if (Array.isArray(d?.movies)) setMovies(d.movies);
+      })
+      .catch(() => {});
   }, []);
 
   if (!data || !data.picks.length) return null;
+
+  // Widen the rail (Kiran, 2026-12-22): the editorial streaming
+  // list sometimes carries only a couple of picks, which left this
+  // rail looking empty next to the Movies rail. Keep the editorial
+  // picks first, then fill up to TARGET_COUNT with the week's top
+  // theatrical titles from movies.json (ranked by star rating /
+  // box office / recency), skipping anything already listed.
+  const seenTitles = new Set(data.picks.map((p) => normTitle(p.title)));
+  const supplements = rankMovies(
+    movies.filter(
+      (m) => m.slug && m.poster_url && !seenTitles.has(normTitle(m.title))
+    )
+  )
+    .slice(0, Math.max(0, TARGET_COUNT - data.picks.length))
+    .map(movieToPick);
+  const displayPicks = [...data.picks, ...supplements];
 
   return (
     <section className="mt-6 mb-4">
@@ -253,7 +336,7 @@ export default function StreamingPicks() {
       </div>
 
       <ScrollWrap className="gap-3.5">
-        {data.picks.map((pick) => (
+        {displayPicks.map((pick) => (
           <PosterCard
             key={pick.slug}
             pick={pick}

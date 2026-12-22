@@ -32,16 +32,19 @@ export default function FridayLaughs() {
   if (comics.length === 0) return null;
 
   return (
-    <section className="container py-8 md:py-12">
-      <div className="flex items-center gap-3 mb-6">
+    <section className="container py-6 md:py-8">
+      <div className="flex items-center gap-3 mb-4">
         <h2 className="font-serif text-2xl md:text-3xl text-foreground">Friday Laughs</h2>
         <span className="text-xs font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-100 text-amber-800">
           Comics
         </span>
       </div>
 
+      {/* Homepage placement is capped at 600px wide, centered
+          (Kiran, 2026-12-22) — the full-width comic dominated the
+          page. Clicking still opens the full-size lightbox. */}
       {selected && (
-        <div className="mb-6">
+        <div className="mb-5 mx-auto" style={{ maxWidth: 600 }}>
           <button
             onClick={() => setExpanded(true)}
             className="w-full rounded-xl overflow-hidden border border-border bg-secondary/30 cursor-zoom-in"

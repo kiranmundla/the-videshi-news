@@ -15,7 +15,6 @@ import RibbonSection from "@/components/homepage/RibbonSection";
 import VoicesSection from "@/components/homepage/VoicesSection";
 import EventsStrip from "@/components/homepage/EventsStrip";
 import { useUserLocation } from "@/hooks/useUserLocation";
-import TweetScroll from "@/components/homepage/TweetScroll";
 import InstagramPhotoScroll from "@/components/homepage/InstagramPhotoScroll";
 import WhosXSpotlight, { getSpotlightIds } from "@/components/homepage/WhosXSpotlight";
 import DailyWisdomCard from "@/components/homepage/DailyWisdomCard";
@@ -53,6 +52,7 @@ import "@/components/homepage/homepage-v2.css";
 import {
   Article,
   getArticlesByCategory,
+  getCategoryArchive,
   getFeaturedArticle,
   getTopStories,
 } from "@/lib/articles";
@@ -183,6 +183,8 @@ export default function IndexV2() {
   const [selectedCategory, setSelectedCategory] = useState("");
   const [categoryArticles, setCategoryArticles] = useState<Article[]>([]);
   const [catLoading, setCatLoading] = useState(false);
+  const [lifestyleExtra, setLifestyleExtra] = useState<Article[]>([]);
+  const lifestyleFetchRef = useRef(false);
   const [searchParams, setSearchParams] = useSearchParams();
   const catNavRef = useRef<HTMLDivElement>(null);
 
@@ -284,7 +286,7 @@ export default function IndexV2() {
           getArticlesByCategory("markets-finance", 12).catch(() => []),
           getArticlesByCategory("sports", 12).catch(() => []),
           getArticlesByCategory("immigration", 12).catch(() => []),
-          getArticlesByCategory("lifestyle-health", 8).catch(() => []),
+          getArticlesByCategory("lifestyle-health", 12).catch(() => []),
           getArticlesByCategory("food", 8).catch(() => []),
           getArticlesByCategory("travel", 8).catch(() => []),
         ]);
@@ -334,6 +336,36 @@ export default function IndexV2() {
 
     fetchStaticJSON();
   }, []);
+
+  // ── Lifestyle & Health supplement (Kiran, 2026-12-22) ──
+  // The prebuilt homepage feed carries only a handful of recent
+  // lifestyle articles (the category publishes slowly), so the
+  // section rendered just 1 lead + 1 list row while peer sections
+  // show 6–10. When the feed pool is below the peer standard
+  // (lead + 6 list = 7), top it up from the category archive —
+  // the same newest-first source the category page uses — capped
+  // at 30 days old, the widest window any homepage rail uses.
+  useEffect(() => {
+    if (loading || lifestyleFetchRef.current) return;
+    if (Object.keys(sections).length === 0) return;
+    lifestyleFetchRef.current = true;
+    const pool = sections["lifestyle-health"] ?? [];
+    if (pool.length >= 7) return;
+    getCategoryArchive("lifestyle-health", 16)
+      .then((archive) => {
+        const cutoff = Date.now() - 30 * 24 * 60 * 60 * 1000;
+        const existingIds = new Set(
+          Object.values(sections).flat().map((a) => a.id)
+        );
+        const extras = archive.filter(
+          (a) =>
+            !existingIds.has(a.id) &&
+            new Date(a.published_at).getTime() >= cutoff
+        );
+        if (extras.length > 0) setLifestyleExtra(extras);
+      })
+      .catch(() => {});
+  }, [loading, sections]);
 
   // ── Fetch articles when a category is selected ──
   useEffect(() => {
@@ -442,8 +474,17 @@ export default function IndexV2() {
     // Sports
     const sports = (sections.sports ?? []).filter((a) => !shownIds.has(a.id));
 
-    // Lifestyle & Health
-    const lifestyle = (sections["lifestyle-health"] ?? []).filter((a) => !shownIds.has(a.id));
+    // Lifestyle & Health — feed pool first (newest), then any
+    // archive supplement fetched above, deduped against everything
+    // already placed on the page.
+    const lifestylePool = sections["lifestyle-health"] ?? [];
+    const lifestylePoolIds = new Set(lifestylePool.map((a) => a.id));
+    const lifestyle = [
+      ...lifestylePool.filter((a) => !shownIds.has(a.id)),
+      ...lifestyleExtra.filter(
+        (a) => !shownIds.has(a.id) && !lifestylePoolIds.has(a.id)
+      ),
+    ];
 
     // Food
     const food = (sections.food ?? []).filter((a) => !shownIds.has(a.id));
@@ -473,7 +514,7 @@ export default function IndexV2() {
       voicesTeaser,
       interviews,
     };
-  }, [featured, sections]);
+  }, [featured, sections, lifestyleExtra]);
 
   if (loading) {
     return (
@@ -678,7 +719,6 @@ export default function IndexV2() {
           listCount={9}
         />
         <UpcomingTechEvents />
-        <TweetScroll category="technology" />
         </LazyMount>
 
         {/* 11. Entertainment (lead + list — same style as Technology, 2026-10-14) */}
@@ -705,7 +745,6 @@ export default function IndexV2() {
           articles={layout.news}
           listCount={7}
         />
-        <TweetScroll category="news" label="India News" />
         </LazyMount>
 
         {/* 13. World News (lead + list — same style as Technology, 2026-10-14) */}
@@ -717,7 +756,6 @@ export default function IndexV2() {
           articles={layout.nriWorld}
           listCount={7}
         />
-        <TweetScroll category="world-leaders" label="World Leaders" />
         </LazyMount>
 
         {/* 14. Markets & Finance (lead + list) */}
@@ -741,7 +779,6 @@ export default function IndexV2() {
           articles={layout.sports}
           aspectRatio="landscape"
         />
-        <TweetScroll category="sports" />
         </LazyMount>
 
         {/* 16. Travel (horizontal ribbon — landscape) */}

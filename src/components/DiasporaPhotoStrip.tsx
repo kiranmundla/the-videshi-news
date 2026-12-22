@@ -59,6 +59,7 @@ export default function DiasporaPhotoStrip() {
   const [pool, setPool] = useState<Photo[]>(FALLBACK_PHOTOS);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const autoPausedRef = useRef(false);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
 
@@ -70,9 +71,13 @@ export default function DiasporaPhotoStrip() {
       .catch(() => { /* keep FALLBACK_PHOTOS */ });
   }, []);
 
-  // Pick 20 photos from the pool with a date-stable shuffle
+  // Rotation (Kiran, 2026-12-22): the set must visibly change day to
+  // day. Shuffle the WHOLE pool with the date seed — including when
+  // the pool is at/below DISPLAY_COUNT and when it's the built-in
+  // fallback list (which previously rendered in a fixed order
+  // forever) — then take the display window. The rail also
+  // auto-advances while on screen (see effect below).
   const photos = useMemo(() => {
-    if (pool.length <= DISPLAY_COUNT) return pool;
     const shuffled = seededShuffle(pool, todaySeed());
     return shuffled.slice(0, DISPLAY_COUNT);
   }, [pool]);
@@ -100,6 +105,28 @@ export default function DiasporaPhotoStrip() {
     const amount = el.clientWidth * 0.75;
     el.scrollBy({ left: direction === "right" ? amount : -amount, behavior: "smooth" });
   }, []);
+
+  // Auto-advance the rail one card at a time so the strip rotates
+  // while the reader is on the page. Pauses on hover / touch /
+  // pointer interaction, while the lightbox is open, while the tab
+  // is hidden, and for readers who prefer reduced motion. Loops
+  // back to the start at the end of the strip.
+  useEffect(() => {
+    if (photos.length < 2) return;
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    const CARD_STEP = 312; // 300px card + 12px gap
+    const id = setInterval(() => {
+      const el = scrollRef.current;
+      if (!el || autoPausedRef.current || selectedIndex !== null || document.hidden) return;
+      const nearEnd = el.scrollLeft >= el.scrollWidth - el.clientWidth - CARD_STEP;
+      if (nearEnd) {
+        el.scrollTo({ left: 0, behavior: "smooth" });
+      } else {
+        el.scrollBy({ left: CARD_STEP, behavior: "smooth" });
+      }
+    }, 4500);
+    return () => clearInterval(id);
+  }, [photos, selectedIndex]);
 
   // Preload first 4 strip images eagerly on mount
   useEffect(() => {
@@ -146,7 +173,14 @@ export default function DiasporaPhotoStrip() {
         `}</style>
 
         {/* Container with nav arrows */}
-        <div className="container" style={{ position: "relative" }}>
+        <div
+          className="container"
+          style={{ position: "relative" }}
+          onMouseEnter={() => { autoPausedRef.current = true; }}
+          onMouseLeave={() => { autoPausedRef.current = false; }}
+          onTouchStart={() => { autoPausedRef.current = true; }}
+          onPointerDown={() => { autoPausedRef.current = true; }}
+        >
           {canScrollLeft && (
             <button
               onClick={() => scrollStrip("left")}
