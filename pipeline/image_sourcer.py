@@ -1114,11 +1114,22 @@ def _bing_site_search(domain, query, max_results=8):
 
     Returns official-domain article URLs only — anything off-domain is
     dropped, as are generic section fronts (domain root, bare query URLs).
+
+    Query-length discipline (2026-12-22): Bing RSS silently drops
+    the site: restriction on headline-length queries — the result
+    set comes back as generic web results (or rotates wildly), the
+    allowlist then drops everything and the official-source route
+    returns [] despite the domain having the story. Callers build
+    queries of up to 10 distinctive headline words, entity first.
+    So: try the full query, then progressively SHORTER prefixes
+    (6/4/3/2 words — the entity keyword leads, so prefixes keep
+    it) until one returns on-domain pages. First non-empty wins.
     """
     # Generic section-front paths that never carry a story-specific og:image
     _SKIP_PATHS = {"/", "/index.html", "/index.htm", "/home", ""}
-    try:
-        q = urllib.parse.quote(f"site:{domain} {query}")
+
+    def _attempt(qtext):
+        q = urllib.parse.quote(f"site:{domain} {qtext}")
         url = f"https://www.bing.com/search?q={q}&format=rss"
         result = _safe_run(
             ["curl", "-sSL", "--max-time", "15",
@@ -1147,6 +1158,27 @@ def _bing_site_search(domain, query, max_results=8):
             if len(out) >= max_results:
                 break
         return out
+
+    words = (query or "").split()
+    attempts, seen_a = [], set()
+    for n in (len(words), 6, 4, 3, 2):
+        if 0 < n <= len(words):
+            a = " ".join(words[:n])
+            if a not in seen_a:
+                seen_a.add(a)
+                attempts.append(a)
+    if not attempts:
+        attempts = [query or ""]
+    try:
+        for a in attempts:
+            out = _attempt(a)
+            if out:
+                if a != attempts[0]:
+                    print(f"    ↪ official-source search: full query "
+                          f"returned nothing on {domain}; shortened "
+                          f"query '{a}' worked")
+                return out
+        return []
     except Exception as e:
         print(f"    ⚠ official-source search error: {e}")
         return []
@@ -3448,9 +3480,15 @@ def _run_shadow_eval(article, candidates, ranked, actual_url):
             # classified here (never at download/rank time on the
             # operational path): a Commons candidate lacking BOTH
             # description and capture_date gets them from the
-            # (cached) Commons metadata helper.
+            # (cached) Commons metadata helper. Both Wikimedia
+            # file hosts count (2026-12-22): candidates served
+            # from thumb.wikimedia.org (e.g. the US Army parade
+            # photo) previously skipped enrichment entirely —
+            # commons_metadata maps a thumb URL back to its
+            # File: title the same way.
             _u = c2.get("img_url") or ""
-            if ("upload.wikimedia.org" in _u
+            if (("upload.wikimedia.org" in _u
+                    or "thumb.wikimedia.org" in _u)
                     and not c2.get("description")
                     and not c2.get("capture_date")):
                 try:

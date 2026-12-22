@@ -71,7 +71,8 @@ def _pipeline_variant(candidate):
     Everything else identical to thin."""
     c = dict(candidate)
     url = c.get("img_url") or ""
-    if ("upload.wikimedia.org" in url and not c.get("description")
+    if (("upload.wikimedia.org" in url or "thumb.wikimedia.org" in url)
+            and not c.get("description")
             and not c.get("capture_date")):
         try:
             meta = commons_metadata.commons_file_metadata(url)
