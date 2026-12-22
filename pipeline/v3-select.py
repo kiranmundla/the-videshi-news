@@ -925,6 +925,28 @@ def apply_starvation_floor(balanced, scored, dedup_dropped_ids, last_published, 
 
 
 # ── Step 1: pending-topic fetch (fail-loud) ───────────────────────────────────
+# 57014 = Postgres statement timeout. The p2_topics pending scan
+# (~10k rows) intermittently dies on it (Dec 20–22 2026: every first
+# attempt in several runs, recovered only by a manual relaunch). A
+# 57014 is transient — the same query usually succeeds seconds later —
+# so retry the SAME page with backoff before failing loud. All other
+# fetch errors keep the immediate fail-loud behaviour, and if every
+# retry still hits 57014 the run exits non-zero WITHOUT writing
+# candidates, exactly as before. (The deeper fix is a DB-side index /
+# query-plan change for the pending-topics scan — proposed, not
+# applied here; this retry is the cheap in-script mitigation.)
+TOPIC_FETCH_MAX_ATTEMPTS = 3
+TOPIC_FETCH_RETRY_DELAYS_S = (20, 45)  # before attempts 2 and 3
+
+
+def _is_statement_timeout(page) -> bool:
+    """True iff the failed page was a PostgREST 57014 statement timeout."""
+    if isinstance(page, dict) and str(page.get("code")) == "57014":
+        return True
+    err = SB_GET_LAST_ERROR or {}
+    return "57014" in str(err.get("detail", ""))
+
+
 def fetch_pending_topics(topic_cutoff, eval_cooldown):
     """Page through ALL pending V3 topics.
 
@@ -932,7 +954,10 @@ def fetch_pending_topics(topic_cutoff, eval_cooldown):
     FETCH ERROR, not end-of-pages: log the endpoint, the page offset and
     the recorded failure evidence, then exit non-zero WITHOUT writing
     candidates, so the previous candidate file (tmp + persistent backup)
-    survives a transient fetch failure.
+    survives a transient fetch failure. One exception (2026-12-22,
+    Phase 2 #9): a 57014 statement timeout retries the same page with
+    backoff (TOPIC_FETCH_RETRY_DELAYS_S) first — it is transient, and
+    only a page that still fails after all retries fails loud.
 
     (2026-11-02: a swallowed fetch error made the selector report "0
     pending topics" and overwrite good candidates with an empty file —
@@ -945,13 +970,29 @@ def fetch_pending_topics(topic_cutoff, eval_cooldown):
     topics = []
     offset = 0
     while True:
-        page = sb_get("p2_topics", {
+        params = {
             "select": "id,canonical_title,signal_count,status,created_at,last_signal_at",
             "last_signal_at": f"gte.{topic_cutoff}",
             "status": "eq.pending",
             "or": f"(evaluated_at.is.null,evaluated_at.lt.{eval_cooldown})",
             "order": "last_signal_at.desc",
-        }, range_header=f"{offset}-{offset+999}")
+        }
+        page = sb_get("p2_topics", params,
+                      range_header=f"{offset}-{offset+999}")
+        # Retry ONLY 57014 statement timeouts, same page, with backoff.
+        attempt = 1
+        while (page is None or isinstance(page, dict)) \
+                and _is_statement_timeout(page) \
+                and attempt < TOPIC_FETCH_MAX_ATTEMPTS:
+            delay = TOPIC_FETCH_RETRY_DELAYS_S[
+                min(attempt - 1, len(TOPIC_FETCH_RETRY_DELAYS_S) - 1)]
+            print(f"  ↻ p2_topics page at offset {offset}: statement "
+                  f"timeout (57014), attempt {attempt} failed — "
+                  f"retrying in {delay}s")
+            time.sleep(delay)
+            page = sb_get("p2_topics", params,
+                          range_header=f"{offset}-{offset+999}")
+            attempt += 1
         if page is None or isinstance(page, dict):
             err = SB_GET_LAST_ERROR or {}
             print(f"  ✗ FETCH ERROR loading pending topics from p2_topics "

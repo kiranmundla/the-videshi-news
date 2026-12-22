@@ -73,7 +73,8 @@ def make_topics(n, start=0):
 def run_fetch(fake_sb_get):
     """Call fetch_pending_topics with a mocked sb_get.
     Returns (topics_or_None, exit_code_or_None)."""
-    with mock.patch.object(S, "sb_get", fake_sb_get):
+    with mock.patch.object(S, "sb_get", fake_sb_get), \
+            mock.patch.object(S, "TOPIC_FETCH_RETRY_DELAYS_S", (0, 0)):
         try:
             return S.fetch_pending_topics(CUTOFF, COOLDOWN), None
         except SystemExit as e:
@@ -149,6 +150,7 @@ def run_main(fake_sb_get):
     Returns (exit_code_or_None, list_of_write_candidates_calls)."""
     writes = []
     with mock.patch.object(S, "sb_get", fake_sb_get), \
+            mock.patch.object(S, "TOPIC_FETCH_RETRY_DELAYS_S", (0, 0)), \
             mock.patch.object(S, "acquire_lock", lambda: object()), \
             mock.patch.object(S, "write_candidates", writes.append):
         try:
@@ -330,6 +332,88 @@ out, notes, restored = S.apply_starvation_floor(
 marked = {c["topic_id"] for c in out if c.get("floor_pick")}
 check("(f7) per-category windows respected (lh 100h fresh, news 25h starved)",
       marked == {"n1"}, f"marked={marked}")
+
+print("── fetch_pending_topics: 57014 statement-timeout retry (Phase 2 #9) ──")
+
+ERR_57014 = {"code": "57014",
+             "message": "canceling statement due to statement timeout",
+             "details": None, "hint": None}
+ERR_OTHER = {"code": "42501", "message": "permission denied",
+             "details": None, "hint": None}
+
+
+def run_fetch_nosleep(fake_sb_get):
+    """run_fetch with the retry backoff zeroed so tests stay fast."""
+    with mock.patch.object(S, "TOPIC_FETCH_RETRY_DELAYS_S", (0, 0)):
+        return run_fetch(fake_sb_get)
+
+
+# (g1) 57014 twice, then a good page → topics returned, no exit, 3 calls.
+calls = []
+_seq = [ERR_57014, ERR_57014, make_topics(5)]
+
+
+def fake_flaky(endpoint, params=None, range_header=None):
+    calls.append(range_header)
+    return _seq[len(calls) - 1]
+
+
+topics, code = run_fetch_nosleep(fake_flaky)
+check("(g1) 57014 x2 then success returns the topics",
+      topics is not None and len(topics) == 5 and code is None,
+      f"len={len(topics) if topics else topics} code={code}")
+check("(g1) retries hit the SAME page (offset 0-999 x3)",
+      calls == ["0-999", "0-999", "0-999"], f"calls={calls}")
+
+# (g2) Persistent 57014 → fail loud after exactly MAX attempts.
+calls = []
+
+
+def fake_always_57014(endpoint, params=None, range_header=None):
+    calls.append(range_header)
+    return ERR_57014
+
+
+topics, code = run_fetch_nosleep(fake_always_57014)
+check("(g2) persistent 57014 exits non-zero", code not in (None, 0),
+      f"code={code}")
+check("(g2) persistent 57014 returns no topics", topics is None)
+check("(g2) persistent 57014 stops at TOPIC_FETCH_MAX_ATTEMPTS",
+      len(calls) == S.TOPIC_FETCH_MAX_ATTEMPTS, f"calls={len(calls)}")
+
+# (g3) A non-57014 error is NOT retried — immediate fail-loud, 1 call.
+calls = []
+
+
+def fake_other_err(endpoint, params=None, range_header=None):
+    calls.append(range_header)
+    return ERR_OTHER
+
+
+topics, code = run_fetch_nosleep(fake_other_err)
+check("(g3) non-57014 error exits non-zero without retrying",
+      code not in (None, 0) and len(calls) == 1,
+      f"code={code} calls={len(calls)}")
+
+# (g4) Persistent 57014 through main(): candidate file untouched.
+def run_main_nosleep(fake_sb_get):
+    with mock.patch.object(S, "TOPIC_FETCH_RETRY_DELAYS_S", (0, 0)):
+        return run_main(fake_sb_get)
+
+
+code, writes = run_main_nosleep(lambda *a, **k: ERR_57014)
+check("(g4) main exits non-zero on persistent 57014", code not in (None, 0),
+      f"code={code}")
+check("(g4) main does NOT call write_candidates on persistent 57014",
+      writes == [], f"writes={writes}")
+
+# (g5) _is_statement_timeout classification.
+check("(g5) error dict with code 57014 is a statement timeout",
+      S._is_statement_timeout(ERR_57014))
+check("(g5) other error dicts are not statement timeouts",
+      not S._is_statement_timeout(ERR_OTHER))
+check("(g5) a good page (list) is not a statement timeout",
+      not S._is_statement_timeout([]))
 
 print()
 if FAILURES:
