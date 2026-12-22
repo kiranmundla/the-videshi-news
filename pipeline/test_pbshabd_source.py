@@ -194,14 +194,23 @@ check("publishable after human review",
       rights.is_publishable(r0, "article"), True)
 
 print("== routes wiring ==")
+# WS4 (2026-12-22) added PIBPhotoDivision as a second named
+# source for the India-gov categories; PBSHABD must be present
+# in all five, and alone in sports/entertainment.
 for cat in ("news", "nri-world", "immigration", "sports", "entertainment"):
     named = routes.named_sources_for_category(cat)
-    check(f"named source in {cat}",
-          [s.get("handle") for s in named], ["PBSHABD"])
+    handles = [s.get("handle") for s in named]
+    check_true(f"named source in {cat}", "PBSHABD" in handles)
+    if cat in ("news", "nri-world", "immigration"):
+        check_true(f"PIB named source in {cat}",
+                   "PIBPhotoDivision" in handles)
+    else:
+        check(f"only PBSHABD named in {cat}", handles, ["PBSHABD"])
 check("named source not in food",
       routes.named_sources_for_category("food"), [])
 check("named rights tag",
-      routes.named_sources_for_category("news")[0]["rights"], "rehost_ok")
+      [s for s in routes.named_sources_for_category("news")
+       if s.get("handle") == "PBSHABD"][0]["rights"], "rehost_ok")
 check_true("named in routes_for_category(news)",
            any(s.get("handle") == "PBSHABD"
                for s in routes.routes_for_category("news")))
