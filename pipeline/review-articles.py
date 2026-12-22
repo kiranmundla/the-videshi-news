@@ -906,7 +906,21 @@ def main():
         with open(report_path, "w") as f:
             json.dump(results, f, indent=2, default=str)
         print(f"\nReport saved: {report_path}")
-    
+
+    # Flag-quarantine refresh (Phase 2 hardening, 2026-12-22): rebuild
+    # .state/flagged-articles.json from all review reports so the
+    # newsletter / WhatsApp digest / social staging paths exclude
+    # articles whose most recent score is < 5. Best-effort — a
+    # quarantine failure must never fail the review run; consumers
+    # also refresh lazily when a newer report exists.
+    try:
+        import flag_quarantine
+        fq_state = flag_quarantine.refresh()
+        print(f"Flag quarantine: {len(fq_state)} article(s) flagged "
+              f"(score < 5)")
+    except Exception as e:
+        print(f"Flag quarantine refresh skipped: {e}")
+
     # Persist reviewed state
     _save_reviewed(reviewed_state)
     
