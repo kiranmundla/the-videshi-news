@@ -6,6 +6,18 @@ try:
     import x_spend
 except Exception:
     x_spend=None
+try:
+    from x_errors import is_credits_depleted_error, EXIT_CREDITS_DEPLETED
+except Exception:  # pragma: no cover - inline fallback if helper missing
+    EXIT_CREDITS_DEPLETED = 4
+
+    def is_credits_depleted_error(exc):
+        for obj in (exc, getattr(exc, "response", None)):
+            if getattr(obj, "status_code", None) == 402:
+                return True
+        text = str(exc).lower()
+        return ("payment required" in text
+                or ("credit" in text and "deplet" in text))
 from datetime import datetime, timezone
 
 
@@ -439,6 +451,24 @@ for i, article in enumerate(articles):
         results.append({"slug": article['slug'], "tweet_url": tweet_url, "status": "ok"})
 
     except Exception as e:
+        # Fail fast on HTTP 402 (credits depleted): when X credits are
+        # gone EVERY subsequent post fails the same way, and retrying
+        # through the whole list just burns the run's 30s waits until
+        # the cron timeout kills it (EXIT 124). Abort the run cleanly
+        # on the FIRST 402: no further attempts, no tweeted_at stamps
+        # for unposted articles (stamping happens only in the success
+        # path above), distinct exit code 4. Articles already posted
+        # earlier in this run keep their stamps. Other errors (429,
+        # network, per-post content) keep the old per-post behaviour.
+        if is_credits_depleted_error(e):
+            print(f"X_AUTOPOST_ABORT: credits depleted (402) — aborting "
+                  f"run, nothing stamped for unposted articles ({e})")
+            results.append({"slug": article['slug'], "error": str(e),
+                            "status": "failed"})
+            print(f"\n{'='*50}")
+            print(f"SUMMARY: {sum(1 for r in results if r['status']=='ok')}"
+                  f"/{len(articles)} posted before abort")
+            sys.exit(EXIT_CREDITS_DEPLETED)
         print(f"  ❌ Failed: {e}")
         results.append({"slug": article['slug'], "error": str(e), "status": "failed"})
 
