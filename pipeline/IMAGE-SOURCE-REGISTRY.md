@@ -183,3 +183,10 @@ All read 2026-12-22. `verified live` = fetched in full in this run; others `inde
 - X embed / Lynk v Independent; YouTube embed / Richardson — https://www.vitallaw.com/news/copyright-s-d-n-y-x-users-beware-no-free-reign-for-embedding-third-party-posts/ipm0193055640d6d84296a915a51b96c8dc58 ; Instagram terms analysis — https://blog.recurpost.com/repost-rights-platform-terms/ — `index`
 - CGI San Francisco Events/Photo Gallery — https://www.cgisf.gov.in/section/events-photo-gallery/ ; diaspora-paper consulate-photo credit practice — https://southasianherald.com/indian-missions-across-the-u-s-mark-77th-republic-day-highlight-constitution-and-diasporas-role/ — `index`
 - Stringr FAQ (video only) — https://dev.stringr.com/ — `index`
+
+## Update 2026-12-22 — PB-SHABD via social (Kiran)
+- Kiran cannot register for PB-SHABD directly: registration requires India-based publisher documents (RNI/uplink/PAN); The Videshi is US-based. Direct registration is CLOSED as an option.
+- PB-SHABD public handles: X @PBSHABD, Instagram @pbshabd, YouTube @pbshabd. These post images/videos publicly.
+- Rights caution: SHABD's terms of service require sign-up before using the service, and the logo-free/no-credit grant applies to registered media organizations. Downloading @PBSHABD social posts and RE-HOSTING them is therefore NOT covered by the grant, and X/IG terms grant no re-host licence either. Status for re-hosting: UNKNOWN / pending permission.
+- Cleared route today: official EMBEDS of @PBSHABD posts (embed_only in image_source_routes.py). 
+- Possible unlock: a written permission/eligibility inquiry to Prasar Bharati for a US-based digital diaspora publisher — one email, Kiran's call (spec rule: do not contact organizations automatically).
