@@ -47,6 +47,7 @@ PUBLISH_NOW = "--publish-now" in sys.argv
 STAGE = not PUBLISH_NOW
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import flag_quarantine  # noqa: E402  (flagged-article exclusion)
 import reel_publish  # noqa: E402  (get_access_token + sb helpers)
 import social_queue  # noqa: E402
 
@@ -92,6 +93,72 @@ def _load_fb_reset_slugs():
 
 
 FB_RESET_SLUGS = _load_fb_reset_slugs()
+
+# FB entries the main agent parks by hand out of the live queue
+# (delayed-publish model). social_queue.add_entry only dedupes
+# against the LIVE queue, so parked entries were invisible here and
+# the same FB reel_drafts re-staged every run (26 duplicates per run,
+# 2026-12-22). Dedupe below covers live queue + parked file +
+# reel-distribution.json, keyed by (channel, kind, slug) — and by
+# reel_id as well, since reel entries carry both.
+PARKED_FILE = os.path.join(
+    PIPELINE, ".state/social-fb-posts-staged-1107.json")
+
+
+def load_parked_entries(path=None):
+    try:
+        with open(path or PARKED_FILE) as f:
+            data = json.load(f)
+        entries = data.get("entries", []) if isinstance(data, dict) else []
+        return entries if isinstance(entries, list) else []
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+
+
+def _entry_keys(entry):
+    """All dedupe keys for one queue entry: (channel, kind, ref) for
+    each ref the entry carries (slug and, for reels, reel_id)."""
+    keys = set()
+    for ref in (entry.get("slug"), entry.get("reel_id")):
+        if ref:
+            keys.add((entry.get("channel"), entry.get("kind"), ref))
+    return keys
+
+
+def staged_entry_keys(entries):
+    """Union of dedupe keys over a list of queue entries."""
+    keys = set()
+    for entry in entries or []:
+        if isinstance(entry, dict):
+            keys |= _entry_keys(entry)
+    return keys
+
+
+def distributed_entry_keys(state):
+    """Dedupe keys for legs already distributed, from
+    reel-distribution.json (keyed by yt_video_id): a recorded
+    fb_draft_id / ig_done / threads_post_id means that leg is done
+    and must never be re-staged."""
+    keys = set()
+    for vid, outcome in (state or {}).items():
+        if not isinstance(outcome, dict):
+            continue
+        if outcome.get("fb_draft_id"):
+            keys.add(("facebook", "reel_draft", vid))
+        if outcome.get("ig_done"):
+            keys.add(("instagram", "reel_post", vid))
+        if outcome.get("threads_post_id"):
+            keys.add(("threads", "reel_post", vid))
+    return keys
+
+
+def already_staged(seen_keys, channel, kind, slug=None, reel_id=None):
+    """True when (channel, kind, slug-or-reel_id) is already known:
+    live queue, parked file, or recorded as distributed."""
+    for ref in (slug, reel_id):
+        if ref and (channel, kind, ref) in seen_keys:
+            return True
+    return False
 
 
 def sb_get(path):
@@ -155,7 +222,7 @@ def _producer(mod_name, filename):
     return _MODULES[mod_name]
 
 
-def _stage_reel_decks(row):
+def _stage_reel_decks(row, seen_keys=None):
     """Stage the reel article's CARD DECK posts for FB + Threads.
 
     Runs once the Short is public (same gate as the IG/Threads reel
@@ -165,10 +232,19 @@ def _stage_reel_decks(row):
     lesson). A slug already queued as an article_post on a channel
     (e.g. it was also a regular FB pick) is skipped there — the
     flush's published-ledger check is the second line of defence.
-    Returns the number of entries staged."""
+    seen_keys (live queue + parked + distributed dedupe keys, built
+    by main) additionally blocks decks whose FB/Threads entry was
+    parked out of the live queue by hand. Returns the number of
+    entries staged."""
     slug = row.get("article_slug")
     if not slug:
         return 0
+    if flag_quarantine.is_flagged(slug=slug):
+        print(f"  SKIP flagged score<5: {slug} (deck)")
+        return 0
+    if seen_keys is None:
+        seen_keys = staged_entry_keys(social_queue.load_entries()) \
+            | staged_entry_keys(load_parked_entries())
     from urllib.parse import quote
     rows = sb_get(
         "p2_articles?select=headline,subheadline,slug,category,"
@@ -208,8 +284,11 @@ def _stage_reel_decks(row):
         print(f"  FB deck skipped (2026-11-20 reset): {slug}")
     elif slug in social_queue.queued_slugs("facebook", "article_post"):
         print(f"  FB deck skipped (already queued): {slug}")
+    elif already_staged(seen_keys, "facebook", "article_post", slug=slug):
+        print(f"  FB deck skipped (already staged/parked): {slug}")
     elif social_queue.add_entry(fb_entry):
         staged += 1
+        seen_keys |= _entry_keys(fb_entry)
         print(f"  Staged FB card deck for {slug}")
     th_entry = {
         "channel": "threads",
@@ -231,8 +310,11 @@ def _stage_reel_decks(row):
     }
     if slug in social_queue.queued_slugs("threads", "article_post"):
         print(f"  Threads deck skipped (already queued): {slug}")
+    elif already_staged(seen_keys, "threads", "article_post", slug=slug):
+        print(f"  Threads deck skipped (already staged/parked): {slug}")
     elif social_queue.add_entry(th_entry):
         staged += 1
+        seen_keys |= _entry_keys(th_entry)
         print(f"  Staged Threads card deck for {slug}")
     return staged
 
@@ -366,9 +448,21 @@ def main():
     queued_fb = social_queue.queued_refs("facebook", "reel_draft")
     queued_ig = social_queue.queued_refs("instagram", "reel_post")
     queued_th = social_queue.queued_refs("threads", "reel_post")
+    # Dedupe universe (2026-12-22): live queue + hand-parked FB file
+    # + already-distributed legs. social_queue alone only sees the
+    # live queue, so parked FB reel_drafts re-staged every run.
+    seen_keys = staged_entry_keys(social_queue.load_entries()) \
+        | staged_entry_keys(load_parked_entries()) \
+        | distributed_entry_keys(state)
     acted = 0
     for row in rows:
         vid = row["yt_video_id"]
+        # Flag quarantine (2026-12-22): a flagged article (most
+        # recent review score < 5) is never amplified, on any leg.
+        if flag_quarantine.is_flagged(slug=row.get("article_slug")):
+            print(f"SKIP flagged score<5: {row.get('article_slug')} "
+                  f"({vid})")
+            continue
         entry = state.setdefault(vid, {})
         mp4 = os.path.join(PIPELINE, row.get("video_path") or "")
         caption = row.get("caption") or row.get("headline") or ""
@@ -384,7 +478,9 @@ def main():
                 print(f"FB draft skipped (2026-11-20 reset): "
                       f"{row['article_slug']} ({vid})")
             elif STAGE:
-                if vid in queued_fb:
+                if vid in queued_fb or already_staged(
+                        seen_keys, "facebook", "reel_draft",
+                        slug=row.get("article_slug"), reel_id=vid):
                     print(f"FB draft already staged: "
                           f"{row['article_slug']} ({vid})")
                 else:
@@ -408,6 +504,10 @@ def main():
                         })
                         if staged:
                             queued_fb.add(vid)
+                            seen_keys.add(("facebook", "reel_draft", vid))
+                            if row.get("article_slug"):
+                                seen_keys.add(("facebook", "reel_draft",
+                                               row["article_slug"]))
                             acted += 1
                             print(f"  Staged FB draft entry for {vid}")
             else:
@@ -433,7 +533,9 @@ def main():
                 if DRY_RUN:
                     print("  DRY RUN — not staging.")
                 else:
-                    if vid not in queued_ig:
+                    if vid not in queued_ig and not already_staged(
+                            seen_keys, "instagram", "reel_post",
+                            slug=row.get("article_slug"), reel_id=vid):
                         if social_queue.add_entry({
                             "channel": "instagram",
                             "kind": "reel_post",
@@ -449,9 +551,12 @@ def main():
                             "source": "reel-distribute-social",
                         }):
                             queued_ig.add(vid)
+                            seen_keys.add(("instagram", "reel_post", vid))
                             acted += 1
                             print(f"  Staged IG post entry for {vid}")
-                    if vid not in queued_th:
+                    if vid not in queued_th and not already_staged(
+                            seen_keys, "threads", "reel_post",
+                            slug=row.get("article_slug"), reel_id=vid):
                         if social_queue.add_entry({
                             "channel": "threads",
                             "kind": "reel_post",
@@ -467,11 +572,12 @@ def main():
                             "source": "reel-distribute-social",
                         }):
                             queued_th.add(vid)
+                            seen_keys.add(("threads", "reel_post", vid))
                             acted += 1
                             print(f"  Staged Threads post entry for {vid}")
                     # Card decks for this reel's article on FB +
                     # Threads (IG carries the reel itself).
-                    acted += _stage_reel_decks(row)
+                    acted += _stage_reel_decks(row, seen_keys=seen_keys)
                 continue
             print(f"FLIPPED PUBLIC: {row['article_slug']} ({vid}) "
                   f"— posting IG + Threads")
