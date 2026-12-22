@@ -376,24 +376,64 @@ export default function IndexV2() {
     setCatLoading(true);
     // Try static JSON first, fallback to Supabase
     const fetchLimit = hasSubTopics(selectedCategory) ? 60 : 30;
+    let cancelled = false;
+
+    // Tab supplement (Kiran, 2026-12-22): the static category JSON
+    // for slow categories can carry far fewer articles than peer
+    // tabs show — lifestyle-health shipped with just 2, so the
+    // Lifestyle tab rendered 2 cards while India/World showed 20+.
+    // When the primary pool is under the peer floor (7), top it up
+    // from the category archive (same newest-first source the
+    // category page uses), deduped, ≤30 days old, up to 7 total.
+    // Categories with a full pool are untouched.
+    const TAB_MIN_COUNT = 7;
+    const applyArticles = async (articles: Article[]) => {
+      let merged = articles;
+      // (travel's tab renders TravelPageContent, not this list —
+      // don't spend an archive fetch on articles nobody will see.)
+      if (merged.length < TAB_MIN_COUNT && selectedCategory !== "travel") {
+        try {
+          const archive = await getCategoryArchive(selectedCategory, 16);
+          const cutoff = Date.now() - 30 * 24 * 60 * 60 * 1000;
+          const seen = new Set(merged.map((a) => a.id));
+          const extras = archive.filter(
+            (a) =>
+              !seen.has(a.id) &&
+              new Date(a.published_at).getTime() >= cutoff
+          );
+          if (extras.length > 0) {
+            merged = [...merged, ...extras].slice(0, TAB_MIN_COUNT);
+          }
+        } catch {
+          /* keep the primary pool as-is */
+        }
+      }
+      if (cancelled) return;
+      setCategoryArticles(merged);
+      setCatLoading(false);
+    };
+
     fetch(`/data/category/${selectedCategory}.json`)
       .then((r) => {
         if (!r.ok) throw new Error("not found");
         return r.json();
       })
       .then((data) => {
-        setCategoryArticles(data.articles ?? []);
-        setCatLoading(false);
+        void applyArticles(data.articles ?? []);
       })
       .catch(() => {
         // Fallback to Supabase for categories without static JSON (e.g. immigration)
         getArticlesByCategory(selectedCategory, fetchLimit)
           .then((articles) => {
-            setCategoryArticles(articles);
-            setCatLoading(false);
+            void applyArticles(articles);
           })
-          .catch(() => setCatLoading(false));
+          .catch(() => {
+            if (!cancelled) setCatLoading(false);
+          });
       });
+    return () => {
+      cancelled = true;
+    };
   }, [selectedCategory]);
 
   // ── Scroll position save/restore ── (handled by useScrollRestore in App.tsx)

@@ -1006,12 +1006,16 @@ export default function YourHubPage() {
 
         {/* ── Money Moves ── */}
         {fx && remit && (
-          <section className="mb-10">
+          <section className="mb-8">
             <SectionHead title="Money Moves" sub="USD → INR" />
-            <div className="bg-card border border-border rounded-lg p-4 md:p-5">
-              <div className="flex items-end justify-between mb-4">
-                <div className="flex items-baseline gap-2.5">
-                  <span className="text-[2rem] font-black leading-none" style={{ color: "#0B1D3A" }}>
+            {/* Compact treatment (Kiran, 2026-12-22): the stacked
+                card ate too much vertical space on the hub. Denser
+                rows, smaller rate header, tighter padding — same
+                providers, rates, fees and "they get" amounts. */}
+            <div className="bg-card border border-border rounded-lg px-3.5 py-3 md:px-4 md:py-3.5">
+              <div className="flex items-center justify-between mb-2">
+                <div className="flex items-baseline gap-2">
+                  <span className="text-[1.5rem] font-black leading-none" style={{ color: "#0B1D3A" }}>
                     ₹{fx.rate.toFixed(2)}
                   </span>
                   <span
@@ -1032,7 +1036,7 @@ export default function YourHubPage() {
                   return remit.providers.slice(0, 4).map((p) => {
                     const isBest = p.recipient_gets_inr === best;
                     return (
-                      <div key={p.provider} className="flex items-center justify-between py-2.5 gap-2">
+                      <div key={p.provider} className="flex items-center justify-between py-1.5 gap-2">
                         <div className="min-w-0">
                           <span className="text-[13px] font-semibold">{p.provider}</span>
                           {isBest && (
@@ -1058,12 +1062,12 @@ export default function YourHubPage() {
                   });
                 })()}
               </div>
-              <p className="text-[11px] text-muted-foreground mt-2.5">
+              <p className="text-[11px] text-muted-foreground mt-2">
                 For $1,000 sent · {remit.as_of ? `rates as of ${fmtDate(remit.as_of)}` : ""} · promos may apply to new customers only
               </p>
               <Link
                 to="/markets-finance"
-                className="inline-block mt-2.5 text-[13px] font-semibold hover:underline"
+                className="inline-block mt-1.5 text-[13px] font-semibold hover:underline"
                 style={{ color: "#A32D2F" }}
               >
                 More in Markets →
