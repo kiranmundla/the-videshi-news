@@ -168,7 +168,9 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "mumbai bandra-worli sea link.jpg"
+    "mumbai bandra-worli sea link.jpg",
+    "maxresdefault.jpg",
+    "boeing 777-337er - air india (vt-alk).jpg"
    ],
    "notes": ""
   },
@@ -274,7 +276,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "2026-01-17 FIS Nordic Combined World Cup Oberhof 2026 – Women's Individual Compact by Sandro Halank–138.jpg"
+    "2026-01-17 FIS Nordic Combined World Cup Oberhof 2026 – Women's Individual Compact by Sandro Halank–138.jpg",
+    "bangladesh v. ireland (5522416435).jpg"
    ],
    "notes": "2026-11-01: a FIS Nordic Combined (skiing) World Cup file was placed as a 'World Cup' INLINE in the India women's cricket World Cup anniversary article by the old open-search route — same trophy name, entirely different sport; corpus-blocked."
   },
@@ -9815,7 +9818,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "ripon building aerial view.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Chennai NGO REACH Wins Kochon Prize 2026, a First for an Indian NGO   <div class=\"key-takeaways\"><ul><li>REACH, a Chennai-based non-governmental organisation working on tuberculosis care since 1999, has received the Kochon Prize 2026, The Hindu reported.</li><li>REACH is the first Indian NGO to win the prize; earlier Indian recipients were a government TB programme head in 2006, the Indian Council",
@@ -40308,7 +40313,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "vishalsikkasapphireorlando2010.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him   <div class=\"key-takeaways\"><ul><li>Former Infosys CEO Vishal Sikka told an IndiaAI Mission event at IIT Delhi that AI can write much of today's software better and faster, reducing the number of developers projects need.</li><li>He called the implications for Indian universities more serious than for IT services and BPO",
@@ -41798,7 +41805,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "taxi.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing",
@@ -41849,6 +41858,925 @@
    "resolved_confidence": "high",
    "resolved_context": "US House Unanimously Adopts Resolution Honouring Indian-American Contributions   <div class=\"key-takeaways\"><ul><li>The US House of Representatives on Monday, December 21, 2026, unanimously adopted by voice vote a resolution recognising the contributions of Indian Americans, according to IANS reporting of the House Clerk's proceedings.</li><li>H.Res. 1705, sponsored by Rep. Raja Krishnamoorthi of ",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'US House Unanimously Adopts Resolution Honouring Indian-American Contributions   <div class=\"key-takeaways\"><ul><li>The US House of Representatives on Monday, December 21, 2026, unanimously adopted by'; description: lower house of the United States Congress"
+  },
+  {
+   "name": "Zohran Mamdani",
+   "aliases": [
+    "Zohran Mamdani"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q28034971",
+   "p18_file": "Zohran Mamdani 05.25.25 (b).jpg",
+   "p18_quality": 4405,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing NEW YORK TAXI DRIVERS LAUNCH OWN INSURANCE CO-OP WITH MAYOR'S BACKING The New York Taxi Workers Alliance, led by executive director Bhairavi Desai, is setting up a driver-owned insurance cooperative, and Mayor Zohran Mamdani backed the initiative at its December 20 founding conference in Long Island City. The co-op exists as an ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing NEW YORK TAXI DRIVERS LAUNCH OWN INSURANCE CO-OP WITH MAYOR'S BACKING The New York Taxi Workers Alliance, led by executive directo\"; description: mayor of New York City since 2026"
+  },
+  {
+   "name": "Taxi Workers Alliance",
+   "aliases": [
+    "New York Taxi Workers Alliance",
+    "Taxi Workers Alliance",
+    "National Taxi Workers' Alliance",
+    "NYTWA",
+    "New York Taxi Workers Alliance Inc"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q17091373",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing NEW YORK TAXI DRIVERS LAUNCH OWN INSURANCE CO-OP WITH MAYOR'S BACKING The New York Taxi Workers Alliance, led by executive director Bhairavi Desai, is setting up a driver-owned insurance cooperative, and Mayor Zohran Mamdani backed the initiative at its December 20 founding conference in Long Island City. The co-op exists as an ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing NEW YORK TAXI DRIVERS LAUNCH OWN INSURANCE CO-OP WITH MAYOR'S BACKING The New York Taxi Workers Alliance, led by executive directo\"; description: American taxi drivers union"
+  },
+  {
+   "name": "National Defense Reserve Fleet",
+   "aliases": [
+    "NDRF",
+    "National Defense Reserve Fleet"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3087571",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "36 Bodies Recovered From Chinakuri Mine as Flooding Stalls Search for Missing Miners 36 BODIES RECOVERED FROM CHINAKURI MINE AS FLOODING STALLS SEARCH FOR MISSING MINERS Rescuers have recovered 36 bodies from the Chinakuri No. 3 coal mine near Asansol, West Bengal, nine days after the December 13 explosion, with 50 bodies located in total. Flooding is stalling the search, with floodwater samples s",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '36 Bodies Recovered From Chinakuri Mine as Flooding Stalls Search for Missing Miners 36 BODIES RECOVERED FROM CHINAKURI MINE AS FLOODING STALLS SEARCH FOR MISSING MINERS Rescuers have recovered 36 bod'; description: United States Maritime Administration reserve fleet"
+  },
+  {
+   "name": "Tampa",
+   "aliases": [
+    "Tampa",
+    "Tampa, Florida",
+    "Tampa, FL"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q49255",
+   "p18_file": "City of Tampa montage.jpg",
+   "p18_quality": 1194,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Tampa Student Kaushik Katta Wins NASA SEES Summer Internship Spot",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Tampa Student Kaushik Katta Wins NASA SEES Summer Internship Spot'; description: city in and seat of Hillsborough County, Florida, United States"
+  },
+  {
+   "name": "Katta district",
+   "aliases": [
+    "Katta",
+    "Katta district"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1131771",
+   "p18_file": "Miyagi Katta-gun.png",
+   "p18_quality": 253,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Tampa Student Kaushik Katta Wins NASA SEES Summer Internship Spot",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Tampa Student Kaushik Katta Wins NASA SEES Summer Internship Spot'; description: district in Miyagi prefecture, Japan"
+  },
+  {
+   "name": "summer",
+   "aliases": [
+    "Summer",
+    "summer",
+    "summer season",
+    "summertime season"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1313",
+   "p18_file": "Field Hamois Belgium Luc Viatour.jpg",
+   "p18_quality": 2000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Tampa Student Kaushik Katta Wins NASA SEES Summer Internship Spot",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Tampa Student Kaushik Katta Wins NASA SEES Summer Internship Spot'; description: warmest of the four temperate seasons, beginning or centered around the summer solstice; one of the 8 Sámi seasons"
+  },
+  {
+   "name": "Chicago",
+   "aliases": [
+    "Chicago",
+    "City of Chicago",
+    "City of Broad Shoulders",
+    "Chi-Town",
+    "City by the Lake",
+    "The Second City",
+    "Chi-Raq",
+    "Chicago, IL",
+    "Chitown",
+    "The Windy City",
+    "The Queen of the West"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1297",
+   "p18_file": "2010-02-19 3000x2000 chicago skyline.jpg",
+   "p18_quality": 3000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Bharatiya Seniors of Chicago Sing Bollywood Classics at Schaumburg Music Gala",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Bharatiya Seniors of Chicago Sing Bollywood Classics at Schaumburg Music Gala'; description: city and county seat of Cook County, and largest city in State of Illinois, United States of America"
+  },
+  {
+   "name": "District Schaumburg",
+   "aliases": [
+    "Schaumburg",
+    "District Schaumburg",
+    "Schaumburg Rural District"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5966",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bharatiya Seniors of Chicago Sing Bollywood Classics at Schaumburg Music Gala",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bharatiya Seniors of Chicago Sing Bollywood Classics at Schaumburg Music Gala'; description: district in Lower Saxony, Germany"
+  },
+  {
+   "name": "Trump International Hotel and Tower",
+   "aliases": [
+    "Trump Tower",
+    "Trump International Hotel and Tower",
+    "Trump Tower Chicago"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q546221",
+   "p18_file": "20090518 Trump International Hotel and Tower, Chicago.jpg",
+   "p18_quality": 673,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bharatiya Seniors of Chicago Sing Bollywood Classics at Schaumburg Music Gala A Chicago River tour boat passes in front of Trump Tower Wikimedia Commons Chicago River ferry b.jpg",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Bharatiya Seniors of Chicago Sing Bollywood Classics at Schaumburg Music Gala A Chicago River tour boat passes in front of Trump Tower Wikimedia Commons Chicago River ferry b.jpg'; description: skyscraper condo-hotel in downtown Chicago, Illinois"
+  },
+  {
+   "name": "Claude Sonnet 4",
+   "aliases": [
+    "Claude Sonnet",
+    "Claude Sonnet 4"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q134885150",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Anthropic and OpenAI Launch New AI Models as Safety Debate Intensifies   <div class=\"key-takeaways\"><ul><li>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, December 21, pitching stronger coding and professional-work performance at the same prices as the models they replace.</li><li>Sonnet 5.6 becomes the default model for Claude's free users; Opus 5.6 costs $4 per million input",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Anthropic and OpenAI Launch New AI Models as Safety Debate Intensifies   <div class=\"key-takeaways\"><ul><li>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, December 21, pitching st'; description: large language model"
+  },
+  {
+   "name": "Curricular Practical Training",
+   "aliases": [
+    "Curricular Practical Training",
+    "CPT",
+    "Curricular Practical Training, CPT"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3936305",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "ICE CPT Site Visits: What Employers of F-1 Students Must Have Ready   <div class=\"key-takeaways\"><ul><li>Immigration counsel at WR Immigration reports employer visits and inquiries involving Curricular Practical Training (CPT), OPT and STEM OPT placements — reports that predate the November court order blocking SEVP's new CPT restrictions.</li><li>On November 17, 2026, a federal court in Massachus",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'ICE CPT Site Visits: What Employers of F-1 Students Must Have Ready   <div class=\"key-takeaways\"><ul><li>Immigration counsel at WR Immigration reports employer visits and inquiries involving Curricula'; description: temporary employment authorization"
+  },
+  {
+   "name": "Cookpad Inc.",
+   "aliases": [
+    "Cookpad",
+    "Cookpad Inc."
+   ],
+   "type": "company",
+   "wikidata_qid": "Q5167165",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Biryani Is Japan's Food Trend of the Year 2026, Cookpad Says",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Biryani Is Japan's Food Trend of the Year 2026, Cookpad Says\"; description: food tech company"
+  },
+  {
+   "name": "Kajol",
+   "aliases": [
+    "Kajol",
+    "Kajol Devgn",
+    "Kajol Mukherjee"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q147395",
+   "p18_file": "Kajol in October 2021.jpg",
+   "p18_quality": 320,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Madame Tussauds London Opens K3G at 25 With Six Bollywood Figures MADAME TUSSAUDS LONDON OPENS K3G AT 25 WITH SIX BOLLYWOOD FIGURES Madame Tussauds London opened K3G at 25 on 14 December 2026, bringing wax figures of the film's five stars and director Karan Johar together in London for the first time. The experience runs for 12 months in the attraction's Awards Party zone and is included in standa",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Madame Tussauds London Opens K3G at 25 With Six Bollywood Figures MADAME TUSSAUDS LONDON OPENS K3G AT 25 WITH SIX BOLLYWOOD FIGURES Madame Tussauds London opened K3G at 25 on 14 December 2026, bringin'; description: Indian film actress"
+  },
+  {
+   "name": "Naseeruddin Shah",
+   "aliases": [
+    "Naseeruddin Shah"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q469945",
+   "p18_file": "Naseeruddin Shah Audio release of 'Maximum' 06 (cropped).jpg",
+   "p18_quality": 266,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Naseeruddin Shah: I Would Kick Out Anyone Offering Me a Film Like Dhurandhar",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Naseeruddin Shah: I Would Kick Out Anyone Offering Me a Film Like Dhurandhar'; description: Indian actor and director"
+  },
+  {
+   "name": "Rich McCormick",
+   "aliases": [
+    "Rich McCormick",
+    "Richard Dean McCormick"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q115474083",
+   "p18_file": "Rep. Rich McCormick official photo, 118th Congress (1).jpg",
+   "p18_quality": 3360,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "US House Unanimously Adopts Resolution Honouring Indian Americans US HOUSE UNANIMOUSLY ADOPTS RESOLUTION HONOURING INDIAN AMERICANS The US House of Representatives on December 21 unanimously adopted H.Res. 1705 by voice vote, a bipartisan resolution recognising the contributions of Indian Americans. The resolution is non-binding: it needs no Senate approval or presidential signature, and the July ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'US House Unanimously Adopts Resolution Honouring Indian Americans US HOUSE UNANIMOUSLY ADOPTS RESOLUTION HONOURING INDIAN AMERICANS The US House of Representatives on December 21 unanimously adopted H'; description: American politician and physician"
+  },
+  {
+   "name": "leadership",
+   "aliases": [
+    "Leadership",
+    "leadership",
+    "leading"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q484275",
+   "p18_file": "3D Team Leadership Arrow Concept.jpg",
+   "p18_quality": 500,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset'; description: ability or activity of an individual or organization to guide other individuals, teams, or entire organizations"
+  },
+  {
+   "name": "Khandhaka",
+   "aliases": [
+    "Collections",
+    "Khandhaka"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2660043",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Petroleum Excise Collections Rise 14% to Rs 3.33 Lakh Crore in FY26 as Crude Fell",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Petroleum Excise Collections Rise 14% to Rs 3.33 Lakh Crore in FY26 as Crude Fell'; description: 2nd book of the Pāli Vinaya Pitaka; consists of Mahāvagga (the Buddha’s and his disciples' awakenings; rules for uposatha and ordination) and Cullavagga (the 1st and 2nd Councils; the bhikkhuni order’s founding; how to address offenses in the sangha)"
+  },
+  {
+   "name": "Urban Company",
+   "aliases": [
+    "Urban Company"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q130382151",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps   <div class=\"key-takeaways\"><ul>\n<li>Google is rolling out Connected Apps in India, starting in English on Android and iOS, across AI Mode in Search and the Gemini app, Google announced on December 22.</li>\n<li>The launch covers eight apps: bigbasket, Swiggy Instamart and Zepto for quick commerce, Urban Company,",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps   <div class=\"key-takeaways\"><ul>\\n<li>Google is rolling out Connected Apps in India, starting in English on Androi'; description: Indian home service company"
+  },
+  {
+   "name": "YouTube Music",
+   "aliases": [
+    "YouTube Music",
+    "YT Music"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q28404534",
+   "p18_file": "Screenshot of YouTube Music web player (December 2023).png",
+   "p18_quality": 1920,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps   <div class=\"key-takeaways\"><ul>\n<li>Google is rolling out Connected Apps in India, starting in English on Android and iOS, across AI Mode in Search and the Gemini app, Google announced on December 22.</li>\n<li>The launch covers eight apps: bigbasket, Swiggy Instamart and Zepto for quick commerce, Urban Company,",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps   <div class=\"key-takeaways\"><ul>\\n<li>Google is rolling out Connected Apps in India, starting in English on Androi'; description: music streaming website"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV",
+    "iTV",
+    "AppleTV"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q270285",
+   "p18_file": "Apple TV 4K (3rd Generation, 2022) with Siri Remote (cropped).jpg",
+   "p18_quality": 5000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "CERT-In Flags High-Severity Flaws Across iPhone, Mac and Other Apple Devices   <div class=\"key-takeaways\"><ul>\n<li>CERT-In, India's cybersecurity agency, issued a high-severity advisory on December 21 (CIAD-2026-0067) covering multiple vulnerabilities across iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro, plus Safari and Xcode.</li>\n<li>A remote attacker could exploit the flaws — via a cr",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'CERT-In Flags High-Severity Flaws Across iPhone, Mac and Other Apple Devices   <div class=\"key-takeaways\"><ul>\\n<li>CERT-In, India\\'s cybersecurity agency, issued a high-severity advisory on December 21'; description: home media receiver device made by Apple"
+  },
+  {
+   "name": "Carlos Delgado",
+   "aliases": [
+    "Carlos Delgado"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2842981",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Gill's 172 and Kohli's 107 Seal India's 2-1 ODI Series Win Over Sri Lanka Photo: Carlos Delgado via Wikimedia Commons (CC BY-SA 4.0) Avukana Buddha statue, Sri Lanka. Photo: Carlos Delgado via Wikimedia Commons (CC BY-SA 4.0) 1920px Buda de Avukana 02.jpg",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: \"Gill's 172 and Kohli's 107 Seal India's 2-1 ODI Series Win Over Sri Lanka Photo: Carlos Delgado via Wikimedia Commons (CC BY-SA 4.0) Avukana Buddha statue, Sri Lanka. Photo: Carlos Delgado via Wikimed\"; description: Wikimedia disambiguation page"
+  },
+  {
+   "name": "missing person",
+   "aliases": [
+    "Missing Persons",
+    "missing person",
+    "missing persons",
+    "missing people"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q388505",
+   "p18_file": "Personas desaparecidas en la Terminal Metropolitana de El Alto.jpg",
+   "p18_quality": 3048,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Gill's 172 and Kohli's 107 Seal India's 2-1 ODI Series Win Over Sri Lanka Photo: Vikalpa | Groundviews | CPA from Sri Lanka via Wikimedia Commons (CC BY 2.0) IMG_2740 Sri Lankan military and intelligence personnel film and photograph witnesses giving before the Presidential Commission to Investigate Into Complaints Regarding Missing Persons in Poonakary, Sri Lanka on 29 September 2014. Photo: Vika",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Gill's 172 and Kohli's 107 Seal India's 2-1 ODI Series Win Over Sri Lanka Photo: Vikalpa | Groundviews | CPA from Sri Lanka via Wikimedia Commons (CC BY 2.0) IMG_2740 Sri Lankan military and intellige\"; description: person whose whereabouts cannot be established"
+  },
+  {
+   "name": "Joan Crawford",
+   "aliases": [
+    "Joan Crawford",
+    "Lucille LeSueur",
+    "Lucille Fay LeSueur",
+    "Lucille Le Sear"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q40475",
+   "p18_file": "Joan Crawford - 1936 - Hurrell.JPG",
+   "p18_quality": 1070,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him 5 of Old Hollywood&#x27;s biggest celebrity feuds: From Bette Davis and Joan Crawford to Frank Sinatra timesofindia.indiatimes.com 83033472.cms",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him 5 of Old Hollywood&#x27;s biggest celebrity feuds: From Bette Davis and Joan Crawford to Frank Sinatra timesofindia.indiati'; description: American actress (1908–1977)"
+  },
+  {
+   "name": "Frank Sinatra",
+   "aliases": [
+    "Frank Sinatra",
+    "Francis Albert Sinatra",
+    "Old Blue Eyes",
+    "Sinatra",
+    "Ol' Blue Eyes"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q40912",
+   "p18_file": "Frank Sinatra '57.jpg",
+   "p18_quality": 345,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him 5 of Old Hollywood&#x27;s biggest celebrity feuds: From Bette Davis and Joan Crawford to Frank Sinatra timesofindia.indiatimes.com 83033472.cms",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Vishal Sikka Sees Enormous AI Opportunity, but Indian Universities Worry Him 5 of Old Hollywood&#x27;s biggest celebrity feuds: From Bette Davis and Joan Crawford to Frank Sinatra timesofindia.indiati'; description: American singer and actor (1915–1998)"
+  },
+  {
+   "name": "Simon Andreas Krausz",
+   "aliases": [
+    "Simon Andreas",
+    "Simon Andreas Krausz",
+    "Andreas Simon",
+    "simon andreas krauss"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q1867363",
+   "p18_file": "Simon Andreas Krausz Flusslandschaft 1820.jpg",
+   "p18_quality": 940,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps Photo: Rijksmuseum via Wikimedia Commons (CC0) Identificatie Titel(s): Boerenwagen, van achteren gezien Objecttype: tekening aquarel Objectnummer: RP-T-1952-254 Vervaardiging Vervaardiger: tekenaar: Simon Andreas Krausz Datering: 1770 - 1825 Fysieke kenmerken: penseel in aquarel Materiaal: papier waterverf Techni",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps Photo: Rijksmuseum via Wikimedia Commons (CC0) Identificatie Titel(s): Boerenwagen, van achteren gezien Objecttype'; description: Dutch painter (1760-1825)"
+  },
+  {
+   "name": "Sandro Halank",
+   "aliases": [
+    "Sandro Halank"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q65658519",
+   "p18_file": "Sandro Halank (WMDE).jpg",
+   "p18_quality": 964,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) Weltcup der Nordischen Kombination in Oberhof, Saison 2025/26, Frauen Individual Compact – Katharina Gruber (Österreich) Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) 2026 01 17 FIS Nordic Combined World Cup Oberhof 2026 %E",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) Weltcup der Nordischen Kombination in Oberhof, Saison '; description: German photographer, Wikimedian, and political and communication scientist"
+  },
+  {
+   "name": "Katharina Gruber",
+   "aliases": [
+    "Katharina Gruber"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q132201786",
+   "p18_file": "Katharina Gruber - Tag des Sports 2026.JPG",
+   "p18_quality": 4500,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) Weltcup der Nordischen Kombination in Oberhof, Saison 2025/26, Frauen Individual Compact – Katharina Gruber (Österreich) Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) 2026 01 17 FIS Nordic Combined World Cup Oberhof 2026 %E",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) Weltcup der Nordischen Kombination in Oberhof, Saison '; description: Austrian Nordic combined skier and ski jumper"
+  },
+  {
+   "name": "Nordic combined",
+   "aliases": [
+    "Nordic Combined",
+    "Nordic combined",
+    "Nordic combined skiing"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q201965",
+   "p18_file": "Tobias Kammerlander combined.png",
+   "p18_quality": 1021,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) Weltcup der Nordischen Kombination in Oberhof, Saison 2025/26, Frauen Individual Compact – Katharina Gruber (Österreich) Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) 2026 01 17 FIS Nordic Combined World Cup Oberhof 2026 %E",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset Photo: Sandro Halank, Wikimedia Commons via Wikimedia Commons (CC BY-SA 4.0) Weltcup der Nordischen Kombination in Oberhof, Saison '; description: winter sport combining the events of cross-country skiing and ski jumping"
+  },
+  {
+   "name": "Paschim Bardhaman district",
+   "aliases": [
+    "Paschim Bardhaman",
+    "Paschim Bardhaman district",
+    "West Bardhaman"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q29215602",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ex-Navy Divers Join Chinakuri Mine Rescue on Day 10; Around 20 Still Feared Trapped Rescue personnel gather at the Incline No. 2 entrance of the Chinakuri colliery in Paschim Bardhaman district, in a photograph dated December 20, 2026. Around 20 workers were still feared trapped underground as the rescue operation entered its tenth day. Reuters via The Hindu 2026 12 20T202851Z 486656226 RC2PBPAKTQ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ex-Navy Divers Join Chinakuri Mine Rescue on Day 10; Around 20 Still Feared Trapped Rescue personnel gather at the Incline No. 2 entrance of the Chinakuri colliery in Paschim Bardhaman district, in a '; description: district in West Bengal, India"
+  },
+  {
+   "name": "Steve Jurvetson",
+   "aliases": [
+    "Steve Jurvetson"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q9079904",
+   "p18_file": "Steve Jurvetson 2025.jpg",
+   "p18_quality": 1600,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Anthropic and OpenAI Launch New AI Models as Safety Debate Intensifies Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0) OpenAI’s user base doubled in just the past few weeks (an accidental disclosure on stage). “10% of the world now uses our systems a lot.” Reflecting on the life ahead for his newborn: “My kids will never be smarter than AI.” Reaction to DeepSeek: “We had a meeting last ni",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Anthropic and OpenAI Launch New AI Models as Safety Debate Intensifies Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0) OpenAI’s user base doubled in just the past few weeks (an accidental dis'; description: American entrepreneur and venture capitalist"
+  },
+  {
+   "name": "Chris Anderson",
+   "aliases": [
+    "Chris Anderson"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q415948",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Anthropic and OpenAI Launch New AI Models as Safety Debate Intensifies Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0) OpenAI’s user base doubled in just the past few weeks (an accidental disclosure on stage). “10% of the world now uses our systems a lot.” Reflecting on the life ahead for his newborn: “My kids will never be smarter than AI.” Reaction to DeepSeek: “We had a meeting last ni",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Anthropic and OpenAI Launch New AI Models as Safety Debate Intensifies Photo: Steve Jurvetson via Wikimedia Commons (CC BY 2.0) OpenAI’s user base doubled in just the past few weeks (an accidental dis'; description: Wikimedia disambiguation page"
+  },
+  {
+   "name": "ranch-style house",
+   "aliases": [
+    "California Ranch",
+    "ranch-style house",
+    "American ranch",
+    "California ranch",
+    "ranch house",
+    "ranchhouse"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2130555",
+   "p18_file": "NEWRANCHTRACT.JPG",
+   "p18_quality": 2272,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "US House Unanimously Adopts Resolution Honouring Indian-American Contributions Photo: BrendelSignature at en.wikipedia via Wikimedia Commons (CC BY-SA 3.0) Ranch style home in North Salinas, California Photo: BrendelSignature at en.wikipedia via Wikimedia Commons (CC BY-SA 3.0) Ranch style home in Salinas%2C California.JPG",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'US House Unanimously Adopts Resolution Honouring Indian-American Contributions Photo: BrendelSignature at en.wikipedia via Wikimedia Commons (CC BY-SA 3.0) Ranch style home in North Salinas, Californi'; description: domestic architectural style originating in the United States"
+  },
+  {
+   "name": "Star Sports",
+   "aliases": [
+    "Star Sports"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q60520993",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ravi Shastri Calls for Stricter IPL Rules After Overseas Player Pullouts Ravi Shastri speaks into a Star Sports microphone at a cricket stadium. The former India captain and coach has called for stricter IPL regulations on overseas players who withdraw after being retained by a franchise. andymag.pp.ua 86a7d2eba549e5f13dac26467aa6483c.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ravi Shastri Calls for Stricter IPL Rules After Overseas Player Pullouts Ravi Shastri speaks into a Star Sports microphone at a cricket stadium. The former India captain and coach has called for stric'; description: group of television sports channels in India, operated by Star India"
+  },
+  {
+   "name": "Marylebone Road",
+   "aliases": [
+    "Marylebone Road",
+    "MAR"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1365199",
+   "p18_file": "Marylebone road large 2003.jpg",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Madame Tussauds London Opens K3G at 25 With Six Bollywood Figures Archival photograph: Madame Tussauds London on Marylebone Road, with its green dome, in 2007. The museum opened its K3G at 25 experience, with figures of five Bollywood stars and director Karan Johar, on December 14, 2026. Wax Museum of Madame Tussauds, London Wikimedia Commons WaxMuseumMadameTussaudsLondon.JPG",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Madame Tussauds London Opens K3G at 25 With Six Bollywood Figures Archival photograph: Madame Tussauds London on Marylebone Road, with its green dome, in 2007. The museum opened its K3G at 25 experien'; description: road in London"
+  },
+  {
+   "name": "Mysore pak",
+   "aliases": [
+    "Mysore Pak",
+    "Mysore pak"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3129728",
+   "p18_file": "Mysore pak.jpg",
+   "p18_quality": 4368,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Delhi's South Indian Restaurants Move Beyond Dosa to Micro-Regional Menus South Indian food is having a moment in Delhi, and it&#x27;s more than just dosa - India Today Mysore Pak Cheesecake. indiatoday.in mysore pak cheesecake.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Delhi's South Indian Restaurants Move Beyond Dosa to Micro-Regional Menus South Indian food is having a moment in Delhi, and it&#x27;s more than just dosa - India Today Mysore Pak Cheesecake. indiatod\"; description: sweet dish originated in the state of Karnataka, India"
+  },
+  {
+   "name": "Aero Icarus",
+   "aliases": [
+    "Aero Icarus"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q57389832",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Files Police Case Over Alleged Theft of Safety-Critical Aircraft Parts Photo: Aero Icarus from Zürich, Switzerland via Wikimedia Commons (CC BY-SA 2.0) 213ai - Air India Boeing 747-437; VT-ESN@LHR;13.03.2003 Photo: Aero Icarus from Zürich, Switzerland via Wikimedia Commons (CC BY-SA 2.0) 1920px 213ai Air India Boeing 747 437%2C VT ESN%40LHR%2C13.03.2003 Flickr Aero Icarus.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Files Police Case Over Alleged Theft of Safety-Critical Aircraft Parts Photo: Aero Icarus from Zürich, Switzerland via Wikimedia Commons (CC BY-SA 2.0) 213ai - Air India Boeing 747-437; VT-E'; description: "
+  },
+  {
+   "name": "Sharjah",
+   "aliases": [
+    "Sharjah"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q289693",
+   "p18_file": "Sharjah city skyline in 2015.jpg",
+   "p18_quality": 5920,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "11 Indians Among 12 Killed in Sharjah Bus-Truck Crash, MEA Confirms",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '11 Indians Among 12 Killed in Sharjah Bus-Truck Crash, MEA Confirms'; description: city in the United Arab Emirates"
+  },
+  {
+   "name": "region",
+   "aliases": [
+    "Region",
+    "region",
+    "geographical region",
+    "geographical area",
+    "geographic area",
+    "geographic zone",
+    "geographical zone",
+    "geographic region"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q82794",
+   "p18_file": "Mediterranian Sea Carthago location.JPG",
+   "p18_quality": 2046,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "HSI and USCIS Audit 16 STEM OPT Employers in Capital Region Sweep",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'HSI and USCIS Audit 16 STEM OPT Employers in Capital Region Sweep'; description: 2D or 3D defined space on something, mainly in terrestrial and astrophysics sciences"
+  },
+  {
+   "name": "E 311 road",
+   "aliases": [
+    "Emirates Road",
+    "E 311 road"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1337822",
+   "p18_file": "Dubai Roads on 8 May 2008 Pict 2.jpg",
+   "p18_quality": 1229,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "11 Indians Among 12 Killed in Sharjah Bus-Truck Crash, MEA Confirms   <div class=\"key-takeaways\"><ul>\n<li>Eleven Indian nationals were among 12 people killed when a loaded truck collided with a workers' bus on Emirates Road in Sharjah on Monday, December 21, India's Ministry of External Affairs confirmed on Tuesday.</li>\n<li>Sharjah Police said 31 people were injured — 11 seriously, 11 moderately ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '11 Indians Among 12 Killed in Sharjah Bus-Truck Crash, MEA Confirms   <div class=\"key-takeaways\"><ul>\\n<li>Eleven Indian nationals were among 12 people killed when a loaded truck collided with a worker'; description: road in the United Arab Emirates"
+  },
+  {
+   "name": "AI Factory",
+   "aliases": [
+    "AI Factory"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q131191337",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "HCLTech Opens AMD AI Factory Hub in Chennai for Enterprise Testing   <div class=\"key-takeaways\"><ul>\n<li>HCLTech launched an AMD AI Factory Hub in Chennai on December 22, giving enterprises a hands-on site to test and validate joint AI solutions before deploying them at scale.</li>\n<li>The Hub combines HCLTech's AI Factory with AMD Instinct GPUs, AMD Ryzen AI CPUs, AMD EPYC CPUs and the AMD ROCm o",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'HCLTech Opens AMD AI Factory Hub in Chennai for Enterprise Testing   <div class=\"key-takeaways\"><ul>\\n<li>HCLTech launched an AMD AI Factory Hub in Chennai on December 22, giving enterprises a hands-on'; description: AI-centred decision-making engine"
+  },
+  {
+   "name": "Pooja Agarwal",
+   "aliases": [
+    "Pooja Agarwal"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q131110675",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi   <div class=\"key-takeaways\"><ul>\n<li>Delhi Police say Nitin, 33, a senior associate manager with Air India in Gurugram, allegedly killed his wife Pooja Agarwal, 29, with a hammer at their home in Rajapuri, Bindapur, on Tuesday.</li>\n<li>Police say he called the police control room at 12:12 p.m. to say he had killed her, a",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi   <div class=\"key-takeaways\"><ul>\\n<li>Delhi Police say Nitin, 33, a senior associate manager with Air India in Gurugram, all'; description: researcher (ORCID 0000-0002-6336-072X)"
+  },
+  {
+   "name": "Alice Loxton",
+   "aliases": [
+    "Alice Loxton"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q120730289",
+   "p18_file": "Alice Loxton at 10 in Downing Street (53045606933) (cropped).jpg",
+   "p18_quality": 2681,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi Photo: Number 10 via Wikimedia Commons (CC BY 2.0) 14/07/2023. London, United Kingdom. Prime Ministers wife Akshata Murty takes part in a conversation with Ralph Schlosstien and Alice Loxton as she hosts a Lessons at 10 in Downing Street with school children from the Parliament Hill School, Sir Williamson Mathematical Scho",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi Photo: Number 10 via Wikimedia Commons (CC BY 2.0) 14/07/2023. London, United Kingdom. Prime Ministers wife Akshata Murty ta'; description: British historian, tv presenter and author"
+  },
+  {
+   "name": "Downing Street",
+   "aliases": [
+    "Downing Street"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q192687",
+   "p18_file": "Downing Street.jpg",
+   "p18_quality": 1006,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi Photo: Number 10 via Wikimedia Commons (CC BY 2.0) 14/07/2023. London, United Kingdom. Prime Ministers wife Akshata Murty takes part in a conversation with Ralph Schlosstien and Alice Loxton as she hosts a Lessons at 10 in Downing Street with school children from the Parliament Hill School, Sir Williamson Mathematical Scho",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi Photo: Number 10 via Wikimedia Commons (CC BY 2.0) 14/07/2023. London, United Kingdom. Prime Ministers wife Akshata Murty ta'; description: street in London, England"
+  },
+  {
+   "name": "Parliament Hill",
+   "aliases": [
+    "Parliament Hill"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1589289",
+   "p18_file": "Parliament Hill, Ottawa.jpg",
+   "p18_quality": 6008,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi Photo: Number 10 via Wikimedia Commons (CC BY 2.0) 14/07/2023. London, United Kingdom. Prime Ministers wife Akshata Murty takes part in a conversation with Ralph Schlosstien and Alice Loxton as she hosts a Lessons at 10 in Downing Street with school children from the Parliament Hill School, Sir Williamson Mathematical Scho",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi Photo: Number 10 via Wikimedia Commons (CC BY 2.0) 14/07/2023. London, United Kingdom. Prime Ministers wife Akshata Murty ta'; description: site of the Canadian Parliament buildings, in Ottawa, Ontario, Canada"
+  },
+  {
+   "name": "Simon Dawson",
+   "aliases": [
+    "Simon Dawson"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q131415422",
+   "p18_file": "British Lion, Simon Dawson (Bogotá, Colombia. 2024).jpg",
+   "p18_quality": 3000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi Photo: Number 10 via Wikimedia Commons (CC BY 2.0) 14/07/2023. London, United Kingdom. Prime Ministers wife Akshata Murty takes part in a conversation with Ralph Schlosstien and Alice Loxton as she hosts a Lessons at 10 in Downing Street with school children from the Parliament Hill School, Sir Williamson Mathematical Scho",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi Photo: Number 10 via Wikimedia Commons (CC BY 2.0) 14/07/2023. London, United Kingdom. Prime Ministers wife Akshata Murty ta'; description: British musician"
+  },
+  {
+   "name": "BigBasket",
+   "aliases": [
+    "bigbasket",
+    "BigBasket"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q96373548",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS Google is rolling out Connected Apps in India, starting in English on Android and iOS, across AI Mode in Search and the Gemini app, Google announced on December 22. Users can build a grocery cart inside the chat with live local ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS Google is rolling out Connec'; description: Indian online grocery delivery company"
+  },
+  {
+   "name": "zepto",
+   "aliases": [
+    "Zepto",
+    "zepto",
+    "z"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q110807",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS Google is rolling out Connected Apps in India, starting in English on Android and iOS, across AI Mode in Search and the Gemini app, Google announced on December 22. Users can build a grocery cart inside the chat with live local ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS Google is rolling out Connec'; description: prefix denoting 10 to the −21st power"
   }
  ]
 }
