@@ -401,26 +401,70 @@ def _tail_trim(base, suffix):
     return base[:budget].rsplit(" ", 1)[0].rstrip(",;:-— ")
 
 
+_DANGLING_TAIL_WORDS = {"of", "the", "in", "on", "for", "to", "a", "an",
+                        "and", "as", "at", "by", "with", "from"}
+
+
+def _entities_in(text, script):
+    """Key entities (from the script) that actually appear in `text`."""
+    return [e for e in (script.get("key_entities") or [])
+            if isinstance(e, str) and len(e) >= 3 and e in text]
+
+
+def _entity_word_indices(base, entities):
+    """Word indices of `base` covered by an occurrence of any entity."""
+    words = base.split(" ")
+    offsets, pos = [], 0
+    for w in words:
+        offsets.append(pos)
+        pos += len(w) + 1
+    covered = set()
+    for e in entities:
+        start = base.find(e)
+        while start != -1:
+            end = start + len(e)
+            for i, off in enumerate(offsets):
+                if start <= off < end:
+                    covered.add(i)
+            start = base.find(e, start + 1)
+    return covered
+
+
 def build_title(article, script, topic):
     base = (script.get("youtube_title") or script.get("shorts_title")
             or article.get("headline") or "").strip()
     suffix = f" #Shorts #{topic}"
     if len(base) + len(suffix) <= 100:
         return base + suffix
+    entities = _entities_in(base, script)
+
+    def preserves(text):
+        return all(e in text for e in entities)
+
     trimmed = _tail_trim(base, suffix)
-    # If the tail trim cut into a proper-noun phrase (the first dropped word
-    # is capitalized — e.g. "…Fellow of American | Physical Society"), the
-    # title reads broken. Prefer dropping leading descriptor words while
-    # the following word is capitalized, keeping the full news tail intact.
-    dropped = base[len(trimmed):].strip().split(" ", 1)[0] if len(base) > len(trimmed) else ""
-    if dropped[:1].isupper():
-        words = base.split(" ")
-        while (len(" ".join(words)) + len(suffix) > 100 and len(words) > 3
-               and words[1][:1].isupper()):
-            words.pop(0)
-        head_trimmed = " ".join(words)
-        if len(head_trimmed) + len(suffix) <= 100:
-            return head_trimmed + suffix
+    last_word = (trimmed.rsplit(" ", 1)[-1].strip(",;:-— ").lower()
+                 if trimmed else "")
+    # Tail trim is the safe default: it can only shorten the headline's end.
+    # Use it whenever it keeps every entity whole and doesn't dangle.
+    if preserves(trimmed) and last_word not in _DANGLING_TAIL_WORDS:
+        return trimmed + suffix
+    # The tail trim lost or split an entity (e.g. "…Elected Fellow of" with
+    # "American Physical Society" cut away). Rescue the tail by dropping
+    # leading words — but ONLY words that are not part of any entity. The
+    # previous heuristic dropped leading capitalized words and turned
+    # "Shah Rukh Khan's 'King'…" into "Rukh Khan's 'King'…" on the live
+    # 2026-12-23 King reel: a headline that BEGINS with a person's name has
+    # no disposable descriptors. A mangled subject is worse than a
+    # shortened tail, so when no clean head trim exists, keep the tail trim.
+    covered = _entity_word_indices(base, entities)
+    words = base.split(" ")
+    while (len(" ".join(words)) + len(suffix) > 100 and len(words) > 3
+           and 0 not in covered):
+        words.pop(0)
+        covered = {i - 1 for i in covered if i > 0}
+    head_trimmed = " ".join(words)
+    if len(head_trimmed) + len(suffix) <= 100 and preserves(head_trimmed):
+        return head_trimmed + suffix
     return trimmed + suffix
 
 

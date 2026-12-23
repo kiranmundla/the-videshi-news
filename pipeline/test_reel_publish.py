@@ -253,6 +253,23 @@ def t_privacy_mismatch_is_a_hard_failure():
         raise AssertionError("expected PublishFailed on privacy mismatch")
 
 
+def t_title_never_mangles_leading_name():
+    # Regression (2026-12-23): the live King reel was titled "Rukh Khan's
+    # 'King' Crosses…" — the old head-trim heuristic dropped "Shah" because
+    # the following words were capitalized. A headline that begins with a
+    # person's name has no disposable leading descriptors; the tail must
+    # absorb the trim instead.
+    article = {"headline": ("Shah Rukh Khan's 'King' Crosses Rs 55 Crore in "
+                            "Advance Bookings Before Release"),
+               "slug": "king-advance-bookings-cross-rs-55-crore-shah-rukh-khan",
+               "category": "entertainment"}
+    script = {"key_entities": ["Shah Rukh Khan", "King", "Siddharth Anand",
+                               "Sacnilk"]}
+    meta = rp.build_metadata(article, script)
+    assert meta["title"].startswith("Shah Rukh Khan's 'King'"), meta["title"]
+    assert len(meta["title"]) <= 100, len(meta["title"])
+
+
 def t_metadata_from_real_sample():
     article = json.loads((SAMPLE / "article.json").read_text())
     script = json.loads((SAMPLE / "script.json").read_text())
@@ -592,6 +609,7 @@ def main():
         ("privacy mismatch = hard failure",
          t_privacy_mismatch_is_a_hard_failure),
         ("metadata from real Chakrabarti sample", t_metadata_from_real_sample),
+        ("title never mangles a leading name", t_title_never_mangles_leading_name),
         ("reconcile classification", t_reconcile_classification),
         ("superseded records don't block republish",
          t_superseded_records_do_not_block_republish),
