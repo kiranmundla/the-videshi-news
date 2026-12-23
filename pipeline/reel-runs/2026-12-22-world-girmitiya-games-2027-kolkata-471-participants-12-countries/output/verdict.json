@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "world-girmitiya-games-2027-kolkata-471-participants-12-countries",
+  "name": "world-girmitiya-games-2027-kolkata-471-participants-12-countries",
+  "script": "reel-runs/2026-12-22-world-girmitiya-games-2027-kolkata-471-participants-12-countries/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[2].big"
+    ],
+    "llm_cost_usd": 0.000635
+  }
+}

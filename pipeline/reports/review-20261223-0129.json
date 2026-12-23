@@ -1,0 +1,83 @@
+[
+  {
+    "id": "c1f521ec-dd77-4a23-9ad0-3356f5729381",
+    "headline": "New OCI Applicants in US Must Give Biometrics From January 1, 2027",
+    "slug": "new-oci-applicants-us-biometrics-in-person-verification-january-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Link directly to the Embassy or Consulate notice and attribute the requirements and transition rule to that primary source, rather than relying mainly on summaries by Indian.Community and NRI Update.",
+        "Verify the fee breakdown, appointment procedure, office locations, helpline hours and grievance contacts against the current official notice or VFS guidance; link the relevant pages so readers can check details.",
+        "Clarify exactly what \u201cincomplete with VFS on December 31, 2026\u201d means and whether the cutoff is based on VFS receipt, review or another status.",
+        "Trim repeated information about the helpline and appointment communications to make the procedural steps easier to follow."
+      ],
+      "embed_opportunities": [
+        "If available, embed or link the official Embassy/Consulate announcement; no other embed is necessary unless an official source provides a useful appointment or application guide."
+      ],
+      "rubric_violation": true
+    }
+  },
+  {
+    "id": "f8f4232f-5806-4ff9-bb83-b7b727c152f8",
+    "headline": "Varun Chakravarthy Targets 2027 ODI World Cup Through Domestic Cricket",
+    "slug": "varun-chakravarthy-targets-2027-odi-world-cup-domestic-cricket",
+    "category": "sports",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add the date and opponent for the Sri Lanka T20I press conference; without them, readers cannot tell when Chakravarthy made the remarks or place the news in the current tournament timeline.",
+        "Tighten attribution: \u201cIndia Today's report carried by Dainik News Live\u201d is unclear, and \u201caccording to a second report by Khelangan\u201d leaves the domestic figures hard to verify. Link the original reports or the press-conference source, and identify which source supports each claim.",
+        "Give the Vijay Hazare and Syed Mushtaq Ali figures their season/year and match dates. That would make the five wickets in three List A matches and two wickets against Railways verifiable and current.",
+        "Remove the repeated setup: the opening already says he is targeting the 2027 World Cup through domestic cricket, then the next paragraph restates the same ambition. Use the space to clarify his route from domestic form to ODI selection, without implying selection is assured."
+      ],
+      "embed_opportunities": [
+        "Embed the video or official transcript of the post-match press conference where Chakravarthy discusses the 2027 World Cup and his injuries; it would let readers verify the central quotes directly."
+      ]
+    }
+  },
+  {
+    "id": "c12216e5-55b0-48f8-b48b-937a4dbce0d9",
+    "headline": "Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal",
+    "slug": "bucks-fire-gm-jon-horst-after-nba-suspension-trent-deal",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Bucks fired Horst on Tuesday, days after the NBA suspended him over the Gary\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the contract timeline: the article says Trent signed the four-year deal in July after the 2025\u201326 season, but does not give the signing date or explain which season ends when the deal is voided. State the exact dates and season so readers can follow the sequence.",
+        "Attribute the key findings directly to the NBA\u2019s ruling, and link or quote the league\u2019s explanation of the alleged agreement. The current references to CNN and Sportsnet do not let readers readily verify the central claims or distinguish the league\u2019s findings from the article\u2019s summary.",
+        "Explain the cap penalty with concrete figures and seasons if the ruling provides them. Saying the voided years count against the cap is consequential but leaves readers unable to tell how much flexibility Milwaukee loses and for how long.",
+        "Remove the repeated opening summary, duplicated co-owners\u2019 quote, and near-identical image captions. The article can move directly from the firing to the NBA ruling, then explain Trent\u2019s contract and Horst\u2019s tenure."
+      ],
+      "embed_opportunities": [
+        "Embed the NBA\u2019s official announcement or disciplinary ruling on Horst and the Bucks, so readers can inspect the league\u2019s stated findings and penalties."
+      ]
+    }
+  },
+  {
+    "id": "a62aad76-9e3e-4052-b389-76ab67205c7f",
+    "headline": "325 Indians Recruited Into Russian Army: 63 Dead, 122 Still There, MEA Says",
+    "slug": "mea-325-indians-russian-army-63-dead-122-remain",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Add the year to \u201cDecember 22\u201d and replace \u201con Tuesday\u201d with the full date; as written, readers cannot tell when the briefing occurred or verify the chronology.",
+        "Clarify the status of the 122: the article says they \u201cremain with the Russian forces\u201d but also that India is seeking their whereabouts. Explain whether their current locations are unknown, and avoid implying they are all confirmed to be serving if that is not what the MEA said.",
+        "Tighten the sourcing: the main figures are attributed through IANS reporting carried by New Kerala, while the Telangana case is attributed through ANI via Daily Prabhat. Link to or cite the MEA briefing transcript/video or an official statement, and identify which source supports each claim.",
+        "Remove the repeated opening summary and the duplicated Jaiswal quotation. That will make the progression from the latest figures to the earlier counts and related cases clearer."
+      ],
+      "embed_opportunities": [
+        "Embed the official MEA briefing video or transcript containing Randhir Jaiswal\u2019s December 22 remarks, if available."
+      ]
+    }
+  }
+]

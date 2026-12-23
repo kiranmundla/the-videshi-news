@@ -1,0 +1,81 @@
+[
+  {
+    "id": "01f06f3c-0fe3-4915-baea-95078378fd27",
+    "headline": "Bharatiya Seniors of Chicago Sing Bollywood Classics at Schaumburg Music Gala",
+    "slug": "bharatiya-seniors-chicago-bollywood-music-gala-schaumburg",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs both report the 560-person turnout, venue, date and event. Keep one concise lede, then move directly to the 34 performances and program details.",
+        "Attribute the key figures and descriptions\u2014especially the attendance estimate, number of performers and the change to full-song performances\u2014to BSC or a named report. Link the cited New India Abroad and Hi India coverage so readers can check the underlying reporting.",
+        "Add the year to the December 19 date in the headline or opening, and identify Tariq by full name or role if that information is available; the current first-name-only reference is difficult for readers to understand or verify."
+      ],
+      "embed_opportunities": [
+        "If BSC posted footage from the gala, embed an official video showing a performance; it would give readers a direct example of the event described."
+      ]
+    }
+  },
+  {
+    "id": "9f82c275-ab4e-4d20-b61c-1587526be687",
+    "headline": "Tampa Student Kaushik Katta Wins NASA SEES Summer Internship Spot",
+    "slug": "kaushik-katta-tampa-nasa-sees-summer-internship",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next section both state that Katta attends Middleton High School and was selected from more than 3,000 applicants. Use one concise lead, then move directly to the program details.",
+        "Identify the internship year and, if available, the selection announcement date. \u201cThis summer\u201d is ambiguous in a standalone article and makes it difficult to tell which cohort the 111-student figure describes.",
+        "Attribute and link the key figures and program claims to their original sources. The selection count currently rests on New India Abroad, while the 2024 comparison and eligibility details come from UT Austin; make clear which source supports each claim, especially the AGU presentation opportunity and the age requirement for virtual participants.",
+        "Clarify the eligibility wording: the article says applicants must be 16 by the start of the \u201con-site program,\u201d but Katta is in the virtual track. State the applicable age deadline for virtual applicants, or explain why the on-site date applies to them."
+      ],
+      "embed_opportunities": [
+        "If the program or UT Austin has published a post announcing this cohort or naming Katta, embed that official post; it would let readers verify the selection and cohort details directly."
+      ]
+    }
+  },
+  {
+    "id": "9cd4c694-53f6-4cb8-aa38-941eb1c91e4a",
+    "headline": "Anthropic and OpenAI Launch New AI Models as Safety Debate Intensifies",
+    "slug": "anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Resolve the unexplained line, \u201cOpenAI\u2019s user base doubled in just the past few weeks (an accidental disclosure on stage).\u201d Identify who disclosed it, when and where, link to the disclosure, and explain why it belongs in this story\u2014or remove it.",
+        "Remove the repeated opening material: the article restates the same-day launch and OpenAI\u2019s restricted-access program several times. Keep one concise lead, then move directly into the company-by-company details.",
+        "Make the high-stakes product and benchmark claims verifiable. Link Anthropic\u2019s and OpenAI\u2019s launch announcements, and identify the source and methodology for OpenAI\u2019s ExploitBench Plus results; the current Reuters/CNBC attributions are not linked, and the benchmark comparison lacks context.",
+        "Clarify availability and timing for readers: specify when the Claude models became available and whether the listed API prices are per million tokens, while distinguishing Claude\u2019s free-plan change from the approval-only OpenAI programs. The article gives prices but leaves these practical details vague."
+      ],
+      "embed_opportunities": [
+        "Embed Anthropic\u2019s official announcement of Claude Opus 5.6 and Sonnet 5.6, especially the section describing the pretraining safeguard and access/verification process.",
+        "Embed OpenAI\u2019s official GPT-6.2 Cyber or Daybreak Red announcement so readers can inspect the access restrictions and benchmark claims."
+      ]
+    }
+  },
+  {
+    "id": "f2c1c728-443a-4010-90ef-60cdb9ed3fa8",
+    "headline": "ICE CPT Site Visits: What Employers of F-1 Students Must Have Ready",
+    "slug": "ice-cpt-site-visits-employers-f1-students-guide",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "The headline implies confirmed ICE CPT site visits, but the article says the reports do not establish a new inspection program and also describes inquiries involving OPT and STEM OPT. Retitle to avoid overstating the evidence, and identify what the reported visits actually were, when they occurred, and who conducted them if the source provides those details.",
+        "Repair the visibly broken sentence in the pay-and-staffing section: \u201cThe federal CPT regulation does not impose [sentence is incomplete in the supplied text]T's specific requirements\u2026\u201d The missing words obscure an important legal distinction; name the relevant program and verify the claim against the regulation before publication.",
+        "Link the November 17 court order and clarify its precise scope. The article says both that the broadcasts were stayed nationwide and that DHS was enjoined from applying them to the plaintiffs and their members; explain how those provisions fit together so readers can tell which employers and students receive interim relief. Consider linking the August SEVP messages as well."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "quote_present": true,
+  "verbatim_quote": true,
+  "speaker_grounded": true,
+  "role_grounded": true,
+  "eyebrow_is_category": true,
+  "claim_gate": {
+    "gate": "reel_factcheck.py",
+    "article_slug": "us-house-adopts-resolution-honouring-indian-americans",
+    "verdict": "pass",
+    "held_claims": [],
+    "claims": [
+      {
+        "field": "hook_line",
+        "text": "US House Unanimously Adopts Resolution Honouring Indian Americans",
+        "numbers": [],
+        "entities": [
+          "US House Unanimously Adopts Resolution Honouring Indian Americans"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states the House adopted the resolution unanimously.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "news_summary",
+        "text": "The non-binding resolution honours Indian Americans who served in the US armed forces and needs no Senate approval or presidential signature.",
+        "numbers": [],
+        "entities": [
+          "Indian Americans"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the resolution is non-binding and honors Indian American veterans.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[0].label",
+        "text": "The House unanimously adopted H.Res. 1705 by voice vote, recognising the contributions of Indian Americans",
+        "numbers": [
+          1705.0
+        ],
+        "entities": [
+          "Indian Americans"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article mentions the unanimous adoption of H.Res. 1705 recognizing Indian Americans.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[1].label",
+        "text": "More than 5.2 million people in the United States identify as Indian American, according to Census Bureau estimates cited in the resolution",
+        "numbers": [
+          5.2,
+          5200000.0
+        ],
+        "entities": [
+          "United States",
+          "Indian American",
+          "Census Bureau"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article cites Census Bureau estimates of over 5.2 million Indian Americans.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "stats[2].label",
+        "text": "Krishnamoorthi said the resolution had the backing of 274 House members and supports designating July as Indian American Heritage Month",
+        "numbers": [
+          274.0
+        ],
+        "entities": [
+          "Indian American Heritage Month"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article states Krishnamoorthi mentioned 274 members supported the resolution and July designation.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "diaspora_bullets[0]",
+        "text": "Raja Krishnamoorthi",
+        "numbers": [],
+        "entities": [
+          "Raja Krishnamoorthi"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "Raja Krishnamoorthi is mentioned as the sponsor of the resolution.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "diaspora_bullets[1]",
+        "text": "US Congressman",
+        "numbers": [],
+        "entities": [
+          "US Congressman"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article identifies Krishnamoorthi as a US Congressman.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      },
+      {
+        "field": "payoff",
+        "text": "US House Unanimously Adopts Resolution Honouring Indian Americans",
+        "numbers": [],
+        "entities": [
+          "US House Unanimously Adopts Resolution Honouring Indian Americans"
+        ],
+        "deterministic": "pass",
+        "detail": {},
+        "llm_reason": "The article confirms the House's unanimous adoption of the resolution.",
+        "verdicts": {
+          "deterministic": "pass",
+          "llm": "supported"
+        },
+        "verdict": "pass"
+      }
+    ],
+    "eyebrow": {
+      "value": "",
+      "ok": true,
+      "detail": "closed vocabulary"
+    },
+    "key_entities": [],
+    "judge_errors": [],
+    "llm": {
+      "model": "gpt-4o-mini",
+      "ran": true,
+      "error": null,
+      "cost_usd": 0.000536,
+      "rounds": 1,
+      "reasked_claims": [],
+      "unmatched_verdicts": 0,
+      "judge_error_claims": []
+    }
+  },
+  "verdict": "pass"
+}

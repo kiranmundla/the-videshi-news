@@ -1,0 +1,143 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "sharjah-bus-truck-crash-11-indians-killed",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Sharjah",
+    "MEA",
+    "Dubai",
+    "Indians",
+    "Among",
+    "Sharjah Police"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'MEA' named 'Kyoto', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Indians' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Among' named 'Among Us', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Sharjah Police' named 'Sharjah Police Force', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:Sharjah city skyline in 2015.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q289693)",
+      "verdict": "USED (news)",
+      "reason": "5920x3776, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:-UNEARTHED--HOJIBLANCA GREEN--OLIVES-.jpg",
+      "route": "identity \u2014 depicts (P180=Q289693)",
+      "verdict": "USED (hero)",
+      "reason": "2773x1932, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Dubai Skyline mit Burj Khalifa (cropped).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q612)",
+      "verdict": "USED (diaspora)",
+      "reason": "5289x2187, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:3 little workers.jpg",
+      "route": "identity \u2014 depicts (P180=Q612)",
+      "verdict": "rejected",
+      "reason": "scenery: the file's own evidence marks it as a generic landscape (a natural feature \u2014 no structure, no site) that never names 'Dubai' \u2014 a landscape inside an entity's territory is not a picture OF the entity (the Big River estuary 'depicting' the United States, X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:AAINJAA Drummers.jpg",
+      "route": "identity \u2014 depicts (P180=Q612)",
+      "verdict": "accepted",
+      "reason": "6720x4480, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "sharjah-city-skyline-in-2015",
+      "path": "sharjah-city-skyline-in-2015.jpg",
+      "size": [
+        5920,
+        3776
+      ],
+      "role": "establishing",
+      "subject": "Sharjah city skyline",
+      "route": "identity \u2014 Wikidata P18 (Q289693)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sharjah_city_skyline_in_2015.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sharjah_city_skyline_in_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Mueed Ahmed",
+      "entity": "Sharjah",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Sharjah"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "unearthed-hojiblanca-green-olives",
+      "path": "unearthed-hojiblanca-green-olives.jpg",
+      "size": [
+        2773,
+        1932
+      ],
+      "role": "establishing",
+      "subject": "Feom Sharjah UAE",
+      "route": "identity \u2014 depicts (P180=Q289693)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:-UNEARTHED--HOJIBLANCA_GREEN--OLIVES-.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/-UNEARTHED--HOJIBLANCA_GREEN--OLIVES-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Challiyan",
+      "entity": "Sharjah",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Sharjah"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "dubai-skyline-mit-burj-khalifa-cropped",
+      "path": "dubai-skyline-mit-burj-khalifa-cropped.jpg",
+      "size": [
+        5289,
+        2187
+      ],
+      "role": "establishing",
+      "subject": "Skyline of Downtown Dubai with Burj Khalifa from a Helicopter (crop of File:Dubai skyline 2015.jpg)",
+      "route": "identity \u2014 Wikidata P18 (Q612)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Dubai_Skyline_mit_Burj_Khalifa_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Tim Reckmann from Hamm, Deutschland",
+      "entity": "Dubai",
+      "entity_type": "place",
+      "entity_aliases": [
+        "Dubai",
+        "Dubai (city)",
+        "Dubai city",
+        "Dubai, Emirate of Dubai",
+        "Dubai, UAE",
+        "Dubai, United Arab Emirates"
+      ]
+    }
+  ]
+}

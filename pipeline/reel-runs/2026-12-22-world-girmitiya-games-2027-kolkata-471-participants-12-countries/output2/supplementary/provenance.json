@@ -1,0 +1,109 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "world-girmitiya-games-2027-kolkata-471-participants-12-countries",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "World Girmitiya Games",
+    "Kolkata",
+    "Sports Authority of India",
+    "Ministry of External Affairs",
+    "Participants",
+    "First World Girmitiya Games"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'World Girmitiya Games' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Participants' named 'Participants in World War I', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'First World Girmitiya Games' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Ketan donate4.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1348)",
+      "verdict": "USED (hero)",
+      "reason": "4270x2363, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:A beautiful sunset with the silhoutte of an airplane flying across the image frame.jpg",
+      "route": "identity \u2014 depicts (P180=Q1348)",
+      "verdict": "USED (news)",
+      "reason": "6016x4000, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Ministry of External Affairs India.svg",
+      "route": "identity \u2014 depicts (P180=Q3524953)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "a-beautiful-sunset-with-the-silhoutte-of-an",
+      "path": "a-beautiful-sunset-with-the-silhoutte-of-an.jpg",
+      "size": [
+        6016,
+        4000
+      ],
+      "role": "establishing",
+      "subject": "A beautiful sunset with the silhoutte of an airplane flying across the image frame",
+      "route": "identity \u2014 depicts (P180=Q1348)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_beautiful_sunset_with_the_silhoutte_of_an_airplane_flying_across_the_image_frame.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/A_beautiful_sunset_with_the_silhoutte_of_an_airplane_flying_across_the_image_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Subhrajyoti07",
+      "entity": "Kolkata",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Kolkata",
+        "City of Palaces",
+        "City of Processions",
+        "City of Joy",
+        "Cal",
+        "Kol"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "ketan-donate4",
+      "path": "ketan-donate4.jpg",
+      "size": [
+        4270,
+        2363
+      ],
+      "role": "interior",
+      "subject": "The Victoria Memorial, officially the Victoria Memorial Hall, is a memorial building dedicated to Victoria, Queen of the United Kingdom and Empress of India, which is located in Kolkata, India \u2013 the capital of West Bengal and a former capit",
+      "route": "identity \u2014 Wikidata P18 (Q1348)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ketan_donate4.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ketan_donate4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Ketanmehta4u",
+      "entity": "Kolkata",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Kolkata",
+        "City of Palaces",
+        "City of Processions",
+        "City of Joy",
+        "Cal",
+        "Kol"
+      ]
+    }
+  ]
+}

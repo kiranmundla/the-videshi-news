@@ -1,0 +1,113 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "mea-325-indians-russian-army-63-dead-122-remain",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Ministry of External Affairs",
+    "Randhir Jaiswal",
+    "Russian Army",
+    "Indians",
+    "MEA Says",
+    "Nri World"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Indians' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'MEA Says' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "category label: 'Nri World' is this article's category name, not a picture subject"
+    },
+    {
+      "candidate": "File:Ministry of External Affairs India.svg",
+      "route": "identity \u2014 depicts (P180=Q3524953)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Randhir Jaiswal at Bangkok, in Thailand on April 04, 2025 (cropped).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q124188512)",
+      "verdict": "rejected",
+      "reason": "resolution: 131x161 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Indra2018-27.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1031386)",
+      "verdict": "rejected",
+      "reason": "blocklist: this file is on the entity's corpus blocklist \u2014 proven wrong for 'Russian Army' in a prior run"
+    },
+    {
+      "candidate": "File:Moscow 2012 Victory Day Parade Rehearsal, BTR, Russia.jpg",
+      "route": "identity \u2014 depicts (P180=Q1031386)",
+      "verdict": "USED (news)",
+      "reason": "4912x3264, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Moscow 2012 Victory Day Parade Rehearsal, BTR-80, Russia.jpg",
+      "route": "identity \u2014 depicts (P180=Q1031386)",
+      "verdict": "USED (hero)",
+      "reason": "4912x3264, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "moscow-2012-victory-day-parade-rehearsal-btr",
+      "path": "moscow-2012-victory-day-parade-rehearsal-btr.jpg",
+      "size": [
+        4912,
+        3264
+      ],
+      "role": "establishing",
+      "subject": "It was adopted in 1986 and replaced the previous vehicles, the BTR-60 and BTR-70 in the Soviet Army. Rehearsal for Victory Day Military Parade in Moscow, Russia.",
+      "route": "identity \u2014 depicts (P180=Q1031386)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_BTR,_Russia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Moscow_2012_Victory_Day_Parade_Rehearsal%2C_BTR%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "artist": "Vyacheslav Argenberg",
+      "entity": "Russian Army",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Russian Army",
+        "Russian Ground Forces"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "moscow-2012-victory-day-parade-rehearsal-btr-2",
+      "path": "moscow-2012-victory-day-parade-rehearsal-btr-2.jpg",
+      "size": [
+        4912,
+        3264
+      ],
+      "role": "establishing",
+      "subject": "BTR-80 armored personnel carrier (APC), Russian armored transporter. Moscow, Russia.",
+      "route": "identity \u2014 depicts (P180=Q1031386)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_BTR-80,_Russia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Moscow_2012_Victory_Day_Parade_Rehearsal%2C_BTR-80%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "artist": "Vyacheslav Argenberg",
+      "entity": "Russian Army",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Russian Army",
+        "Russian Ground Forces"
+      ]
+    }
+  ]
+}

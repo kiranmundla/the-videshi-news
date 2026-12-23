@@ -1,0 +1,275 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "world-girmitiya-games-2027-kolkata-471-participants-12-countries",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "FIRST WORLD GIRMITIYA GAMES TO BRING ABOUT 471 PARTICIPANTS FROM 12 COUNTRIES",
+      "numbers": [
+        12.0,
+        471.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states 471 participants from 12 countries will attend.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Kolkata will host the first World Girmitiya Games from January 3 to 5, 2027, bringing together about 471 participants from 12 countries, descendants of Indian indentured labourers.",
+      "numbers": [
+        3.0,
+        5.0,
+        12.0,
+        471.0,
+        2027.0
+      ],
+      "entities": [
+        "World Girmitiya Games"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article confirms the event details and participant demographics.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "471",
+      "numbers": [
+        471.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions 471 participants.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Participants expected from 12 countries at the first World Girmitiya Games in Kolkata",
+      "numbers": [
+        12.0
+      ],
+      "entities": [
+        "World Girmitiya Games"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states participants from 12 countries will attend.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "12",
+      "numbers": [
+        12.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms 12 countries will be represented.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Countries represented as Country-India Friendship Units",
+      "numbers": [],
+      "entities": [
+        "Country-India Friendship Units"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article describes participants competing as Country-India Friendship Units.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "3",
+      "numbers": [
+        3.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article lists three competitive disciplines.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Competitive disciplines: athletics, swimming and five-a-side football",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies these three disciplines.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "1917",
+      "numbers": [
+        1917.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          1917
+        ]
+      },
+      "llm_reason": "The article states the indentured labour system ended in 1917.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Year the indentured labour system ended; it ran from 1834",
+      "numbers": [
+        1834.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the years 1834 to 1917 for the indentured labour system.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Descendants of Indian indentured labourers compete as Country-India Friendship Units",
+      "numbers": [],
+      "entities": [
+        "Country-India Friendship Units"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states participants are descendants competing as such.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Units include Fiji, Mauritius, Guyana and Trinidad and Tobago",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article lists these countries as part of the units.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The Games aim to connect younger diaspora generations with their Indian roots and heritage.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions the aim of strengthening connections to heritage.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "World Girmitiya Games",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Kolkata",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Sports Authority of India",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Ministry of External Affairs",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000654,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

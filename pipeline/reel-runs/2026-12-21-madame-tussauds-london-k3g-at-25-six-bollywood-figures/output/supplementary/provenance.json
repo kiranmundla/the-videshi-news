@@ -1,0 +1,272 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "madame-tussauds-london-k3g-at-25-six-bollywood-figures",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Madame Tussauds London",
+    "Kabhi Khushi Kabhie Gham",
+    "Shah Rukh Khan",
+    "Kajol",
+    "Karan Johar",
+    "Amitabh Bachchan"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Madame Tussauds London' named 'Madame Tussauds', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:Shah Rukh Khan graces the launch of the new Santro.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 369x529 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Amoghavarsha Shah Rukh Khan TED India 2019.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "accepted",
+      "reason": "3024x4032, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Anushka Sharma, Shahrukh Khan and Katrina Kaif at the premiere of JAB TAK HAI JAAN.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 546x282 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Audio Launch of Kal Ho Naa Ho.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 400x278 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Devdas CD-Rom Release.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 415x439 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Dmitry Medvedev in India 22 December 2010-12.jpeg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 304x322 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Dmitry Medvedev in India 22 December 2010-9.jpeg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 650x434 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Don premiere.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 300x400 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:KhanShahrukh.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 625x834 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ra.One audio launch.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 600x398 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:SRK Farah Khan and AB.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "given-name: the file's evidence names multiple people (abhishek bachchan, farah khan, flickreviewr photographs, happy new \u2026) including a different person sharing the surname 'khan', and never names 'Shah Rukh Khan' in full \u2014 surname-only agreement is not identity (the Kevin Cramer NASA photo placed for Jim Cramer); fail closed"
+    },
+    {
+      "candidate": "File:Kajol in October 2021.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 320x460 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ajay-Kajol wedding.jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 413x291 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ajay-Kajol wedding 3.jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 346x468 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ajay Devgn and Kajol promoting Tanhaji (2).jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x864 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ajay Devgn with Kajol.jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 442x229 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ajay and Kajol.jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 363x339 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Filmfare Cine Icon Awards.png",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:KAJOL.jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 599x798 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Kajol, Tanuja & Tanisha Mukherjee snapped at North Bombay Sarbojanin Durga Puja.jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x878 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Kajol Tanuja Tanishaa Mukerji attending Durga puja.jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x878 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Kajol Vogue.jpg",
+      "route": "identity \u2014 depicts (P180=Q147395)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x881 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Karan Johar filmfare.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x882 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:DVD release of Wake Up Sid.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 353x271 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Dharma productions.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "identity: depicts (P180) file for a person whose own title/description/categories never name 'Karan Johar' (or a known alias) \u2014 a depicts statement alone is not identity (polluted Commons structured data: the Mount Charleston trail file 'depicts' Mukesh Ambani); fail closed"
+    },
+    {
+      "candidate": "File:Dwayne, Jacqueline, kJo setsof-JDJ 3.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 530x228 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ganesh, jacki, kJo Premiere of JDJ 09.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x304 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Guests at the 2026 Met Gala 120.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 911x1338 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Guests at the 2026 Met Gala 121.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 906x1344 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ileana and Karan Johar.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 432x293 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Jacqueline, karan sets of JDJ-2.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 310x340 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Judges of JDJ5.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 584x459 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:KJO Manish M B'day bash.jpg",
+      "route": "identity \u2014 depicts (P180=Q468442)",
+      "verdict": "rejected",
+      "reason": "resolution: 260x346 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Amitabh Bachchan.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q9570)",
+      "verdict": "rejected",
+      "reason": "resolution: 668x628 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Amitab Bachchan.jpg",
+      "route": "identity \u2014 depicts (P180=Q9570)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x439 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Amitabh.jpg",
+      "route": "identity \u2014 depicts (P180=Q9570)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x822 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:AmitabhBachchan08.jpg",
+      "route": "identity \u2014 depicts (P180=Q9570)",
+      "verdict": "rejected",
+      "reason": "resolution: 242x270 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Amitabh Bacchan and Shrinivas Kulkarni.jpg",
+      "route": "identity \u2014 depicts (P180=Q9570)",
+      "verdict": "accepted",
+      "reason": "4512x3000, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Amitabh Bachchan, Rana Daggubati, Sanjay Dutt, Ram Gopal Varma at Press conference of 'Department' (8).jpg",
+      "route": "identity \u2014 depicts (P180=Q9570)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x388 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Amitabh Bachchan, Vidya Balan, Rishi Kapoor at Success bash of 'The Dirty Picture' (19).jpg",
+      "route": "identity \u2014 depicts (P180=Q9570)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x439 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Amitabh Bachchan - TeachAIDS Recording Session (14853196317).jpg",
+      "route": "identity \u2014 depicts (P180=Q9570)",
+      "verdict": "accepted",
+      "reason": "3680x5520, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": []
+}

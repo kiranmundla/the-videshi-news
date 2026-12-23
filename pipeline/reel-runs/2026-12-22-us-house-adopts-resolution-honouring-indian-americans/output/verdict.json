@@ -1,0 +1,59 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v7.py",
+    "stage_color": "black",
+    "via": "v7 fallback \u2014 named-person distinct-image hold (Kiran 2026-11-22)"
+  },
+  "article_slug": "us-house-adopts-resolution-honouring-indian-americans",
+  "name": "us-house-adopts-resolution-honouring-indian-americans",
+  "script": "reel-runs/2026-12-22-us-house-adopts-resolution-honouring-indian-americans/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000706
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-22-us-house-adopts-resolution-honouring-indian-americans/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "ami-bera-john-lewis-and-janine-bera-at-the-e",
+      "diaspora": "ami-bera-presents-alan-l-weiscopf-a-purple-h"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Raja Krishnamoorthi, Rich McCormick) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:ami-bera-john-lewis-and-janine-bera-at-the-e",
+      "extra:ami-bera-presents-alan-l-weiscopf-a-purple-h"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Raja Krishnamoorthi",
+      "Rich McCormick"
+    ],
+    "reason": "v8 distinct-image hold: 3 distinct usable images for 6 scenes",
+    "qa_score": 10.0,
+    "qa_passed": true,
+    "result": "ready (QA 10.0)"
+  },
+  "manifest": "reel-runs/2026-12-22-us-house-adopts-resolution-honouring-indian-americans/output/render-manifest.json",
+  "video": "reel-runs/2026-12-22-us-house-adopts-resolution-honouring-indian-americans/output/us-house-adopts-resolution-honouring-indian-americans.mp4",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-22-us-house-adopts-resolution-honouring-indian-americans/output/tiktok-caption.txt"
+}

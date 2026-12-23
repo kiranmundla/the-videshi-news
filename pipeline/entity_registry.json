@@ -21198,7 +21198,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "maxresdefault.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "low",
    "resolved_context": "India Wants Positive Ties With Bangladesh, Says MEA Amid Hasina Extradition Row   <div class=\"key-takeaways\"><ul><li>India said on Friday it wants a \"positive, constructive and forward-looking\" relationship with Bangladesh, even as the fifth round of bilateral consular talks planned for November 17-18 in Dhaka was postponed to a mutually convenient date.</li><li>Asked about Dhaka's demand for Shei",
@@ -31308,7 +31310,10 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "platform 37 - 2026-04-25 2.jpg",
+    "google-deep mind headquarters in london, 6 pancras square.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "DeepMind Chief Credits Self-Improving AI for Gemini's Leap, Keeps Human Oversight   <div class=\"key-takeaways\"><ul>\n<li>Google DeepMind chief Koray Kavukcuoglu told the Financial Times, in an interview published November 29, that advances in recursive self-improvement — AI systems helping to upgrade AI — drove DeepMind's recent leap in capability and its faster pace of model releases.</li>\n<li>Goo",
@@ -42777,6 +42782,340 @@
    "resolved_confidence": "medium",
    "resolved_context": "Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS Google is rolling out Connected Apps in India, starting in English on Android and iOS, across AI Mode in Search and the Gemini app, Google announced on December 22. Users can build a grocery cart inside the chat with live local ",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS Google is rolling out Connec'; description: prefix denoting 10 to the −21st power"
+  },
+  {
+   "name": "Eastern Coalfields",
+   "aliases": [
+    "Eastern Coalfields"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q5330060",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "\"We Want Answers, Not Food\": Chinakuri Miners' Families Clash With Police in Asansol Families demand answers after deadly India mine blast — NewsHub Eastern Coalfields Limited (ECL) director of operations Chitranjan Kumar speaks to the media about the search and rescue operations on Dec 20, 2026. REUTERS/Sahiba Chawdhary newshub.techyatraa.com 2026 12 21T042148Z 3 LYNXMPEMBK07W RTROPTP 3 INDIA BLA",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: '\"We Want Answers, Not Food\": Chinakuri Miners\\' Families Clash With Police in Asansol Families demand answers after deadly India mine blast — NewsHub Eastern Coalfields Limited (ECL) director of operat'; description: Indian coal producer"
+  },
+  {
+   "name": "Chitranjan Kumar",
+   "aliases": [
+    "Chitranjan Kumar"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q80429936",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "\"We Want Answers, Not Food\": Chinakuri Miners' Families Clash With Police in Asansol Families demand answers after deadly India mine blast — NewsHub Eastern Coalfields Limited (ECL) director of operations Chitranjan Kumar speaks to the media about the search and rescue operations on Dec 20, 2026. REUTERS/Sahiba Chawdhary newshub.techyatraa.com 2026 12 21T042148Z 3 LYNXMPEMBK07W RTROPTP 3 INDIA BLA",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: '\"We Want Answers, Not Food\": Chinakuri Miners\\' Families Clash With Police in Asansol Families demand answers after deadly India mine blast — NewsHub Eastern Coalfields Limited (ECL) director of operat'; description: researcher"
+  },
+  {
+   "name": "Sahiba Chawdhary",
+   "aliases": [
+    "Sahiba Chawdhary"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q126286090",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "\"We Want Answers, Not Food\": Chinakuri Miners' Families Clash With Police in Asansol Families demand answers after deadly India mine blast — NewsHub Eastern Coalfields Limited (ECL) director of operations Chitranjan Kumar speaks to the media about the search and rescue operations on Dec 20, 2026. REUTERS/Sahiba Chawdhary newshub.techyatraa.com 2026 12 21T042148Z 3 LYNXMPEMBK07W RTROPTP 3 INDIA BLA",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: '\"We Want Answers, Not Food\": Chinakuri Miners\\' Families Clash With Police in Asansol Families demand answers after deadly India mine blast — NewsHub Eastern Coalfields Limited (ECL) director of operat'; description: journalist in India"
+  },
+  {
+   "name": "Aarogya Setu",
+   "aliases": [
+    "Anusha",
+    "Aarogya Setu",
+    "anusha"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q90565214",
+   "p18_file": "Aarogya Setu App.jpg",
+   "p18_quality": 576,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Henrico's Anusha Chakraborty Wins Virginia's Statewide High School Poetry Contest",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Henrico's Anusha Chakraborty Wins Virginia's Statewide High School Poetry Contest\"; description: Indian mobile app developed by the Government of India for contact tracing"
+  },
+  {
+   "name": "Chakraborty",
+   "aliases": [
+    "Chakraborty",
+    "Chakraborty (family name)",
+    "Chakraborty (surname)"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q89034220",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Henrico's Anusha Chakraborty Wins Virginia's Statewide High School Poetry Contest",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Henrico's Anusha Chakraborty Wins Virginia's Statewide High School Poetry Contest\"; description: family name"
+  },
+  {
+   "name": "Contest",
+   "aliases": [
+    "Contest"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q687442",
+   "p18_file": "Contest - Église.jpg",
+   "p18_quality": 2448,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Henrico's Anusha Chakraborty Wins Virginia's Statewide High School Poetry Contest",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Henrico's Anusha Chakraborty Wins Virginia's Statewide High School Poetry Contest\"; description: commune in Mayenne, France"
+  },
+  {
+   "name": "Sports Authority of India",
+   "aliases": [
+    "Sports Authority of India",
+    "SAI"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7579691",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "First World Girmitiya Games to Bring About 471 Participants From 12 Countries   <div class=\"key-takeaways\"><ul>\n<li>The inaugural World Girmitiya Games run in Kolkata from January 3 to 5, 2027, bringing together about 471 participants from 12 countries.</li>\n<li>Participants compete as Country-India Friendship Units — including Fiji, Mauritius, Guyana and Trinidad and Tobago — in athletics, swimmi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'First World Girmitiya Games to Bring About 471 Participants From 12 Countries   <div class=\"key-takeaways\"><ul>\\n<li>The inaugural World Girmitiya Games run in Kolkata from January 3 to 5, 2027, bringi'; description: national sports body of India"
+  },
+  {
+   "name": "New Town Convention Centre",
+   "aliases": [
+    "Biswa Bangla Convention Centre",
+    "New Town Convention Centre"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q109546936",
+   "p18_file": "Biswa Bangla Convention Centre Under Construction - Major Arterial Road - Rajarhat - Kolkata 2017-06-21 2801.JPG",
+   "p18_quality": 4155,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "First World Girmitiya Games to Bring About 471 Participants From 12 Countries   <div class=\"key-takeaways\"><ul>\n<li>The inaugural World Girmitiya Games run in Kolkata from January 3 to 5, 2027, bringing together about 471 participants from 12 countries.</li>\n<li>Participants compete as Country-India Friendship Units — including Fiji, Mauritius, Guyana and Trinidad and Tobago — in athletics, swimmi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'First World Girmitiya Games to Bring About 471 Participants From 12 Countries   <div class=\"key-takeaways\"><ul>\\n<li>The inaugural World Girmitiya Games run in Kolkata from January 3 to 5, 2027, bringi'; description: convention centre in Kolkata, India"
+  },
+  {
+   "name": "technology readiness level",
+   "aliases": [
+    "Technology Readiness Level",
+    "technology readiness level",
+    "technology readiness levels",
+    "TRL",
+    "TRLs"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1478071",
+   "p18_file": "NASA TRL Meter.png",
+   "p18_quality": 266,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "CATCH 2.0 Offers Up to Rs 50 Lakh Per Team for Cancer AI Pilots   <div class=\"key-takeaways\"><ul>\n<li>CATCH 2.0, launched December 1 by the IndiaAI Mission and the National Cancer Grid, will select up to 10 teams for pilot grants of up to Rs 50 lakh each, paid in two milestone-based tranches of up to Rs 25 lakh.</li>\n<li>Up to seven successful pilots may then be considered for IndiaAI Scale-Up Gra",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'CATCH 2.0 Offers Up to Rs 50 Lakh Per Team for Cancer AI Pilots   <div class=\"key-takeaways\"><ul>\\n<li>CATCH 2.0, launched December 1 by the IndiaAI Mission and the National Cancer Grid, will select up'; description: NASA-developed method for estimating the maturity of technologies"
+  },
+  {
+   "name": "Virginia Humanities",
+   "aliases": [
+    "Virginia Humanities",
+    "Virginia Foundation for the Humanities",
+    "virginiahumanities.org"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7934268",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Henrico's Anusha Chakraborty Wins Virginia's Statewide High School Poetry Contest   <div class=\"key-takeaways\"><ul>\n<li>Anusha Chakraborty of Henrico won first place in the high school category of the Lieutenant Governor of Virginia Poetry Contest with \"What Flames Cannot Take\"; Charvi Deorah of Richmond took second with \"Joint Venture Colony.\"</li>\n<li>Lieutenant Governor Ghazala Hashmi and Virgi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Henrico\\'s Anusha Chakraborty Wins Virginia\\'s Statewide High School Poetry Contest   <div class=\"key-takeaways\"><ul>\\n<li>Anusha Chakraborty of Henrico won first place in the high school category of the'; description: federally-chartered humanities council for Virginia"
+  },
+  {
+   "name": "Russian Ground Forces",
+   "aliases": [
+    "Russian Army",
+    "Russian Ground Forces"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1031386",
+   "p18_file": "Indra2018-27.jpg",
+   "p18_quality": 1200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "indra2018-27.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "325 Indians Recruited Into Russian Army: 63 Dead, 122 Still There, MEA Says",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: '325 Indians Recruited Into Russian Army: 63 Dead, 122 Still There, MEA Says'; description: land forces of the Russian Armed Forces"
+  },
+  {
+   "name": "Trento",
+   "aliases": [
+    "Trent",
+    "Trento",
+    "Trient",
+    "Trento, Italy"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3376",
+   "p18_file": "Paganella Brenta Trento.jpg",
+   "p18_quality": 3412,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "josef fischer - trento 1 - 1822.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal'; description: Italian city in the northeast of the country"
+  },
+  {
+   "name": "Jon Horst",
+   "aliases": [
+    "Jon Horst"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q42211763",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal'; description: American basketball player"
+  },
+  {
+   "name": "Varun Chakravarthy",
+   "aliases": [
+    "Varun Chakravarthy",
+    "Varun Chakravarthy Vinod"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q56678468",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Varun Chakravarthy Targets 2027 ODI World Cup Through Domestic Cricket",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Varun Chakravarthy Targets 2027 ODI World Cup Through Domestic Cricket'; description: Indian cricketer"
+  },
+  {
+   "name": "VFS Global",
+   "aliases": [
+    "VFS Global",
+    "Visa Facilitation Services Global"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q7906873",
+   "p18_file": "VFS Global Mumbai , India 01.jpg",
+   "p18_quality": 3896,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "New OCI Applicants in US Must Give Biometrics From January 1, 2027   <div class=\"key-takeaways\"><ul>\n<li>From January 1, 2027, first-time OCI applicants in the US must enrol biometrics at a VFS Global centre.</li>\n<li>They must also verify their original documents in person at the Embassy of India or the Consulate General covering their residence.</li>\n<li>Existing OCI cardholders are not affected",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'New OCI Applicants in US Must Give Biometrics From January 1, 2027   <div class=\"key-takeaways\"><ul>\\n<li>From January 1, 2027, first-time OCI applicants in the US must enrol biometrics at a VFS Global'; description: Visa service provider"
+  },
+  {
+   "name": "Milwaukee Bucks",
+   "aliases": [
+    "Milwaukee Bucks"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q169637",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal   <div class=\"key-takeaways\"><ul>\n<li>The Milwaukee Bucks fired general manager Jon Horst on Tuesday, the team announced.</li>\n<li>The firing came three days after the NBA suspended Horst through August 31, 2027 over the Gary Trent Jr. contract.</li>\n<li>Milwaukee was also fined $15 million and stripped of its first-round draft pick",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal   <div class=\"key-takeaways\"><ul>\\n<li>The Milwaukee Bucks fired general manager Jon Horst on Tuesday, the team announced.</li>\\n<li>The'; description: American professional basketball team"
+  },
+  {
+   "name": "Gary Trent Jr.",
+   "aliases": [
+    "Gary Trent Jr",
+    "Gary Trent Jr.",
+    "Gary Dajaun Trent Jr.",
+    "Gary Trent",
+    "Gary Trent Junior"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q29045079",
+   "p18_file": "20170329 MCDAAG Gary Trent Jr. on the move (2).jpg",
+   "p18_quality": 1213,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "20170329 mcdaag gary trent jr. on the move (2).jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal   <div class=\"key-takeaways\"><ul>\n<li>The Milwaukee Bucks fired general manager Jon Horst on Tuesday, the team announced.</li>\n<li>The firing came three days after the NBA suspended Horst through August 31, 2027 over the Gary Trent Jr. contract.</li>\n<li>Milwaukee was also fined $15 million and stripped of its first-round draft pick",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal   <div class=\"key-takeaways\"><ul>\\n<li>The Milwaukee Bucks fired general manager Jon Horst on Tuesday, the team announced.</li>\\n<li>The'; description: American basketball player (born 1999)"
   }
  ]
 }

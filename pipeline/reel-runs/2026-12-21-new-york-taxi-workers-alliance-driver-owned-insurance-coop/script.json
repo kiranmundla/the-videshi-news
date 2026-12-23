@@ -1,0 +1,37 @@
+{
+  "diaspora_bullets": [
+    "More than 1,000 drivers requested their claims-history records as Aon assessed the plan",
+    "Coverage is not on sale yet \u2014 no launch date or premiums have been announced"
+  ],
+  "hook_line": "NEW YORK TAXI DRIVERS LAUNCH OWN INSURANCE CO-OP WITH MAYOR'S BACKING",
+  "hook_stat": {
+    "big": "3,000+",
+    "eyebrow": "BY THE NUMBERS",
+    "sub": "Drivers signed up in the alliance's initial organising push"
+  },
+  "key_entities": [
+    "Bhairavi Desai",
+    "Zohran Mamdani",
+    "New York Taxi Workers Alliance",
+    "American Transit",
+    "Aon"
+  ],
+  "news_summary": "The New York Taxi Workers Alliance, led by executive director Bhairavi Desai, is setting up a driver-owned insurance cooperative, and Mayor Zohran Mamdani backed the initiative at its December 20 founding conference in Long Island City.",
+  "payoff": "The co-op exists as an organising project with a board decision to invest, but it has announced no launch date, no premiums and no policies for sale.",
+  "stats": [
+    {
+      "big": "30,000",
+      "label": "Taxi, livery and app-based drivers the alliance represents, close to that number"
+    },
+    {
+      "big": "77,000",
+      "label": "New York City vehicles covered by American Transit Insurance Company"
+    },
+    {
+      "big": "115,000",
+      "label": "Licensed for-hire vehicles in the city in total, more than that number"
+    }
+  ],
+  "story_mood": "tense",
+  "versus": ""
+}

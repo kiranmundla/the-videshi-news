@@ -1,0 +1,64 @@
+[
+  {
+    "id": "06c7a993-bc8a-4c57-ad4f-b25bde4c8d29",
+    "headline": "Ramayana to Maatrubhumi: Shubhra Gupta Picks 2026's Best and Worst Hindi Films",
+    "slug": "shubhra-gupta-best-worst-hindi-films-2026-indian-express",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Link the original Indian Express year-end review and identify its publication date. The article attributes detailed judgments to Gupta, but readers currently have no direct way to check her wording or the list.",
+        "Verify the time-sensitive Prime Video claim and make its scope explicit: the article says Ikkis has streamed in India since February 26, 2026, but does not establish whether it is still available or available in other markets. Avoid presenting it as a current viewing option without that check.",
+        "Clarify the status of the films described as releases, especially any that reached theatres or streaming late in 2026; a year-end list can otherwise blur release dates and the period Gupta is assessing.",
+        "Trim the repeated framing: the opening already says Dhurandhar Part 2 is on neither list and highlights Ikkis as a catch-up pick, then the closing section repeats both points. Use that space to add relevant release or availability context instead. "
+      ],
+      "embed_opportunities": [
+        "Embed Shubhra Gupta\u2019s original Indian Express post or the publication\u2019s social post linking to her 2026 list, so readers can see the source and its context directly."
+      ]
+    }
+  },
+  {
+    "id": "196ce006-fdfc-4462-ad01-f1a37e84b778",
+    "headline": "Kyla Guru, 24, Makes Forbes 30 Under 30 for AI Safety Work",
+    "slug": "kyla-guru-forbes-30-under-30-anthropic-cybersecurity",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Verify the central news peg against Forbes\u2019 official 2027 list and link the profile. The article gives no publication date or direct Forbes link, so readers cannot confirm the year, category or recognition; the list year is especially important to establish clearly.",
+        "Attribute and qualify the claim that Guru was involved in 16 model launches: identify what Forbes means by \u201cinvolvement\u201d and, if available, name the models or explain the scope. The current phrasing could imply she personally approved 16 launches, while the article says her team makes recommendations.",
+        "Tighten the structure by removing the repeated account of the GenCyber camp and Bits N' Bytes founding, which appears in both the opening and a later section. Also resolve the standalone \u201cThe Forbes Magazine building\u2026\u201d line as a photo caption or remove it if no image accompanies it.",
+        "Add identifying detail for the Stanford achievement: name the cyber competition and the year or years the team reached national championships. As written, \u201cled the first all-female cyber team to national championships\u201d is difficult to verify or interpret. "
+      ],
+      "embed_opportunities": [
+        "Embed Forbes\u2019 official social post announcing its 2027 30 Under 30 AI list, if it names Guru; this would give readers a direct, timely confirmation of the article\u2019s central claim."
+      ]
+    }
+  },
+  {
+    "id": "b99ef543-ac1c-4fea-a838-cc1f5765c5b2",
+    "headline": "Google DeepMind's Oversight Agent Checks AI Actions Before They Run",
+    "slug": "google-deepmind-security-oversight-agent-ai-agents",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the rollout details for readers: specify which users, regions, and product versions currently have the oversight agent, and how users will encounter or approve a paused action. The article says rollout has begun but does not say who can access it now.",
+        "Make the test results easier to interpret by stating the baseline and denominator for each comparison. For example, explain what \u201cnearly 3x\u201d and \u201c4x less often\u201d mean in the evaluations, and link the figures directly to the relevant white-paper tables or methodology.",
+        "Tighten the opening: the first paragraph and the next paragraph both announce the assessment and describe the agent. Keep the practical user-facing summary in the lead, then move the publication date and authors into the next paragraph."
+      ],
+      "embed_opportunities": [
+        "If Google DeepMind published a social post announcing the assessment on December 21, embed that official post; it would let readers verify the announcement and access the source directly."
+      ]
+    }
+  }
+]

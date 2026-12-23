@@ -1,0 +1,268 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "us-house-adopts-resolution-honouring-indian-americans",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "US HOUSE UNANIMOUSLY ADOPTS RESOLUTION HONOURING INDIAN AMERICANS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the House adopted the resolution unanimously.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "The US House of Representatives on December 21 unanimously adopted H.Res. 1705 by voice vote, a bipartisan resolution recognising the contributions of Indian Americans.",
+      "numbers": [
+        21.0,
+        1705.0
+      ],
+      "entities": [
+        "US House",
+        "Indian Americans"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the date, resolution number, and purpose.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "5.2M",
+      "numbers": [
+        5.2
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article cites over 5.2 million Indian Americans.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "People in the United States who identify as Indian American, per Census Bureau estimates cited in the resolution",
+      "numbers": [],
+      "entities": [
+        "United States",
+        "Indian American",
+        "Census Bureau"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions Census Bureau estimates for Indian Americans.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "274",
+      "numbers": [
+        274.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states 274 House members backed the resolution.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "House members backing the resolution, Krishnamoorthi said",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Krishnamoorthi mentioned the 274 members in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "256",
+      "numbers": [
+        256.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states there were 256 co-sponsors for H.Res. 1641.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Co-sponsors of H.Res. 1641, the separate July heritage-month resolution",
+      "numbers": [
+        1641.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms 256 co-sponsors for the July resolution.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "1946",
+      "numbers": [
+        1946.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          1946
+        ]
+      },
+      "llm_reason": "The article states the Luce-Celler Act was signed in 1946.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Year the Luce-Celler Act first made people of Indian descent eligible for US citizenship",
+      "numbers": [],
+      "entities": [
+        "Luce-Celler Act"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article explains the significance of the 1946 Luce-Celler Act.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The resolution honours Indian Americans who have served in the US armed forces",
+      "numbers": [],
+      "entities": [
+        "Indian Americans"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the resolution honors Indian American veterans.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "It supports designating July as Indian American Heritage Month",
+      "numbers": [],
+      "entities": [
+        "Indian American Heritage Month"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions support for July as Heritage Month.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The resolution is non-binding: it needs no Senate approval or presidential signature, and the July heritage-month designation rests on a separate resolution.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the resolution's non-binding nature and requirements.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Raja Krishnamoorthi",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Rich McCormick",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Indian Americans",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "US House of Representatives",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000706,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "sharjah-bus-truck-crash-11-indians-killed",
+  "name": "sharjah-bus-truck-crash-11-indians-killed",
+  "script": "reel-runs/2026-12-22-sharjah-bus-truck-crash-11-indians-killed/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.00066
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-22-sharjah-bus-truck-crash-11-indians-killed/output2/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "sharjah-city-skyline-in-2015",
+      "hero": "unearthed-hojiblanca-green-olives",
+      "diaspora": "dubai-skyline-mit-burj-khalifa-cropped"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "no concept/policy signal \u2014 not a stock story"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "extra:unearthed-hojiblanca-green-olives",
+      "extra:dubai-skyline-mit-burj-khalifa-cropped"
+    ]
+  },
+  "detail": "only 4 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

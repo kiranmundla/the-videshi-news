@@ -1,0 +1,86 @@
+[
+  {
+    "id": "f8758224-1235-4186-859c-b6452d040dad",
+    "headline": "New York Taxi Drivers Launch Own Insurance Co-Op With Mayor's Backing",
+    "slug": "new-york-taxi-workers-alliance-driver-owned-insurance-coop",
+    "category": "nri-world",
+    "structural_issues": [
+      "Inline caption names venue 'Battery Park' not supported by the image file name (NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Clarify in the headline that this is a proposed co-op, not an operating insurer. \u201cNew York Taxi Drivers Begin Organizing Insurance Co-Op With Mayor\u2019s Backing\u201d avoids implying drivers can already buy coverage.",
+        "Remove the repeated status summary: the opening paragraph and the later \u201cAnnounced, not yet operating\u201d passage repeat the same points about the launch date, premiums and legal hurdle. Keep the key caveat once, near the top.",
+        "Fix the apparent copy or caption intrusion in the co-op section: \u201cBhairavi Desai, president of the National Taxi Workers Alliance taken on October 20, 2011\u201d interrupts the article and appears unrelated. Also correct \u201c3,000 drivers. in its initial push\u201d and verify the organization\u2019s name in that sentence.",
+        "Make the legal and financial hurdles more precisely attributable. Identify the specific reporting or source for the claim that state law must change, and clarify whether the roughly $800 million in unpaid claims is an outstanding-claims estimate rather than a finding of insolvency; the article also reports that American Transit disputes the characterization."
+      ],
+      "embed_opportunities": [
+        "Embed Mayor Zohran Mamdani\u2019s official post or video from the December 20 founding conference announcing his backing, if available."
+      ]
+    }
+  },
+  {
+    "id": "ed736a04-02b0-4936-ae57-8b8a72a570ab",
+    "headline": "US Raises All Four H-1B Wage Levels in Final Rule Effective February 9, 2027",
+    "slug": "dol-final-rule-raises-h1b-prevailing-wage-levels-february-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify that the March 2027 H-1B cap registration is not itself subject to the new wage levels: registrations do not file LCAs or prevailing-wage requests. Explain which later step in a cap case would use the new levels, so \u201cfirst cap season under the new levels\u201d does not imply a wage test at registration.",
+        "Give the percentile changes for Levels II and III as well as Levels I and IV. The article says all four levels are changing, but readers cannot see the full change without the comparison card mentioned in the text.",
+        "Link to and identify the Department of Labor\u2019s final rule or Federal Register notice directly. The article gives specific effective-date and transition claims but mainly attributes interpretations to law firms, making the underlying rule difficult to verify.",
+        "Fix the broken sentence beginning \u201cconversation with the employer\u2019s immigration counsel\u201d by adding its missing opening words, and remove the stray space before the period after \u201cProphete.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the Department of Labor\u2019s official announcement or Federal Register notice for the final rule, rather than relying only on law-firm commentary."
+      ]
+    }
+  },
+  {
+    "id": "c9de3125-61b9-4be5-9386-c9a219f79e59",
+    "headline": "US House Unanimously Adopts Resolution Honouring Indian-American Contributions",
+    "slug": "us-house-adopts-resolution-honouring-indian-american-contributions",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the duplicated lede: the opening repeats that the House adopted the resolution and called on leaders to educate the public. Use the space to state the result once, then move directly to what H.Res. 1705 says.",
+        "Clarify the strength of the vote. The article says the measure passed by voice vote, which does not provide a recorded tally; avoid implying every member voted for it unless the official record establishes that. Attribute \u201cunanimously\u201d precisely to the House\u2019s declared voice-vote result.",
+        "Add the status of H.Res. 1641, the separate July Heritage Month resolution, as of publication. The article gives its introduction date and 256 co-sponsors but leaves readers unsure whether it has advanced or remains pending.",
+        "Link the quoted statement from Krishnamoorthi to the House debate transcript or video, and identify where in the proceedings it appears; the current IANS attribution covers his personal recollection but not clearly the displayed quotation. "
+      ],
+      "embed_opportunities": [
+        "Embed the official House floor video or Clerk\u2019s proceedings entry for the December 21 consideration of H.Res. 1705, so readers can verify the voice-vote outcome and hear the debate."
+      ]
+    }
+  },
+  {
+    "id": "ca047b6a-ee5a-4dd9-b1db-0b9e1252523a",
+    "headline": "US Road Back to Measles Elimination Status Will Take Years, CDC Says",
+    "slug": "us-measles-elimination-status-road-back-years-cdc-plan",
+    "category": "news",
+    "structural_issues": [
+      "Inline caption names venue 'Emory University' not supported by the image file name (CDC_HDR_I.jpg\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Reconcile the five-point-plan account: the article says Schwartz outlined five steps but describes only four (wastewater surveillance, community engagement, workforce support and vaccination). Identify the missing step or clarify that the full plan has not yet been disclosed.",
+        "Update the December 7 vote reference with the Council of State and Territorial Epidemiologists\u2019 outcome; as of the article\u2019s December 21 publication date, describing the vote as merely scheduled is stale.",
+        "Remove the unrelated PrEP/CDC line and the repeated paragraph about workforce support and vaccine uptake. Also correct \u201cearlieryear\u201d to \u201cearlier this year\u201d and verify the CDC headquarters caption, which appears unrelated to the story\u2019s reporting.",
+        "Tighten attribution around the case and death totals: specify the reporting cutoff and distinguish the Reuters total from the CDC tally and the states\u2019 reported count, since the article gives figures that may reflect different definitions or dates."
+      ],
+      "embed_opportunities": [
+        "Consider embedding PAHO\u2019s official November 17 announcement that the United States lost measles elimination status, which would give readers a direct source for the central news."
+      ]
+    }
+  }
+]

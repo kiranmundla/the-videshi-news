@@ -1,0 +1,51 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "new-york-taxi-workers-alliance-driver-owned-insurance-coop",
+  "name": "new-york-taxi-workers-alliance-driver-owned-insurance-coop",
+  "script": "reel-runs/2026-12-21-new-york-taxi-workers-alliance-driver-owned-insurance-coop/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000783
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-21-new-york-taxi-workers-alliance-driver-owned-insurance-coop/output2/supplementary/provenance.json",
+    "own_images": 3,
+    "extras": {
+      "news": "zohran-mamdani-05-25-25-b"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Bhairavi Desai, Zohran Mamdani) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "inline:2",
+      "extra:zohran-mamdani-05-25-25-b"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Bhairavi Desai",
+      "Zohran Mamdani"
+    ],
+    "reason": "v8 distinct-image hold: 4 distinct usable images for 6 scenes",
+    "qa_score": 7.0,
+    "qa_passed": false,
+    "result": "v7 fallback QA 7.0 < 10.0 \u2014 hold stands"
+  },
+  "detail": "only 4 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

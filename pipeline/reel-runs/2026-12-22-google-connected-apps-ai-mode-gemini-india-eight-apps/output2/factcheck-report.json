@@ -1,0 +1,229 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "google-connected-apps-ai-mode-gemini-india-eight-apps",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states Google brings connected apps to AI mode and Gemini in India with eight apps.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Google is rolling out Connected Apps in India, starting in English on Android and iOS, across AI Mode in Search and the Gemini app, Google announced on December 22.",
+      "numbers": [
+        22.0
+      ],
+      "entities": [
+        "Connected Apps",
+        "AI Mode"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article confirms the rollout details and announcement date.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "8",
+      "numbers": [
+        8.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions eight apps linked at launch.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Apps linked at launch in India across AI Mode in Search and the Gemini app",
+      "numbers": [],
+      "entities": [
+        "AI Mode"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states apps are linked in AI mode and Gemini.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "ENGLISH",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies the rollout starts in English.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Rollout starts in English on Android and iOS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article confirms the rollout starts in English on Android and iOS.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "CALM",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions Calm as one of the apps at launch.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Meditation app at launch \u2014 in AI Mode only for now, coming soon to Gemini",
+      "numbers": [],
+      "entities": [
+        "AI Mode"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states Calm is available in AI mode and coming to Gemini.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Google's announcement is for India \u2014 it does not announce the same launch elsewhere",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies the announcement is only for India.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Connecting is opt-in, and checkout and payment stay with the partner app",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article confirms connecting is opt-in and payment stays with partner app.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Users can build a grocery cart inside the chat with live local rupee pricing, then check out and pay in the partner's own app or website.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article describes building a grocery cart and payment process.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Google",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Gemini",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "AI Mode",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "bigbasket",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Swiggy Instamart",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Zepto",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000591,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

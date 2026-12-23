@@ -1,0 +1,40 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "india-106-million-biryanis-swiggy-2026-report",
+  "name": "india-106-million-biryanis-swiggy-2026-report",
+  "script": "reel-runs/2026-12-22-india-106-million-biryanis-swiggy-2026-report/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000801
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-22-india-106-million-biryanis-swiggy-2026-report/output2/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "grid": "a-photo-of-a-city-scene-in-bengaluru",
+      "diaspora": "aerial-view-of-bangalore-in-2011-18"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (India Ordered, Plates Every Second) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:a-photo-of-a-city-scene-in-bengaluru",
+      "extra:aerial-view-of-bangalore-in-2011-18"
+    ]
+  },
+  "detail": "only 3 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

@@ -1,0 +1,403 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "mea-325-indians-russian-army-63-dead-122-remain",
+ "article_slug": "mea-325-indians-russian-army-63-dead-122-remain",
+ "article_id": "a62aad76-9e3e-4052-b389-76ab67205c7f",
+ "category": "Nri World",
+ "video": "reel-runs/2026-12-22-mea-325-indians-russian-army-63-dead-122-remain/output/mea-325-indians-russian-army-63-dead-122-remain.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/H20260611210655.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "local_path": "reel-runs/2026-12-22-mea-325-indians-russian-army-63-dead-122-remain/output/hero.jpg",
+  "width": 2200,
+  "height": 1919,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "yunet (score 0.93)",
+  "has_face": true,
+  "box_source": [
+   1020,
+   246,
+   455,
+   605
+  ],
+  "box_bg": [
+   473,
+   249,
+   172,
+   229
+  ],
+  "chin_bg": 478,
+  "anchor": [
+   0.568,
+   0.287
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   727
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 947,
+   "zone_h": 609,
+   "scale": 1.0,
+   "content_h": 294,
+   "block_top": 1104,
+   "block_bottom": 1398,
+   "text_bbox": [
+    70,
+    1104,
+    930,
+    1398
+   ],
+   "texts": [
+    "Nri World",
+    "325 INDIANS RECRUITED INTO RUSSIAN ARMY: 63 DEAD, 122 STILL THERE, MEA SAYS"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.379,
+    "photo_px": [
+     2200,
+     1919
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 727,
+     "scale": 0.3790909090909091,
+     "window": [
+      0,
+      0,
+      2200,
+      1917
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.00x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 378,
+   "block_top": 1202,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1202,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "The Ministry of External Affairs said on December 22 that 325 Indian nationals have been recruited into the Russian Army: 140 have returned, 63 have died, and 122 remain with Russian forces."
+   ],
+   "v7": {
+    "image_source": "extra:moscow-2012-victory-day-parade-rehearsal-btr",
+    "track": "full-bleed",
+    "render_scale": 0.588,
+    "photo_px": [
+     4912,
+     3264
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.5882352941176471,
+     "window": [
+      1513,
+      0,
+      3349,
+      3264
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "It was adopted in 1986 and replaced the previous vehicles, the BTR-60 and BTR-70 in the Soviet Army. Rehearsal for Victory Day Military Parade in Moscow, Russia.",
+     "route": "identity \u2014 depicts (P180=Q1031386)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_BTR,_Russia.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Moscow_2012_Victory_Day_Parade_Rehearsal%2C_BTR%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY 4.0",
+     "artist": "Vyacheslav Argenberg"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 414,
+   "block_top": 1166,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1166,
+    930,
+    1580
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "325",
+    "Indian nationals recruited into the Russian Army, the MEA said on December 22"
+   ],
+   "v7": {
+    "image_source": "extra:moscow-2012-victory-day-parade-rehearsal-btr-2",
+    "track": "full-bleed",
+    "render_scale": 0.588,
+    "photo_px": [
+     4912,
+     3264
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.5882352941176471,
+     "window": [
+      1675,
+      0,
+      3511,
+      3264
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "BTR-80 armored personnel carrier (APC), Russian armored transporter. Moscow, Russia.",
+     "route": "identity \u2014 depicts (P180=Q1031386)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_BTR-80,_Russia.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Moscow_2012_Victory_Day_Parade_Rehearsal%2C_BTR-80%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY 4.0",
+     "artist": "Vyacheslav Argenberg"
+    }
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 947,
+   "zone_h": 609,
+   "scale": 0.725,
+   "content_h": 596,
+   "block_top": 953,
+   "block_bottom": 1549,
+   "text_bbox": [
+    70,
+    953,
+    930,
+    1549
+   ],
+   "texts": [
+    "By The Numbers",
+    "63",
+    "Indian nationals recruited into the Russian Army have died",
+    "140",
+    "Have returned to India following India's intervention with the Russian side",
+    "122",
+    "Remain with the Russian Army; India is pressing Moscow for their whereabouts"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "backdrop",
+    "render_scale": 0.431,
+    "photo_px": [
+     2200,
+     1919
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 727,
+     "scale": 0.43078512396694213,
+     "window": [
+      264,
+      0,
+      2200,
+      1687
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.00x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 947,
+   "zone_h": 609,
+   "scale": 1.0,
+   "content_h": 495,
+   "block_top": 1004,
+   "block_bottom": 1499,
+   "text_bbox": [
+    70,
+    1004,
+    930,
+    1499
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "The MEA warned Indians to avoid job offers from unscrupulous agents on social media",
+    "India remains in touch with Ukraine over an Indian national held as a prisoner of war"
+   ],
+   "v7": {
+    "image_source": "hero-win:left",
+    "track": "backdrop",
+    "render_scale": 0.474,
+    "photo_px": [
+     2200,
+     1919
+    ],
+    "region": "left",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 727,
+     "scale": 0.4738636363636364,
+     "window": [
+      0,
+      0,
+      1760,
+      1534
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.00x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 364,
+   "block_top": 678,
+   "block_bottom": 1042,
+   "text_bbox": [
+    70,
+    678,
+    930,
+    1042
+   ],
+   "texts": [
+    "The Takeaway",
+    "India says it is still pressing Moscow for the whereabouts of the 122 who remain with the Russian Army.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/sb-simulacra.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 136.5,
+ "mp4_bytes": 15443400
+}

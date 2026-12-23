@@ -1,0 +1,216 @@
+{
+  "qa": "reel_frame_qa.py",
+  "video": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/madame-tussauds-london-k3g-at-25-six-bollywood-figures.mp4",
+  "qa_passed": true,
+  "qa_score": 10.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 35.0,
+      "audio_streams": 1
+    },
+    "photo": {
+      "pass": true,
+      "measured_dims": [
+        3072,
+        2004
+      ],
+      "manifest_dims": [
+        3072,
+        2004
+      ],
+      "floor": [
+        1080,
+        600
+      ],
+      "center_sharpness_laplacian_var": 307.5,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/WaxMuseumMadameTussaudsLondon.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    }
+  },
+  "beats": [
+    {
+      "beat": "hook",
+      "t": 2.0,
+      "frame": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/qa/frames/frame-hook.png",
+      "text_px_detected": 24681,
+      "edge": {
+        "pass": true,
+        "offending_px": 1,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 8.2,
+        "delta": 245.7
+      }
+    },
+    {
+      "beat": "news",
+      "t": 7.0,
+      "frame": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/qa/frames/frame-news.png",
+      "text_px_detected": 40375,
+      "edge": {
+        "pass": true,
+        "offending_px": 6,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 13.5,
+        "delta": 240.4
+      }
+    },
+    {
+      "beat": "hero",
+      "t": 13.0,
+      "frame": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/qa/frames/frame-hero.png",
+      "text_px_detected": 16166,
+      "edge": {
+        "pass": true,
+        "offending_px": 2,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.6,
+        "bg_luminance": 15.9,
+        "delta": 237.8
+      }
+    },
+    {
+      "beat": "grid",
+      "t": 19.5,
+      "frame": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/qa/frames/frame-grid.png",
+      "text_px_detected": 42694,
+      "edge": {
+        "pass": true,
+        "offending_px": 1,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.89)",
+        "box": [
+          671,
+          1499,
+          31,
+          39
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 42.0,
+        "delta": 211.8
+      }
+    },
+    {
+      "beat": "diaspora",
+      "t": 26.5,
+      "frame": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/qa/frames/frame-diaspora.png",
+      "text_px_detected": 38445,
+      "edge": {
+        "pass": true,
+        "offending_px": 21,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.87)",
+        "box": [
+          671,
+          1514,
+          32,
+          40
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 254.1,
+        "bg_luminance": 37.1,
+        "delta": 217.0
+      }
+    },
+    {
+      "beat": "payoff",
+      "t": 32.5,
+      "frame": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/qa/frames/frame-payoff.png",
+      "text_px_detected": 26544,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.6,
+        "bg_luminance": 0.0,
+        "delta": 253.6
+      }
+    }
+  ]
+}

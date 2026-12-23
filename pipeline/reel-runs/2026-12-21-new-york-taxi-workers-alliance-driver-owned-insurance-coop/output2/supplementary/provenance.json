@@ -1,0 +1,78 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "new-york-taxi-workers-alliance-driver-owned-insurance-coop",
+  "trigger": {
+    "own_images": 3,
+    "target_distinct": 5,
+    "extras_needed": 2
+  },
+  "entities": [
+    "Bhairavi Desai",
+    "Zohran Mamdani",
+    "New York Taxi Workers Alliance",
+    "American Transit",
+    "Aon",
+    "Taxi"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'American Transit' named 'American Transitional opens two hospitals', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Aon' named 'Aoni Production', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Taxi' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "File:Bhairavi Desai on October 20, 2011.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q4900804)",
+      "verdict": "accepted",
+      "reason": "1524x1987, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Zohran Mamdani 05.25.25 (b).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q28034971)",
+      "verdict": "USED (news)",
+      "reason": "4405x6298, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2026-09-24 Zohran-Mamdani-Rob-Jetten Jack-Walker-Jakwaka.jpg",
+      "route": "identity \u2014 depicts (P180=Q28034971)",
+      "verdict": "accepted",
+      "reason": "6240x4160, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "zohran-mamdani-05-25-25-b",
+      "path": "zohran-mamdani-05-25-25-b.jpg",
+      "size": [
+        4405,
+        6298
+      ],
+      "role": "establishing",
+      "subject": "Zohran Mamdani at a comedy show at Caveat in New York City.",
+      "route": "identity \u2014 Wikidata P18 (Q28034971)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Zohran_Mamdani_05.25.25_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Dmitryshein",
+      "entity": "Zohran Mamdani",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Zohran Mamdani"
+      ]
+    }
+  ]
+}

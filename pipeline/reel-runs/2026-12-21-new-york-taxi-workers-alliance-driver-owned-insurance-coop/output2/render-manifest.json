@@ -1,0 +1,396 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "new-york-taxi-workers-alliance-driver-owned-insurance-coop",
+ "article_slug": "new-york-taxi-workers-alliance-driver-owned-insurance-coop",
+ "article_id": "f8758224-1235-4186-859c-b6452d040dad",
+ "category": "Nri World",
+ "video": "reel-runs/2026-12-21-new-york-taxi-workers-alliance-driver-owned-insurance-coop/output2/new-york-taxi-workers-alliance-driver-owned-insurance-coop.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/TAXI.jpg/3840px-TAXI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "local_path": "reel-runs/2026-12-21-new-york-taxi-workers-alliance-driver-owned-insurance-coop/output2/hero.jpg",
+  "width": 3935,
+  "height": 2918,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.511,0.541) damped=(0.506,0.520)",
+  "has_face": false,
+  "box_source": [
+   887,
+   876,
+   2203,
+   1167
+  ],
+  "box_bg": [
+   -186,
+   576,
+   1450,
+   768
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.506,
+   0.52
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   617
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 279,
+   "block_top": 1301,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1301,
+    930,
+    1580
+   ],
+   "texts": [
+    "Nri World",
+    "NEW YORK TAXI DRIVERS LAUNCH OWN INSURANCE CO-OP WITH MAYOR'S BACKING"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "full-bleed",
+    "render_scale": 0.658,
+    "photo_px": [
+     3935,
+     2918
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6579849211788896,
+     "window": [
+      1170,
+      0,
+      2811,
+      2918
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 1123,
+   "zone_h": 457,
+   "scale": 1.0,
+   "content_h": 303,
+   "block_top": 1277,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1277,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "The New York Taxi Workers Alliance, led by executive director Bhairavi Desai, is setting up a driver-owned insurance cooperative, and Mayor Zohran Mamdani backed the initiative at its December 20 founding conference in Long Island City."
+   ],
+   "v7": {
+    "image_source": "extra:zohran-mamdani-05-25-25-b",
+    "track": "full-bleed",
+    "render_scale": 0.305,
+    "photo_px": [
+     4405,
+     6298
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.3048586852969197,
+     "window": [
+      611,
+      0,
+      4153,
+      6298
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Zohran Mamdani at a comedy show at Caveat in New York City.",
+     "route": "identity \u2014 Wikidata P18 (Q28034971)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Zohran_Mamdani_05.25.25_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 4.0",
+     "artist": "Dmitryshein"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 837,
+   "zone_h": 719,
+   "scale": 1.0,
+   "content_h": 438,
+   "block_top": 977,
+   "block_bottom": 1415,
+   "text_bbox": [
+    70,
+    977,
+    930,
+    1415
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "3,000+",
+    "Drivers signed up in the alliance's initial organising push"
+   ],
+   "v7": {
+    "image_source": "inline:2",
+    "track": "backdrop",
+    "render_scale": 0.398,
+    "photo_px": [
+     3869,
+     1551
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 617,
+     "scale": 0.3979007633587786,
+     "window": [
+      880,
+      1,
+      2976,
+      1551
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.24x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 778,
+   "block_top": 802,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    802,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "30,000",
+    "Taxi, livery and app-based drivers the alliance represents, close to that number",
+    "77,000",
+    "New York City vehicles covered by American Transit Insurance Company",
+    "115,000",
+    "Licensed for-hire vehicles in the city in total, more than that number"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "full-bleed",
+    "render_scale": 0.658,
+    "photo_px": [
+     3935,
+     2918
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6579849211788896,
+     "window": [
+      1170,
+      0,
+      2811,
+      2918
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 495,
+   "block_top": 1085,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1085,
+    930,
+    1580
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "More than 1,000 drivers requested their claims-history records as Aon assessed the plan",
+    "Coverage is not on sale yet \u2014 no launch date or premiums have been announced"
+   ],
+   "v7": {
+    "image_source": "hero-win:left",
+    "track": "full-bleed",
+    "render_scale": 0.658,
+    "photo_px": [
+     3935,
+     2918
+    ],
+    "region": "left",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6579849211788896,
+     "window": [
+      1170,
+      0,
+      2811,
+      2918
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 316,
+   "block_top": 702,
+   "block_bottom": 1018,
+   "text_bbox": [
+    70,
+    702,
+    930,
+    1018
+   ],
+   "texts": [
+    "The Takeaway",
+    "The co-op exists as an organising project with a board decision to invest, but it has announced no launch date, no premiums and no policies for sale.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/breaking-news-background.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 136.3,
+ "mp4_bytes": 10658799
+}

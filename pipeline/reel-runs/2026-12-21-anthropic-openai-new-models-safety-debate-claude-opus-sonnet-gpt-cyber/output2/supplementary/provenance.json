@@ -1,0 +1,188 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Anthropic",
+    "OpenAI",
+    "Claude Opus 5.6",
+    "GPT-6.2 Cyber",
+    "Elon Musk",
+    "Daybreak Red"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Claude Opus 5.6' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'GPT-6.2 Cyber' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Daybreak Red' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Anthropic corporate structure.svg",
+      "route": "identity \u2014 depicts (P180=Q116758847)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Claude ru wiki.png",
+      "route": "identity \u2014 depicts (P180=Q116758847)",
+      "verdict": "rejected",
+      "reason": "resolution: 776x595 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Pioneer Building, San Francisco (2019) -1.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q21708200)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:ChatGPT Esperanto.png",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "rejected",
+      "reason": "ui-capture: the file's own evidence marks it as a software screenshot / UI capture, or a device displaying content \u2014 not a photograph of 'OpenAI' (a Surface Laptop Go showing a Persian Word document as 'Microsoft'; a German Windows Update screenshot as the Windows Update P18 \u2014 X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:GPT-3 generating descriptive text.jpg",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "rejected",
+      "reason": "resolution: 822x1424 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:OpenAI Codex extention for VScode.png",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:OpenAI corporate structure.svg",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:OpenAI wordmark 2017.svg",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Person holding the OpenAI icon.jpg",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Sam Altman speaking at TED (cropped).jpg",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "USED (diaspora)",
+      "reason": "1216x1140, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Screenshot of OpenAI Codex.png",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Visit of OpenAI representatives to the European Commission - P061880-380830.jpg",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "verdict": "USED (news)",
+      "reason": "4000x2667, CC BY 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Elon Musk (54816836217) (cropped 2) (b).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q317521)",
+      "verdict": "USED (payoff)",
+      "reason": "3363x4602, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:20 05 2022 - Conectividade e Prote\u00e7\u00e3o da Amaz\u00f4nia com Elon Musk (52095930271).jpg",
+      "route": "identity \u2014 depicts (P180=Q317521)",
+      "verdict": "accepted",
+      "reason": "5204x3469, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "visit-of-openai-representatives-to-the-europ",
+      "path": "visit-of-openai-representatives-to-the-europ.jpg",
+      "size": [
+        4000,
+        2667
+      ],
+      "role": "establishing",
+      "subject": "On 26 September 2023, V\u011bra Jourov\u00e1, Vice-President of the European Commission in charge of Values and Transparency, received Anna Makanju, Vice-President of Global Affairs at OpenAI, Sandro Gianella, Head of European Policy, Partnerships an",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "artist": "European Commission - Photographer: Aurore Martignoni",
+      "entity": "OpenAI",
+      "entity_type": "company",
+      "entity_aliases": [
+        "OpenAI",
+        "openai.com"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "sam-altman-speaking-at-ted-cropped",
+      "path": "sam-altman-speaking-at-ted-cropped.jpg",
+      "size": [
+        1216,
+        1140
+      ],
+      "role": "people",
+      "subject": "OpenAI\u2019s user base doubled in just the past few weeks (an accidental disclosure on stage). \u201c10% of the world now uses our systems a lot.\u201d Reflecting on the life ahead for his newborn: \u201cMy kids will never be smarter than AI.\u201d Reaction to Dee",
+      "route": "identity \u2014 depicts (P180=Q21708200)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "artist": "Steve Jurvetson",
+      "entity": "OpenAI",
+      "entity_type": "company",
+      "entity_aliases": [
+        "OpenAI",
+        "openai.com"
+      ]
+    },
+    {
+      "beat": "payoff",
+      "label": "elon-musk-54816836217-cropped-2-b",
+      "path": "elon-musk-54816836217-cropped-2-b.jpg",
+      "size": [
+        3363,
+        4602
+      ],
+      "role": "establishing",
+      "subject": "Elon Musk at the Memorial for Charlie Kirk at State Farm Stadium in Glendale, Arizona.",
+      "route": "identity \u2014 Wikidata P18 (Q317521)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(54816836217)_(cropped_2)_(b).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Gage Skidmore",
+      "entity": "Elon Musk",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Elon Musk"
+      ]
+    }
+  ]
+}

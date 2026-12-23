@@ -1,0 +1,419 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber",
+ "article_slug": "anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber",
+ "article_id": "9cd4c694-53f6-4cb8-aa38-941eb1c91e4a",
+ "category": "Technology",
+ "video": "reel-runs/2026-12-21-anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber/output2/anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+  "local_path": "reel-runs/2026-12-21-anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber/output2/hero.png",
+  "width": 1600,
+  "height": 900,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.513,0.508) damped=(0.506,0.504)",
+  "has_face": false,
+  "box_source": [
+   362,
+   255,
+   896,
+   360
+  ],
+  "box_bg": [
+   275,
+   287,
+   467,
+   188
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.51,
+   0.506
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   468
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 294,
+   "block_top": 975,
+   "block_bottom": 1269,
+   "text_bbox": [
+    70,
+    975,
+    930,
+    1269
+   ],
+   "texts": [
+    "Technology",
+    "ANTHROPIC AND OPENAI LAUNCH NEW AI MODELS AS SAFETY DEBATE INTENSIFIES"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "backdrop",
+    "render_scale": 0.521,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.52125,
+     "window": [
+      0,
+      3,
+      1600,
+      900
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 1052,
+   "zone_h": 528,
+   "scale": 1.0,
+   "content_h": 378,
+   "block_top": 1202,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1202,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, December 21, while OpenAI introduced GPT-6.2 Cyber and opened limited access to its internal GPT-Ada model through Voyager."
+   ],
+   "v7": {
+    "image_source": "extra:visit-of-openai-representatives-to-the-europ",
+    "track": "full-bleed",
+    "render_scale": 0.72,
+    "photo_px": [
+     4000,
+     2667
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7199100112485939,
+     "window": [
+      0,
+      0,
+      1500,
+      2667
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "On 26 September 2023, V\u011bra Jourov\u00e1, Vice-President of the European Commission in charge of Values and Transparency, received Anna Makanju, Vice-President of Global Affairs at OpenAI, Sandro Gianella, Head of European Policy, Partnerships an",
+     "route": "identity \u2014 depicts (P180=Q21708200)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY 4.0",
+     "artist": "European Commission - Photographer: Aurore Martignoni"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 434,
+   "block_top": 905,
+   "block_bottom": 1339,
+   "text_bbox": [
+    70,
+    905,
+    930,
+    1339
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "82.7%",
+    "GPT-6.2 Cyber achieved arbitrary code execution on ExploitBench Plus"
+   ],
+   "v7": {
+    "image_source": "inline:1",
+    "track": "backdrop",
+    "render_scale": 0.686,
+    "photo_px": [
+     1216,
+     1140
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.6858552631578947,
+     "window": [
+      0,
+      65,
+      1216,
+      747
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.68x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 788,
+   "block_top": 728,
+   "block_bottom": 1516,
+   "text_bbox": [
+    70,
+    728,
+    930,
+    1516
+   ],
+   "texts": [
+    "By The Numbers",
+    "$4",
+    "Claude Opus 5.6 cost per million input tokens",
+    "$2",
+    "Claude Sonnet 5.6 cost per million input tokens",
+    "$20",
+    "Claude Opus 5.6 cost per million output tokens"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "backdrop",
+    "render_scale": 0.592,
+    "photo_px": [
+     1600,
+     900
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.5923295454545454,
+     "window": [
+      111,
+      60,
+      1519,
+      850
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 2.13x \u2014 demoted to backdrop (never upscale)",
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 688,
+   "zone_h": 868,
+   "scale": 1.0,
+   "content_h": 423,
+   "block_top": 910,
+   "block_bottom": 1333,
+   "text_bbox": [
+    70,
+    910,
+    930,
+    1333
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Sonnet 5.6 is now the default model on Claude's free plan",
+    "OpenAI's new models are not generally available \u2014 GPT-6.2 Cyber requires Daybreak Red approval"
+   ],
+   "v7": {
+    "image_source": "extra:sam-altman-speaking-at-ted-cropped",
+    "track": "backdrop",
+    "render_scale": 0.686,
+    "photo_px": [
+     1216,
+     1140
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "backdrop",
+     "x": 86,
+     "y": 156,
+     "w": 834,
+     "h": 468,
+     "scale": 0.6858552631578947,
+     "window": [
+      0,
+      65,
+      1216,
+      747
+     ]
+    },
+    "track_note": "9:16 cover-crop would upscale 1.68x \u2014 demoted to backdrop (never upscale)",
+    "provenance": {
+     "subject": "OpenAI\u2019s user base doubled in just the past few weeks (an accidental disclosure on stage). \u201c10% of the world now uses our systems a lot.\u201d Reflecting on the life ahead for his newborn: \u201cMy kids will never be smarter than AI.\u201d Reaction to Dee",
+     "route": "identity \u2014 depicts (P180=Q21708200)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY 2.0",
+     "artist": "Steve Jurvetson"
+    }
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 1269,
+   "zone_h": 311,
+   "scale": 0.8,
+   "content_h": 309,
+   "block_top": 1271,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1271,
+    930,
+    1580
+   ],
+   "texts": [
+    "The Takeaway",
+    "Anthropic's Opus 5.6 will block requests for help pretraining large language models, a policy Elon Musk and Cl\u00e9ment Delangue publicly criticized.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "extra:elon-musk-54816836217-cropped-2-b",
+    "track": "full-bleed",
+    "render_scale": 0.417,
+    "photo_px": [
+     3363,
+     4602
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.4172099087353325,
+     "window": [
+      488,
+      0,
+      3076,
+      4602
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Elon Musk at the Memorial for Charlie Kirk at State Farm Stadium in Glendale, Arizona.",
+     "route": "identity \u2014 Wikidata P18 (Q317521)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(54816836217)_(cropped_2)_(b).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 4.0",
+     "artist": "Gage Skidmore"
+    }
+   }
+  }
+ },
+ "music": {
+  "path": "music/tech-corporate-technology.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 128.5,
+ "mp4_bytes": 8410635
+}

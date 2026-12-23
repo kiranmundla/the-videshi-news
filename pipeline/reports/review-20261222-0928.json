@@ -1,0 +1,56 @@
+[
+  {
+    "id": "afa97120-5acf-41df-99bd-ded777de020f",
+    "headline": "Naseeruddin Shah: I Would Kick Out Anyone Offering Me a Film Like Dhurandhar",
+    "slug": "naseeruddin-shah-dhurandhar-kick-out-offer",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Remove the duplicated paragraphs and stray image caption (\u201cNaseeruddin Shah: Naseeruddin.Shah accompanied\u2026\u201d); they interrupt the story and make the copy look corrupted.",
+        "Verify the wording and context against the original Yuvaa conversation, and cite or link directly to it. The article relies on secondary reports and repeats Shah\u2019s remarks in multiple forms, making it hard to tell which wording is verbatim.",
+        "Cut the closing paragraph that recaps the article without adding reporting, and end with the specific context that Shah named Dhurandhar but did not identify a scene or performer."
+      ],
+      "embed_opportunities": [
+        "Embed the relevant Yuvaa video clip of Shah\u2019s exchange, if available, so readers can hear the remarks in context."
+      ]
+    }
+  },
+  {
+    "id": "f00a69bc-1801-4534-9b2b-0ad70721a6c4",
+    "headline": "US House Unanimously Adopts Resolution Honouring Indian Americans",
+    "slug": "us-house-adopts-resolution-honouring-indian-americans",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the later paragraph beginning \u201cThe US House of Representatives on Monday\u201d substantially duplicate each other. Use one concise lead, then move the vote procedure and resolution details into the next paragraph.",
+        "Link directly to the official text of H.Res. 1705 and H.Res. 1641, and cite the House record for the December 21 voice vote. Because a voice vote does not provide a recorded member-by-member tally, make clear that the stated 274 supporters refers to co-sponsors or backing for the separate July designation, not votes cast on H.Res. 1705.",
+        "Make the headline more precise about the outcome: the House adopted a non-binding resolution recognizing Indian Americans; it did not establish July as a heritage month. That distinction is central to the article and is currently easy to miss in the headline."
+      ],
+      "embed_opportunities": [
+        "Embed the official House video or floor record of the December 21 consideration of H.Res. 1705, if available; it would let readers verify the voice-vote passage and hear the remarks directly."
+      ]
+    }
+  },
+  {
+    "id": "77941881-6bbc-4ec6-a4da-5830bcb804fa",
+    "headline": "India Ordered 106.8 Million Biryanis on Swiggy in 2026, 3.9 Plates Every Second",
+    "slug": "india-106-million-biryanis-swiggy-2026-report",
+    "category": "food",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Make the headline\u2019s time frame explicit: the 106.8 million orders cover January 1\u2013November 15, not the full year, despite the \u201cin 2026\u201d wording. For example: \u201cSwiggy Recorded 106.8 Million Biryani Orders Through Nov. 15, or 3.9 a Second.\u201d",
+        "Fix the duplicated and broken passage in \u201cHyderabad keeps the chicken crown, Bengaluru takes veg\u201d: the sentence beginning \u201cBengaluru, in turn\u2026\u201d appears twice, once inside an unmatched quotation mark. Also remove the repeated summary of the biryani total near the start of the body.",
+        "Link to Swiggy\u2019s original \u201cHow India Swiggy\u2019d 2026\u201d report and attribute the specific figures directly to it where possible. The current copy relies in places on BusinessLine or MediaInfoLine reproductions, making the source for unusual claims and statistics less clear."
+      ],
+      "embed_opportunities": [
+        "Embed Swiggy\u2019s official post or report announcing \u201cHow India Swiggy\u2019d 2026,\u201d ideally linking readers to the full report and its underlying figures."
+      ]
+    }
+  }
+]

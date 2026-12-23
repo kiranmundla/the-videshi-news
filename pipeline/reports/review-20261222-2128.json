@@ -1,0 +1,61 @@
+[
+  {
+    "id": "daae950c-7367-4bd9-a596-3dc09fd11a8f",
+    "headline": "First World Girmitiya Games to Bring About 471 Participants From 12 Countries",
+    "slug": "world-girmitiya-games-2027-kolkata-471-participants-12-countries",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Correct the timeline throughout: the Games are scheduled for January 3\u20135, 2027, so describe them as upcoming rather than saying they \u201crun\u201d or are \u201cbringing together\u201d participants as if they are underway.",
+        "Reconcile the sourcing: the article attributes the 471-person estimate to RevSportz but lists Drishti IAS as its source. Cite the original announcement from the organising ministry or SAI if available, and make clear whether 471 is confirmed or expected.",
+        "Make the headline more informative by adding the host city and dates, such as \u201cKolkata to Host First World Girmitiya Games on January 3\u20135, 2027.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the official Ministry of Youth Affairs and Sports or Sports Authority of India announcement, if it includes the participant estimate, dates and venue details."
+      ]
+    }
+  },
+  {
+    "id": "4d69cae3-4d34-4cda-aa32-6052971c24bb",
+    "headline": "CATCH 2.0 Offers Up to Rs 50 Lakh Per Team for Cancer AI Pilots",
+    "slug": "catch-2-0-indiaai-cancer-ai-grants-rs-50-lakh",
+    "category": "lifestyle-health",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Revise the headline to make clear the application window has closed and the grants are potential awards\u2014for example, \u201cCATCH 2.0 Closes Applications; Up to 10 Cancer AI Teams Could Get Rs 50 Lakh.\u201d \u201cOffers\u201d may imply funding is currently available.",
+        "The opening paragraph and the next paragraph repeat the closure date, grant amount and selection details. Combine them into one concise lead, then move into the programme\u2019s purpose and administration.",
+        "Add any confirmed next-step dates or selection timeline. The article explains that applicants await shortlisting but does not say when teams can expect an update; if no date has been announced, state that explicitly."
+      ],
+      "embed_opportunities": [
+        "Embed the official IndiaAI or MeitY social post announcing CATCH 2.0\u2019s closure or selection process, if one is available, so readers can verify the deadline and follow updates."
+      ]
+    }
+  },
+  {
+    "id": "c2469489-d6da-4b7b-a4f0-2bd8303d1094",
+    "headline": "Henrico's Anusha Chakraborty Wins Virginia's Statewide High School Poetry Contes",
+    "slug": "anusha-chakraborty-virginia-poetry-contest-first-place",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "The opening repeats the same winners and announcement details twice. Keep one concise lead, then move directly to the contest\u2019s scope and results.",
+        "Fix the broken subheading/transition \u201cThe high school results Behind Chakraborty\u2026\u201d by formatting it as a heading and starting the next sentence cleanly.",
+        "The article labels both students \u201cIndian-origin\u201d and later refers to \u201cIndian-American families\u201d without showing how those identities were confirmed. Attribute that information to a source or remove the identity claims; names alone are not evidence.",
+        "Attribute the results and 2027 plans directly to the official Lieutenant Governor or Virginia Humanities announcement, rather than relying on the South Asian Herald for the core results. Also remove the stray spaces before the periods in \u201cVirginia Humanities .\u201d and \u201cpage .\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the official Virginia Humanities or Lieutenant Governor\u2019s Office post announcing the contest winners, if one is available; it would let readers verify the names and results directly."
+      ]
+    }
+  }
+]

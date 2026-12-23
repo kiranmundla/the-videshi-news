@@ -1,0 +1,83 @@
+[
+  {
+    "id": "67868395-3bfa-4662-991d-40d7cd9f031e",
+    "headline": "Ex-Navy Divers Join Chinakuri Mine Rescue on Day 10; Around 20 Still Feared Trap",
+    "slug": "chinakuri-mine-rescue-navy-divers-day-10",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Resolve the timeline: the article says the divers joined on Tuesday, December 22, but later says they arrived on Monday. Verify the date and use it consistently in the headline and body.",
+        "Explain the conflicting counts up front. The article says 36 of 42 located miners have been brought up, leaving six in the mine, while around 20 are still feared trapped; spell out whether those 20 include people not yet located and clearly distinguish confirmed, located and missing workers.",
+        "Reconcile the figures attributed to ECL: its chairman reportedly said on December 19 that 50 bodies had been located, while later bulletins give 42. Identify the specific bulletins and explain whether the counts refer to different categories or reflect a correction.",
+        "Trim the repeated opening and duplicated details about the overnight recovery and 163 rescue-team deployments. Also add the year to the December dates so readers can place the breaking update."
+      ],
+      "embed_opportunities": [
+        "Embed the latest official ECL or West Bengal government rescue bulletin, if available, so readers can check the current casualty count and operational update."
+      ]
+    }
+  },
+  {
+    "id": "0d42518f-ccbb-4c02-85a3-2be5951a3198",
+    "headline": "Biryani Is Japan's Food Trend of the Year 2026, Cookpad Says",
+    "slug": "biryani-japan-food-trend-of-the-year-2026-cookpad",
+    "category": "food",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Link to Cookpad\u2019s original awards announcement and identify it as the source for the search and recipe figures; the listed sources are secondary outlets, and the article does not provide links readers can use to verify the key claims.",
+        "Clarify the 7-Eleven timeline: distinguish the August product launch from the November Biryani Osawa collaboration test, including where the test ran and what \u201csold out in trial stores\u201d means.",
+        "Remove the repeated 149% search-growth paragraph, which appears in both the opening and the \u201cNumbers behind the crown\u201d section; use the space to clarify whether the comparison is January\u2013October 2026 versus the same months in 2025."
+      ],
+      "embed_opportunities": [
+        "Embed Cookpad\u2019s official 2026 Food Trend Awards announcement, or the Embassy of Japan in India\u2019s December 3 post, to substantiate the award and show the original announcement."
+      ]
+    }
+  },
+  {
+    "id": "8aa496d6-6b33-42cf-9abc-bed891946b0f",
+    "headline": "Claude Adds Five Indian Languages to Voice Mode, Dictation in Ten More",
+    "slug": "anthropic-claude-voice-mode-indian-languages-dictation",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Link Anthropic\u2019s original announcement or release notes, rather than relying on Gadgets 360 as the only named source. This would let readers verify the language counts, rollout dates, plan eligibility and feature limitations directly.",
+        "Add the year to the December 17 and 18 dates, and clarify whether the features are available now to all eligible users or are rolling out gradually.",
+        "Verify and attribute the platform and plan details\u2014especially Quick Write\u2019s Linux availability and which plans can use Live Translation\u2014against Anthropic\u2019s documentation. The article gives several precise eligibility claims but does not show their source.",
+        "Trim the repeated setup instructions and the second explanation of the language expansion; the opening already covers both, so the space could clarify the rollout status or source the beta accuracy caveat."
+      ],
+      "embed_opportunities": [
+        "Embed Anthropic\u2019s official announcement or product-update post about the language expansion, if available; it would give readers a direct source for the rollout details."
+      ]
+    }
+  },
+  {
+    "id": "470458e7-9c8c-4eb7-aba1-22faa147440e",
+    "headline": "Google's Gemini Titanium Found Over 100 Zero-Days in 48 Hours of Testing",
+    "slug": "google-gemini-titanium-cybersecurity-model-zero-days-fairwind",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Attribute the headline\u2019s central claim to Google\u2014e.g., \u201cGoogle Says Gemini Titanium Helped Researchers Find 100+ Zero-Days\u201d\u2014because the article says the findings have not been independently verified and names no affected products or CVEs.",
+        "Clarify whether the 100-plus vulnerabilities reported by the five outside testers are separate from the 140 Chromium vulnerabilities found by Google\u2019s internal team. The current structure could lead readers to conflate the two results.",
+        "Qualify \u201czero-days\u201d where vendor confirmation is not yet available. Explain whether Google has verified that each flaw was previously unknown to the relevant vendor, or describe them as reported vulnerabilities pending disclosure.",
+        "Give the announcement year and link the claims about access, pricing and test results to Google\u2019s original announcement or documentation so readers can check the exact terms and timing."
+      ],
+      "embed_opportunities": [
+        "Embed Google DeepMind\u2019s official announcement or launch post; it would let readers inspect the source for the headline claim, access restrictions and reported test results."
+      ]
+    }
+  }
+]

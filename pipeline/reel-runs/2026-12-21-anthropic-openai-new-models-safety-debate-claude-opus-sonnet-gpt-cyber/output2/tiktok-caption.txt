@@ -1,0 +1,12 @@
+VIDEO: reel-runs/2026-12-21-anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber/output2/anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber.mp4
+
+CAPTION:
+ANTHROPIC AND OPENAI LAUNCH NEW AI MODELS AS SAFETY DEBATE INTENSIFIES
+
+Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, December 21, while OpenAI introduced GPT-6.2 Cyber and opened limited access to its internal GPT-Ada model through Voyager.
+
+Anthropic's Opus 5.6 will block requests for help pretraining large language models, a policy Elon Musk and Clément Delangue publicly criticized.
+
+Full story: https://thevideshi.com/articles/anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber
+
+#TheVideshi #Anthropic #OpenAI #Tech #IndianDiaspora

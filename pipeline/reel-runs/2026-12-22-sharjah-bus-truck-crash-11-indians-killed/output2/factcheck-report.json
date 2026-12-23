@@ -1,0 +1,268 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "sharjah-bus-truck-crash-11-indians-killed",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "11 INDIANS AMONG 12 KILLED IN SHARJAH BUS-TRUCK CRASH, MEA CONFIRMS",
+      "numbers": [
+        11.0,
+        12.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Confirmed by India's Ministry of External Affairs.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Eleven Indian nationals were among 12 people killed when a loaded truck collided with a workers' bus on Emirates Road in Sharjah on December 21, India's Ministry of External Affairs confirmed.",
+      "numbers": [
+        12.0,
+        21.0
+      ],
+      "entities": [
+        "Eleven Indian",
+        "Emirates Road",
+        "India's Ministry",
+        "External Affairs"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Details match the article's content and confirmation by MEA.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "11",
+      "numbers": [
+        11.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Refers to the number of Indian nationals killed.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Indian nationals among 12 people killed in the Sharjah bus-truck crash",
+      "numbers": [
+        12.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Accurate summary of the fatalities in the crash.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "WHAT WE KNOW",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "31",
+      "numbers": [
+        31.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Number of people injured as reported by Sharjah police.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "People injured: 11 seriously, 11 moderately, nine with minor injuries",
+      "numbers": [
+        11.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Injury details are directly stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "12",
+      "numbers": [
+        12.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Total number of fatalities confirmed in the crash.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "People killed when a loaded truck collided with a workers' bus on Emirates Road",
+      "numbers": [],
+      "entities": [
+        "Emirates Road"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Accurate description of the incident.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "43",
+      "numbers": [
+        43.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Total casualties reported in the collision.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Total casualties in the collision: 12 deaths and 31 injuries, Sharjah Police said",
+      "numbers": [
+        12.0,
+        31.0
+      ],
+      "entities": [
+        "Sharjah Police"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Directly stated by Sharjah police in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "India's Consulate in Dubai has visited injured Indians in hospital and is in touch with families",
+      "numbers": [],
+      "entities": [
+        "India's Consulate"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Consulate's actions are confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The consulate is coordinating assistance, including repatriation of mortal remains",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Consulate's coordination efforts are detailed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "What happens next rests with the identification and repatriation process and Sharjah Police's investigation into how the truck left its course.",
+      "numbers": [],
+      "entities": [
+        "Sharjah Police's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article discusses the ongoing processes related to the incident.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "WHAT WE KNOW",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Sharjah",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "MEA",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Dubai",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.00066,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

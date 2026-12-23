@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "india-106-million-biryanis-swiggy-2026-report",
+  "name": "india-106-million-biryanis-swiggy-2026-report",
+  "script": "reel-runs/2026-12-22-india-106-million-biryanis-swiggy-2026-report/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "diaspora_bullets[1]"
+    ],
+    "llm_cost_usd": 0.000791
+  }
+}

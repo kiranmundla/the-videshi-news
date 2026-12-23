@@ -1,0 +1,117 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "hsi-uscis-stem-opt-compliance-sweep-national-capital-region",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "HSI",
+    "USCIS",
+    "STEM OPT",
+    "Capital",
+    "Region",
+    "STEM OPT Employers"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'HSI' named 'Friedrich Schiller', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'STEM OPT' named 'STEM optical sectioning for imaging screw dislocation core structures', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Capital' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Region' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'STEM OPT Employers' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:U.S. Citizenship and Immigration Service.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q2097315)",
+      "verdict": "USED (news)",
+      "reason": "4320x3240, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:DHS Senior Official Kristie Canegallo, attends a USCIS All-Employee Town Hall at USCIS Headquarters in Camp Springs, Maryland on June 20, 2024 - 1.jpg",
+      "route": "identity \u2014 depicts (P180=Q2097315)",
+      "verdict": "USED (grid)",
+      "reason": "3500x2333, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "u-s-citizenship-and-immigration-service",
+      "path": "u-s-citizenship-and-immigration-service.jpg",
+      "size": [
+        4320,
+        3240
+      ],
+      "role": "establishing",
+      "subject": "Northlake area - DeKalb County, Georgia",
+      "route": "identity \u2014 Wikidata P18 (Q2097315)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:U.S._Citizenship_and_Immigration_Service.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/U.S._Citizenship_and_Immigration_Service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Gulbenk",
+      "entity": "USCIS",
+      "entity_type": "other",
+      "entity_aliases": [
+        "USCIS",
+        "United States Citizenship and Immigration Services",
+        "U.S. Citizenship and Immigration Services",
+        "Bureau of Citizenship and Immigration Services",
+        "BCIS",
+        "Citizenship and Immigration Services",
+        "U.S. Citizenship & Immigration Services"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "dhs-senior-official-kristie-canegallo-attend",
+      "path": "dhs-senior-official-kristie-canegallo-attend.jpg",
+      "size": [
+        3500,
+        2333
+      ],
+      "role": "interior",
+      "subject": "CAMP SPRINGS (June 20, 2024) Department of Homeland Security (DHS), Senior Official Performing the Duties of the Deputy Secretary, Kristie Canegallo, attends a USCIS All-Employee Town Hall at USCIS Headquarters in Camp Springs, M.D. (DHS ph",
+      "route": "identity \u2014 depicts (P180=Q2097315)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:DHS_Senior_Official_Kristie_Canegallo,_attends_a_USCIS_All-Employee_Town_Hall_at_USCIS_Headquarters_in_Camp_Springs,_Maryland_on_June_20,_2024_-_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/DHS_Senior_Official_Kristie_Canegallo%2C_attends_a_USCIS_All-Employee_Town_Hall_at_USCIS_Headquarters_in_Camp_Springs%2C_Maryland_on_June_20%2C_2024_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "DHSgov",
+      "entity": "USCIS",
+      "entity_type": "other",
+      "entity_aliases": [
+        "USCIS",
+        "United States Citizenship and Immigration Services",
+        "U.S. Citizenship and Immigration Services",
+        "Bureau of Citizenship and Immigration Services",
+        "BCIS",
+        "Citizenship and Immigration Services",
+        "U.S. Citizenship & Immigration Services"
+      ]
+    }
+  ]
+}

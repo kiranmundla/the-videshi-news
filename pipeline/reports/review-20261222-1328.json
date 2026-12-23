@@ -1,0 +1,81 @@
+[
+  {
+    "id": "05fcce01-f699-4846-a824-cf9fef06e7f3",
+    "headline": "Petroleum Excise Collections Rise 14% to Rs 3.33 Lakh Crore in FY26 as Crude Fel",
+    "slug": "petroleum-excise-collections-3-33-lakh-crore-fy26",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the 14% rise, crude-price comparison and April\u2013October 2026\u201327 figure each appear more than once. Keep one concise lead, then move through the parliamentary data and the current levy breakdown.",
+        "Clarify the timing and meaning of the Rs 10-a-litre duty cut. It took effect on March 26, 2026, near the end of FY26; state whether the listed Rs 11.90 and Rs 7.80 rates are the post-cut levies, and avoid implying that lower crude prices caused collections to rise without explaining the drivers.",
+        "Resolve the attribution inconsistency: the article cites The Hindu BusinessLine, then calls the source \u201cThe Hindu\u2019s report.\u201d Identify the publication consistently and make clear which figures come directly from the minister\u2019s parliamentary reply.",
+        "Name the shipping route and the conflict behind the reported rise in crude to $100.38 a barrel, and specify that this is the average through December 10, 2026. The current wording leaves a consequential claim vague."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "27bf11ca-624c-4ff7-a65b-4f5aaf148c3a",
+    "headline": "Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight",
+    "slug": "google-connected-apps-ai-mode-gemini-india-eight-apps",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first and second paragraphs both announce the India launch and repeat the platform and rollout details. Keep one concise lead, then move directly to the app list.",
+        "Delete or properly attribute the standalone quoted BestMediaInfo sentence. It interrupts the flow, repeats information already stated, and is not presented as a meaningful quotation; link the report if it is needed as corroboration.",
+        "Clarify whether the rollout is gradual and whether all eight apps are available to every eligible account at launch. The article tells readers to check with @, but does not distinguish a phased rollout from a complete launch or link to Google's announcement for verification."
+      ],
+      "embed_opportunities": [
+        "Embed Google's official launch post or product demo showing the Connected Apps grocery-cart flow, so readers can see how prompts, live pricing and partner checkout work."
+      ]
+    }
+  },
+  {
+    "id": "56a0c204-e08a-41e8-bcac-fff8f6991d7c",
+    "headline": "CERT-In Flags High-Severity Flaws Across iPhone, Mac and Other Apple Devices",
+    "slug": "cert-in-high-severity-vulnerabilities-apple-devices-december-2026",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the update guidance with the affected-version claims: the article says versions before 27.3 are affected, then reports that Apple released 27.3.1 on December 21. Specify the fixed version for each operating system and clarify whether 27.3.1 addresses the CERT-In advisory or separate flaws; link directly to Apple\u2019s security-release notes.",
+        "Verify the affected-product list and names against CERT-In\u2019s advisory CIAD-2026-0067. In particular, clarify what \u201cHomeView\u201d refers to and give the affected version ranges for macOS, tvOS, watchOS, visionOS, Safari and Xcode, rather than implying all are covered by \u201cprior to 27.3.\u201d",
+        "Tighten the copy by removing repeated descriptions of the attack methods and impacts, which appear several times. Keep one concise explanation, then move directly to verified affected versions and update steps.",
+        "Strengthen attribution by linking the relevant CERT-In advisory and Apple release notes in the body, and distinguish what those primary documents state from details reported by Gadgets 360 and Inc42."
+      ],
+      "embed_opportunities": [
+        "If CERT-In published an official social post about advisory CIAD-2026-0067, embed that post; otherwise, link the official advisory rather than embedding an unrelated Apple device image."
+      ]
+    }
+  },
+  {
+    "id": "498bb501-a4b2-4810-8b38-8f9bac729eb8",
+    "headline": "Indian Cricket in 2026: A World Cup Defence, Then a Leadership Reset",
+    "slug": "indian-cricket-2026-world-cup-defence-leadership-reset",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Verify the major results and leadership claims against dated match records and official announcements before publication. In particular, specify when Suryakumar Yadav lost his T20 place, when Shreyas Iyer was named captain, and the dates and format of the Ireland series; the current wording makes these consequential claims difficult to check.",
+        "Fix the Test-series passage: \u201ca recent two-Test series against New Zealand ended in a drawn series\u201d is ambiguous and lacks dates, venues and scores. State the exact result and series, or remove the claim if it cannot be verified; also identify when the cited media guidelines were introduced.",
+        "Remove the stray fragment \u201cView from our seats at the Bangladesh v.\u201d It reads like a broken caption or embed and interrupts the article.",
+        "Cut the repeated Samson passage: his three innings are described in the opening, the World Cup section and again under \u201cSamson\u2019s redemption.\u201d Use the saved space to add dates and scorelines for the later series results."
+      ],
+      "embed_opportunities": [
+        "Embed the ICC\u2019s official match report or highlights for the 2026 final, specifically showing the 96-run result and Bumrah\u2019s 4 for 15."
+      ]
+    }
+  }
+]

@@ -1,0 +1,286 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "ANTHROPIC AND OPENAI LAUNCH NEW AI MODELS AS SAFETY DEBATE INTENSIFIES",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Both companies launched new models amid a safety debate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, December 21, while OpenAI introduced GPT-6.2 Cyber and opened limited access to its internal GPT-Ada model through Voyager.",
+      "numbers": [
+        5.6,
+        6.2,
+        21.0
+      ],
+      "entities": [
+        "Claude Opus",
+        "GPT-6.2 Cyber"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details about launches and dates are accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "82.7%",
+      "numbers": [
+        82.7
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This percentage is mentioned regarding GPT-6.2 Cyber's performance.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "GPT-6.2 Cyber achieved arbitrary code execution on ExploitBench Plus",
+      "numbers": [
+        6.2
+      ],
+      "entities": [
+        "GPT-6.2 Cyber",
+        "ExploitBench Plus"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim is directly stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "$4",
+      "numbers": [
+        4.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is the stated cost per million input tokens for Opus 5.6.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Claude Opus 5.6 cost per million input tokens",
+      "numbers": [
+        5.6
+      ],
+      "entities": [
+        "Claude Opus"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim accurately describes the cost mentioned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "$2",
+      "numbers": [
+        2.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is the stated cost per million input tokens for Sonnet 5.6.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Claude Sonnet 5.6 cost per million input tokens",
+      "numbers": [
+        5.6
+      ],
+      "entities": [
+        "Claude Sonnet"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim accurately describes the cost mentioned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "$20",
+      "numbers": [
+        20.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is the stated cost per million output tokens for Opus 5.6.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Claude Opus 5.6 cost per million output tokens",
+      "numbers": [
+        5.6
+      ],
+      "entities": [
+        "Claude Opus"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim accurately describes the cost mentioned.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Sonnet 5.6 is now the default model on Claude's free plan",
+      "numbers": [
+        5.6
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Sonnet 5.6 becomes the default model.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "OpenAI's new models are not generally available \u2014 GPT-6.2 Cyber requires Daybreak Red approval",
+      "numbers": [
+        6.2
+      ],
+      "entities": [
+        "GPT-6.2 Cyber",
+        "Daybreak Red"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the restricted access for GPT-6.2 Cyber.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Anthropic's Opus 5.6 will block requests for help pretraining large language models, a policy Elon Musk and Cl\u00e9ment Delangue publicly criticized.",
+      "numbers": [
+        5.6
+      ],
+      "entities": [
+        "Anthropic's Opus",
+        "Elon Musk"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article details this policy and the criticism it received.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Anthropic",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "OpenAI",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Claude Opus 5.6",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "GPT-6.2 Cyber",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Elon Musk",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000751,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

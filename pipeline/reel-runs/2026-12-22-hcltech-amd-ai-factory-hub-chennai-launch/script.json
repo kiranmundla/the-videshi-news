@@ -1,0 +1,32 @@
+{
+ "diaspora_bullets": [
+  "The Hub is a try-before-you-scale facility: workloads can be validated there before a production deployment decision",
+  "AI PCs at the Hub run models locally, reducing reliance on the cloud"
+ ],
+ "hook_line": "HCLTECH OPENS AMD AI FACTORY HUB IN CHENNAI FOR ENTERPRISE TESTING",
+ "hook_stat": {
+  "big": "230,000",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "HCLTech people across more than 60 countries"
+ },
+ "key_entities": [
+  "HCLTech",
+  "AMD",
+  "Chennai",
+  "AI Factory Hub"
+ ],
+ "news_summary": "HCLTech launched an AMD AI Factory Hub in Chennai on December 22, giving enterprises a hands-on site to test and validate joint AI solutions before deploying them at scale.",
+ "payoff": "Enterprises can validate and compare workloads at the Hub before a production deployment decision.",
+ "stats": [
+  {
+   "big": "CHENNAI",
+   "label": "HCLTech launched the AMD AI Factory Hub here on December 22"
+  },
+  {
+   "big": "ROCM",
+   "label": "AMD's open software ecosystem, combined with Instinct GPUs, Ryzen AI and EPYC CPUs at the Hub"
+  }
+ ],
+ "story_mood": "informative",
+ "versus": ""
+}

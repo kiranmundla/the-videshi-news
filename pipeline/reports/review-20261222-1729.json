@@ -1,0 +1,80 @@
+[
+  {
+    "id": "719e159d-9db6-4851-89ad-336add8a1839",
+    "headline": "11 Indians Among 12 Killed in Sharjah Bus-Truck Crash, MEA Confirms",
+    "slug": "sharjah-bus-truck-crash-11-indians-killed",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening paragraphs and duplicated MEA quote, fix the extra quotation marks and stray image caption, and keep the casualty count and date in one clear lead.",
+        "Substantiate or revise \u201cthe third major road accident involving Indian fatalities in the UAE in less than 40 days\u201d: the article identifies only the November 24 Ras Al Khaimah crash. Name the other incident and give its date and toll, or drop the \u201cthird\u201d claim.",
+        "Add a direct, verified Consulate General of India in Dubai contact channel for families seeking information or assistance; the article says the consulate is coordinating support but gives readers no way to reach it."
+      ],
+      "embed_opportunities": [
+        "Embed the MEA spokesperson\u2019s official X post confirming the Indian casualties and consular assistance, if available, rather than relying only on a secondary report."
+      ]
+    }
+  },
+  {
+    "id": "03701a50-4cbd-46c4-a4b8-5e1176d3014e",
+    "headline": "HCLTech Opens AMD AI Factory Hub in Chennai for Enterprise Testing",
+    "slug": "hcltech-amd-ai-factory-hub-chennai-launch",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'HCLTech launched its AMD AI Factory Hub in Chennai on December 22 to let enterpr\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph and the next paragraph both announce the December 22 launch and describe the Hub\u2019s purpose.",
+        "Delete \u201cRipon Building aerial view.\u201d It appears to be an uncaptioned image note unrelated to the Chennai facility and interrupts the article.",
+        "Clarify practical access details if HCLTech has announced them: whether the Hub is open to customers now, how enterprises can arrange testing, and whether testing is limited to selected clients. These details would make the facility\u2019s immediate availability clear.",
+        "Trim or verify the company-background section. The $14.8 billion revenue figure is attributed to HCLTech but is not essential to the launch; if retained, specify the reporting period clearly and link or identify the company filing it comes from."
+      ],
+      "embed_opportunities": [
+        "Embed HCLTech\u2019s or AMD\u2019s official December 22 announcement or launch video, if available, so readers can see the facility and verify the companies\u2019 description of its capabilities."
+      ]
+    }
+  },
+  {
+    "id": "2034c46e-071c-4fbc-bdca-ac9e5682767b",
+    "headline": "HSI and USCIS Audit 16 STEM OPT Employers in Capital Region Sweep",
+    "slug": "hsi-uscis-stem-opt-compliance-sweep-national-capital-region",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Delete \u201cNorthlake area - DeKalb County, Georgia.\u201d It is unrelated to the National Capital Region operation and appears to be an accidental insertion.",
+        "Tighten the opening: the operation details and \u201cwhat protects you\u201d advice are repeated in the first paragraphs. Lead once with the dates, agencies, 16 employers and nearly 700 Forms I-9, then state clearly that the operation announced no change to STEM OPT rules.",
+        "Clarify attribution around the findings. Label each allegation as an agency-reported indicator, and repair the standalone quote about India-based records and payroll so readers can tell exactly where the quotation begins and ends.",
+        "Remove or sharply shorten the premium-processing paragraph: it is not connected to this operation, and the article gives no source or specific processing-time figures to explain its relevance."
+      ],
+      "embed_opportunities": [
+        "If available, embed the USCIS post or official release dated December 21 detailing the operation; it would let readers verify the agencies\u2019 findings and the stated scope directly."
+      ]
+    }
+  },
+  {
+    "id": "6e839310-f1cb-454a-8c2a-f7eb8600e09c",
+    "headline": "Air India Manager Arrested After Wife Allegedly Killed With Hammer in Delhi",
+    "slug": "air-india-manager-arrested-wife-killed-hammer-delhi-bindapur",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Resolve the custody-status mismatch: the headline says \u201carrested,\u201d while the body says \u201ctaken into custody\u201d and \u201capprehended.\u201d Confirm whether police formally arrested Nitin and use that term consistently.",
+        "Add the calendar date for \u201cTuesday\u201d so readers can tell when the incident occurred; the article also says Air India had not commented \u201con Tuesday,\u201d which needs a dated reference.",
+        "Remove the repeated account of the 12:12 p.m. call and the unrelated \u201cBoeing 777-337ER\u201d caption, which interrupts the story and appears to be stray image text. Also replace vague sourcing such as \u201ca summary of Hindustan Times and other reporting\u201d with clear attribution for the specific claims, especially the twins\u2019 presence and the cited BNS section."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

@@ -1,0 +1,267 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "mea-325-indians-russian-army-63-dead-122-remain",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "325 INDIANS RECRUITED INTO RUSSIAN ARMY: 63 DEAD, 122 STILL THERE, MEA SAYS",
+      "numbers": [
+        63.0,
+        122.0,
+        325.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All facts are present in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "The Ministry of External Affairs said on December 22 that 325 Indian nationals have been recruited into the Russian Army: 140 have returned, 63 have died, and 122 remain with Russian forces.",
+      "numbers": [
+        22.0,
+        63.0,
+        122.0,
+        140.0,
+        325.0
+      ],
+      "entities": [
+        "External Affairs",
+        "Russian Army"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details are directly stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "325",
+      "numbers": [
+        325.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The number of recruits is confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Indian nationals recruited into the Russian Army, the MEA said on December 22",
+      "numbers": [
+        22.0
+      ],
+      "entities": [
+        "Russian Army"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The MEA's statement on this date is included in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "63",
+      "numbers": [
+        63.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The number of deaths is confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Indian nationals recruited into the Russian Army have died",
+      "numbers": [],
+      "entities": [
+        "Russian Army"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states that 63 have died.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "140",
+      "numbers": [
+        140.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The number of returns is confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Have returned to India following India's intervention with the Russian side",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions returns due to India's intervention.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "122",
+      "numbers": [
+        122.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The number of individuals remaining is confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Remain with the Russian Army; India is pressing Moscow for their whereabouts",
+      "numbers": [],
+      "entities": [
+        "Russian Army"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states India is pursuing their whereabouts.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The MEA warned Indians to avoid job offers from unscrupulous agents on social media",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article includes this warning from the MEA.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "India remains in touch with Ukraine over an Indian national held as a prisoner of war",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms India's communication with Ukraine.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "India says it is still pressing Moscow for the whereabouts of the 122 who remain with the Russian Army.",
+      "numbers": [
+        122.0
+      ],
+      "entities": [
+        "Russian Army"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "This is directly stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Ministry of External Affairs",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Randhir Jaiswal",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Russian Army",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000644,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

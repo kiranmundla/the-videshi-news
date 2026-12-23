@@ -1,0 +1,228 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "hcltech-amd-ai-factory-hub-chennai-launch",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "HCLTECH OPENS AMD AI FACTORY HUB IN CHENNAI FOR ENTERPRISE TESTING",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states HCLTech opened the hub in Chennai for enterprise testing.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "HCLTech launched an AMD AI Factory Hub in Chennai on December 22, giving enterprises a hands-on site to test and validate joint AI solutions before deploying them at scale.",
+      "numbers": [
+        22.0
+      ],
+      "entities": [
+        "AMD AI Factory Hub"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the launch date and purpose of the hub.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "230,000",
+      "numbers": [
+        230000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions HCLTech has more than 230,000 people.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "HCLTech people across more than 60 countries",
+      "numbers": [
+        60.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states HCLTech operates in over 60 countries.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "CHENNAI",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies the hub is located in Chennai.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "HCLTech launched the AMD AI Factory Hub here on December 22",
+      "numbers": [
+        22.0
+      ],
+      "entities": [
+        "AMD AI Factory Hub"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the launch date and location.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "ROCM",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions AMD's ROCm open software ecosystem.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "AMD's open software ecosystem, combined with Instinct GPUs, Ryzen AI and EPYC CPUs at the Hub",
+      "numbers": [],
+      "entities": [
+        "Instinct GPUs",
+        "Ryzen AI",
+        "EPYC CPUs"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article details the components of the hub including ROCm, GPUs, and CPUs.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The Hub is a try-before-you-scale facility: workloads can be validated there before a production deployment decision",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article describes the hub as a try-before-you-scale facility.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "AI PCs at the Hub run models locally, reducing reliance on the cloud",
+      "numbers": [],
+      "entities": [
+        "AI PCs"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states AI PCs run models locally, reducing cloud reliance.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Enterprises can validate and compare workloads at the Hub before a production deployment decision.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms enterprises can validate workloads at the hub.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "HCLTech",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "AMD",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Chennai",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "AI Factory Hub",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000574,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

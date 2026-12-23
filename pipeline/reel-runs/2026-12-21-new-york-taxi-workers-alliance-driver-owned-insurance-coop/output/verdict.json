@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "new-york-taxi-workers-alliance-driver-owned-insurance-coop",
+  "name": "new-york-taxi-workers-alliance-driver-owned-insurance-coop",
+  "script": "reel-runs/2026-12-21-new-york-taxi-workers-alliance-driver-owned-insurance-coop/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "diaspora_bullets[0]"
+    ],
+    "llm_cost_usd": 0.000781
+  }
+}

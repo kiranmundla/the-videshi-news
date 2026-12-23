@@ -1,0 +1,50 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "mea-325-indians-russian-army-63-dead-122-remain",
+  "name": "mea-325-indians-russian-army-63-dead-122-remain",
+  "script": "reel-runs/2026-12-22-mea-325-indians-russian-army-63-dead-122-remain/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000644
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-22-mea-325-indians-russian-army-63-dead-122-remain/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "moscow-2012-victory-day-parade-rehearsal-btr",
+      "hero": "moscow-2012-victory-day-parade-rehearsal-btr-2"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Randhir Jaiswal, MEA Says, Nri World) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:moscow-2012-victory-day-parade-rehearsal-btr",
+      "extra:moscow-2012-victory-day-parade-rehearsal-btr-2"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Randhir Jaiswal"
+    ],
+    "reason": "v8 distinct-image hold: 3 distinct usable images for 6 scenes",
+    "qa_score": 7.0,
+    "qa_passed": false,
+    "result": "v7 fallback QA 7.0 < 10.0 \u2014 hold stands"
+  },
+  "detail": "only 3 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

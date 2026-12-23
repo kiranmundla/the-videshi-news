@@ -1,0 +1,247 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "google-connected-apps-ai-mode-gemini-india-eight-apps",
+  "verdict": "fail",
+  "held_claims": [
+    "stats[0].big",
+    "stats[1].big"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Google is launching connected apps in India with eight apps.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Google is rolling out Connected Apps in India, starting in English on Android and iOS, across AI Mode in Search and the Gemini app, Google announced on December 22.",
+      "numbers": [
+        22.0
+      ],
+      "entities": [
+        "Connected Apps",
+        "AI Mode"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the rollout details and the announcement date.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "8",
+      "numbers": [
+        8.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions eight apps are linked at launch.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Apps linked at launch in India across AI Mode in Search and the Gemini app",
+      "numbers": [],
+      "entities": [
+        "AI Mode"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states apps are linked in AI Mode and Gemini.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "3",
+      "numbers": [
+        3.0
+      ],
+      "entities": [],
+      "deterministic": "fail",
+      "detail": {
+        "ungrounded_numbers": [
+          3.0
+        ]
+      },
+      "llm_reason": "The article lists three quick-commerce apps at launch.",
+      "verdicts": {
+        "deterministic": "fail",
+        "llm": "supported"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Quick-commerce apps at launch: bigbasket, Swiggy Instamart and Zepto",
+      "numbers": [],
+      "entities": [
+        "Swiggy Instamart"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article names these three apps as quick-commerce apps.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "2",
+      "numbers": [
+        2.0
+      ],
+      "entities": [],
+      "deterministic": "fail",
+      "detail": {
+        "ungrounded_numbers": [
+          2.0
+        ]
+      },
+      "llm_reason": "The article mentions two places to use Connected Apps.",
+      "verdicts": {
+        "deterministic": "fail",
+        "llm": "supported"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Places to use Connected Apps: AI Mode in Search and the Gemini app",
+      "numbers": [],
+      "entities": [
+        "Connected Apps",
+        "AI Mode"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms these two places for Connected Apps.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Google's announcement is for India \u2014 it does not announce the same launch elsewhere",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies the announcement is only for India.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Connecting is opt-in, and checkout and payment stay with the partner app",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states connecting is opt-in and payment stays with the partner.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "Users can build a grocery cart inside the chat with live local rupee pricing, then check out and pay in the partner's own app or website.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article describes how users can build a grocery cart and checkout.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Google",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Gemini",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "AI Mode",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "bigbasket",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Swiggy Instamart",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Zepto",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000592,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber",
+  "name": "anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber",
+  "script": "reel-runs/2026-12-21-anthropic-openai-new-models-safety-debate-claude-opus-sonnet-gpt-cyber/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "stats[2].label"
+    ],
+    "llm_cost_usd": 0.000764
+  }
+}

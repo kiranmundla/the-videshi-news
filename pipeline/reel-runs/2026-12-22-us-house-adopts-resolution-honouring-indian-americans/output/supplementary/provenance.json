@@ -1,0 +1,259 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "us-house-adopts-resolution-honouring-indian-americans",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Raja Krishnamoorthi",
+    "Rich McCormick",
+    "Indian Americans",
+    "US House of Representatives",
+    "House",
+    "US House Unanimously Adopts Resolution"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'House' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'US House Unanimously Adopts Resolution' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Raja Krishnamoorthi official photo.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q7285471)",
+      "verdict": "rejected",
+      "reason": "resolution: 400x601 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:08.03 \u7e3d\u7d71\u63a5\u898b\u7f8e\u570b\u806f\u90a6\u773e\u8b70\u9662\u8b70\u9577\u88f4\u6d1b\u897f\u8a2a\u5718\u4e00\u884c (52260041269).jpg",
+      "route": "identity \u2014 depicts (P180=Q7285471)",
+      "verdict": "rejected",
+      "reason": "identity: depicts (P180) file for a person whose own title/description/categories never name 'Raja Krishnamoorthi' (or a known alias) \u2014 a depicts statement alone is not identity (polluted Commons structured data: the Mount Charleston trail file 'depicts' Mukesh Ambani); fail closed"
+    },
+    {
+      "candidate": "File:Congressman Raja Krishnamoorthi Promotes Perkins Grant Funding, Career and Technical Educational Opportunities at College of DuPage 18.jpg",
+      "route": "identity \u2014 depicts (P180=Q7285471)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Deb Conroy with Representative Raja Krishnamoorthi.jpg",
+      "route": "identity \u2014 depicts (P180=Q7285471)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:IL Dem Senate Candidates.jpg",
+      "route": "identity \u2014 depicts (P180=Q7285471)",
+      "verdict": "rejected",
+      "reason": "given-name: the file's evidence names multiple people (il dem, il democratic, juliana raja, juliana stratton \u2026) including a different person sharing the surname 'raja', and never names 'Raja Krishnamoorthi' in full \u2014 surname-only agreement is not identity (the Kevin Cramer NASA photo placed for Jim Cramer); fail closed"
+    },
+    {
+      "candidate": "File:IL Dem Senate Candidates (cropped).jpg",
+      "route": "identity \u2014 depicts (P180=Q7285471)",
+      "verdict": "rejected",
+      "reason": "given-name: the file's evidence names multiple people (il dem, il democratic, juliana raja, juliana stratton \u2026) including a different person sharing the surname 'raja', and never names 'Raja Krishnamoorthi' in full \u2014 surname-only agreement is not identity (the Kevin Cramer NASA photo placed for Jim Cramer); fail closed"
+    },
+    {
+      "candidate": "File:Nancy Pelosi at Taipei Songshan Airport.jpg",
+      "route": "identity \u2014 depicts (P180=Q7285471)",
+      "verdict": "rejected",
+      "reason": "given-name: the file's evidence names multiple people (andy kim, andy mark, delbene douglas, gregory meeks \u2026) including a different person sharing the surname 'raja', and never names 'Raja Krishnamoorthi' in full \u2014 surname-only agreement is not identity (the Kevin Cramer NASA photo placed for Jim Cramer); fail closed"
+    },
+    {
+      "candidate": "File:Ocasio-Cortez and fellow congressmembers addressing the Restore Trust in Congress Act.png",
+      "route": "identity \u2014 depicts (P180=Q7285471)",
+      "verdict": "accepted",
+      "reason": "1200x675, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Raja Krishnamoorthi and Chris Welch 2021.jpg",
+      "route": "identity \u2014 depicts (P180=Q7285471)",
+      "verdict": "rejected",
+      "reason": "resolution: 640x353 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Rep. Rich McCormick official photo, 118th Congress (1).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q115474083)",
+      "verdict": "accepted",
+      "reason": "3360x4200, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Rich McCormick signature.svg",
+      "route": "identity \u2014 depicts (P180=Q115474083)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Rich McCormick speaks on Iranian protests.ogg",
+      "route": "identity \u2014 depicts (P180=Q115474083)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (application/ogg)"
+    },
+    {
+      "candidate": "File:Ami Bera, John Lewis and Janine Bera at the Edmund Pettus Bridge in 2019.jpg",
+      "route": "identity \u2014 depicts (P180=Q2643509)",
+      "verdict": "USED (news)",
+      "reason": "1726x2048, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Ami Bera presents Alan L. Weiscopf a Purple Heart 01.jpg",
+      "route": "identity \u2014 depicts (P180=Q2643509)",
+      "verdict": "rejected",
+      "reason": "resolution: 680x510 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ami Bera presents Alan L. Weiscopf a Purple Heart 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q2643509)",
+      "verdict": "USED (diaspora)",
+      "reason": "4032x3024, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:United States House of Representatives chamber.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q11701)",
+      "verdict": "rejected",
+      "reason": "resolution: 1080x566 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:1822 Indiana's at-large congressional district special election.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1854 United States House of Representatives elections.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1854\u201355 United States House of Representatives elections.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1855 United States House of Representatives elections.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1858\u201359 United States House of Representatives elections.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1858\u201359 United States House of Representatives elections popular vote by district.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1859 United States House of Representatives elections.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1859 United States House of Representatives special elections.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1863 United States House of Representatives elections with coalitions.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:1863 United States House of Representatives special elections with coalitions.svg",
+      "route": "identity \u2014 depicts (P180=Q11701)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "ami-bera-john-lewis-and-janine-bera-at-the-e",
+      "path": "ami-bera-john-lewis-and-janine-bera-at-the-e.jpg",
+      "size": [
+        1726,
+        2048
+      ],
+      "role": "establishing",
+      "subject": "I was extremely honored to be able to join Congressman Lewis for the 2019 Civil Rights Pilgrimage in Selma alongside my wife Janine - a moment we will never forget.",
+      "route": "identity \u2014 depicts (P180=Q2643509)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ami_Bera,_John_Lewis_and_Janine_Bera_at_the_Edmund_Pettus_Bridge_in_2019.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ami_Bera%2C_John_Lewis_and_Janine_Bera_at_the_Edmund_Pettus_Bridge_in_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "Ami Bera",
+      "entity": "Indian Americans",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Indo-American",
+        "Indo-Americans",
+        "American Asian Indians",
+        "American Asian Indian",
+        "Asian Indian American",
+        "Asian Indo-American",
+        "East Indian Americans",
+        "East Indian American",
+        "Indian Asian American",
+        "Indic Americans",
+        "Indic American",
+        "Desi Indian-American",
+        "Desi Indian Americans",
+        "Desi Indo-Americans",
+        "Indian Desi Americans"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "ami-bera-presents-alan-l-weiscopf-a-purple-h",
+      "path": "ami-bera-presents-alan-l-weiscopf-a-purple-h.jpg",
+      "size": [
+        4032,
+        3024
+      ],
+      "role": "establishing",
+      "subject": "I'm deeply saddened to learn of the passing of Private Alan L. Weiscopf of Citrus Heights. Alan was a Vietnam Veteran who selflessly served our country. I was proud to help award him the Purple Heart in 2018. My thoughts are with Alan's fam",
+      "route": "identity \u2014 depicts (P180=Q2643509)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ami_Bera_presents_Alan_L._Weiscopf_a_Purple_Heart_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ami_Bera_presents_Alan_L._Weiscopf_a_Purple_Heart_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "Ami Bera",
+      "entity": "Indian Americans",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Indo-American",
+        "Indo-Americans",
+        "American Asian Indians",
+        "American Asian Indian",
+        "Asian Indian American",
+        "Asian Indo-American",
+        "East Indian Americans",
+        "East Indian American",
+        "Indian Asian American",
+        "Indic Americans",
+        "Indic American",
+        "Desi Indian-American",
+        "Desi Indian Americans",
+        "Desi Indo-Americans",
+        "Indian Desi Americans"
+      ]
+    }
+  ]
+}

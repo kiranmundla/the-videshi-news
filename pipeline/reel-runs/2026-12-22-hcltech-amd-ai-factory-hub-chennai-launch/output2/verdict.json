@@ -1,0 +1,42 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "hcltech-amd-ai-factory-hub-chennai-launch",
+  "name": "hcltech-amd-ai-factory-hub-chennai-launch",
+  "script": "reel-runs/2026-12-22-hcltech-amd-ai-factory-hub-chennai-launch/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000574
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-22-hcltech-amd-ai-factory-hub-chennai-launch/output2/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "amd-16nm-jaguar-polaris-apu-scorpio-xboxonex",
+      "hero": "ripon-building-aerial-view",
+      "grid": "amd-athlon-xp-palomino"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (AI Factory Hub) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:amd-16nm-jaguar-polaris-apu-scorpio-xboxonex",
+      "extra:ripon-building-aerial-view",
+      "extra:amd-athlon-xp-palomino"
+    ]
+  },
+  "detail": "only 4 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

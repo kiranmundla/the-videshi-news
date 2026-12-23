@@ -1,0 +1,389 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "madame-tussauds-london-k3g-at-25-six-bollywood-figures",
+ "article_slug": "madame-tussauds-london-k3g-at-25-six-bollywood-figures",
+ "article_id": "94fb5278-12ee-4f14-99e8-edc1578cc8f3",
+ "category": "Travel",
+ "video": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/madame-tussauds-london-k3g-at-25-six-bollywood-figures.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/WaxMuseumMadameTussaudsLondon.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "local_path": "reel-runs/2026-12-21-madame-tussauds-london-k3g-at-25-six-bollywood-figures/output/hero.JPG",
+  "width": 3072,
+  "height": 2004,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "focal-heuristic (no face detected); anchor raw=(0.049,0.224) damped=(0.274,0.362)",
+  "has_face": false,
+  "box_source": [
+   0,
+   284,
+   1720,
+   801
+  ],
+  "box_bg": [
+   -267,
+   272,
+   1648,
+   767
+  ],
+  "chin_bg": null,
+  "anchor": [
+   0.274,
+   0.363
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   834,
+   543
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 294,
+   "block_top": 1286,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1286,
+    930,
+    1580
+   ],
+   "texts": [
+    "Travel",
+    "MADAME TUSSAUDS LONDON OPENS K3G AT 25 WITH SIX BOLLYWOOD FIGURES"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "full-bleed",
+    "render_scale": 0.958,
+    "photo_px": [
+     3072,
+     2004
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.9580838323353293,
+     "window": [
+      279,
+      0,
+      1406,
+      2004
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 403,
+   "block_top": 1177,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1177,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Madame Tussauds London opened K3G at 25 on 14 December 2026, bringing wax figures of the film's five stars and director Karan Johar together in London for the first time."
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "full-bleed",
+    "render_scale": 0.958,
+    "photo_px": [
+     3072,
+     2004
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.9580838323353293,
+     "window": [
+      279,
+      0,
+      1406,
+      2004
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 404,
+   "block_top": 1176,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1176,
+    930,
+    1580
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "6",
+    "Wax figures of the film's five stars and director Karan Johar, together in London for the first time"
+   ],
+   "v7": {
+    "image_source": "hero-win:left",
+    "track": "full-bleed",
+    "render_scale": 0.958,
+    "photo_px": [
+     3072,
+     2004
+    ],
+    "region": "left",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.9580838323353293,
+     "window": [
+      279,
+      0,
+      1406,
+      2004
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 743,
+   "block_top": 837,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    837,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "25",
+    "Years since Kabhi Khushi Kabhie Gham was released on 14 December 2001",
+    "12",
+    "Months the K3G at 25 experience runs in London",
+    "5",
+    "Filmfare Awards the film won in 2002"
+   ],
+   "v7": {
+    "image_source": "hero-win:right",
+    "track": "full-bleed",
+    "render_scale": 0.958,
+    "photo_px": [
+     3072,
+     2004
+    ],
+    "region": "right",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.9580838323353293,
+     "window": [
+      279,
+      0,
+      1406,
+      2004
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 495,
+   "block_top": 1085,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1085,
+    930,
+    1580
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Diaspora families can pose with all six figures on a London trip in the next 12 months",
+    "K3G at 25 is included in standard admission \u2014 no separate ticket is needed"
+   ],
+   "v7": {
+    "image_source": "hero-win:bottom",
+    "track": "full-bleed",
+    "render_scale": 0.958,
+    "photo_px": [
+     3072,
+     2004
+    ],
+    "region": "bottom",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.9580838323353293,
+     "window": [
+      279,
+      0,
+      1406,
+      2004
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 358,
+   "block_top": 681,
+   "block_bottom": 1039,
+   "text_bbox": [
+    70,
+    681,
+    930,
+    1039
+   ],
+   "texts": [
+    "The Takeaway",
+    "The experience runs for 12 months in the attraction's Awards Party zone and is included in standard admission.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/upbeat-celebration-midnight-celebration.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 135.7,
+ "mp4_bytes": 15103499
+}

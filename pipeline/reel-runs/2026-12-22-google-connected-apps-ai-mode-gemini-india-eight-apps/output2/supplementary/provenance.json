@@ -1,0 +1,177 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "google-connected-apps-ai-mode-gemini-india-eight-apps",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Google",
+    "Gemini",
+    "AI Mode",
+    "bigbasket",
+    "Swiggy Instamart",
+    "Zepto"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Swiggy Instamart' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Zepto' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "File:Googleplex HQ (cropped).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q95)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Boerenwagen, van achteren gezien, RP-T-1952-254.jpg",
+      "route": "identity \u2014 depicts (P180=Q95)",
+      "verdict": "USED (news)",
+      "reason": "4576x4526, CC0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Data-driven vs data-brokering.png",
+      "route": "identity \u2014 depicts (P180=Q95)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Dublin pride 2016 parade - Dublin, Ireland - Documentary photography (27798001792).jpg",
+      "route": "identity \u2014 depicts (P180=Q95)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:GAFAM English posters.png",
+      "route": "identity \u2014 depicts (P180=Q95)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Gcp-org-policy-skip-default-network-a5.jpg",
+      "route": "identity \u2014 depicts (P180=Q95)",
+      "verdict": "rejected",
+      "reason": "resolution: 1366x589 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Google'i palgatud Regio auto Tallinna t\u00e4navapilti j\u00e4\u00e4dvustamas. Karu t\u00e4nav, 2014. aasta juuli..jpg",
+      "route": "identity \u2014 depicts (P180=Q95)",
+      "verdict": "USED (hero)",
+      "reason": "3888x2592, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:2026-10-19 09-36-Resultats-Gemini-Cine-Capri-ElPrat.png",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "ui-capture: the file's own evidence marks it as a software screenshot / UI capture, or a device displaying content \u2014 not a photograph of 'Gemini' (a Surface Laptop Go showing a Persian Word document as 'Microsoft'; a German Windows Update screenshot as the Windows Update P18 \u2014 X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:Falsche Angabe der KI unter Google-Suche 20250702.png",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "ui-capture: the file's own evidence marks it as a software screenshot / UI capture, or a device displaying content \u2014 not a photograph of 'Gemini' (a Surface Laptop Go showing a Persian Word document as 'Microsoft'; a German Windows Update screenshot as the Windows Update P18 \u2014 X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:Gemini Advanced logo.svg",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Gemini language model logo.png",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Gemini multimodal AI.png",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "resolution: 1341x572 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Gemini sparkle v002.svg",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Google Gemini-Bard.png",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "resolution: 312x112 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Google Gemini Please die. message.png",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "resolution: 1277x407 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Google Gemini Screenshot (2026).png",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:Google Gemini icon 2025.svg",
+      "route": "identity \u2014 depicts (P180=Q116698014)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "boerenwagen-van-achteren-gezien-rp-t-1952-25",
+      "path": "boerenwagen-van-achteren-gezien-rp-t-1952-25.jpg",
+      "size": [
+        4576,
+        4526
+      ],
+      "role": "establishing",
+      "subject": "Identificatie Titel(s): Boerenwagen, van achteren gezien Objecttype: tekening aquarel Objectnummer: RP-T-1952-254 Vervaardiging Vervaardiger: tekenaar: Simon Andreas Krausz Datering: 1770 - 1825 Fysieke kenmerken: penseel in aquarel Materia",
+      "route": "identity \u2014 depicts (P180=Q95)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Boerenwagen,_van_achteren_gezien,_RP-T-1952-254.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Boerenwagen%2C_van_achteren_gezien%2C_RP-T-1952-254.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "artist": "Rijksmuseum",
+      "entity": "Google",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Google"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "google-i-palgatud-regio-auto-tallinna-t-nava",
+      "path": "google-i-palgatud-regio-auto-tallinna-t-nava.jpg",
+      "size": [
+        3888,
+        2592
+      ],
+      "role": "establishing",
+      "subject": "Google'i palgatud Regio auto Tallinna t\u00e4navapilti j\u00e4\u00e4dvustamas. Karu t\u00e4nav, 2014. aasta juuli.",
+      "route": "identity \u2014 depicts (P180=Q95)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Google%27i_palgatud_Regio_auto_Tallinna_t%C3%A4navapilti_j%C3%A4%C3%A4dvustamas._Karu_t%C3%A4nav,_2014._aasta_juuli..jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Google%27i_palgatud_Regio_auto_Tallinna_t%C3%A4navapilti_j%C3%A4%C3%A4dvustamas._Karu_t%C3%A4nav%2C_2014._aasta_juuli..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Sillerkiil",
+      "entity": "Google",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Google"
+      ]
+    }
+  ]
+}

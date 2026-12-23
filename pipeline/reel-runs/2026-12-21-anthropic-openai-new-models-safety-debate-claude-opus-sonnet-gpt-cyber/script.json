@@ -1,0 +1,37 @@
+{
+ "diaspora_bullets": [
+  "Sonnet 5.6 is now the default model on Claude's free plan",
+  "OpenAI's new models are not generally available — GPT-6.2 Cyber requires Daybreak Red approval"
+ ],
+ "hook_line": "ANTHROPIC AND OPENAI LAUNCH NEW AI MODELS AS SAFETY DEBATE INTENSIFIES",
+ "hook_stat": {
+  "big": "82.7%",
+  "eyebrow": "BY THE NUMBERS",
+  "sub": "GPT-6.2 Cyber achieved arbitrary code execution on ExploitBench Plus"
+ },
+ "key_entities": [
+  "Anthropic",
+  "OpenAI",
+  "Claude Opus 5.6",
+  "GPT-6.2 Cyber",
+  "Elon Musk"
+ ],
+ "news_summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, December 21, while OpenAI introduced GPT-6.2 Cyber and opened limited access to its internal GPT-Ada model through Voyager.",
+ "payoff": "Anthropic's Opus 5.6 will block requests for help pretraining large language models, a policy Elon Musk and Clément Delangue publicly criticized.",
+ "stats": [
+  {
+   "big": "$4",
+   "label": "Claude Opus 5.6 cost per million input tokens"
+  },
+  {
+   "big": "$2",
+   "label": "Claude Sonnet 5.6 cost per million input tokens"
+  },
+  {
+   "big": "$20",
+   "label": "Claude Opus 5.6 cost per million output tokens"
+  }
+ ],
+ "story_mood": "tense",
+ "versus": ""
+}

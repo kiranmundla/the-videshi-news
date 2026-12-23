@@ -1,0 +1,218 @@
+{
+  "qa": "reel_frame_qa.py",
+  "video": "reel-runs/2026-12-22-hsi-uscis-stem-opt-compliance-sweep-national-capital-region/output/hsi-uscis-stem-opt-compliance-sweep-national-capital-region.mp4",
+  "qa_passed": false,
+  "qa_score": 7.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [
+    "edge_overflow:grid"
+  ],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 35.0,
+      "audio_streams": 1
+    },
+    "photo": {
+      "pass": true,
+      "measured_dims": [
+        5472,
+        3648
+      ],
+      "manifest_dims": [
+        5472,
+        3648
+      ],
+      "floor": [
+        1080,
+        600
+      ],
+      "center_sharpness_laplacian_var": 285.4,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jamaica_Av_153rd_St_td_%282022-04-11%29_02_-_USCIS_Application_Support_Center.jpg/1920px-Jamaica_Av_153rd_St_td_%282022-04-11%29_02_-_USCIS_Application_Support_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+  },
+  "beats": [
+    {
+      "beat": "hook",
+      "t": 2.0,
+      "frame": "reel-runs/2026-12-22-hsi-uscis-stem-opt-compliance-sweep-national-capital-region/output/qa/frames/frame-hook.png",
+      "text_px_detected": 33027,
+      "edge": {
+        "pass": true,
+        "offending_px": 1,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 40.9,
+        "delta": 213.0
+      }
+    },
+    {
+      "beat": "news",
+      "t": 7.0,
+      "frame": "reel-runs/2026-12-22-hsi-uscis-stem-opt-compliance-sweep-national-capital-region/output/qa/frames/frame-news.png",
+      "text_px_detected": 26295,
+      "edge": {
+        "pass": true,
+        "offending_px": 282,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.6,
+        "bg_luminance": 130.2,
+        "delta": 123.4
+      }
+    },
+    {
+      "beat": "hero",
+      "t": 13.0,
+      "frame": "reel-runs/2026-12-22-hsi-uscis-stem-opt-compliance-sweep-national-capital-region/output/qa/frames/frame-hero.png",
+      "text_px_detected": 21026,
+      "edge": {
+        "pass": true,
+        "offending_px": 319,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.4,
+        "bg_luminance": 43.1,
+        "delta": 210.3
+      }
+    },
+    {
+      "beat": "grid",
+      "t": 19.5,
+      "frame": "reel-runs/2026-12-22-hsi-uscis-stem-opt-compliance-sweep-national-capital-region/output/qa/frames/frame-grid.png",
+      "text_px_detected": 46644,
+      "edge": {
+        "pass": false,
+        "offending_px": 1082,
+        "clusters": 4,
+        "largest_cluster": 263
+      },
+      "face": {
+        "pass": true,
+        "method": "frame-yunet (score 0.79)",
+        "box": [
+          687,
+          697,
+          72,
+          112
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 51.4,
+        "delta": 202.5
+      }
+    },
+    {
+      "beat": "diaspora",
+      "t": 26.5,
+      "frame": "reel-runs/2026-12-22-hsi-uscis-stem-opt-compliance-sweep-national-capital-region/output/qa/frames/frame-diaspora.png",
+      "text_px_detected": 50030,
+      "edge": {
+        "pass": true,
+        "offending_px": 156,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 254.1,
+        "bg_luminance": 28.8,
+        "delta": 225.2
+      }
+    },
+    {
+      "beat": "payoff",
+      "t": 32.5,
+      "frame": "reel-runs/2026-12-22-hsi-uscis-stem-opt-compliance-sweep-national-capital-region/output/qa/frames/frame-payoff.png",
+      "text_px_detected": 29815,
+      "edge": {
+        "pass": true,
+        "offending_px": 0,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.6,
+        "bg_luminance": 0.0,
+        "delta": 253.6
+      }
+    }
+  ]
+}

@@ -2130,5 +2130,16 @@
     "top_story_slug": "india-ordered-swiggy-2026-biryani-diwali-sweets-report",
     "quick_hit_count": 5,
     "deadline_count": 1
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-22T14:58:09.134578+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 22, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "india-106-million-biryanis-swiggy-2026-report",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]
