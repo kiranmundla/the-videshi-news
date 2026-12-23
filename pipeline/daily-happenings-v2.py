@@ -6,7 +6,7 @@ using REAL data sources instead of AI guessing.
 Sources:
   1. Sports: TheSportsDB free API (cricket, soccer, tennis)
   2. Bollywood releases: now-in-theaters.json static feed
-  3. Earnings: Nasdaq free earnings calendar API
+  3. Earnings: Yahoo Finance calendar-events API (Nasdaq calendar as fallback)
   4. US Markets: Deterministic weekday/holiday check
   5. Indian festivals & US holidays: Static calendar
   6. Happening briefs: GPT-4o-mini generates a concise info article for any
@@ -395,6 +395,23 @@ EARNINGS_WATCHLIST = {
 
 NASDAQ_EARNINGS_CALENDAR_URL = "https://www.nasdaq.com/market-activity/earnings?date={date}"
 
+# Yahoo Finance earnings calendar (switched 2026-12-23): api.nasdaq.com has
+# been unreachable from this host for 3 straight days (curl 000/timeout on
+# both the api and www hosts), silently zeroing the earnings section. The
+# Yahoo calendar-events screener API is reachable, needs no key, and returns
+# the same facts (company, BMO/AMC timing, consensus EPS estimate, fiscal
+# quarter). Known limit: countPerDay is capped at 100 and records come back
+# ranked by prominence, so on peak days (>100 reporters) only the top 100
+# are visible — every watchlist name probed on its report day (AAPL, MSFT,
+# AMZN, JPM, MU, NKE, …) was inside that top 100. Nasdaq stays as fallback.
+YAHOO_EARNINGS_CALENDAR_URL = "https://finance.yahoo.com/calendar/earnings?day={date}"
+YAHOO_CALENDAR_EVENTS_API = (
+    "https://query1.finance.yahoo.com/ws/screeners/v1/finance/calendar-events"
+)
+_BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+               "AppleWebKit/537.36 (KHTML, like Gecko) "
+               "Chrome/120.0 Safari/537.36")
+
 # Investor-relations pages for watchlist companies. Every URL verified live on
 # 2026-10-13 (HTTP 200 via curl, or rendered in a real browser where the site
 # bot-blocks curl). A ticker with no verified IR URL stays ABSENT, so the
@@ -487,29 +504,120 @@ def _near_miss_band(words: int) -> bool:
     it (2026-10-20: the 3M brief died at 198/200 after the generic retry)."""
     return EARNINGS_BRIEF_MIN_WORDS - 20 <= words < EARNINGS_BRIEF_MIN_WORDS
 
-def get_earnings(date: str) -> list[dict]:
-    """Fetch earnings from Nasdaq calendar API, filtered to watchlist."""
-    items = []
-    
+def _yahoo_earnings_rows(date: str) -> list[dict] | None:
+    """Fetch one day's earnings from the Yahoo Finance calendar-events API.
+
+    Returns rows normalized to the Nasdaq calendar row shape consumed by
+    get_earnings() (symbol/name/time/epsForecast/noOfEsts/lastYearEPS/
+    fiscalQuarterEnding), or None when the fetch itself failed. Yahoo does
+    not publish an analyst count or year-ago EPS in this feed, so those two
+    fields come back empty — the brief prompt already omits figures it is
+    not given rather than inventing them."""
+    try:
+        from zoneinfo import ZoneInfo
+        ny = ZoneInfo("America/New_York")
+    except Exception:
+        return None
+    d = datetime.strptime(date, "%Y-%m-%d")
+    start = datetime(d.year, d.month, d.day, tzinfo=ny)
+    end = start + timedelta(days=1)
+    url = (f"{YAHOO_CALENDAR_EVENTS_API}?countPerDay=100"
+           f"&startDate={int(start.timestamp() * 1000)}"
+           f"&endDate={int(end.timestamp() * 1000)}"
+           f"&modules=earnings&lang=en-US&region=US")
+    data = curl_json(url, timeout=20, headers=[f"User-Agent: {_BROWSER_UA}"])
+    if not data:
+        return None
+    try:
+        buckets = data["finance"]["result"]["earnings"]
+    except (KeyError, TypeError):
+        return None
+
+    rows = []
+    for bucket in buckets or []:
+        # The response can include adjacent-day buckets; keep only ours.
+        if bucket.get("timestampString") != date:
+            continue
+        for rec in bucket.get("records", []):
+            # Yahoo writes class shares with a dash (BRK-B); the watchlist
+            # and the rest of the pipeline use the dot form (BRK.B).
+            symbol = (rec.get("ticker") or "").upper().replace("-", ".")
+            if not symbol:
+                continue
+            ttype = (rec.get("startDateTimeType") or "").upper()
+            if ttype == "BMO":
+                time_str = "pre-market"
+            elif ttype == "AMC":
+                time_str = "after-hours"
+            elif ttype == "TAS" and rec.get("startDateTime"):
+                # "Time as scheduled": derive the session from the ET hour.
+                t = datetime.fromtimestamp(rec["startDateTime"] / 1000, tz=ny)
+                if t.hour < 9 or (t.hour == 9 and t.minute < 30):
+                    time_str = "pre-market"
+                elif t.hour >= 16:
+                    time_str = "after-hours"
+                else:
+                    time_str = ""
+            else:
+                time_str = ""
+            eps = rec.get("epsEstimate")
+            eps_forecast = ""
+            if isinstance(eps, (int, float)):
+                eps_forecast = (f"${eps:.2f}" if eps >= 0
+                                else f"-${abs(eps):.2f}")
+            quarter = (rec.get("quarter") or "").strip()
+            fiscal_year = str(rec.get("fiscalYear") or "").strip()
+            rows.append({
+                "symbol": symbol,
+                "name": rec.get("companyShortName") or "",
+                "time": time_str,
+                "epsForecast": eps_forecast,
+                "noOfEsts": "",
+                "lastYearEPS": "",
+                "fiscalQuarterEnding": f"{quarter} {fiscal_year}".strip(),
+            })
+    return rows
+
+
+def _nasdaq_earnings_rows(date: str) -> list[dict] | None:
+    """Fetch one day's earnings rows from the Nasdaq calendar API (fallback).
+
+    Returns the raw row list, or None when the fetch failed."""
     data = curl_json(
         f"https://api.nasdaq.com/api/calendar/earnings?date={date}",
         headers=["User-Agent: Mozilla/5.0 (compatible; TheVideshi/1.0)"],
     )
-    
     if not data or "data" not in data:
-        print("  Earnings: could not fetch Nasdaq calendar")
+        return None
+    return data.get("data", {}).get("rows", []) or []
+
+
+def get_earnings(date: str) -> list[dict]:
+    """Fetch earnings for the date (Yahoo primary, Nasdaq fallback),
+    filtered to the watchlist."""
+    items = []
+
+    rows = _yahoo_earnings_rows(date)
+    provider = "yahoo"
+    if rows is None:
+        rows = _nasdaq_earnings_rows(date)
+        provider = "nasdaq"
+    if rows is None:
+        print("  Earnings: could not fetch earnings calendar (Yahoo or Nasdaq)")
         return []
-    
-    rows = data.get("data", {}).get("rows", [])
+
     if not rows:
         print("  Earnings: no earnings today")
         return []
     
-    # Filter to watchlist
+    # Filter to watchlist (deduped by symbol — a feed can list the same
+    # company on more than one exchange)
     matched = []
+    seen_symbols = set()
     for r in rows:
         symbol = (r.get("symbol") or "").upper()
-        if symbol in EARNINGS_WATCHLIST:
+        if symbol in EARNINGS_WATCHLIST and symbol not in seen_symbols:
+            seen_symbols.add(symbol)
             matched.append(r)
     
     if not matched:
@@ -540,7 +648,7 @@ def get_earnings(date: str) -> list[dict]:
         
         detail = f"{symbol}" + (f" · {timing}" if timing else "")
 
-        # Consensus expectations from the Nasdaq calendar row itself
+        # Consensus expectations from the earnings calendar row itself
         # (epsForecast / noOfEsts / lastYearEPS). These are GIVEN facts for
         # the brief prompt — the earnings spec requires the brief to state
         # them (2026-10-21, Kiran: an earnings preview without the number
@@ -551,13 +659,21 @@ def get_earnings(date: str) -> list[dict]:
         last_year_eps = (r.get("lastYearEPS") or "").strip()
         fiscal_quarter = (r.get("fiscalQuarterEnding") or "").strip()
 
-        # Sources for the generated brief: the Nasdaq calendar (this data's
-        # origin) plus the company's verified investor-relations page when we
-        # have one. The brief gate in ensure_happening_briefs() requires >= 2.
-        sources = [{
-            "name": "Nasdaq Earnings Calendar",
-            "url": NASDAQ_EARNINGS_CALENDAR_URL.format(date=date),
-        }]
+        # Sources for the generated brief: the earnings calendar (this
+        # data's origin) plus the company's verified investor-relations
+        # page when we have one. The brief gate in
+        # ensure_happening_briefs() requires >= 2.
+        if provider == "yahoo":
+            cal_source = {
+                "name": "Yahoo Finance Earnings Calendar",
+                "url": YAHOO_EARNINGS_CALENDAR_URL.format(date=date),
+            }
+        else:
+            cal_source = {
+                "name": "Nasdaq Earnings Calendar",
+                "url": NASDAQ_EARNINGS_CALENDAR_URL.format(date=date),
+            }
+        sources = [cal_source]
         ir_url = EARNINGS_IR_URLS.get(symbol)
         if ir_url:
             sources.append({"name": f"{name} Investor Relations", "url": ir_url})
@@ -578,7 +694,7 @@ def get_earnings(date: str) -> list[dict]:
             "search_terms": [symbol.lower(), name.lower().split()[0]],
         })
     
-    print(f"  Earnings: {len(rows)} total, {len(matched)} from watchlist, showing {min(len(matched), 3)}")
+    print(f"  Earnings: {len(rows)} total, {len(matched)} from watchlist, showing {min(len(matched), 3)} (via {provider})")
     return items
 
 
@@ -1254,13 +1370,13 @@ Venue/location: {detail}
 Include: the matchup and format, venue, start time, and what's at stake (series context, standings implications — only if inferable from the event name/league).
 Mention star players ONLY if they are globally famous and obviously relevant (e.g. an India match). NEVER invent quotes, scores, predictions, or broadcast details. If you don't know the broadcaster, omit it."""
 
-    # Consensus expectations carried on the item from the Nasdaq calendar
+    # Consensus expectations carried on the item from the earnings calendar
     # row (get_earnings). Given facts: the brief MUST state them — a reader
     # judges an earnings report against the expected number (2026-10-21).
     expectations_block = ""
     if item.get("eps_forecast"):
         expectations_block = (
-            f"\nMARKET EXPECTATIONS (given facts from the Nasdaq earnings calendar — state them exactly): "
+            f"\nMARKET EXPECTATIONS (given facts from the earnings calendar — state them exactly): "
             f"analyst consensus EPS forecast is {item['eps_forecast']}"
             + (f" (from {item['no_of_ests']} analyst estimates)" if item.get("no_of_ests") else "")
             + (f"; the company reported EPS of {item['last_year_eps']} in the same quarter last year" if item.get("last_year_eps") else "")
@@ -1731,7 +1847,7 @@ def ensure_happening_briefs(items: list[dict], date: str, dry_run: bool = False)
         # ── ≥2-source gate (earnings 2026-10-13; ALL briefs 2026-10-14) ──
         # Kiran (2026-10-14): the ≥2-source rule covers every new article,
         # happenings briefs included. Sources are the item's own verified
-        # provenance (earnings: Nasdaq calendar + verified IR page;
+        # provenance (earnings: earnings calendar + verified IR page;
         # festivals: FESTIVAL_SOURCES reference pages; market holidays:
         # the NYSE + Nasdaq official calendars; sports: the TheSportsDB
         # event page + the competition's verified official page) plus
