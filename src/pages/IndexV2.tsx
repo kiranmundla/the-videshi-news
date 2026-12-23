@@ -5,6 +5,7 @@ import Masthead from "@/components/Masthead";
 import MarketTicker from "@/components/MarketTicker";
 import SiteFooter from "@/components/SiteFooter";
 import DiasporaPhotoStrip from "@/components/DiasporaPhotoStrip";
+import MuseFeedSection from "@/components/MuseFeedSection";
 
 import HappeningToday from "@/components/homepage/HappeningToday";
 import HeroSection from "@/components/homepage/HeroSection";
@@ -868,6 +869,11 @@ export default function IndexV2() {
         {/* 19. Voices (full section) */}
 <LazyMount>
         <VoicesSection />
+        </LazyMount>
+
+        {/* 17b. From the Muse Feed (proof of concept, 2026-12-23) */}
+<LazyMount>
+        <MuseFeedSection />
         </LazyMount>
 
         {/* 18. Snapshots */}
