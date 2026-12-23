@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-23T00:35:07.936668+00:00",
+  "last_updated": "2026-12-23T12:35:06.513071+00:00",
   "indices": [
     {
       "symbol": "GOLD",
       "name": "Gold",
       "flag": "\u2728",
-      "value": 3615.3,
-      "change": -119.3,
-      "change_pct": -3.19
+      "value": 3617.1,
+      "change": -60.8,
+      "change_pct": -1.65
     },
     {
       "symbol": "SILVER",
       "name": "Silver",
       "flag": "\ud83e\ude99",
-      "value": 41.73,
-      "change": -1.59,
-      "change_pct": -3.67
+      "value": 41.51,
+      "change": -1.24,
+      "change_pct": -2.9
     },
     {
       "symbol": "USDINR",
@@ -29,25 +29,25 @@
       "symbol": "SENSEX",
       "name": "Sensex",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "value": 82756.25,
-      "change": -781.07,
-      "change_pct": -0.93
+      "value": 82815.05,
+      "change": -771.5,
+      "change_pct": -0.92
     },
     {
       "symbol": "NIFTY",
       "name": "Nifty 50",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "value": 25465.2,
-      "change": -201.5,
-      "change_pct": -0.79
+      "value": 25526.0,
+      "change": -134.25,
+      "change_pct": -0.52
     },
     {
       "symbol": "SPX",
       "name": "S&P 500",
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "value": 7349.16,
-      "change": 455.7,
-      "change_pct": 6.61
+      "value": 7318.07,
+      "change": 424.61,
+      "change_pct": 6.16
     },
     {
       "symbol": "NASDAQ",
@@ -61,17 +61,17 @@
       "symbol": "DJI",
       "name": "Dow Jones",
       "flag": "\ud83c\uddfa\ud83c\uddf8",
-      "value": 49799.8,
-      "change": 2086.29,
-      "change_pct": 4.37
+      "value": 49781.23,
+      "change": 2067.72,
+      "change_pct": 4.33
     },
     {
       "symbol": "FTSE",
       "name": "FTSE 100",
       "flag": "\ud83c\uddec\ud83c\udde7",
-      "value": 10802.32,
-      "change": 197.42,
-      "change_pct": 1.86
+      "value": 10899.84,
+      "change": 403.24,
+      "change_pct": 3.84
     }
   ]
 }
