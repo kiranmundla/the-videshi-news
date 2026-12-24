@@ -924,6 +924,88 @@ def apply_starvation_floor(balanced, scored, dedup_dropped_ids, last_published, 
     return balanced, notes, restored
 
 
+PANELS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                           "category-panels.json")
+
+
+def apply_panel_picks(balanced):
+    """Step 6d — source-panel lane (pilot: immigration, Kiran 2026-12-24).
+
+    A category panel (pipeline/category-panels.json) names the authorities
+    that don't miss anything in that beat — top specialist firms plus the
+    official primary source. A panel member is an ENTITY with channels
+    (rss/domain/instagram/threads/youtube/x); this lane matches on the
+    entity's domain (against source_urls / all_signals URLs) OR on a
+    signal's source name matching the member name. Candidates in a panel
+    category matched to a panel member are the category's must-cover items:
+    the highest-scoring ones, up to the panel's max_panel_picks_per_run,
+    are marked panel_pick/panel_sources so the writer claims them before
+    unmarked candidates — the same flag-only treatment as floor picks.
+    This changes NO score, gate, cap, threshold, or list order; it only
+    flags. A missing or unreadable panels file makes this a no-op.
+    Mutates the picked candidate dicts; returns the count marked.
+    """
+    try:
+        with open(PANELS_PATH) as fh:
+            panels = json.load(fh)
+    except (OSError, ValueError):
+        return 0
+
+    def _norm_name(s):
+        return re.sub(r"[^a-z0-9]+", "", (s or "").lower())
+
+    marked = 0
+    for cat, cfg in panels.items():
+        if cfg.get("mode") != "live":
+            print(f"  Panel [{cat}]: mode={cfg.get('mode')!r} — lane "
+                  f"inactive, not marking")
+            continue
+        sources = cfg.get("sources") or []
+        if not sources:
+            continue
+        limit = cfg.get("max_panel_picks_per_run", 3)
+
+        def _matched_names(c):
+            urls = [u.lower() for u in (c.get("source_urls") or [])]
+            urls += [(s.get("url") or "").lower()
+                     for s in (c.get("all_signals") or [])]
+            sig_names = [_norm_name(s.get("source"))
+                         for s in (c.get("all_signals") or [])]
+            names = []
+            for src in sources:
+                channels = src.get("channels") or {}
+                dom = (channels.get("domain") or src.get("domain")
+                       or "").lower()
+                member = _norm_name(src.get("name"))
+                hit = bool(dom) and any(dom in u for u in urls)
+                if not hit and len(member) >= 4:
+                    hit = any(sn and (sn == member or member in sn
+                                      or sn in member)
+                              for sn in sig_names)
+                if hit:
+                    names.append(src.get("name", dom))
+            return names
+
+        pool = []
+        for c in balanced:
+            if c.get("category") != cat:
+                continue
+            names = _matched_names(c)
+            if names:
+                pool.append((c, names))
+        pool.sort(key=lambda cn: (cn[0].get("llm_score", 1),
+                                  cn[0].get("newest_signal", ""),
+                                  cn[0].get("signal_count", 1)),
+                  reverse=True)
+        for c, names in pool[:limit]:
+            c["panel_pick"] = True
+            c["panel_sources"] = names
+            marked += 1
+            print(f"  🏛 Panel pick [{cat}]: '{c['title'][:70]}' "
+                  f"(score {c.get('llm_score')}) — via {', '.join(names)}")
+    return marked
+
+
 # ── Step 1: pending-topic fetch (fail-loud) ───────────────────────────────────
 # 57014 = Postgres statement timeout. The p2_topics pending scan
 # (~10k rows) intermittently dies on it (Dec 20–22 2026: every first
@@ -1750,6 +1832,15 @@ def main():
         if not _floor_notes:
             print("  No starved categories — floor inactive")
 
+    # ── Step 6d: Source-panel lane (pilot: immigration, Kiran 2026-12-24) ────
+    # Flag-only marking: candidates in a panel category whose signals come
+    # from a panel source get panel_pick so the writer claims them first
+    # (like floor picks). No score, gate, cap, or ordering changes — the
+    # panel guarantees the slot, never a lower bar. See apply_panel_picks.
+    print(f"\n── Step 6d: Source-panel lane ──")
+    _panel_marked = apply_panel_picks(balanced)
+    print(f"  Panel picks marked: {_panel_marked}")
+
     # ── Write candidates JSON FIRST (before DB updates, so timeout doesn't lose them) ──
     output = {
         "timestamp": NOW_ISO,
@@ -1808,6 +1899,8 @@ def main():
         coverage_tag = f" [UPDATE]" if c.get("coverage") == "update" else ""
         if c.get("floor_pick"):
             coverage_tag += f" [FLOOR: {c.get('floor_reason', '')}]"
+        if c.get("panel_pick"):
+            coverage_tag += f" [PANEL: {', '.join(c.get('panel_sources', []))}]"
         print(f"  {i}. [{c['category']}]{coverage_tag} {c['title'][:70]}")
         print(f"     Score: {stars} ({score}) | Signals: {c['signal_count']} | Sources: {c['source_diversity']}")
         if c.get("llm_reason"):

@@ -1,0 +1,437 @@
+#!/usr/bin/env python3
+"""Panel coverage audit — source-panel pilot (Kiran, 2026-12-24).
+
+Answers one question per day, per panel category: did the category's
+source panel (pipeline/category-panels.json) publish anything in the
+last 24h that The Videshi did NOT cover? Categories: immigration,
+technology, entertainment (all live). Usage:
+  python3 -u panel-coverage-audit.py [--category immigration] [--hours 24]
+
+For each panel source it fetches recent items:
+  - feed URL from p2_feed_sources (matched to the panel member by domain),
+    parsed as RSS/Atom;
+  - if that URL is an HTML listing rather than a feed (e.g. the USCIS
+    newsroom), headline links are extracted from the page;
+  - panel members with no feed row fall back to a known listing page
+    (Fragomen has no public RSS — verified 2026-12-24, nine URL patterns
+    404 and the insights listing is JS-rendered, so it normally yields
+    zero extractable items and is reported as such, never silently).
+
+Coverage = the item title matches, at Jaccard >= 0.35 on normalized title
+tokens, either (a) a p2_articles headline published in the last 24h with
+category=immigration, or (b) an immigration candidate in the current
+selector output (pipeline/.state/v3-candidates.json).
+
+Output: JSON report + printed summary. Writes to
+~/workspace/goals/immigration-source-panel-pilot/hidden_files/audit-YYYY-MM-DD.json
+Exits 0 even when individual feeds fail — failures are logged per source.
+
+Usage: python3 -u panel-coverage-audit.py [--hours 24]
+All HTTP goes through curl (urllib/requests fail through this host's proxy).
+"""
+
+import json
+import os
+import re
+import subprocess
+import sys
+from datetime import datetime, timedelta, timezone
+from urllib.parse import quote as urlquote
+
+HOURS = 24
+CATEGORY = "immigration"
+_args = sys.argv[1:]
+for i, arg in enumerate(_args):
+    if arg == "--hours" and i < len(_args) - 1:
+        HOURS = int(_args[i + 1])
+    elif arg == "--category" and i < len(_args) - 1:
+        CATEGORY = _args[i + 1]
+    elif not arg.startswith("--") and (i == 0 or _args[i - 1] != "--category"):
+        CATEGORY = arg
+
+NOW = datetime.now(timezone.utc)
+CUTOFF = NOW - timedelta(hours=HOURS)
+MATCH_THRESHOLD = 0.35
+
+PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
+PANELS_PATH = os.path.join(PIPELINE_DIR, "category-panels.json")
+CANDIDATES_PATH = os.path.join(PIPELINE_DIR, ".state", "v3-candidates.json")
+OUT_DIR = os.path.expanduser(
+    "~/workspace/goals/immigration-source-panel-pilot/hidden_files")
+
+# Listing pages for panel members that have no feed row in p2_feed_sources.
+LISTING_FALLBACKS = {
+    "fragomen.com": "https://www.fragomen.com/insights",
+    "boxofficeindia.com": "https://boxofficeindia.com/",
+}
+# On HTML listing pages, only anchors under these path fragments count as
+# story headlines (keeps nav/footer links out). Empty = accept any anchor.
+LISTING_PATH_HINTS = {
+    "uscis.gov": "/newsroom/news-releases/",
+    "fragomen.com": "/insights/",
+    "boxofficeindia.com": "",
+}
+NAV_TEXT_STOPLIST = {
+    "read more", "learn more", "view all", "see all", "more news",
+    "news releases", "back to top", "skip to main content",
+}
+
+STOPWORDS = {
+    "the", "a", "an", "of", "for", "to", "in", "on", "and", "as", "by",
+    "at", "from", "with", "or", "is", "are", "be", "it", "its", "this",
+    "that", "after", "before", "over", "under", "about", "into", "new",
+}
+
+
+def load_env_file(path):
+    env = {}
+    try:
+        with open(os.path.expanduser(path)) as fh:
+            for line in fh:
+                line = line.strip()
+                if line and not line.startswith("#") and "=" in line:
+                    k, v = line.split("=", 1)
+                    env[k.strip()] = v.strip().strip('"').strip("'")
+    except OSError:
+        pass
+    return env
+
+
+ENV = load_env_file("~/workspace/.env.supabase")
+SUPABASE_URL = ENV.get("SUPABASE_URL", "").rstrip("/")
+SUPABASE_KEY = ENV.get("SUPABASE_SERVICE_ROLE_KEY", "")
+
+
+def curl_fetch(url, timeout=30):
+    """GET via curl. Returns (bytes, error_str)."""
+    try:
+        p = subprocess.run(
+            ["curl", "-sSL", "-A", "TheVideshi/1.0", "--max-time",
+             str(timeout), url],
+            capture_output=True, timeout=timeout + 10)
+        if p.returncode != 0:
+            return None, f"curl exit {p.returncode}: {p.stderr.decode('utf-8', 'ignore')[:200]}"
+        return p.stdout, None
+    except Exception as e:  # noqa: BLE001 — audit must never die on one feed
+        return None, f"{type(e).__name__}: {e}"
+
+
+def sb_get(path, params):
+    """Supabase PostgREST GET via curl. Returns parsed JSON or raises."""
+    qs = "&".join(f"{k}={urlquote(str(v), safe=':,().')}"
+                  for k, v in params.items())
+    url = f"{SUPABASE_URL}/rest/v1/{path}?{qs}"
+    p = subprocess.run(
+        ["curl", "-sS", "--max-time", "30", url,
+         "-H", f"apikey: {SUPABASE_KEY}",
+         "-H", f"Authorization: Bearer {SUPABASE_KEY}"],
+        capture_output=True, timeout=45)
+    if p.returncode != 0:
+        raise RuntimeError(f"curl exit {p.returncode}")
+    return json.loads(p.stdout.decode("utf-8", "ignore"))
+
+
+def parse_feed_items(raw):
+    """Parse RSS/Atom bytes -> [{title, link, date}]. [] if not a feed."""
+    items = []
+    try:
+        import feedparser
+        parsed = feedparser.parse(raw)
+        for e in parsed.entries or []:
+            title = re.sub(r"\s+", " ", (e.get("title") or "")).strip()
+            if not title:
+                continue
+            dt = None
+            for key in ("published_parsed", "updated_parsed"):
+                st = e.get(key)
+                if st:
+                    dt = datetime(*st[:6], tzinfo=timezone.utc)
+                    break
+            items.append({"title": title, "link": e.get("link", ""),
+                          "date": dt})
+        return items
+    except ImportError:
+        pass
+    # Fallback: minimal regex extraction from RSS XML.
+    try:
+        text = raw.decode("utf-8", "ignore")
+    except Exception:  # noqa: BLE001
+        return []
+    if "<item" not in text and "<entry" not in text:
+        return []
+    for block in re.findall(r"<(?:item|entry)[^>]*>(.*?)</(?:item|entry)>",
+                             text, re.S):
+        tm = re.search(r"<title[^>]*>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>",
+                       block, re.S)
+        if not tm:
+            continue
+        title = re.sub(r"<[^>]+>", "", tm.group(1))
+        title = re.sub(r"\s+", " ", title).strip()
+        if title:
+            items.append({"title": title, "link": "", "date": None})
+    return items
+
+
+# Per-domain listing sanity filters. Box Office India's homepage mixes
+# genuine dated news headlines with all-time chart/table rows; only the
+# dated headlines are news items.
+LISTING_ITEM_FILTERS = {
+    "boxofficeindia.com": re.compile(
+        r"\d{1,2} (?:January|February|March|April|May|June|July|August|"
+        r"September|October|November|December) 20\d\d"),
+}
+
+
+def parse_listing_items(raw, domain):
+    """Extract headline links from an HTML listing page. [] if none found."""
+    try:
+        text = raw.decode("utf-8", "ignore")
+    except Exception:  # noqa: BLE001
+        return []
+    hint = LISTING_PATH_HINTS.get(domain, "")
+    item_filter = LISTING_ITEM_FILTERS.get(domain)
+    items, seen = [], set()
+    for href, inner in re.findall(
+            r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', text, re.S):
+        if hint and hint not in href:
+            continue
+        title = re.sub(r"<[^>]+>", " ", inner)
+        title = re.sub(r"\s+", " ", title).strip()
+        if len(title) < 25 or len(title) > 200:
+            continue
+        if item_filter and not item_filter.search(title):
+            continue
+        if title.lower() in NAV_TEXT_STOPLIST or title in seen:
+            continue
+        seen.add(title)
+        link = href if href.startswith("http") else (
+            f"https://www.{domain}{href}" if href.startswith("/")
+            else href)
+        items.append({"title": title, "link": link, "date": None})
+    return items
+
+
+def tokens(title):
+    toks = re.findall(r"[a-z0-9]+", title.lower())
+    return {t for t in toks if t not in STOPWORDS and len(t) > 1}
+
+
+def jaccard(a, b):
+    if not a or not b:
+        return 0.0
+    return len(a & b) / len(a | b)
+
+
+def main():
+    report = {
+        "generated_at": NOW.isoformat(),
+        "window_hours": HOURS,
+        "match_threshold": MATCH_THRESHOLD,
+        "category": CATEGORY,
+        "sources": [],
+        "errors": [],
+    }
+
+    # ── Panel definition ────────────────────────────────────────────────────
+    try:
+        with open(PANELS_PATH) as fh:
+            panels = json.load(fh)
+        panel = panels[CATEGORY]["sources"]
+    except Exception as e:  # noqa: BLE001
+        report["errors"].append(f"panels file unreadable: {e}")
+        panel = []
+
+    # ── Feed URLs from p2_feed_sources (match panel members by domain) ─────
+    feed_rows = []
+    try:
+        feed_rows = sb_get("p2_feed_sources", {
+            "select": "name,url,type,is_active",
+            "is_active": "eq.true",
+            "limit": "1000",
+        })
+    except Exception as e:  # noqa: BLE001
+        report["errors"].append(f"p2_feed_sources fetch failed: {e}")
+
+    # ── Coverage targets: published immigration articles (24h) ─────────────
+    article_titles = []
+    try:
+        rows = sb_get("p2_articles", {
+            "select": "headline,slug,published_at",
+            "status": "eq.published",
+            "category": f"eq.{CATEGORY}",
+            "published_at": f"gte.{CUTOFF.isoformat()}",
+            "order": "published_at.desc",
+            "limit": "100",
+        })
+        article_titles = [r["headline"] for r in rows if r.get("headline")]
+    except Exception as e:  # noqa: BLE001
+        report["errors"].append(f"p2_articles fetch failed: {e}")
+
+    # ── Coverage targets: current selector candidates (immigration) ────────
+    candidate_titles = []
+    try:
+        with open(CANDIDATES_PATH) as fh:
+            cand = json.load(fh)
+        candidate_titles = [c["title"] for c in cand.get("candidates", [])
+                            if c.get("category") == CATEGORY
+                            and c.get("title")]
+        report["candidates_file_timestamp"] = cand.get("timestamp")
+    except Exception as e:  # noqa: BLE001
+        report["errors"].append(f"candidates file unreadable: {e}")
+
+    targets = ([("article", t) for t in article_titles] +
+               [("candidate", t) for t in candidate_titles])
+    target_tokens = [(kind, t, tokens(t)) for kind, t in targets]
+    report["coverage_targets"] = {
+        "articles_24h": len(article_titles),
+        "candidates_current": len(candidate_titles),
+    }
+
+    # ── Fetch each panel source and score coverage ──────────────────────────
+    total_items = covered_items = 0
+    for src in panel:
+        channels = src.get("channels") or {}
+        name = src.get("name", "")
+        domain = (channels.get("domain") or src.get("domain") or "").lower()
+        entry = {"name": name, "domain": domain, "fetch_status": "",
+                 "feed_url": "", "items": [], "items_found": 0,
+                 "covered": 0, "missed": 0}
+        # A domain may have several feed rows (e.g. TechCrunch main +
+        # India tag feed, Pinkvilla's two feeds) — fetch and merge all.
+        rows = [r for r in feed_rows
+                if domain and domain in (r.get("url") or "").lower()]
+        raw, fetch_err = None, None
+        if rows:
+            entry["feed_url"] = "; ".join(r["url"] for r in rows)
+            blobs = []
+            for r in rows:
+                b, e = curl_fetch(r["url"])
+                if b is not None:
+                    blobs.append(b)
+                elif fetch_err is None:
+                    fetch_err = e
+            if blobs:
+                raw = blobs
+            else:
+                raw, fetch_err = None, fetch_err or "all feed rows failed"
+        elif channels.get("rss"):
+            # No active p2_feed_sources row (e.g. Sacnilk, Google Blog):
+            # fall back to the rss channel recorded in the panel config.
+            entry["feed_url"] = channels["rss"] + " (panel-config rss)"
+            raw, fetch_err = curl_fetch(channels["rss"])
+        elif domain in LISTING_FALLBACKS:
+            entry["feed_url"] = LISTING_FALLBACKS[domain]
+            raw, fetch_err = curl_fetch(entry["feed_url"])
+        else:
+            entry["fetch_status"] = "no feed row and no listing fallback"
+            report["sources"].append(entry)
+            continue
+        if raw is None:
+            entry["fetch_status"] = f"fetch failed: {fetch_err}"
+            report["sources"].append(entry)
+            continue
+
+        if isinstance(raw, list):
+            items = []
+            for b in raw:
+                items.extend(parse_feed_items(b))
+            via = "feed"
+            if not items:
+                items = parse_listing_items(raw[0], domain)
+                via = "html-listing"
+        else:
+            items = parse_feed_items(raw)
+            via = "feed"
+            if not items:
+                items = parse_listing_items(raw, domain)
+                via = "html-listing"
+        if not items:
+            entry["fetch_status"] = ("fetched OK but no items extractable "
+                                     "(not a feed; listing JS-rendered or "
+                                     "no headline links matched)")
+            report["sources"].append(entry)
+            continue
+
+        _seen_titles = set()
+        _deduped = []
+        for it in items:
+            key = re.sub(r"\s+", " ", it["title"].lower()).strip()
+            if key not in _seen_titles:
+                _seen_titles.add(key)
+                _deduped.append(it)
+        recent = [it for it in _deduped
+                  if it["date"] is None or it["date"] >= CUTOFF]
+        entry["fetch_status"] = f"ok via {via}"
+        for it in recent:
+            it_tokens = tokens(it["title"])
+            best_kind, best_title, best_score = None, None, 0.0
+            for kind, t, tt in target_tokens:
+                s = jaccard(it_tokens, tt)
+                if s > best_score:
+                    best_kind, best_title, best_score = kind, t, s
+            is_covered = best_score >= MATCH_THRESHOLD
+            entry["items"].append({
+                "title": it["title"],
+                "link": it["link"],
+                "date": it["date"].isoformat() if it["date"] else None,
+                "covered": is_covered,
+                "best_match_kind": best_kind if is_covered else None,
+                "best_match_title": best_title if is_covered else None,
+                "best_match_score": round(best_score, 3),
+            })
+            entry["items_found"] += 1
+            total_items += 1
+            if is_covered:
+                entry["covered"] += 1
+                covered_items += 1
+            else:
+                entry["missed"] += 1
+        report["sources"].append(entry)
+
+    report["summary"] = {
+        "panel_items_24h": total_items,
+        "covered": covered_items,
+        "missed": total_items - covered_items,
+    }
+    # Panel members are entities with channels (rss/domain/instagram/
+    # threads/youtube/x) in category-panels.json. This pilot audits the
+    # RSS/listing channels only — social channels are recorded, not audited.
+    report["social_channels_note"] = (
+        "Panel members' social channels (Instagram/Threads/YouTube/X) are "
+        "recorded in category-panels.json but NOT audited in this pilot — "
+        "coverage here is RSS/listing-based only.")
+
+    # ── Write report + print summary ────────────────────────────────────────
+    os.makedirs(OUT_DIR, exist_ok=True)
+    out_path = os.path.join(
+        OUT_DIR, f"audit-{CATEGORY}-{datetime.now().strftime('%Y-%m-%d')}.json")
+    with open(out_path, "w") as fh:
+        json.dump(report, fh, indent=2)
+
+    s = report["summary"]
+    print(f"Panel coverage audit — {CATEGORY}, last {HOURS}h "
+          f"(Jaccard ≥ {MATCH_THRESHOLD})")
+    print(f"Coverage targets: {len(article_titles)} published articles, "
+          f"{len(candidate_titles)} current candidates")
+    for e in report["sources"]:
+        print(f"  {e['name']}: {e['fetch_status']} — "
+              f"{e['items_found']} items, {e['covered']} covered, "
+              f"{e['missed']} missed")
+        for it in e["items"]:
+            if not it["covered"]:
+                print(f"    ✗ MISSED: {it['title'][:100]}")
+    print(f"TOTAL: {s['panel_items_24h']} panel items, "
+          f"{s['covered']} covered, {s['missed']} missed")
+    print(f"Note: {report['social_channels_note']}")
+    if report["errors"]:
+        print("Errors: " + "; ".join(report["errors"]))
+    print(f"Report: {out_path}")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception as e:  # noqa: BLE001 — audit failure must not break cron
+        print(f"AUDIT FATAL (exiting 0 by design): {type(e).__name__}: {e}")
+        sys.exit(0)
