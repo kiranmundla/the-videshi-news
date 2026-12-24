@@ -1,0 +1,23 @@
+[
+  {
+    "id": "b9f57596-3c02-460c-971e-d7bc88ca9f46",
+    "headline": "India vs Sri Lanka: ODI Clash at Barabati Stadium Today",
+    "slug": "happening-2026-12-24-india-cricket-vs-sri-lanka-cricket",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 3,
+      "suggestions": [
+        "Strengthen the NRI angle with viewing details for diaspora readers: give the start time in IST as well as 6:30 AM PT, and name the official broadcasters or streaming services in the US and Canada if confirmed.",
+        "Add the series context: identify which ODI series and match number this is, and explain what the result changes for the series or rankings. The current references to standings, \u201ccrucial points\u201d and an approaching World Cup are too vague to tell readers what is actually at stake.",
+        "Replace \u201cstar players\u201d with the confirmed captains and a couple of notable players to watch, and link to the official playing XIs once announced. The article currently offers no specific match-up or team news.",
+        "Make the headline more informative by adding the series or match number and a useful viewing detail, rather than relying on \u201cToday,\u201d which becomes stale quickly."
+      ],
+      "embed_opportunities": [
+        "Embed the BCCI\u2019s official matchday post or fixture announcement, ideally with the confirmed start time and broadcast information; it would give readers a direct source for the key details."
+      ]
+    }
+  }
+]

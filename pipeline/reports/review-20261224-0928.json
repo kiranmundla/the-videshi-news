@@ -1,0 +1,86 @@
+[
+  {
+    "id": "f169ec42-16d9-47e9-bf15-64523838590c",
+    "headline": "Microsoft Read Attackers' Own AI Prompts. The Barrier to Hacking Has Collapsed",
+    "slug": "microsoft-behind-the-prompts-agentic-attackers-nadella-fire",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Nadella warned in a December 20 essay that AI lets attackers start fires they ca\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Temper the headline: \u201cThe Barrier to Hacking Has Collapsed\u201d is broader and more definitive than the article\u2019s evidence. Say that Microsoft found some AI tools can lower the skill barrier and accelerate parts of an attack.",
+        "Add the report\u2019s evidence base: how many attacker conversations or operations Microsoft analysed, how it obtained them, and which tools or attack stages they covered. Without that, readers cannot judge how representative the findings are.",
+        "Source the $30 price claim directly and clarify whether it refers to buying, subscribing to, or accessing CyberStrikeAI; the article currently attributes it only to unspecified \u201cnews coverage.\u201d",
+        "Separate Microsoft\u2019s findings from Nadella\u2019s warning and the Group-IB research more explicitly. In particular, identify which claims come from Microsoft\u2019s report versus other coverage, and link or cite the underlying sources where readers can verify them."
+      ],
+      "embed_opportunities": [
+        "Embed Microsoft Threat Intelligence\u2019s official \u201cBehind the prompts\u201d report or its official post announcing the report, so readers can inspect the primary source."
+      ]
+    }
+  },
+  {
+    "id": "475cbf3e-795e-41c1-a395-d329b4eba7ab",
+    "headline": "IBM's H-1B Staff Face a December 31 Choice: Relocate to India or Leave",
+    "slug": "ibm-h1b-workers-relocate-india-or-leave-december-31",
+    "category": "immigration",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'IBM has told some US-based consulting employees on H-1B visas that it will stop \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the start of \u201cWho is affected\u201d restate the same IBM decision and December 31 deadline. Use the space to clarify what the deadline requires\u2014whether employees must accept relocation by then or whether their employment ends then.",
+        "Pin down the $100,000 fee\u2019s scope and effective date, and distinguish it from the visa-renewal scrutiny mentioned here. As written, readers could infer that the fee applies to every H-1B transfer or existing worker; state which petitions it covers and whether it directly affects these employees\u2019 ability to transfer.",
+        "Qualify the 60-day grace-period guidance. Explain that eligibility and the actual period can depend on the worker\u2019s circumstances and remaining authorized stay, and avoid implying that every affected employee automatically gets a full 60 days.",
+        "Make the central claim\u2019s sourcing more precise: attribute the December 31 deadline and reported pay cuts to the specific outlet or underlying employee communications, and distinguish what employees told reporters from what IBM has confirmed. IBM\u2019s lack of comment and the unknown number affected are important, but the article currently relies on overlapping reports rather than direct confirmation. "
+      ],
+      "embed_opportunities": [
+        "Embed the relevant official USCIS guidance on the H-1B grace period, linked beside the paragraph explaining workers\u2019 options, so readers can check the rule and its limits."
+      ]
+    }
+  },
+  {
+    "id": "4f545093-52c9-4bd4-9e79-8cb056e3e3db",
+    "headline": "Women MPs Felicitate PM Modi at NDA Meet Over Women's Quota Law, Trade Deals",
+    "slug": "nda-women-mps-felicitate-modi-womens-quota-law-trade-deals",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Women MPs of the alliance felicitated Modi over the women\u2019s reservation law and \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Remove the repeated opening account: the first paragraph is substantially duplicated in the next section, making the article feel unfinished and obscuring the key news.",
+        "Resolve the conflicting and incomplete sourcing. The body relies on The Indian Express and PTI, but the source line lists The Times of India (PTI) and The Hindu; identify which outlet supports each claim, and link or name the three Bills so readers can check their provisions.",
+        "Verify and state precisely what the Bills provide. The article says reservation would begin in 2029 after delimitation using the 2011 Census, but does not distinguish the proposed legal changes from the delimitation exercise or explain what still must happen before the quota takes effect. Also clarify whether the claim about the 543-seat Lok Sabha applies to all three Bills or only the proposed Lok Sabha arrangement.",
+        "Delete the stray image-caption text embedded in the article body, including the Mughal-art and Connaught Place descriptions, and fix the nested quotation marks around \u201cmahamanav.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the official Lok Sabha recording or proceedings for the December 23 Bill introductions, if available, to let readers verify the Bills and the debate directly."
+      ]
+    }
+  },
+  {
+    "id": "d826e7b3-6a85-4bc5-ac33-245c2e857c9c",
+    "headline": "At Least 11 Killed as Minibus Plunges Into Ravine in Mexico's Chiapas",
+    "slug": "minibus-ravine-crash-chiapas-mexico-at-least-11-killed",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'At least 11 people were killed in the crash near the Guatemala border.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated opening summary: the first paragraph and the start of the next paragraph restate the crash, location and toll, delaying the useful details.",
+        "Add the crash date and publication/update time. The references to crashes \u201cthis year\u201d and \u201cin November\u201d are otherwise difficult to interpret, especially in a developing report.",
+        "Where possible, link to the State Civil Protection System\u2019s original statement and identify when each toll was issued. The article clearly notes the 11-versus-13 discrepancy, but the timing and primary source would help readers assess which figure is latest.",
+        "Remove or substantiate the claim that the crash would rank among the state\u2019s deadliest this year; no comparison or supporting data is provided, and the toll itself remains unconfirmed."
+      ],
+      "embed_opportunities": [
+        "If available, embed the Chiapas State Civil Protection System\u2019s official post or statement giving the casualty toll and rescue update."
+      ]
+    }
+  }
+]
