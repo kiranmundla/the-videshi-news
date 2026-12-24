@@ -1,5 +1,5 @@
 {
-  "_note": "Official YouTube channels polled by trailer-watch.py for trailer/teaser drops. tier 1 = major: drops also get a brief 'teaser out' article. tier 2 = trailers rail only. All IDs verified 2026-10-04 via feeds/videos.xml returning valid Atom with matching channel title. 2026-10-31 curation (embed-channel audit): 12 channels added — IDs resolved via YouTube Data API channels.list and identity verified from channel description/ownership: JioStudios, Salman Khan Films, Sun Neo TV, Amazon MGM Studios India, World Of Ramayana, V2S Production And Entertainment LLP, Demon Hunters Taiwan (Lighthouse), Sony Music South, RS Infotainment, Bhavana Studios, Still Watching Netflix, Paramount Pictures UK. 2026-11-11: IMAX added — ID resolved from its own Ramayana 'Filmed For IMAX' official-trailer upload (pmWF2QtyvCI) and verified via channels.list (@imaxmovies) + feed title. The Sony Pictures entry (UCz97F7dMxBNOfGYu3rx8aCw) gained alias 'Sony Pictures Entertainment': the channel ID was already rostered under the short label, but its live display name failed the gate's name leg on name-only paths; identity verified from its own Ramayana trailer uploads (1zip1rNaNYs, AYkPRN874m8) via channels.list (@sonypictures) + feed title. 2026-11-13: Vels Music International added (UCMsAo0XUISOL6O1ek_3QWfg, ID verified via YouTube Data API 2026-11-13) — producer channel for Mookuthi Amman 2 (Vels Film International). Kiran approved 2026-11-13: Vels carries a title exception for its featured film videos, and title_exception=true was set on the roster's producer/studio-owned channels (the trailer gate's title leg may be waived for those channels when the video title still names the film; all other gate legs unchanged). Music-label/distributor/streaming channels are NOT flagged.",
+  "_note": "Official YouTube channels polled by trailer-watch.py for trailer/teaser drops. tier 1 = major: drops also get a brief 'teaser out' article. tier 2 = trailers rail only. All IDs verified 2026-10-04 via feeds/videos.xml returning valid Atom with matching channel title. 2026-10-31 curation (embed-channel audit): 12 channels added \u2014 IDs resolved via YouTube Data API channels.list and identity verified from channel description/ownership: JioStudios, Salman Khan Films, Sun Neo TV, Amazon MGM Studios India, World Of Ramayana, V2S Production And Entertainment LLP, Demon Hunters Taiwan (Lighthouse), Sony Music South, RS Infotainment, Bhavana Studios, Still Watching Netflix, Paramount Pictures UK. 2026-11-11: IMAX added \u2014 ID resolved from its own Ramayana 'Filmed For IMAX' official-trailer upload (pmWF2QtyvCI) and verified via channels.list (@imaxmovies) + feed title. The Sony Pictures entry (UCz97F7dMxBNOfGYu3rx8aCw) gained alias 'Sony Pictures Entertainment': the channel ID was already rostered under the short label, but its live display name failed the gate's name leg on name-only paths; identity verified from its own Ramayana trailer uploads (1zip1rNaNYs, AYkPRN874m8) via channels.list (@sonypictures) + feed title. 2026-11-13: Vels Music International added (UCMsAo0XUISOL6O1ek_3QWfg, ID verified via YouTube Data API 2026-11-13) \u2014 producer channel for Mookuthi Amman 2 (Vels Film International). Kiran approved 2026-11-13: Vels carries a title exception for its featured film videos, and title_exception=true was set on the roster's producer/studio-owned channels (the trailer gate's title leg may be waived for those channels when the video title still names the film; all other gate legs unchanged). Music-label/distributor/streaming channels are NOT flagged.",
   "channels": [
     {
       "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
@@ -115,7 +115,7 @@
     {
       "channel_id": "UCQVFdfMez0i2kEg8W4GcrYg",
       "industry": "hindi",
-      "name": "叫我驅魔男神",
+      "name": "\u53eb\u6211\u9a45\u9b54\u7537\u795e",
       "tier": 2
     },
     {
@@ -393,6 +393,13 @@
       "industry": "malayalam",
       "name": "Universal Music South",
       "tier": 2
+    },
+    {
+      "channel_id": "UCjJKg01HAP01xCLVhDmnLhw",
+      "industry": "hindi",
+      "name": "Red Chillies Entertainment",
+      "tier": 1,
+      "title_exception": true
     }
   ]
 }
