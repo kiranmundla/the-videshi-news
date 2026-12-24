@@ -4,10 +4,35 @@ reel_produce.py — production driver for The Videshi reels.
 
 Runs the full gate chain for ONE article + reel script:
 
-    fact-check gate  ->  render (Reels v7)  ->  frame QA
+    fact-check gate  ->  render (Reels v7/v8)  ->  finishing
+    (captions + sound design + loudness mastering)  ->  frame QA
 
 and writes a verdict.json whose status is "ready" only if every
-gate passed on measured evidence:
+gate passed on measured evidence. The finishing stage
+(reel_finishing.py, added 2026-12-24) runs BEFORE frame QA so
+the gates measure the exact artifact that would publish; it is
+an enhancement, not a gate — a finishing failure falls back to
+the raw render and is recorded in the verdict, and loudness is
+measured and recorded, never gated. Disable with
+VIDESHI_REEL_FINISHING=0.
+
+SCRIPT GUIDANCE (2026-12-24, from the professional-reels
+research §8 — what the pros' vertical-news format does):
+  - HOOK FIRST: the reel opens on the payoff/hook in the first
+    3 seconds — the hook beat IS the opening frame. Never an
+    intro slate, logo sting or greeting; branding rides as the
+    persistent corner bug the design already carries.
+  - LENGTH: ~85–90 spoken words of script text (hook_line +
+    news_summary + stat big/labels + bullets + payoff) per
+    ~35 s reel. Over ~95 words the reel feels rushed; under
+    ~55 it feels thin. Tighten the script, never lengthen the
+    reel past the locked 35 s arc.
+  - VISUAL STATES: target 7–10 per reel (the 6 scenes, plus the
+    extra stat cards in the grid scene and extra diaspora
+    bullets). A visual change every 3–5 s is the pro pacing.
+  reel_produce computes both numbers for every script and
+  records them as ADVISORY script_metrics in the verdict —
+  guidance for the author, never a hold.
 
   - reel_factcheck.py: every on-screen claim grounded in the
     article (deterministic numbers/names/eyebrow + GPT-4o-mini
@@ -56,6 +81,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reel_entity_sourcing
 import reel_factcheck
+import reel_finishing
 import reel_frame_qa
 import reel_publish
 import reel_renderer
@@ -381,6 +407,55 @@ def main():
         print(json.dumps(verdict, indent=2))
         return code
 
+    # ── Finishing stage (2026-12-24) ───────────────────────────
+    # Word-level animated captions + SFX/ducking + loudnorm
+    # mastering (reel_finishing.py), applied to the rendered
+    # video BEFORE frame QA so the gates measure the final
+    # artifact. Enhancement precedent (sourcing, TikTok pack):
+    # a finishing failure never holds the reel — the raw render
+    # proceeds and the verdict records the failure.
+    def _apply_finishing(manifest):
+        import os
+        if os.environ.get("VIDESHI_REEL_FINISHING") == "0":
+            verdict["finishing"] = {"status": "disabled by env"}
+            print("   finishing: disabled "
+                  "(VIDESHI_REEL_FINISHING=0)")
+            return manifest
+        try:
+            record = reel_finishing.finish_reel(
+                manifest["video"], script, manifest, outdir)
+        except Exception as e:
+            verdict["finishing"] = {
+                "status": "failed — raw render kept",
+                "error": str(e)[:300]}
+            print(f"   ⚠ finishing failed ({e}) — raw render "
+                  "kept, failure recorded in verdict")
+            return manifest
+        manifest = dict(manifest)
+        manifest["finishing"] = record
+        manifest["video"] = record["video"]
+        # Frame QA reads the manifest FILE — rewrite it with the
+        # finishing record so QA and publish see the same state.
+        mpath = outdir / "render-manifest.json"
+        try:
+            on_disk = json.loads(mpath.read_text())
+            on_disk["finishing"] = record
+            on_disk["video"] = record["video"]
+            mpath.write_text(json.dumps(on_disk, indent=2))
+        except Exception as e:
+            print(f"   ⚠ manifest rewrite after finishing "
+                  f"failed ({e})")
+        verdict["finishing"] = {
+            "status": "applied",
+            "loudness_lufs": record["loudness"]
+            ["integrated_lufs"],
+            "true_peak_dbtp": record["loudness"]
+            ["true_peak_dbtp"],
+            "caption_word_events": record["captions"]
+            ["word_events"],
+            "sfx_events": len(record["sfx"]["events"])}
+        return manifest
+
     # ── v7 fallback for named-person distinct-image holds ──────
     # Kiran's calibration ruling, 2026-11-22 (option C): when the
     # v8 distinct-image gate holds a NAMED-PERSON story — stock
@@ -422,6 +497,9 @@ def main():
             fb["result"] = f"v7 render failed: {str(e)[:300]}"
             print(f"   ⚠ v7 fallback render failed: {e}")
             return None
+        # Finishing before the fallback's QA too — its stricter
+        # 10.0 bar measures the final artifact, like gate 3.
+        fb_manifest = _apply_finishing(fb_manifest)
         try:
             fb_qa = reel_frame_qa.run_qa(
                 fb_manifest["video"],
@@ -477,6 +555,15 @@ def main():
     verdict.update({"article_slug": slug, "name": name,
                     "script": str(args.script)})
     print(f"🎬 {slug} — gate chain (renderer: {renderer_name})")
+
+    # ── Script metrics (advisory only — see SCRIPT GUIDANCE) ──
+    metrics = reel_finishing.script_metrics(script)
+    verdict["script_metrics"] = metrics
+    print(f"   script: {metrics['spoken_words']} spoken words, "
+          f"{metrics['visual_states']} visual states "
+          "(guidance: ~85–90 words, 7–10 states)")
+    for adv in metrics["advisories"]:
+        print(f"   ⚠ script guidance: {adv}")
 
     # ── Gate 1: fact-check ──────────────────────────────────────
     print("── gate 1/3: fact-check")
@@ -688,6 +775,11 @@ def main():
             verdict["detail"] = str(e)[:500]
             print(f"🚫 HELD at render: {e}", file=sys.stderr)
             return finish(1)
+    if fallback_qa is None:
+        # Normal path: finish the render before gate 3. (The v7
+        # fallback path already finished + QA'd its render
+        # inside attempt_v7_fallback.)
+        manifest = _apply_finishing(manifest)
     verdict["manifest"] = str(outdir / "render-manifest.json")
     verdict["video"] = manifest["video"]
 

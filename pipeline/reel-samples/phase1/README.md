@@ -1,5 +1,38 @@
 # Phase 1 reel + carousel samples (LOCAL ONLY — nothing uploaded)
 
+## Script authoring guidance (2026-12-24 — hook-first rules)
+
+Scripts are authored against the locked 6-beat / 35 s arc
+(hook → news → hero → grid → diaspora → payoff). The format
+rules that make a reel read as professional vertical news
+(research: professional-reels-upgrades, §8):
+
+- **Hook first, always.** The reel opens on the payoff/hook in
+  the first 3 seconds — `hook_line` is the opening frame. Never
+  an intro slate, logo sting, or greeting. Write the hook as
+  the strongest true claim in the article, full scope (the
+  fact-check gate holds hooks that narrow the headline).
+- **~85–90 spoken words total** across hook_line + news_summary
+  + hook_stat (big + sub) + stats (big + label) + diaspora
+  bullets + payoff. Over ~95 words the reel feels rushed;
+  under ~55 it feels thin. Tighten the script — never ask for
+  a longer reel; the 35 s arc is locked.
+- **7–10 visual states.** The 6 scenes are the floor; each
+  extra stat in the grid and each extra diaspora bullet is
+  another state. 3 stats + 2 bullets = 9 states. Aim there.
+- **Captions are derived from the script** by the finishing
+  stage (word-timed karaoke ASS + sidecar SRT), timed from the
+  scene timings — so script text is quite literally what the
+  viewer reads word by word. Write it to be read: short
+  phrases, numbers verbatim, no clause longer than a breath.
+  (The news beat is not captioned — its printed paragraph
+  already carries that segment.)
+
+`reel_produce.py` computes the word count and visual states
+for every script and records them as advisory `script_metrics`
+in the verdict. Guidance, not a gate: an out-of-band script
+still publishes if the gates pass, but the run report shows it.
+
 Produced by the Phase 1 production pipeline (reel_renderer.py +
 reel_factcheck.py + reel_frame_qa.py, driven by reel_produce.py;
 carousel_render.py for the carousel set). Both reel crons remained
