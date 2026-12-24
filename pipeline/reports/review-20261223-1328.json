@@ -1,0 +1,60 @@
+[
+  {
+    "id": "3c9779b5-ab12-469c-9275-3ba21d2f5c5b",
+    "headline": "My Delhi Donates 500 Butter Chicken Meals to Six North East Charities Before Chr",
+    "slug": "my-delhi-500-meals-north-east-charities-christmas",
+    "category": "food",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs both say My Delhi donated 500 meals, give the dates, and describe the awards. Keep one concise lead, then move into the charity list.",
+        "Make the sourcing clearer. The article attributes the donation details to Durham Magazine and the customer-nomination process to Get Into Newcastle, but it does not link or identify the source for the awards claim or the quoted remarks. Attribute each claim precisely and link the reports or original statements.",
+        "Clarify the timeline by stating the year alongside November 24 and 25, and give the date of the 2026 ARTA awards. This would let readers see how soon after the win the donation took place.",
+        "Check whether the meal count can be broken down by recipient or whether all six organisations received meals on both dates. If those details are available, include them; the current account gives no sense of how the 500 meals were distributed. "
+      ],
+      "embed_opportunities": [
+        "Embed My Delhi\u2019s social post or official announcement about the 500-meal donation, ideally one that names the six recipient organisations and confirms the dates."
+      ]
+    }
+  },
+  {
+    "id": "f48cf119-658a-4a49-8ece-1aad13f91644",
+    "headline": "Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development",
+    "slug": "azim-premji-indira-gandhi-prize-2026",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Premji has been named the recipient of the Indira Gandhi Prize for Peace, Disarm\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct the description of Premji\u2019s current role: the photo caption calls him \u201cchairman of Wipro,\u201d which could imply he still holds the post. Identify him as Wipro\u2019s founder and former chairman, and verify the caption against the photo source.",
+        "Remove the repeated announcement in the opening paragraphs and the duplicated description of the foundation\u2019s work. Use the space to clarify whether the Trust has announced when or where the prize will be presented; if not, say that presentation details have not yet been announced.",
+        "Tighten attribution to the primary source. Link the Indira Gandhi Memorial Trust\u2019s announcement and distinguish its statements from details attributed to The Hindu BusinessLine and New Kerala; the latter attribution is currently vague and attached to a long quotation."
+      ],
+      "embed_opportunities": [
+        "If available, embed the Indira Gandhi Memorial Trust\u2019s official post announcing Premji as the 2026 recipient, so readers can view the primary announcement directly."
+      ]
+    }
+  },
+  {
+    "id": "a2b6f258-5e9d-441b-91ad-129320f2e7c0",
+    "headline": "Pilgrimage and Solo Women Travellers Drove India's 2026 Travel Boom, ixigo Finds",
+    "slug": "ixigo-travel-index-2026-pilgrimage-solo-women",
+    "category": "travel",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Fix the opening paragraph\u2019s mixed-up figures: it presents Puri\u2019s 203%, Guruvayoor\u2019s 157%, Vrindavan\u2019s 104% and Amritsar\u2019s 99% as overall pilgrimage-booking growth, but the article later identifies these as solo women\u2019s bookings. The overall bus-booking growth figures given later are Puri 110%, Guruvayoor 119% and Vrindavan 76%.",
+        "Make the time periods and comparisons explicit throughout. The index was released on December 23, but hotel growth covers January\u2013November; clarify which figures cover the full year, which are year-on-year, and whether festival spikes compare with the same festival period last year.",
+        "Remove or substantiate the claim that buses and hotels \u201cfill earliest\u201d around festival dates. The reported booking spikes show increased demand, but the article provides no booking lead-time data to support that practical advice.",
+        "Tighten the headline\u2019s causal claim: the figures show growth in bookings on ixigo\u2019s platforms, not that pilgrimage and solo women travellers drove India\u2019s overall travel boom. Consider naming the platform-specific data in the headline or framing it as ixigo\u2019s findings."
+      ],
+      "embed_opportunities": [
+        "Embed ixigo\u2019s official post or report announcing the Great Indian Travel Index 2026, so readers can verify the platform-specific figures and see the index\u2019s methodology."
+      ]
+    }
+  }
+]

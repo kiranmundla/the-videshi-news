@@ -1,0 +1,26 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "canada-sikhs-hindus-discrimination-statistics-canada-2025-survey",
+  "name": "canada-sikhs-hindus-discrimination-statistics-canada-2025-survey",
+  "script": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/script.json",
+  "script_metrics": {
+    "spoken_words": 129,
+    "visual_states": 9,
+    "advisories": [
+      "script runs 129 spoken words \u2014 over the ~85\u201390 word guidance for a 35s reel; tighten the script rather than lengthening the reel"
+    ]
+  },
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "diaspora_bullets[0]"
+    ],
+    "llm_cost_usd": 0.000684
+  }
+}

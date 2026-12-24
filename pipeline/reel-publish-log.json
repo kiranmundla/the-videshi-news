@@ -1538,5 +1538,18 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "45sinV5Ayjg",
+    "article_slug": "king-advance-bookings-cross-rs-55-crore-shah-rukh-khan",
+    "article_id": "22651783-1bc0-4323-95c5-b7d452ef708e",
+    "title": "Rukh Khan's 'King' Crosses Rs 55 Crore in Advance Bookings Before Release #Shorts #Entertainment",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T23:15:04.621251+00:00",
+    "video_path": "reel-runs/2026-12-23-king-advance-bookings-cross-rs-55-crore-shah-rukh-khan/output/king-advance-bookings-cross-rs-55-crore-shah-rukh-khan.mp4",
+    "video_sha256": "72600aade8a44c8c4e0db05c84ca5d263e18c5732dd86af00daa683f640b9f4c",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]

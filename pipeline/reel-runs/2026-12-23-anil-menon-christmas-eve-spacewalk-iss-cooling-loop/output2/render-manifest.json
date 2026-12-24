@@ -1,0 +1,410 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+ "article_slug": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+ "article_id": "53b4e15c-6ad0-478d-8bab-248d8d6bb42d",
+ "category": "Nri World",
+ "video": "reel-runs/2026-12-23-anil-menon-christmas-eve-spacewalk-iss-cooling-loop/output2/anil-menon-christmas-eve-spacewalk-iss-cooling-loop.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Col._Anil_Menon_USSF.jpg/3840px-Col._Anil_Menon_USSF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "local_path": "reel-runs/2026-12-23-anil-menon-christmas-eve-spacewalk-iss-cooling-loop/output2/hero.jpg",
+  "width": 7214,
+  "height": 9017,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "yunet (score 0.94)",
+  "has_face": true,
+  "box_source": [
+   2232,
+   1483,
+   1922,
+   2438
+  ],
+  "box_bg": [
+   338,
+   316,
+   409,
+   519
+  ],
+  "chin_bg": 835,
+  "anchor": [
+   0.441,
+   0.299
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   816,
+   1020
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 886,
+   "zone_h": 694,
+   "scale": 1.0,
+   "content_h": 363,
+   "block_top": 1217,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1217,
+    930,
+    1580
+   ],
+   "texts": [
+    "Nri World",
+    "ANIL MENON LEADS CHRISTMAS EVE SPACEWALK"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "full-bleed",
+    "render_scale": 0.213,
+    "photo_px": [
+     7214,
+     9017
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.21293113008761227,
+     "window": [
+      645,
+      0,
+      5717,
+      9017
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 556,
+   "zone_h": 1024,
+   "scale": 1.0,
+   "content_h": 288,
+   "block_top": 1292,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1292,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk will make the first repair spacewalk at 7 a.m. EST on Thursday, December 24, after one of the International Space Station's two external cooling loops shut down on Monday, December 21."
+   ],
+   "v7": {
+    "image_source": "extra:airman-spotlight-maj-dr-anil-menon-2",
+    "track": "full-bleed",
+    "render_scale": 0.674,
+    "photo_px": [
+     4288,
+     2848
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.6741573033707865,
+     "window": [
+      1953,
+      0,
+      3555,
+      2848
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Airman Spotlight - Maj. (Dr.) Anil Menon Maj. Anil Menon, 173rd Medical Group Flight Surgeon, poses in front of an F-15 Eagle at Kingsley Field in Klamath Falls, Ore. Menon is a member of the Critical Care Air Transport Team and has deploye",
+     "route": "identity \u2014 depicts (P180=Q109950137)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Airman_Spotlight--Maj._(Dr.)_Anil_Menon_2.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Airman_Spotlight--Maj._%28Dr.%29_Anil_Menon_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "Public domain",
+     "artist": "U.S. Air National Guard photo by Tech. Sgt. Jefferson Thompson/Major Anil Menon/"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 418,
+   "block_top": 1162,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1162,
+    930,
+    1580
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "Dec 24",
+    "Christmas Eve repair spacewalk for Anil Menon on the International Space Station"
+   ],
+   "v7": {
+    "image_source": "extra:dramatic-views-of-hurricane-florence-from-th",
+    "track": "full-bleed",
+    "render_scale": 0.591,
+    "photo_px": [
+     4750,
+     3250
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.5907692307692308,
+     "window": [
+      1297,
+      0,
+      3125,
+      3250
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "iss056e162175 (Sept. 12, 2018) --- Cameras outside the International Space Station captured a stark and sobering view of Hurricane Florence the morning of Sept. 12 as it churned across the Atlantic in a west-northwesterly direction with win",
+     "route": "identity \u2014 depicts (P180=Q25271)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_(42828603210)_(cropped).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY 2.0",
+     "artist": "NASA/Goddard Space Flight Center"
+    }
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 895,
+   "zone_h": 685,
+   "scale": 0.85,
+   "content_h": 679,
+   "block_top": 901,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    901,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "780-lb",
+    "Failed pump module a spare already aboard the station will replace",
+    "33h 30m",
+    "Logged by Menon outside the station across five earlier spacewalks",
+    "7",
+    "Crew members aboard the station, all safe after the cooling loop shut down"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "full-bleed",
+    "render_scale": 0.213,
+    "photo_px": [
+     7214,
+     9017
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.21293113008761227,
+     "window": [
+      645,
+      0,
+      5717,
+      9017
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 936,
+   "zone_h": 644,
+   "scale": 1.0,
+   "content_h": 495,
+   "block_top": 1085,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1085,
+    930,
+    1580
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "Indian-origin NASA astronaut Anil Menon takes the lead role in the emergency Christmas Eve repair",
+    "NASA live coverage of the first spacewalk begins at 5:30 a.m. EST on December 24"
+   ],
+   "v7": {
+    "image_source": "extra:2021-astronaut-candidates-reporting-for-duty",
+    "track": "full-bleed",
+    "render_scale": 0.686,
+    "photo_px": [
+     4975,
+     2798
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.686204431736955,
+     "window": [
+      0,
+      0,
+      1573,
+      2798
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "NASA's 2021 astronaut candidate class reported for duty on Mon., Jan. 10, 2022. In a ceremony the same day, the civilian candidates, who have not already done so as part of their military experience, were sworn in an U.S. government employe",
+     "route": "identity \u2014 depicts (P180=Q109950137)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:2021_Astronaut_Candidates_reporting_for_duty.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2021_Astronaut_Candidates_reporting_for_duty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "Public domain",
+     "artist": "Josh Valcarcel"
+    }
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 346,
+   "block_top": 687,
+   "block_bottom": 1033,
+   "text_bbox": [
+    70,
+    687,
+    930,
+    1033
+   ],
+   "texts": [
+    "The Takeaway",
+    "At least two spacewalks are planned to replace the failed pump with a 780-pound spare already aboard the station.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/emotional-inspiring-inspiring-uplifting.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 156.9,
+ "mp4_bytes": 15221455
+}

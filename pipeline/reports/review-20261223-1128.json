@@ -1,0 +1,83 @@
+[
+  {
+    "id": "4806d2ed-c674-49cb-8aff-523793f2a96c",
+    "headline": "Mandhana and Shafali Hit Centuries as India Sweep South Africa 3-0",
+    "slug": "mandhana-shafali-centuries-india-sweep-south-africa-3-0",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct the quote attribution: Smriti Mandhana is identified as \u201cIndia captain,\u201d but Harmanpreet Kaur is the team\u2019s captain. Verify who said the quote and label her role accurately.",
+        "Add the year to the match date and T20I opener date. \u201cDecember 22\u201d and \u201cDecember 26\u201d are ambiguous in a breaking sports report and make the timeline difficult to verify later.",
+        "Trim the repeated opening: the first three sentences recap the result and key performances, then the next paragraph repeats much of the same information. Keep one concise lead before moving into the innings narrative.",
+        "Clarify the source attribution. The article says the match details were \u201creported\u201d by Cricbuzz but later attributes a statistical distinction to ESPNcricinfo; specify which details are independently verified and link the relevant scorecard or records."
+      ],
+      "embed_opportunities": [
+        "Embed the official BCCI match highlights or full scorecard for the third ODI, so readers can verify the result and key performances."
+      ]
+    }
+  },
+  {
+    "id": "53b4e15c-6ad0-478d-8bab-248d8d6bb42d",
+    "headline": "Anil Menon to Lead Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop",
+    "slug": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Verify the central operational details against NASA\u2019s latest schedule before publication: the article gives the first spacewalk as Thursday, December 24, but also says it was ordered after a failure \u201con Monday, December 21.\u201d Attribute the dates, crew assignments and repair sequence directly to NASA, and flag any schedule as subject to change.",
+        "Resolve the apparent contradiction in Menon\u2019s spacewalk record. The article says this will be his sixth outing after five earlier spacewalks, but then inserts a sentence saying he is scheduled to make his sixth spacewalk on December 24, 2026. Remove the repeated sentence and confirm his prior spacewalk count and hours with NASA\u2019s biography or mission records.",
+        "Move the isolated paragraph about the 2021 astronaut class out of the repair-plan section; it interrupts the timeline and repeats the sixth-spacewalk information. Also clarify whether \u201clead\u201d in the headline means lead spacewalker or simply one of the two astronauts assigned to the repair.",
+        "Add a direct link to NASA\u2019s announcement or live-coverage page, and identify which details come from NASA versus Reuters. The article gives precise times, pump weight and spacewalk counts, but readers cannot currently check those claims from the text."
+      ],
+      "embed_opportunities": [
+        "Embed NASA\u2019s official live coverage page or its official post announcing the December 24 spacewalk schedule; this would give readers a reliable, timely source for any last-minute changes."
+      ]
+    }
+  },
+  {
+    "id": "e021ddd7-6905-40c0-ba65-613287254e4b",
+    "headline": "Hiring One H-1B Worker Could Cost US Firms Up to $55,000, NFAP Estimates",
+    "slug": "h1b-worker-cost-us-firms-up-to-55000-nfap-estimate",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Name and link the original NFAP report, and identify which figures come from it versus secondary coverage. The current chain of attribution (\u201cas The Indus Pulse reported from The American Bazaar\u2019s coverage\u201d) makes it difficult to verify the central estimate.",
+        "Add a compact breakdown of what the $55,000 maximum includes and over what period: the article combines an initial petition, an extension and green-card sponsorship, so readers could otherwise mistake it for the cost of filing one petition. Also clarify which costs are mandatory and which are optional, such as premium processing.",
+        "Reconcile the statement that none of the charges can legally be paid by workers with the premium-processing discussion. Explain any relevant exception or narrow the claim to the fees employers are required to pay.",
+        "Tighten the opening: it repeats the $55,000 figure and rupee conversion, while the key distinction among the NFAP estimate, the blocked $100,000 payment and the proposed $103,265 fee could be stated immediately and more plainly."
+      ],
+      "embed_opportunities": [
+        "If available, embed the official DHS or USCIS social post announcing the proposed $103,265 fee, clearly labeling it as a proposal rather than an in-effect charge."
+      ]
+    }
+  },
+  {
+    "id": "36d2c749-abbb-4295-8fbb-3916e1b4efdf",
+    "headline": "San Jose Chip CEO Pleads Guilty to H-1B Fraud Involving 85 Petitions",
+    "slug": "san-jose-chip-ceo-pleads-guilty-h1b-fraud-85-petitions",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove or substantially shorten the opening summary: it repeats the next paragraph almost verbatim, delaying the article\u2019s account of how the scheme worked.",
+        "Clarify the financial terms of the plea. The article says Patnaik agreed to forfeit $368,742 in PPP proceeds and separately to repay at least $284,748.78 to the SBA; explain whether these are distinct obligations or overlapping amounts, and how the possible $305,000 restitution figure relates to them.",
+        "Tighten attribution around the PPP loan: distinguish what Patnaik admitted in her plea from what prosecutors alleged about the company\u2019s financial condition, rather than stating without qualification that the company \u201cdid not need\u201d the loan. Also correct \u201cU.S. Attorneyy\u201d to \u201cU.S. Attorney.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the U.S. Attorney\u2019s Office for the Northern District of California\u2019s announcement or, if available, its official social post. It would let readers verify the plea, sentencing date and financial terms directly."
+      ]
+    }
+  }
+]

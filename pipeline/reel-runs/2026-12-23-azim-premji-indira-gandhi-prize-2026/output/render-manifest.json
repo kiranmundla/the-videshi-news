@@ -1,0 +1,408 @@
+{
+ "renderer": "reel_renderer_v7.py (Reels v7 rev.2 \u2014 Cards v1 design system on the v6 pipeline; constant composed size, xfade transitions, stage variants; PRODUCTION)",
+ "design_system": "Cards v1 \u2014 Firstpost revised style (serif-led, photo-forward, navy/gold/red)",
+ "stage": {
+  "name": "black",
+  "rgb": [
+   0,
+   0,
+   0
+  ]
+ },
+ "name": "azim-premji-indira-gandhi-prize-2026",
+ "article_slug": "azim-premji-indira-gandhi-prize-2026",
+ "article_id": "f48cf119-658a-4a49-8ece-1aad13f91644",
+ "category": "Nri World",
+ "video": "reel-runs/2026-12-23-azim-premji-indira-gandhi-prize-2026/output/azim-premji-indira-gandhi-prize-2026.mp4",
+ "duration_s": 35.0,
+ "canvas": [
+  1080,
+  1920
+ ],
+ "photo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Azim_H._Premji_World_Economic_Forum_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "local_path": "reel-runs/2026-12-23-azim-premji-indira-gandhi-prize-2026/output/hero.jpg",
+  "width": 3316,
+  "height": 4621,
+  "floor": [
+   1080,
+   600
+  ]
+ },
+ "face": {
+  "method": "yunet (score 0.92)",
+  "has_face": true,
+  "box_source": [
+   1487,
+   671,
+   944,
+   1290
+  ],
+  "box_bg": [
+   340,
+   279,
+   392,
+   536
+  ],
+  "chin_bg": 815,
+  "anchor": [
+   0.593,
+   0.286
+  ]
+ },
+ "composition": {
+  "model": "per-scene Cards v1: full-bleed only when the 9:16 cover-crop needs no upscale, else backdrop at the CONSTANT stage box (the hook's backdrop fit) with per-scene crop regions, else the plain stage; scene joins are xfade crossfades over the global Ken Burns phase",
+  "never_upscale": true,
+  "stage_box": [
+   731,
+   1020
+  ],
+  "text_column": [
+   70,
+   930
+  ]
+ },
+ "grade": {
+  "mode": "native-resolution (no 2x supersample)",
+  "gamma": 1.08,
+  "brightness": 1.08,
+  "contrast": 1.1,
+  "saturation": 1.18,
+  "unsharp": [
+   2.0,
+   55,
+   3
+  ],
+  "warmth": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "gradient": {
+  "color": [
+   5,
+   9,
+   18
+  ],
+  "t0": 0.25,
+  "exp": 1.35,
+  "amax": 165,
+  "top_scrim": {
+   "h": 320,
+   "amax": 128
+  }
+ },
+ "safe_zone": {
+  "x": [
+   70,
+   930
+  ],
+  "y": [
+   140,
+   1580
+  ]
+ },
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "duration": 4.0,
+   "zone_top": 865,
+   "zone_h": 715,
+   "scale": 1.0,
+   "content_h": 363,
+   "block_top": 1217,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1217,
+    930,
+    1580
+   ],
+   "texts": [
+    "Nri World",
+    "PREMJI WINS 2026 INDIRA GANDHI PRIZE"
+   ],
+   "v7": {
+    "image_source": "hero",
+    "track": "full-bleed",
+    "render_scale": 0.415,
+    "photo_px": [
+     3316,
+     4621
+    ],
+    "region": "wide",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.41549448171391473,
+     "window": [
+      668,
+      0,
+      3267,
+      4621
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "news": {
+   "start": 4.0,
+   "duration": 6.0,
+   "zone_top": 1336,
+   "zone_h": 244,
+   "scale": 0.675,
+   "content_h": 225,
+   "block_top": 1355,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1355,
+    930,
+    1580
+   ],
+   "texts": [
+    "What Happened",
+    "Azim Premji, founder chairman of Wipro, has been named the recipient of the Indira Gandhi Prize for Peace, Disarmament and Development for 2026."
+   ],
+   "v7": {
+    "image_source": "extra:azim-premji-world-economic-forum-annual-meet",
+    "track": "full-bleed",
+    "render_scale": 0.773,
+    "photo_px": [
+     1904,
+     2484
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7729468599033816,
+     "window": [
+      175,
+      0,
+      1572,
+      2484
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Azim Premji , chairman of Wipro, India, at the Annual Meeting 2009 of the World Economic Forum in Davos, Switzerland, January 31, 2009.",
+     "route": "identity \u2014 Wikidata P18 (Q380152)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Azim_Premji_-_World_Economic_Forum_Annual_Meeting_Davos_2009_(crop).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Azim_Premji_-_World_Economic_Forum_Annual_Meeting_Davos_2009_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 2.0",
+     "artist": "Monikia Flueckiger , World Economic Forum"
+    }
+   }
+  },
+  "hero": {
+   "start": 10.0,
+   "duration": 6.0,
+   "zone_top": 871,
+   "zone_h": 709,
+   "scale": 1.0,
+   "content_h": 432,
+   "block_top": 1148,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1148,
+    930,
+    1580
+   ],
+   "texts": [
+    "BY THE NUMBERS",
+    "Rs 1 crore",
+    "Cash award that comes with the prize, along with a citation"
+   ],
+   "v7": {
+    "image_source": "hero-win:subject",
+    "track": "full-bleed",
+    "render_scale": 0.415,
+    "photo_px": [
+     3316,
+     4621
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.41549448171391473,
+     "window": [
+      668,
+      0,
+      3267,
+      4621
+     ]
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  },
+  "grid": {
+   "start": 16.0,
+   "duration": 7.0,
+   "zone_top": 869,
+   "zone_h": 711,
+   "scale": 1.0,
+   "content_h": 541,
+   "block_top": 1039,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1039,
+    930,
+    1580
+   ],
+   "texts": [
+    "By The Numbers",
+    "2026",
+    "Indira Gandhi Prize for Peace, Disarmament and Development recipient",
+    "2001",
+    "Year he established the Azim Premji Foundation"
+   ],
+   "v7": {
+    "image_source": "extra:azim-h-premji-world-economic-forum-2013",
+    "track": "full-bleed",
+    "render_scale": 0.415,
+    "photo_px": [
+     3316,
+     4621
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.41549448171391473,
+     "window": [
+      668,
+      0,
+      3267,
+      4621
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "DAVOS/SWITZERLAND, 24JAN13 - Azim H. Premji, Chairman, Wipro, India, looks on during the session 'Unconventional Energy- Sustaining Natural Resources' at the Annual Meeting 2013 of the World Economic Forum in Davos, Switzerland, January 24,",
+     "route": "identity \u2014 depicts (P180=Q380152)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Azim_H._Premji_World_Economic_Forum_2013.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Azim_H._Premji_World_Economic_Forum_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 2.0",
+     "artist": "World Economic Forum"
+    }
+   }
+  },
+  "diaspora": {
+   "start": 23.0,
+   "duration": 7.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 432,
+   "block_top": 1148,
+   "block_bottom": 1580,
+   "text_bbox": [
+    70,
+    1148,
+    930,
+    1580
+   ],
+   "texts": [
+    "Why It Matters To You",
+    "He built Wipro from a cooking oil company into a global IT firm",
+    "His foundation works in public education, healthcare and livelihoods"
+   ],
+   "v7": {
+    "image_source": "extra:s3-and-s4-building-sjp2-wipro-sarjapur-offic",
+    "track": "full-bleed",
+    "render_scale": 0.784,
+    "photo_px": [
+     3264,
+     2448
+    ],
+    "region": "subject",
+    "placement": {
+     "mode": "cover",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "scale": 0.7843137254901961,
+     "window": [
+      1041,
+      0,
+      2418,
+      2448
+     ]
+    },
+    "track_note": null,
+    "provenance": {
+     "subject": "Photo from Wipro Sarjapur office",
+     "route": "identity \u2014 Wikidata P18 (Q1364176)",
+     "source_page": "https://commons.wikimedia.org/wiki/File:S3_and_S4_Building_SJP2_Wipro_Sarjapur_office_Photo_182805.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S3_and_S4_Building_SJP2_Wipro_Sarjapur_office_Photo_182805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "license": "CC BY-SA 3.0",
+     "artist": "Rameshng"
+    }
+   }
+  },
+  "payoff": {
+   "start": 30.0,
+   "duration": 5.0,
+   "zone_top": 140,
+   "zone_h": 1440,
+   "scale": 1.0,
+   "content_h": 385,
+   "block_top": 667,
+   "block_bottom": 1052,
+   "text_bbox": [
+    70,
+    667,
+    930,
+    1052
+   ],
+   "texts": [
+    "The Takeaway",
+    "The jury cited his outstanding contribution to ethical enterprise and transformative philanthropy.",
+    "THE VIDESHI \u00b7 thevideshi.com"
+   ],
+   "v7": {
+    "image_source": "stage",
+    "track": "stage",
+    "render_scale": 1.0,
+    "photo_px": null,
+    "region": null,
+    "placement": {
+     "mode": "stage",
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "scale": 1.0
+    },
+    "track_note": null,
+    "provenance": null
+   }
+  }
+ },
+ "music": {
+  "path": "music/upbeat-celebration-fun-viacheslav.mp3",
+  "treatment": "bed: atrim 35s + fades in 0.5s / out 2s (v6 produce recipe)"
+ },
+ "render_seconds": 155.4,
+ "mp4_bytes": 12336132
+}

@@ -1,0 +1,118 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "new-oci-applicants-us-biometrics-in-person-verification-january-2027",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "OCI",
+    "VFS Global",
+    "Embassy of India",
+    "Washington DC",
+    "Consulates General"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'OCI' named 'Cistercians', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Embassy of India' has no Wikidata identity anchor (QID null) \u2014 identity routes unavailable; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Washington DC' named 'Washington, D.C.', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Consulates General' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:VFS Global Mumbai , India 01.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q7906873)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Logo of VFS Global (2019).svg",
+      "route": "identity \u2014 depicts (P180=Q7906873)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:VFS Global Mumbai , India 02.jpg",
+      "route": "identity \u2014 depicts (P180=Q7906873)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:VFS Global New Delhi.jpg",
+      "route": "identity \u2014 depicts (P180=Q7906873)",
+      "verdict": "USED (news)",
+      "reason": "2250x4000, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:VFS Global joint visa application centre at Guanghualu SOHO (20250822155844).jpg",
+      "route": "identity \u2014 depicts (P180=Q7906873)",
+      "verdict": "USED (hero)",
+      "reason": "3997x2665, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "vfs-global-new-delhi",
+      "path": "vfs-global-new-delhi.jpg",
+      "size": [
+        4000,
+        2250
+      ],
+      "role": "establishing",
+      "subject": "VFS Global, New Delhi, India. It is located on Kasturba Gandhi Marg.",
+      "route": "identity \u2014 depicts (P180=Q7906873)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:VFS_Global_New_Delhi.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/VFS_Global_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Ravi Dwivedi",
+      "entity": "VFS Global",
+      "entity_type": "company",
+      "entity_aliases": [
+        "VFS Global",
+        "Visa Facilitation Services Global"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "vfs-global-joint-visa-application-centre-at",
+      "path": "vfs-global-joint-visa-application-centre-at.jpg",
+      "size": [
+        3997,
+        2665
+      ],
+      "role": "establishing",
+      "subject": "Came across.",
+      "route": "identity \u2014 depicts (P180=Q7906873)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:VFS_Global_joint_visa_application_centre_at_Guanghualu_SOHO_(20250822155844).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/VFS_Global_joint_visa_application_centre_at_Guanghualu_SOHO_%2820250822155844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "N509FZ",
+      "entity": "VFS Global",
+      "entity_type": "company",
+      "entity_aliases": [
+        "VFS Global",
+        "Visa Facilitation Services Global"
+      ]
+    }
+  ]
+}

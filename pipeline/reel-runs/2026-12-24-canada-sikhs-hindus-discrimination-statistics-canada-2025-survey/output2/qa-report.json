@@ -1,0 +1,222 @@
+{
+  "qa": "reel_frame_qa.py",
+  "video": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/canada-sikhs-hindus-discrimination-statistics-canada-2025-survey-finished.mp4",
+  "qa_passed": false,
+  "qa_score": 7.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [
+    "edge_overflow:hook",
+    "edge_overflow:hero",
+    "edge_overflow:grid",
+    "edge_overflow:diaspora",
+    "edge_overflow:payoff"
+  ],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 35.0,
+      "audio_streams": 1
+    },
+    "photo": {
+      "pass": true,
+      "measured_dims": [
+        1600,
+        900
+      ],
+      "manifest_dims": [
+        1600,
+        900
+      ],
+      "floor": [
+        1080,
+        600
+      ],
+      "center_sharpness_laplacian_var": 119.4,
+      "url": "https://file.picstocky.com/2026-12-24/fc26875031a6c3058a6c8486ca74366e.jpg"
+    }
+  },
+  "beats": [
+    {
+      "beat": "hook",
+      "t": 2.0,
+      "frame": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/qa/frames/frame-hook.png",
+      "text_px_detected": 33198,
+      "edge": {
+        "pass": false,
+        "offending_px": 1905,
+        "clusters": 7,
+        "largest_cluster": 349
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.5,
+        "bg_luminance": 9.4,
+        "delta": 243.1
+      }
+    },
+    {
+      "beat": "news",
+      "t": 7.0,
+      "frame": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/qa/frames/frame-news.png",
+      "text_px_detected": 36631,
+      "edge": {
+        "pass": true,
+        "offending_px": 167,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.8,
+        "bg_luminance": 11.5,
+        "delta": 241.3
+      }
+    },
+    {
+      "beat": "hero",
+      "t": 13.0,
+      "frame": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/qa/frames/frame-hero.png",
+      "text_px_detected": 26181,
+      "edge": {
+        "pass": false,
+        "offending_px": 2100,
+        "clusters": 6,
+        "largest_cluster": 150
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.0,
+        "bg_luminance": 11.0,
+        "delta": 242.0
+      }
+    },
+    {
+      "beat": "grid",
+      "t": 19.5,
+      "frame": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/qa/frames/frame-grid.png",
+      "text_px_detected": 16091,
+      "edge": {
+        "pass": false,
+        "offending_px": 711,
+        "clusters": 2,
+        "largest_cluster": 285
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 169.4,
+        "bg_luminance": 97.3,
+        "delta": 72.1
+      }
+    },
+    {
+      "beat": "diaspora",
+      "t": 26.5,
+      "frame": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/qa/frames/frame-diaspora.png",
+      "text_px_detected": 5903,
+      "edge": {
+        "pass": false,
+        "offending_px": 2023,
+        "clusters": 9,
+        "largest_cluster": 320
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 169.6,
+        "bg_luminance": 42.6,
+        "delta": 127.0
+      }
+    },
+    {
+      "beat": "payoff",
+      "t": 32.5,
+      "frame": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/qa/frames/frame-payoff.png",
+      "text_px_detected": 52505,
+      "edge": {
+        "pass": false,
+        "offending_px": 2897,
+        "clusters": 10,
+        "largest_cluster": 315
+      },
+      "face": {
+        "pass": true,
+        "method": "no-face",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlap_px": 0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.0,
+        "bg_luminance": 39.1,
+        "delta": 213.9
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "5e88ad94-bb4a-4430-a1dd-f4d98d1b1626",
+    "headline": "Japan's Megabanks Bet Billions on India's Credit Boom With Three Big Stakes",
+    "slug": "japan-megabanks-india-credit-boom-mufg-smbc-mizuho",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the FDI rankings: Japan is described as the third-largest source for April\u2013September but the fifth-largest cumulatively, while the cumulative sentence names only three countries ahead of it. State the period and source for each ranking, and identify the fourth-ranked country.",
+        "Clarify the basis of the deal figures. For Shriram, say whether \u20b9396 billion ($4.3 billion) is the price paid for the 20% stake; for Avendus, specify whether $510 million is the transaction value or the price for the 60% stake. Attribute both figures directly to company filings or named reporting.",
+        "The opening paragraph repeats much of the next paragraph, including the FDI total and the three deals. Condense the opening to the central news and move the detailed deal breakdown into the section below.",
+        "Attribute the key economic figures more precisely: name the Indian government release behind the April\u2013September FDI and credit-growth data, and give the fiscal-quarter dates for the 7.8% and 7.9% GDP figures. This would make the time frame and verification clearer. "
+      ],
+      "embed_opportunities": [
+        "Embed the Indian government\u2019s official FDI release or dashboard for the April\u2013September investment figures, if available, so readers can verify the amount and source-country ranking."
+      ]
+    }
+  },
+  {
+    "id": "b7f02967-ca1e-4d74-b1a5-c6f879e59f98",
+    "headline": "Nvidia H-1B Filings Show Software Engineer Base Pay Up to $431,250",
+    "slug": "nvidia-h1b-filings-software-engineer-pay-431250",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct the description of DOL certification: an LCA certification is not a finding that the employer\u2019s wage is substantively compliant. Explain that employers attest to meeting wage requirements and that certification is distinct from USCIS\u2019s visa decision.",
+        "Define the data period precisely. State the federal fiscal year and the exact start/end dates for each half, and clarify whether the 1,800 figure counts certified LCAs, positions, or applications; readers should not be left to infer that it represents visas or hires.",
+        "Replace \u201cnew fees and logistical hurdles\u201d with the specific policy change, its effective date and who it applies to, citing the relevant official announcement. As written, this vague claim is difficult to assess and may imply it affected the filing period without establishing that.",
+        "Trim the repeated explanation of the salary ranges and what they exclude: the opening and later sections restate the same figures and caveat. Use the space to clarify whether the listed pay bands are annual and how location or job level affects the range."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "22651783-1bc0-4323-95c5-b7d452ef708e",
+    "headline": "Shah Rukh Khan's 'King' Crosses Rs 55 Crore in Advance Bookings Before Release",
+    "slug": "king-advance-bookings-cross-rs-55-crore-shah-rukh-khan",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both say the film opens December 24 and that advance bookings have passed Rs 55 crore. Use one concise lead, then move directly to the breakdown.",
+        "Specify what the Rs 56.70 crore total covers geographically and which five dates are included. The article gives figures for December 24\u201326 but leaves the full booking window unclear, making the headline figure hard to interpret.",
+        "Make the comparison with Jawan and Pathaan more precise: give their comparable opening-day advance-booking figures and the same measurement basis, or attribute the comparison clearly as a trade assessment rather than leaving readers with only \u201cwell behind.\u201d"
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "95c67101-dac2-409a-9eff-efb170cde5b7",
+    "headline": "Nearly 11,000 Indians in Canada's Removal Pipeline as Caseload Nears 50,000",
+    "slug": "canada-removal-pipeline-10883-indians-cbsa",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Repair the visibly corrupted ending: \u201ca month later.ed between categories\u201d appears to contain a cut-off sentence or editing artifact, leaving the final paragraph unclear.",
+        "Tighten the status advice with a direct IRCC source and the key conditions. Applying before expiry can preserve status while an application is processed only in qualifying circumstances; clarify that this is not a blanket rule, and specify that restoration does not itself authorize someone to work or study while waiting.",
+        "Make the \u201c27 months to clear the inventory\u201d estimate auditable: give the monthly removal rate and identify it as a rough calculation, not a CBSA forecast. Also explain how that estimate relates to the separate figures for completed removals and funded removal capacity.",
+        "Attribute the Bill C-12 claim and the travel-document explanation directly to the relevant official source or briefing, and clarify whether CBSA\u2019s stated link is an agency finding or the article\u2019s interpretation of the figures."
+      ],
+      "embed_opportunities": [
+        "If CBSA has published a shareable post or chart for its report to Parliament, embed that official item alongside the inventory figures so readers can inspect the source data."
+      ]
+    }
+  }
+]

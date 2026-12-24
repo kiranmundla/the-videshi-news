@@ -1,0 +1,52 @@
+{
+  "route": "stock \u2014 Pexels topical scenes, per-beat matched (reels only, 2026-11-11)",
+  "story": "canada-sikhs-hindus-discrimination-statistics-canada-2025-survey",
+  "scenes": [
+    {
+      "path": "stock-37899504.jpg",
+      "size": [
+        7533,
+        5022
+      ],
+      "pexels_id": 37899504,
+      "page": "https://www.pexels.com/photo/majestic-view-of-the-taj-mahal-in-agra-37899504/",
+      "photographer": "Mahmut Y\u0131lmaz",
+      "query": "taj mahal india travel",
+      "beat": "grid",
+      "alt": "A serene and captivating perspective of the iconic Taj Mahal in Agra with reflection in pool.",
+      "sha256": "b12de9ebfba5ca5d8b1460307c131b091de2c72ee8046fee4628702760025ded",
+      "license": "Pexels License (free use); credited in the reel footer"
+    },
+    {
+      "path": "stock-32261878.jpg",
+      "size": [
+        6720,
+        4480
+      ],
+      "pexels_id": 32261878,
+      "page": "https://www.pexels.com/photo/taj-mahal-under-clear-skies-agra-india-32261878/",
+      "photographer": "urtimud.89",
+      "query": "taj mahal india travel",
+      "beat": "diaspora",
+      "alt": "A beautiful view of the Taj Mahal with tourists and reflection in Agra, India.",
+      "sha256": "702ce2b1639820e214772b9dc4db700fb147a06b9a95d7be7c901ebd8f1b02b5",
+      "license": "Pexels License (free use); credited in the reel footer"
+    },
+    {
+      "path": "stock-30981181.jpg",
+      "size": [
+        6240,
+        4160
+      ],
+      "pexels_id": 30981181,
+      "page": "https://www.pexels.com/photo/traveler-with-luggage-in-airport-corridor-30981181/",
+      "photographer": "Jake Ryan",
+      "query": "traveler with suitcase airport",
+      "beat": "payoff",
+      "alt": "Person walking with luggage on blue carpeted airport corridor, traveling",
+      "sha256": "b6215af7ebc66a52401e77e8dcc503180df22b7607a0608d9fda254bd5218eb1",
+      "license": "Pexels License (free use); credited in the reel footer"
+    }
+  ],
+  "rejected": []
+}

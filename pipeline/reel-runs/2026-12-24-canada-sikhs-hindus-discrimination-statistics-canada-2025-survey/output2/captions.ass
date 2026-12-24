@@ -1,0 +1,119 @@
+[Script Info]
+Title: The Videshi — reel captions (reel_finishing.py)
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter,58,&H00FFFFFF,&H0043A8D4,&H003A1D0B,&H403A1D0B,1,0,0,0,100,100,0,0,3,16,10,2,60,60,215,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.31,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}NEARLY {\c&H00C9C9C9\fscx100\fscy100}ONE {\c&H00C9C9C9\fscx100\fscy100}IN {\c&H00C9C9C9\fscx100\fscy100}THREE {\c&H00C9C9C9\fscx100\fscy100}SIKHS
+Dialogue: 0,0:00:00.31,0:00:00.62,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}NEARLY {\c&H0043A8D4\fscx112\fscy112}ONE {\c&H00C9C9C9\fscx100\fscy100}IN {\c&H00C9C9C9\fscx100\fscy100}THREE {\c&H00C9C9C9\fscx100\fscy100}SIKHS
+Dialogue: 0,0:00:00.62,0:00:00.92,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}NEARLY {\c&H00FFFFFF\fscx100\fscy100}ONE {\c&H0043A8D4\fscx112\fscy112}IN {\c&H00C9C9C9\fscx100\fscy100}THREE {\c&H00C9C9C9\fscx100\fscy100}SIKHS
+Dialogue: 0,0:00:00.92,0:00:01.23,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}NEARLY {\c&H00FFFFFF\fscx100\fscy100}ONE {\c&H00FFFFFF\fscx100\fscy100}IN {\c&H0043A8D4\fscx112\fscy112}THREE {\c&H00C9C9C9\fscx100\fscy100}SIKHS
+Dialogue: 0,0:00:01.23,0:00:01.54,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}NEARLY {\c&H00FFFFFF\fscx100\fscy100}ONE {\c&H00FFFFFF\fscx100\fscy100}IN {\c&H00FFFFFF\fscx100\fscy100}THREE {\c&H0043A8D4\fscx112\fscy112}SIKHS
+Dialogue: 0,0:00:01.54,0:00:01.85,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}AND {\c&H00C9C9C9\fscx100\fscy100}28% {\c&H00C9C9C9\fscx100\fscy100}OF {\c&H00C9C9C9\fscx100\fscy100}HINDUS
+Dialogue: 0,0:00:01.85,0:00:02.15,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}AND {\c&H0043A8D4\fscx112\fscy112}28% {\c&H00C9C9C9\fscx100\fscy100}OF {\c&H00C9C9C9\fscx100\fscy100}HINDUS
+Dialogue: 0,0:00:02.15,0:00:02.46,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}AND {\c&H00FFFFFF\fscx100\fscy100}28% {\c&H0043A8D4\fscx112\fscy112}OF {\c&H00C9C9C9\fscx100\fscy100}HINDUS
+Dialogue: 0,0:00:02.46,0:00:02.77,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}AND {\c&H00FFFFFF\fscx100\fscy100}28% {\c&H00FFFFFF\fscx100\fscy100}OF {\c&H0043A8D4\fscx112\fscy112}HINDUS
+Dialogue: 0,0:00:02.77,0:00:03.08,Caption,,0,0,0,,{\c&H0043A8D4\fscx95\fscy95}IN {\c&H00C9C9C9\fscx85\fscy85}CANADA {\c&H00C9C9C9\fscx85\fscy85}REPORT {\c&H00C9C9C9\fscx85\fscy85}DISCRIMINATION
+Dialogue: 0,0:00:03.08,0:00:03.38,Caption,,0,0,0,,{\c&H00FFFFFF\fscx85\fscy85}IN {\c&H0043A8D4\fscx95\fscy95}CANADA {\c&H00C9C9C9\fscx85\fscy85}REPORT {\c&H00C9C9C9\fscx85\fscy85}DISCRIMINATION
+Dialogue: 0,0:00:03.38,0:00:03.69,Caption,,0,0,0,,{\c&H00FFFFFF\fscx85\fscy85}IN {\c&H00FFFFFF\fscx85\fscy85}CANADA {\c&H0043A8D4\fscx95\fscy95}REPORT {\c&H00C9C9C9\fscx85\fscy85}DISCRIMINATION
+Dialogue: 0,0:00:03.69,0:00:04.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx85\fscy85}IN {\c&H00FFFFFF\fscx85\fscy85}CANADA {\c&H00FFFFFF\fscx85\fscy85}REPORT {\c&H0043A8D4\fscx95\fscy95}DISCRIMINATION
+Dialogue: 0,0:00:10.00,0:00:10.40,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}31.1% {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}of {\c&H00C9C9C9\fscx100\fscy100}Sikh {\c&H00C9C9C9\fscx100\fscy100}respondents
+Dialogue: 0,0:00:10.40,0:00:10.80,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}31.1% {\c&H0043A8D4\fscx112\fscy112}— {\c&H00C9C9C9\fscx100\fscy100}of {\c&H00C9C9C9\fscx100\fscy100}Sikh {\c&H00C9C9C9\fscx100\fscy100}respondents
+Dialogue: 0,0:00:10.80,0:00:11.20,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}31.1% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H0043A8D4\fscx112\fscy112}of {\c&H00C9C9C9\fscx100\fscy100}Sikh {\c&H00C9C9C9\fscx100\fscy100}respondents
+Dialogue: 0,0:00:11.20,0:00:11.60,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}31.1% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}of {\c&H0043A8D4\fscx112\fscy112}Sikh {\c&H00C9C9C9\fscx100\fscy100}respondents
+Dialogue: 0,0:00:11.60,0:00:12.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}31.1% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}of {\c&H00FFFFFF\fscx100\fscy100}Sikh {\c&H0043A8D4\fscx112\fscy112}respondents
+Dialogue: 0,0:00:12.00,0:00:12.40,Caption,,0,0,0,,{\c&H0043A8D4\fscx87\fscy87}reported {\c&H00C9C9C9\fscx78\fscy78}discrimination {\c&H00C9C9C9\fscx78\fscy78}or {\c&H00C9C9C9\fscx78\fscy78}unfair {\c&H00C9C9C9\fscx78\fscy78}treatment
+Dialogue: 0,0:00:12.40,0:00:12.80,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}reported {\c&H0043A8D4\fscx87\fscy87}discrimination {\c&H00C9C9C9\fscx78\fscy78}or {\c&H00C9C9C9\fscx78\fscy78}unfair {\c&H00C9C9C9\fscx78\fscy78}treatment
+Dialogue: 0,0:00:12.80,0:00:13.20,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}reported {\c&H00FFFFFF\fscx78\fscy78}discrimination {\c&H0043A8D4\fscx87\fscy87}or {\c&H00C9C9C9\fscx78\fscy78}unfair {\c&H00C9C9C9\fscx78\fscy78}treatment
+Dialogue: 0,0:00:13.20,0:00:13.60,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}reported {\c&H00FFFFFF\fscx78\fscy78}discrimination {\c&H00FFFFFF\fscx78\fscy78}or {\c&H0043A8D4\fscx87\fscy87}unfair {\c&H00C9C9C9\fscx78\fscy78}treatment
+Dialogue: 0,0:00:13.60,0:00:14.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}reported {\c&H00FFFFFF\fscx78\fscy78}discrimination {\c&H00FFFFFF\fscx78\fscy78}or {\c&H00FFFFFF\fscx78\fscy78}unfair {\c&H0043A8D4\fscx87\fscy87}treatment
+Dialogue: 0,0:00:14.00,0:00:14.40,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}in {\c&H00C9C9C9\fscx100\fscy100}the {\c&H00C9C9C9\fscx100\fscy100}previous {\c&H00C9C9C9\fscx100\fscy100}12 {\c&H00C9C9C9\fscx100\fscy100}months
+Dialogue: 0,0:00:14.40,0:00:14.80,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}in {\c&H0043A8D4\fscx112\fscy112}the {\c&H00C9C9C9\fscx100\fscy100}previous {\c&H00C9C9C9\fscx100\fscy100}12 {\c&H00C9C9C9\fscx100\fscy100}months
+Dialogue: 0,0:00:14.80,0:00:15.20,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}in {\c&H00FFFFFF\fscx100\fscy100}the {\c&H0043A8D4\fscx112\fscy112}previous {\c&H00C9C9C9\fscx100\fscy100}12 {\c&H00C9C9C9\fscx100\fscy100}months
+Dialogue: 0,0:00:15.20,0:00:15.60,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}in {\c&H00FFFFFF\fscx100\fscy100}the {\c&H00FFFFFF\fscx100\fscy100}previous {\c&H0043A8D4\fscx112\fscy112}12 {\c&H00C9C9C9\fscx100\fscy100}months
+Dialogue: 0,0:00:15.60,0:00:16.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}in {\c&H00FFFFFF\fscx100\fscy100}the {\c&H00FFFFFF\fscx100\fscy100}previous {\c&H00FFFFFF\fscx100\fscy100}12 {\c&H0043A8D4\fscx112\fscy112}months
+Dialogue: 0,0:00:16.00,0:00:16.18,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}28.0% {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}of {\c&H00C9C9C9\fscx100\fscy100}Hindu {\c&H00C9C9C9\fscx100\fscy100}respondents
+Dialogue: 0,0:00:16.18,0:00:16.37,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}28.0% {\c&H0043A8D4\fscx112\fscy112}— {\c&H00C9C9C9\fscx100\fscy100}of {\c&H00C9C9C9\fscx100\fscy100}Hindu {\c&H00C9C9C9\fscx100\fscy100}respondents
+Dialogue: 0,0:00:16.37,0:00:16.55,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}28.0% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H0043A8D4\fscx112\fscy112}of {\c&H00C9C9C9\fscx100\fscy100}Hindu {\c&H00C9C9C9\fscx100\fscy100}respondents
+Dialogue: 0,0:00:16.55,0:00:16.74,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}28.0% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}of {\c&H0043A8D4\fscx112\fscy112}Hindu {\c&H00C9C9C9\fscx100\fscy100}respondents
+Dialogue: 0,0:00:16.74,0:00:16.92,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}28.0% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}of {\c&H00FFFFFF\fscx100\fscy100}Hindu {\c&H0043A8D4\fscx112\fscy112}respondents
+Dialogue: 0,0:00:16.92,0:00:17.11,Caption,,0,0,0,,{\c&H0043A8D4\fscx87\fscy87}reported {\c&H00C9C9C9\fscx78\fscy78}discrimination {\c&H00C9C9C9\fscx78\fscy78}or {\c&H00C9C9C9\fscx78\fscy78}unfair {\c&H00C9C9C9\fscx78\fscy78}treatment
+Dialogue: 0,0:00:17.11,0:00:17.29,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}reported {\c&H0043A8D4\fscx87\fscy87}discrimination {\c&H00C9C9C9\fscx78\fscy78}or {\c&H00C9C9C9\fscx78\fscy78}unfair {\c&H00C9C9C9\fscx78\fscy78}treatment
+Dialogue: 0,0:00:17.29,0:00:17.47,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}reported {\c&H00FFFFFF\fscx78\fscy78}discrimination {\c&H0043A8D4\fscx87\fscy87}or {\c&H00C9C9C9\fscx78\fscy78}unfair {\c&H00C9C9C9\fscx78\fscy78}treatment
+Dialogue: 0,0:00:17.47,0:00:17.66,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}reported {\c&H00FFFFFF\fscx78\fscy78}discrimination {\c&H00FFFFFF\fscx78\fscy78}or {\c&H0043A8D4\fscx87\fscy87}unfair {\c&H00C9C9C9\fscx78\fscy78}treatment
+Dialogue: 0,0:00:17.66,0:00:17.84,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}reported {\c&H00FFFFFF\fscx78\fscy78}discrimination {\c&H00FFFFFF\fscx78\fscy78}or {\c&H00FFFFFF\fscx78\fscy78}unfair {\c&H0043A8D4\fscx87\fscy87}treatment
+Dialogue: 0,0:00:17.84,0:00:18.03,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}in {\c&H00C9C9C9\fscx100\fscy100}the {\c&H00C9C9C9\fscx100\fscy100}previous {\c&H00C9C9C9\fscx100\fscy100}12 {\c&H00C9C9C9\fscx100\fscy100}months
+Dialogue: 0,0:00:18.03,0:00:18.21,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}in {\c&H0043A8D4\fscx112\fscy112}the {\c&H00C9C9C9\fscx100\fscy100}previous {\c&H00C9C9C9\fscx100\fscy100}12 {\c&H00C9C9C9\fscx100\fscy100}months
+Dialogue: 0,0:00:18.21,0:00:18.39,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}in {\c&H00FFFFFF\fscx100\fscy100}the {\c&H0043A8D4\fscx112\fscy112}previous {\c&H00C9C9C9\fscx100\fscy100}12 {\c&H00C9C9C9\fscx100\fscy100}months
+Dialogue: 0,0:00:18.39,0:00:18.58,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}in {\c&H00FFFFFF\fscx100\fscy100}the {\c&H00FFFFFF\fscx100\fscy100}previous {\c&H0043A8D4\fscx112\fscy112}12 {\c&H00C9C9C9\fscx100\fscy100}months
+Dialogue: 0,0:00:18.58,0:00:18.76,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}in {\c&H00FFFFFF\fscx100\fscy100}the {\c&H00FFFFFF\fscx100\fscy100}previous {\c&H00FFFFFF\fscx100\fscy100}12 {\c&H0043A8D4\fscx112\fscy112}months
+Dialogue: 0,0:00:18.76,0:00:18.95,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}18.9% {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}Canadians {\c&H00C9C9C9\fscx100\fscy100}aged
+Dialogue: 0,0:00:18.95,0:00:19.13,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}18.9% {\c&H0043A8D4\fscx112\fscy112}— {\c&H00C9C9C9\fscx100\fscy100}Canadians {\c&H00C9C9C9\fscx100\fscy100}aged
+Dialogue: 0,0:00:19.13,0:00:19.32,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}18.9% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H0043A8D4\fscx112\fscy112}Canadians {\c&H00C9C9C9\fscx100\fscy100}aged
+Dialogue: 0,0:00:19.32,0:00:19.50,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}18.9% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}Canadians {\c&H0043A8D4\fscx112\fscy112}aged
+Dialogue: 0,0:00:19.50,0:00:19.68,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}15 {\c&H00C9C9C9\fscx100\fscy100}and {\c&H00C9C9C9\fscx100\fscy100}older {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:19.68,0:00:19.87,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}15 {\c&H0043A8D4\fscx112\fscy112}and {\c&H00C9C9C9\fscx100\fscy100}older {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:19.87,0:00:20.05,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}15 {\c&H00FFFFFF\fscx100\fscy100}and {\c&H0043A8D4\fscx112\fscy112}older {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:20.05,0:00:20.24,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}15 {\c&H00FFFFFF\fscx100\fscy100}and {\c&H00FFFFFF\fscx100\fscy100}older {\c&H0043A8D4\fscx112\fscy112}—
+Dialogue: 0,0:00:20.24,0:00:20.42,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}the {\c&H00C9C9C9\fscx100\fscy100}overall {\c&H00C9C9C9\fscx100\fscy100}rate
+Dialogue: 0,0:00:20.42,0:00:20.60,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}the {\c&H0043A8D4\fscx112\fscy112}overall {\c&H00C9C9C9\fscx100\fscy100}rate
+Dialogue: 0,0:00:20.60,0:00:20.79,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}the {\c&H00FFFFFF\fscx100\fscy100}overall {\c&H0043A8D4\fscx112\fscy112}rate
+Dialogue: 0,0:00:20.79,0:00:20.97,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}11.8% {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}of {\c&H00C9C9C9\fscx100\fscy100}Sikhs
+Dialogue: 0,0:00:20.97,0:00:21.16,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}11.8% {\c&H0043A8D4\fscx112\fscy112}— {\c&H00C9C9C9\fscx100\fscy100}of {\c&H00C9C9C9\fscx100\fscy100}Sikhs
+Dialogue: 0,0:00:21.16,0:00:21.34,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}11.8% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H0043A8D4\fscx112\fscy112}of {\c&H00C9C9C9\fscx100\fscy100}Sikhs
+Dialogue: 0,0:00:21.34,0:00:21.53,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}11.8% {\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}of {\c&H0043A8D4\fscx112\fscy112}Sikhs
+Dialogue: 0,0:00:21.53,0:00:21.71,Caption,,0,0,0,,{\c&H0043A8D4\fscx103\fscy103}reported {\c&H00C9C9C9\fscx92\fscy92}discrimination {\c&H00C9C9C9\fscx92\fscy92}because {\c&H00C9C9C9\fscx92\fscy92}of
+Dialogue: 0,0:00:21.71,0:00:21.89,Caption,,0,0,0,,{\c&H00FFFFFF\fscx92\fscy92}reported {\c&H0043A8D4\fscx103\fscy103}discrimination {\c&H00C9C9C9\fscx92\fscy92}because {\c&H00C9C9C9\fscx92\fscy92}of
+Dialogue: 0,0:00:21.89,0:00:22.08,Caption,,0,0,0,,{\c&H00FFFFFF\fscx92\fscy92}reported {\c&H00FFFFFF\fscx92\fscy92}discrimination {\c&H0043A8D4\fscx103\fscy103}because {\c&H00C9C9C9\fscx92\fscy92}of
+Dialogue: 0,0:00:22.08,0:00:22.26,Caption,,0,0,0,,{\c&H00FFFFFF\fscx92\fscy92}reported {\c&H00FFFFFF\fscx92\fscy92}discrimination {\c&H00FFFFFF\fscx92\fscy92}because {\c&H0043A8D4\fscx103\fscy103}of
+Dialogue: 0,0:00:22.26,0:00:22.45,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}their {\c&H00C9C9C9\fscx100\fscy100}religion; {\c&H00C9C9C9\fscx100\fscy100}Hindus {\c&H00C9C9C9\fscx100\fscy100}7.3%
+Dialogue: 0,0:00:22.45,0:00:22.63,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}their {\c&H0043A8D4\fscx112\fscy112}religion; {\c&H00C9C9C9\fscx100\fscy100}Hindus {\c&H00C9C9C9\fscx100\fscy100}7.3%
+Dialogue: 0,0:00:22.63,0:00:22.82,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}their {\c&H00FFFFFF\fscx100\fscy100}religion; {\c&H0043A8D4\fscx112\fscy112}Hindus {\c&H00C9C9C9\fscx100\fscy100}7.3%
+Dialogue: 0,0:00:22.82,0:00:23.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}their {\c&H00FFFFFF\fscx100\fscy100}religion; {\c&H00FFFFFF\fscx100\fscy100}Hindus {\c&H0043A8D4\fscx112\fscy112}7.3%
+Dialogue: 0,0:00:23.00,0:00:23.29,Caption,,0,0,0,,{\c&H0043A8D4\fscx87\fscy87}Police-reported {\c&H00C9C9C9\fscx78\fscy78}hate {\c&H00C9C9C9\fscx78\fscy78}crimes {\c&H00C9C9C9\fscx78\fscy78}motivated {\c&H00C9C9C9\fscx78\fscy78}by
+Dialogue: 0,0:00:23.29,0:00:23.58,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}Police-reported {\c&H0043A8D4\fscx87\fscy87}hate {\c&H00C9C9C9\fscx78\fscy78}crimes {\c&H00C9C9C9\fscx78\fscy78}motivated {\c&H00C9C9C9\fscx78\fscy78}by
+Dialogue: 0,0:00:23.58,0:00:23.88,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}Police-reported {\c&H00FFFFFF\fscx78\fscy78}hate {\c&H0043A8D4\fscx87\fscy87}crimes {\c&H00C9C9C9\fscx78\fscy78}motivated {\c&H00C9C9C9\fscx78\fscy78}by
+Dialogue: 0,0:00:23.88,0:00:24.17,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}Police-reported {\c&H00FFFFFF\fscx78\fscy78}hate {\c&H00FFFFFF\fscx78\fscy78}crimes {\c&H0043A8D4\fscx87\fscy87}motivated {\c&H00C9C9C9\fscx78\fscy78}by
+Dialogue: 0,0:00:24.17,0:00:24.46,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}Police-reported {\c&H00FFFFFF\fscx78\fscy78}hate {\c&H00FFFFFF\fscx78\fscy78}crimes {\c&H00FFFFFF\fscx78\fscy78}motivated {\c&H0043A8D4\fscx87\fscy87}by
+Dialogue: 0,0:00:24.46,0:00:24.75,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}religion {\c&H00C9C9C9\fscx100\fscy100}rose {\c&H00C9C9C9\fscx100\fscy100}from {\c&H00C9C9C9\fscx100\fscy100}613 {\c&H00C9C9C9\fscx100\fscy100}in
+Dialogue: 0,0:00:24.75,0:00:25.04,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}religion {\c&H0043A8D4\fscx112\fscy112}rose {\c&H00C9C9C9\fscx100\fscy100}from {\c&H00C9C9C9\fscx100\fscy100}613 {\c&H00C9C9C9\fscx100\fscy100}in
+Dialogue: 0,0:00:25.04,0:00:25.33,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}religion {\c&H00FFFFFF\fscx100\fscy100}rose {\c&H0043A8D4\fscx112\fscy112}from {\c&H00C9C9C9\fscx100\fscy100}613 {\c&H00C9C9C9\fscx100\fscy100}in
+Dialogue: 0,0:00:25.33,0:00:25.62,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}religion {\c&H00FFFFFF\fscx100\fscy100}rose {\c&H00FFFFFF\fscx100\fscy100}from {\c&H0043A8D4\fscx112\fscy112}613 {\c&H00C9C9C9\fscx100\fscy100}in
+Dialogue: 0,0:00:25.62,0:00:25.92,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}religion {\c&H00FFFFFF\fscx100\fscy100}rose {\c&H00FFFFFF\fscx100\fscy100}from {\c&H00FFFFFF\fscx100\fscy100}613 {\c&H0043A8D4\fscx112\fscy112}in
+Dialogue: 0,0:00:25.92,0:00:26.21,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}2019 {\c&H00C9C9C9\fscx100\fscy100}to {\c&H00C9C9C9\fscx100\fscy100}1,115 {\c&H00C9C9C9\fscx100\fscy100}in {\c&H00C9C9C9\fscx100\fscy100}2025
+Dialogue: 0,0:00:26.21,0:00:26.50,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}2019 {\c&H0043A8D4\fscx112\fscy112}to {\c&H00C9C9C9\fscx100\fscy100}1,115 {\c&H00C9C9C9\fscx100\fscy100}in {\c&H00C9C9C9\fscx100\fscy100}2025
+Dialogue: 0,0:00:26.50,0:00:26.79,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}2019 {\c&H00FFFFFF\fscx100\fscy100}to {\c&H0043A8D4\fscx112\fscy112}1,115 {\c&H00C9C9C9\fscx100\fscy100}in {\c&H00C9C9C9\fscx100\fscy100}2025
+Dialogue: 0,0:00:26.79,0:00:27.08,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}2019 {\c&H00FFFFFF\fscx100\fscy100}to {\c&H00FFFFFF\fscx100\fscy100}1,115 {\c&H0043A8D4\fscx112\fscy112}in {\c&H00C9C9C9\fscx100\fscy100}2025
+Dialogue: 0,0:00:27.08,0:00:27.38,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}2019 {\c&H00FFFFFF\fscx100\fscy100}to {\c&H00FFFFFF\fscx100\fscy100}1,115 {\c&H00FFFFFF\fscx100\fscy100}in {\c&H0043A8D4\fscx112\fscy112}2025
+Dialogue: 0,0:00:27.38,0:00:27.67,Caption,,0,0,0,,{\c&H0043A8D4\fscx92\fscy92}Jewish {\c&H00C9C9C9\fscx83\fscy83}Canadians {\c&H00C9C9C9\fscx83\fscy83}reported {\c&H00C9C9C9\fscx83\fscy83}the {\c&H00C9C9C9\fscx83\fscy83}highest
+Dialogue: 0,0:00:27.67,0:00:27.96,Caption,,0,0,0,,{\c&H00FFFFFF\fscx83\fscy83}Jewish {\c&H0043A8D4\fscx92\fscy92}Canadians {\c&H00C9C9C9\fscx83\fscy83}reported {\c&H00C9C9C9\fscx83\fscy83}the {\c&H00C9C9C9\fscx83\fscy83}highest
+Dialogue: 0,0:00:27.96,0:00:28.25,Caption,,0,0,0,,{\c&H00FFFFFF\fscx83\fscy83}Jewish {\c&H00FFFFFF\fscx83\fscy83}Canadians {\c&H0043A8D4\fscx92\fscy92}reported {\c&H00C9C9C9\fscx83\fscy83}the {\c&H00C9C9C9\fscx83\fscy83}highest
+Dialogue: 0,0:00:28.25,0:00:28.54,Caption,,0,0,0,,{\c&H00FFFFFF\fscx83\fscy83}Jewish {\c&H00FFFFFF\fscx83\fscy83}Canadians {\c&H00FFFFFF\fscx83\fscy83}reported {\c&H0043A8D4\fscx92\fscy92}the {\c&H00C9C9C9\fscx83\fscy83}highest
+Dialogue: 0,0:00:28.54,0:00:28.83,Caption,,0,0,0,,{\c&H00FFFFFF\fscx83\fscy83}Jewish {\c&H00FFFFFF\fscx83\fscy83}Canadians {\c&H00FFFFFF\fscx83\fscy83}reported {\c&H00FFFFFF\fscx83\fscy83}the {\c&H0043A8D4\fscx92\fscy92}highest
+Dialogue: 0,0:00:28.83,0:00:29.12,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}religion-based {\c&H00C9C9C9\fscx100\fscy100}rate, {\c&H00C9C9C9\fscx100\fscy100}at {\c&H00C9C9C9\fscx100\fscy100}35.6%
+Dialogue: 0,0:00:29.12,0:00:29.42,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}religion-based {\c&H0043A8D4\fscx112\fscy112}rate, {\c&H00C9C9C9\fscx100\fscy100}at {\c&H00C9C9C9\fscx100\fscy100}35.6%
+Dialogue: 0,0:00:29.42,0:00:29.71,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}religion-based {\c&H00FFFFFF\fscx100\fscy100}rate, {\c&H0043A8D4\fscx112\fscy112}at {\c&H00C9C9C9\fscx100\fscy100}35.6%
+Dialogue: 0,0:00:29.71,0:00:30.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}religion-based {\c&H00FFFFFF\fscx100\fscy100}rate, {\c&H00FFFFFF\fscx100\fscy100}at {\c&H0043A8D4\fscx112\fscy112}35.6%
+Dialogue: 0,0:00:30.00,0:00:30.33,Caption,,0,0,0,,{\c&H0043A8D4\fscx87\fscy87}These {\c&H00C9C9C9\fscx78\fscy78}are {\c&H00C9C9C9\fscx78\fscy78}self-reported {\c&H00C9C9C9\fscx78\fscy78}experiences, {\c&H00C9C9C9\fscx78\fscy78}including
+Dialogue: 0,0:00:30.33,0:00:30.67,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}These {\c&H0043A8D4\fscx87\fscy87}are {\c&H00C9C9C9\fscx78\fscy78}self-reported {\c&H00C9C9C9\fscx78\fscy78}experiences, {\c&H00C9C9C9\fscx78\fscy78}including
+Dialogue: 0,0:00:30.67,0:00:31.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}These {\c&H00FFFFFF\fscx78\fscy78}are {\c&H0043A8D4\fscx87\fscy87}self-reported {\c&H00C9C9C9\fscx78\fscy78}experiences, {\c&H00C9C9C9\fscx78\fscy78}including
+Dialogue: 0,0:00:31.00,0:00:31.33,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}These {\c&H00FFFFFF\fscx78\fscy78}are {\c&H00FFFFFF\fscx78\fscy78}self-reported {\c&H0043A8D4\fscx87\fscy87}experiences, {\c&H00C9C9C9\fscx78\fscy78}including
+Dialogue: 0,0:00:31.33,0:00:31.67,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}These {\c&H00FFFFFF\fscx78\fscy78}are {\c&H00FFFFFF\fscx78\fscy78}self-reported {\c&H00FFFFFF\fscx78\fscy78}experiences, {\c&H0043A8D4\fscx87\fscy87}including
+Dialogue: 0,0:00:31.67,0:00:32.00,Caption,,0,0,0,,{\c&H0043A8D4\fscx100\fscy100}incidents {\c&H00C9C9C9\fscx90\fscy90}not {\c&H00C9C9C9\fscx90\fscy90}reported {\c&H00C9C9C9\fscx90\fscy90}to {\c&H00C9C9C9\fscx90\fscy90}authorities
+Dialogue: 0,0:00:32.00,0:00:32.33,Caption,,0,0,0,,{\c&H00FFFFFF\fscx90\fscy90}incidents {\c&H0043A8D4\fscx100\fscy100}not {\c&H00C9C9C9\fscx90\fscy90}reported {\c&H00C9C9C9\fscx90\fscy90}to {\c&H00C9C9C9\fscx90\fscy90}authorities
+Dialogue: 0,0:00:32.33,0:00:32.67,Caption,,0,0,0,,{\c&H00FFFFFF\fscx90\fscy90}incidents {\c&H00FFFFFF\fscx90\fscy90}not {\c&H0043A8D4\fscx100\fscy100}reported {\c&H00C9C9C9\fscx90\fscy90}to {\c&H00C9C9C9\fscx90\fscy90}authorities
+Dialogue: 0,0:00:32.67,0:00:33.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx90\fscy90}incidents {\c&H00FFFFFF\fscx90\fscy90}not {\c&H00FFFFFF\fscx90\fscy90}reported {\c&H0043A8D4\fscx100\fscy100}to {\c&H00C9C9C9\fscx90\fscy90}authorities
+Dialogue: 0,0:00:33.00,0:00:33.33,Caption,,0,0,0,,{\c&H00FFFFFF\fscx90\fscy90}incidents {\c&H00FFFFFF\fscx90\fscy90}not {\c&H00FFFFFF\fscx90\fscy90}reported {\c&H00FFFFFF\fscx90\fscy90}to {\c&H0043A8D4\fscx100\fscy100}authorities
+Dialogue: 0,0:00:33.33,0:00:33.67,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}— {\c&H00C9C9C9\fscx100\fscy100}not {\c&H00C9C9C9\fscx100\fscy100}police {\c&H00C9C9C9\fscx100\fscy100}hate-crime {\c&H00C9C9C9\fscx100\fscy100}counts.
+Dialogue: 0,0:00:33.67,0:00:34.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}— {\c&H0043A8D4\fscx112\fscy112}not {\c&H00C9C9C9\fscx100\fscy100}police {\c&H00C9C9C9\fscx100\fscy100}hate-crime {\c&H00C9C9C9\fscx100\fscy100}counts.
+Dialogue: 0,0:00:34.00,0:00:34.33,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}not {\c&H0043A8D4\fscx112\fscy112}police {\c&H00C9C9C9\fscx100\fscy100}hate-crime {\c&H00C9C9C9\fscx100\fscy100}counts.
+Dialogue: 0,0:00:34.33,0:00:34.67,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}not {\c&H00FFFFFF\fscx100\fscy100}police {\c&H0043A8D4\fscx112\fscy112}hate-crime {\c&H00C9C9C9\fscx100\fscy100}counts.
+Dialogue: 0,0:00:34.67,0:00:35.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}— {\c&H00FFFFFF\fscx100\fscy100}not {\c&H00FFFFFF\fscx100\fscy100}police {\c&H00FFFFFF\fscx100\fscy100}hate-crime {\c&H0043A8D4\fscx112\fscy112}counts.

@@ -1,11 +1,11 @@
 {
   "counts": {
-    "channel_videos": 302,
-    "db_rows": 235,
-    "db_rows_with_yt_id": 205,
+    "channel_videos": 303,
+    "db_rows": 236,
+    "db_rows_with_yt_id": 206,
     "legacy_log_entries": 205,
-    "publish_log_entries": 117,
-    "in_sync": 184,
+    "publish_log_entries": 118,
+    "in_sync": 185,
     "unknown_legacy_logged": 101,
     "unknown_no_record": 17,
     "ghost_db_rows": 16,
@@ -1301,6 +1301,13 @@
       "privacy": "public",
       "video_id": "QsVU661Mpqo",
       "record": "prebuilt_reels:01afc2a3-c2c7-42a9-ae81-708272a218cc"
+    },
+    {
+      "title": "Rukh Khan's 'King' Crosses Rs 55 Crore in Advance Bookings Before Release #Shorts #Entertainment",
+      "published_at": "2026-12-23T23:15:26Z",
+      "privacy": "public",
+      "video_id": "45sinV5Ayjg",
+      "record": "prebuilt_reels:7bc9ee5c-be0e-44f2-ae05-bd417745f353"
     }
   ],
   "unknown_legacy_logged": [
@@ -4310,5 +4317,5 @@
     }
   ],
   "phase2_uploads_now_public": [],
-  "generated_at": "2026-12-23T05:17:15+00:00"
+  "generated_at": "2026-12-23T23:15:51+00:00"
 }

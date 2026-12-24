@@ -1,0 +1,313 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "petroleum-excise-collections-3-33-lakh-crore-fy26",
+  "verdict": "fail",
+  "held_claims": [
+    "hook_line"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "FUEL TAX UP 14% AS CRUDE FELL",
+      "numbers": [
+        14.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Claim lacks specific details about crude price drop.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "unsupported"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "news_summary",
+      "text": "The Centre's net excise collections from petroleum products rose 14 per cent to Rs 3.33 lakh crore in 2025-26, from Rs 2.92 lakh crore the year before, according to data tabled in Parliament, even as the average price of India's crude basket fell nearly 10 per cent to $70.99 a barrel.",
+      "numbers": [
+        2.92,
+        3.33,
+        10.0,
+        14.0,
+        26.0,
+        70.99,
+        2025.0,
+        292000.0,
+        333000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2025
+        ]
+      },
+      "llm_reason": "All facts are present in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "Rs 3.33L Cr",
+      "numbers": [
+        3.33
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Matches the reported net excise collections.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Centre's net petroleum excise collections in 2025-26, per data tabled in Parliament",
+      "numbers": [
+        26.0,
+        2025.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2025
+        ]
+      },
+      "llm_reason": "Accurate attribution to parliamentary data.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "14%",
+      "numbers": [
+        14.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Correct percentage increase in excise collections.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Rise in petroleum excise collections in 2025-26, from Rs 2.92 lakh crore",
+      "numbers": [
+        2.92,
+        26.0,
+        2025.0,
+        292000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2025
+        ]
+      },
+      "llm_reason": "Accurate description of the rise in collections.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "$70.99",
+      "numbers": [
+        70.99
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Correct average price of crude in 2025-26.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Average price of India's crude basket in 2025-26, down from $78.56 a barrel",
+      "numbers": [
+        26.0,
+        78.56,
+        2025.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2025
+        ]
+      },
+      "llm_reason": "Accurate comparison of crude prices.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "Rs 11.90",
+      "numbers": [
+        11.9
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Correct current central levy on unbranded petrol.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Central levy per litre on unbranded petrol; unbranded diesel is Rs 7.80",
+      "numbers": [
+        7.8
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Accurate details on petrol and diesel levies.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The current central levy is Rs 11.90 a litre on unbranded petrol and Rs 7.80 a litre on unbranded diesel",
+      "numbers": [
+        7.8,
+        11.9
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Directly supported by the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Central excise duty on petrol and diesel was cut by Rs 10 a litre from March 26, 2026",
+      "numbers": [
+        10.0,
+        26.0,
+        2026.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026
+        ]
+      },
+      "llm_reason": "Accurate date and amount of duty cut.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The figures do not change today's pump price: they show how much fuel tax the Centre collected, and duty was cut by Rs 10 a litre from March 26, 2026.",
+      "numbers": [
+        10.0,
+        26.0,
+        2026.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026
+        ]
+      },
+      "llm_reason": "Supported by the article's context.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "petroleum excise duty",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Indian crude basket",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Parliament",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "petrol",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "diesel",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000734,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

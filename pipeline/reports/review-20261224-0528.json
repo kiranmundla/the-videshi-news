@@ -1,0 +1,86 @@
+[
+  {
+    "id": "a162d440-a55e-40c3-a12a-19ff8cd9ff91",
+    "headline": "Nearly One in Three Sikhs and 28% of Hindus in Canada Report Discrimination, Off",
+    "slug": "canada-sikhs-hindus-discrimination-statistics-canada-2025-survey",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Statistics Canada's 2025 survey found 31.1% of Sikhs and 28.0% of Hindus in Cana\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated opening: the first two sentences duplicate the next paragraph\u2019s key figures and release date. Use one concise lead, then move directly into the distinction between discrimination on any ground and religion-based discrimination.",
+        "Make the headline\u2019s scope explicit: the 31.1% and 28.0% figures cover discrimination on any ground, not only religious discrimination. For example: \u201cCanada Survey: 31.1% of Sikhs, 28% of Hindus Report Discrimination on Any Ground.\u201d",
+        "Link directly to the Statistics Canada release and the relevant data table, and include group sample sizes or uncertainty information if the agency provides them. That would help readers judge how precise the subgroup estimates are; the current attribution to a separate outlet is not a substitute for the primary source."
+      ],
+      "embed_opportunities": [
+        "Embed the Statistics Canada release or its chart/table showing discrimination by religious affiliation, with a clear label distinguishing \u201cany ground\u201d from \u201cbecause of religion.\u201d"
+      ]
+    }
+  },
+  {
+    "id": "a7359243-31bc-433b-bb53-96f3dcb6776a",
+    "headline": "Richmond Tenth Grader Wins Congressional App Challenge With AI Volunteer Platfor",
+    "slug": "aarush-kamat-kindred-congressional-app-challenge-virginia",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph already gives the winner, app and competition, and the next paragraph restates those facts almost verbatim.",
+        "Repair and make the attribution precise: \u201cCongresswoman Jennifer McClellan announced .\u201d is incomplete, and \u201caccording to IANS .\u201d has stray spacing. Link McClellan\u2019s announcement and the Congressional App Challenge\u2019s official results so readers can verify the win and the app details.",
+        "Clarify the timeline by giving the year for the April 12\u201314 House of Code event and confirming that these are the 2027 dates. The article calls this the 2026 challenge but currently says only \u201cnext year,\u201d which can become ambiguous when republished or updated."
+      ],
+      "embed_opportunities": [
+        "If available, embed Jennifer McClellan\u2019s official post announcing Kamat\u2019s win; it would provide a direct source for the result and her description of Kindred."
+      ]
+    }
+  },
+  {
+    "id": "31d893c5-d29d-4941-a686-44ac0796a9c4",
+    "headline": "India Airport Cargo Set to Grow 11.7% in 2026 as Freight Shifts From Sea to Air,",
+    "slug": "india-airport-cargo-growth-11-7-percent-2026-icra-west-asia",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph restate the 4.3-million-tonne forecast and the sea-to-air explanation. Use one concise lead, then move directly to the international/domestic breakdown.",
+        "Attribute the figures more precisely. The article relies on Mint\u2019s account of Icra estimates; identify the report or outlook, its publication date and the forecast period, and link to the original Icra material if available. This would let readers verify the estimates and distinguish Icra\u2019s claims from Mint\u2019s reporting.",
+        "Soften the headline\u2019s causal wording. The body says Icra attributes some diversion to maritime risks and notes it could reverse; \u201cas freight shifts from sea to air\u201d can sound broader or more established than that. Make clear that the forecast is an estimate and that the diversion concerns some time-sensitive cargo.",
+        "Clarify the comparison behind \u201cfastest pace in two years\u201d: state which prior years or growth rates support that description, and ensure the 2026 forecast is clearly distinguished from reported historical cargo volumes."
+      ],
+      "embed_opportunities": [
+        "If Icra has published a public post or chart for this forecast, embed that specific source material\u2014ideally one showing the 2026 total and the international/domestic split. Avoid an unsourced social post."
+      ]
+    }
+  },
+  {
+    "id": "fc0008f6-1309-4dd1-9d3f-3da31ee94bbe",
+    "headline": "Trump Thanks Air India for Buying Boeing, Calls It a Great American Company",
+    "slug": "trump-thanks-air-india-boeing-787-9-mumbai-new-york",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption names venue 'Vancouver International Airport' not supported by the image file name (Air_India_777.jpg\u2026) \u2014 verify the venue or reword",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Air India's Mumbai-New York flights currently use the Boeing 777-300ER and move \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs restate that Trump thanked Air India, and the quote appears again as a standalone pull quote. Use the space to clarify what is new about Trump\u2019s post versus Air India\u2019s December 23 announcement.",
+        "Tighten attribution around the aircraft and schedule details. Link or cite Air India\u2019s December 23 announcement directly, and identify the date of Trump\u2019s Truth Social post; the current \u201caccording to ANI\u201d and \u201ccarried by ANI via NewKerala\u201d wording makes it unclear which source supports which claims.",
+        "Replace the Vancouver 777 photo or its caption with a relevant image of the new 787-9 or a clear route graphic. The current caption points to an aircraft at an unrelated airport and does not help readers understand the Mumbai\u2013New York change.",
+        "Make the booking advice more precise: tell readers to verify the aircraft and cabin shown for their specific flight with Air India, since aircraft assignments can change; avoid implying that a seat in Premium Economy is guaranteed merely because the cabin is scheduled on the route."
+      ],
+      "embed_opportunities": [
+        "Embed Trump\u2019s original Truth Social post thanking Air India, so readers can see the statement and its context directly."
+      ]
+    }
+  }
+]

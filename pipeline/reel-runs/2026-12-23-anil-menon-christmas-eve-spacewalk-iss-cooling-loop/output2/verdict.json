@@ -1,0 +1,53 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+  "name": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+  "script": "reel-runs/2026-12-23-anil-menon-christmas-eve-spacewalk-iss-cooling-loop/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000682
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-23-anil-menon-christmas-eve-spacewalk-iss-cooling-loop/output2/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "airman-spotlight-maj-dr-anil-menon-2",
+      "hero": "dramatic-views-of-hurricane-florence-from-th",
+      "diaspora": "2021-astronaut-candidates-reporting-for-duty"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Anil Menon, Joshua Kutryk) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 4,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "extra:airman-spotlight-maj-dr-anil-menon-2",
+      "extra:dramatic-views-of-hurricane-florence-from-th"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Anil Menon",
+      "Joshua Kutryk"
+    ],
+    "reason": "v8 distinct-image hold: 4 distinct usable images for 6 scenes",
+    "qa_score": 8.0,
+    "qa_passed": false,
+    "result": "v7 fallback QA 8.0 < 10.0 \u2014 hold stands"
+  },
+  "detail": "only 4 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

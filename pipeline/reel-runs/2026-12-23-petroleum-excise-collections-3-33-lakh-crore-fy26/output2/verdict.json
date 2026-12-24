@@ -1,0 +1,19 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "petroleum-excise-collections-3-33-lakh-crore-fy26",
+  "name": "petroleum-excise-collections-3-33-lakh-crore-fy26",
+  "script": "reel-runs/2026-12-23-petroleum-excise-collections-3-33-lakh-crore-fy26/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "hook_line"
+    ],
+    "llm_cost_usd": 0.000734
+  }
+}

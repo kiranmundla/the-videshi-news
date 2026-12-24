@@ -1,0 +1,207 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "canada-sikhs-hindus-discrimination-statistics-canada-2025-survey",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Statistics Canada",
+    "Sikhs",
+    "Hindus",
+    "Survey on Canadians' Safety",
+    "Nearly",
+    "Survey"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: \"Survey on Canadians' Safety\" has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Nearly' named 'Nearly Headless Nick', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Survey' named 'survey study', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:Sikh pilgrim at the Golden Temple (Harmandir Sahib) in Amritsar, India.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q9316)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:A page from the original Pothi (book) of Guru Nanak 05.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:A watercolour painting depicting a headless Baba Deep Singh and fellow Sikh warriors shown fighting the hostile Afghan forces at the Battle of Amritsar (1757), circa 1880's.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "resolution: 750x615 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ardas Fragment 01.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "resolution: 900x414 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Detail of Baba Farid from a Guler painting showing an imaginary meeting of Sufi saints.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "resolution: 644x754 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Detail of a Gurmukhi folio related to Hari Singh Nalwa.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "resolution: 282x103 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Detail of possibly Jathedar Prahlad Singh from a painting depicting a band (jatha) of Akali-Nihang warriors on the march, Company School, ca.1860.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Fateh Singh Kalianwala. Watercolour by a Company artist, Punjab, ca.1865.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "resolution: 721x960 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Guru Harsahai Pothi that was authored by Guru Nanak.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "resolution: 525x314 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Janamsakhi mural painting depicting a scene from Guru Nanak's life, possibly him saying goodbye to his sister Nanaki before he sets off on a journey or saying hello after returning from a journey, from the Ram Rai Darbar complex at Dehradun.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "resolution: 926x869 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Khem Singh Bedi Haveli fresco 46.jpg",
+      "route": "identity \u2014 depicts (P180=Q9316)",
+      "verdict": "rejected",
+      "reason": "title/description marks it as a logo/diagram/map-type file, not a scene photograph"
+    },
+    {
+      "candidate": "File:A SUDDEN CAPTURE (CHARAK PUJO).jpg",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "verdict": "USED (news)",
+      "reason": "1920x1280, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:A W A Plate Aryan Hindu of High Caste Women of All Nations 615.jpg",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "verdict": "rejected",
+      "reason": "resolution: 302x572 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Air kesucian.jpg",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "verdict": "rejected",
+      "reason": "blocklist: this file is on the entity's corpus blocklist \u2014 proven wrong for 'Hindus' in a prior run"
+    },
+    {
+      "candidate": "File:Allahabad, Triveni Sangam 30 - devotional accessories (27387582519).jpg",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "verdict": "rejected",
+      "reason": "scenery: the file's own evidence marks it as a generic landscape (a natural feature \u2014 no structure, no site) that never names 'Hindus' \u2014 a landscape inside an entity's territory is not a picture OF the entity (the Big River estuary 'depicting' the United States, X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:Ashta dikku Temples Thiruvannamalai (13749).jpg",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Ashta dikku Temples Thiruvannamalai (14090).jpg",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Ashta dikku Temples Thiruvannamalai (62365).jpg",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Bathing and burning the Hindu dead, Benares, India (14420573988).jpg",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "verdict": "USED (grid)",
+      "reason": "2000x1008, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "a-sudden-capture-charak-pujo",
+      "path": "a-sudden-capture-charak-pujo.jpg",
+      "size": [
+        1920,
+        1280
+      ],
+      "role": "establishing",
+      "subject": "A DEVOTEE IS PERFORMING CHARAK ROUNDS. CHARAK ROUNDS ARE VERY SPIRITUAL. CHARAK PUJO.",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_SUDDEN_CAPTURE_(CHARAK_PUJO).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/A_SUDDEN_CAPTURE_%28CHARAK_PUJO%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "AYUSH CHATTERJEE",
+      "entity": "Hindus",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Hindu",
+        "follower of Hinduism",
+        "Hindus",
+        "Hindoo",
+        "Hindoos",
+        "adherent of Hinduism",
+        "Hinduism adherent"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "bathing-and-burning-the-hindu-dead-benares-i",
+      "path": "bathing-and-burning-the-hindu-dead-benares-i.jpg",
+      "size": [
+        2000,
+        1008
+      ],
+      "role": "establishing",
+      "subject": "Local Accession Number : 06_11_003818 Title : Bathing and burning the Hindu dead, Benares, India Genre : Stereographs; Photographic prints Created/Published : New York ; London ; Toronto-Canada ; Ottawa-Kansas : Underwood & Underwood, Publi",
+      "route": "identity \u2014 depicts (P180=Q10090)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bathing_and_burning_the_Hindu_dead,_Benares,_India_(14420573988).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bathing_and_burning_the_Hindu_dead%2C_Benares%2C_India_%2814420573988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "artist": "Boston Public Library",
+      "entity": "Hindus",
+      "entity_type": "other",
+      "entity_aliases": [
+        "Hindu",
+        "follower of Hinduism",
+        "Hindus",
+        "Hindoo",
+        "Hindoos",
+        "adherent of Hinduism",
+        "Hinduism adherent"
+      ]
+    }
+  ]
+}

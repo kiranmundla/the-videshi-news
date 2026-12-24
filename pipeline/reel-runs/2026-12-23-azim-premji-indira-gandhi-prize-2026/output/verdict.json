@@ -1,0 +1,52 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "azim-premji-indira-gandhi-prize-2026",
+  "name": "azim-premji-indira-gandhi-prize-2026",
+  "script": "reel-runs/2026-12-23-azim-premji-indira-gandhi-prize-2026/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.00055
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-23-azim-premji-indira-gandhi-prize-2026/output/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "azim-premji-world-economic-forum-annual-meet",
+      "grid": "azim-h-premji-world-economic-forum-2013",
+      "diaspora": "s3-and-s4-building-sjp2-wipro-sarjapur-offic"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Azim Premji, Shivshankar Menon) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 3,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "extra:s3-and-s4-building-sjp2-wipro-sarjapur-offic"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Azim Premji",
+      "Shivshankar Menon"
+    ],
+    "reason": "v8 distinct-image hold: 3 distinct usable images for 6 scenes",
+    "qa_score": 8.0,
+    "qa_passed": false,
+    "result": "v7 fallback QA 8.0 < 10.0 \u2014 hold stands"
+  },
+  "detail": "only 3 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

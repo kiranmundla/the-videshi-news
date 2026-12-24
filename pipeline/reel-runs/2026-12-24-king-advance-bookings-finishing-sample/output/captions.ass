@@ -1,0 +1,97 @@
+[Script Info]
+Title: The Videshi — reel captions (reel_finishing.py)
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter,58,&H00FFFFFF,&H0043A8D4,&H003A1D0B,&H403A1D0B,1,0,0,0,100,100,0,0,3,16,10,2,60,60,215,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.57,Caption,,0,0,0,,{\c&H0043A8D4\fscx104\fscy104}KING {\c&H00C9C9C9\fscx93\fscy93}ADVANCE {\c&H00C9C9C9\fscx93\fscy93}BOOKINGS {\c&H00C9C9C9\fscx93\fscy93}CROSS
+Dialogue: 0,0:00:00.57,0:00:01.14,Caption,,0,0,0,,{\c&H00FFFFFF\fscx93\fscy93}KING {\c&H0043A8D4\fscx104\fscy104}ADVANCE {\c&H00C9C9C9\fscx93\fscy93}BOOKINGS {\c&H00C9C9C9\fscx93\fscy93}CROSS
+Dialogue: 0,0:00:01.14,0:00:01.71,Caption,,0,0,0,,{\c&H00FFFFFF\fscx93\fscy93}KING {\c&H00FFFFFF\fscx93\fscy93}ADVANCE {\c&H0043A8D4\fscx104\fscy104}BOOKINGS {\c&H00C9C9C9\fscx93\fscy93}CROSS
+Dialogue: 0,0:00:01.71,0:00:02.29,Caption,,0,0,0,,{\c&H00FFFFFF\fscx93\fscy93}KING {\c&H00FFFFFF\fscx93\fscy93}ADVANCE {\c&H00FFFFFF\fscx93\fscy93}BOOKINGS {\c&H0043A8D4\fscx104\fscy104}CROSS
+Dialogue: 0,0:00:02.29,0:00:02.86,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}RS {\c&H00C9C9C9\fscx100\fscy100}55 {\c&H00C9C9C9\fscx100\fscy100}CRORE
+Dialogue: 0,0:00:02.86,0:00:03.43,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}RS {\c&H0043A8D4\fscx112\fscy112}55 {\c&H00C9C9C9\fscx100\fscy100}CRORE
+Dialogue: 0,0:00:03.43,0:00:04.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}RS {\c&H00FFFFFF\fscx100\fscy100}55 {\c&H0043A8D4\fscx112\fscy112}CRORE
+Dialogue: 0,0:00:10.00,0:00:10.46,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}Rs {\c&H00C9C9C9\fscx100\fscy100}56.70 {\c&H00C9C9C9\fscx100\fscy100}crore {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}Estimated
+Dialogue: 0,0:00:10.46,0:00:10.92,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Rs {\c&H0043A8D4\fscx112\fscy112}56.70 {\c&H00C9C9C9\fscx100\fscy100}crore {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}Estimated
+Dialogue: 0,0:00:10.92,0:00:11.38,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Rs {\c&H00FFFFFF\fscx100\fscy100}56.70 {\c&H0043A8D4\fscx112\fscy112}crore {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}Estimated
+Dialogue: 0,0:00:11.38,0:00:11.85,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Rs {\c&H00FFFFFF\fscx100\fscy100}56.70 {\c&H00FFFFFF\fscx100\fscy100}crore {\c&H0043A8D4\fscx112\fscy112}— {\c&H00C9C9C9\fscx100\fscy100}Estimated
+Dialogue: 0,0:00:11.85,0:00:12.31,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Rs {\c&H00FFFFFF\fscx100\fscy100}56.70 {\c&H00FFFFFF\fscx100\fscy100}crore {\c&H00FFFFFF\fscx100\fscy100}— {\c&H0043A8D4\fscx112\fscy112}Estimated
+Dialogue: 0,0:00:12.31,0:00:12.77,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}five-day {\c&H00C9C9C9\fscx100\fscy100}advance {\c&H00C9C9C9\fscx100\fscy100}gross {\c&H00C9C9C9\fscx100\fscy100}by
+Dialogue: 0,0:00:12.77,0:00:13.23,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}five-day {\c&H0043A8D4\fscx112\fscy112}advance {\c&H00C9C9C9\fscx100\fscy100}gross {\c&H00C9C9C9\fscx100\fscy100}by
+Dialogue: 0,0:00:13.23,0:00:13.69,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}five-day {\c&H00FFFFFF\fscx100\fscy100}advance {\c&H0043A8D4\fscx112\fscy112}gross {\c&H00C9C9C9\fscx100\fscy100}by
+Dialogue: 0,0:00:13.69,0:00:14.15,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}five-day {\c&H00FFFFFF\fscx100\fscy100}advance {\c&H00FFFFFF\fscx100\fscy100}gross {\c&H0043A8D4\fscx112\fscy112}by
+Dialogue: 0,0:00:14.15,0:00:14.62,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}Wednesday {\c&H00C9C9C9\fscx100\fscy100}noon, {\c&H00C9C9C9\fscx100\fscy100}per {\c&H00C9C9C9\fscx100\fscy100}Sacnilk
+Dialogue: 0,0:00:14.62,0:00:15.08,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Wednesday {\c&H0043A8D4\fscx112\fscy112}noon, {\c&H00C9C9C9\fscx100\fscy100}per {\c&H00C9C9C9\fscx100\fscy100}Sacnilk
+Dialogue: 0,0:00:15.08,0:00:15.54,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Wednesday {\c&H00FFFFFF\fscx100\fscy100}noon, {\c&H0043A8D4\fscx112\fscy112}per {\c&H00C9C9C9\fscx100\fscy100}Sacnilk
+Dialogue: 0,0:00:15.54,0:00:16.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Wednesday {\c&H00FFFFFF\fscx100\fscy100}noon, {\c&H00FFFFFF\fscx100\fscy100}per {\c&H0043A8D4\fscx112\fscy112}Sacnilk
+Dialogue: 0,0:00:16.00,0:00:16.23,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}Over {\c&H00C9C9C9\fscx100\fscy100}16 {\c&H00C9C9C9\fscx100\fscy100}lakh {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:16.23,0:00:16.45,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Over {\c&H0043A8D4\fscx112\fscy112}16 {\c&H00C9C9C9\fscx100\fscy100}lakh {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:16.45,0:00:16.68,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Over {\c&H00FFFFFF\fscx100\fscy100}16 {\c&H0043A8D4\fscx112\fscy112}lakh {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:16.68,0:00:16.90,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Over {\c&H00FFFFFF\fscx100\fscy100}16 {\c&H00FFFFFF\fscx100\fscy100}lakh {\c&H0043A8D4\fscx112\fscy112}—
+Dialogue: 0,0:00:16.90,0:00:17.13,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}Tickets {\c&H00C9C9C9\fscx100\fscy100}sold {\c&H00C9C9C9\fscx100\fscy100}across {\c&H00C9C9C9\fscx100\fscy100}57,000
+Dialogue: 0,0:00:17.13,0:00:17.35,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Tickets {\c&H0043A8D4\fscx112\fscy112}sold {\c&H00C9C9C9\fscx100\fscy100}across {\c&H00C9C9C9\fscx100\fscy100}57,000
+Dialogue: 0,0:00:17.35,0:00:17.58,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Tickets {\c&H00FFFFFF\fscx100\fscy100}sold {\c&H0043A8D4\fscx112\fscy112}across {\c&H00C9C9C9\fscx100\fscy100}57,000
+Dialogue: 0,0:00:17.58,0:00:17.81,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Tickets {\c&H00FFFFFF\fscx100\fscy100}sold {\c&H00FFFFFF\fscx100\fscy100}across {\c&H0043A8D4\fscx112\fscy112}57,000
+Dialogue: 0,0:00:17.81,0:00:18.03,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}shows {\c&H00C9C9C9\fscx100\fscy100}in {\c&H00C9C9C9\fscx100\fscy100}advance {\c&H00C9C9C9\fscx100\fscy100}bookings
+Dialogue: 0,0:00:18.03,0:00:18.26,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}shows {\c&H0043A8D4\fscx112\fscy112}in {\c&H00C9C9C9\fscx100\fscy100}advance {\c&H00C9C9C9\fscx100\fscy100}bookings
+Dialogue: 0,0:00:18.26,0:00:18.48,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}shows {\c&H00FFFFFF\fscx100\fscy100}in {\c&H0043A8D4\fscx112\fscy112}advance {\c&H00C9C9C9\fscx100\fscy100}bookings
+Dialogue: 0,0:00:18.48,0:00:18.71,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}shows {\c&H00FFFFFF\fscx100\fscy100}in {\c&H00FFFFFF\fscx100\fscy100}advance {\c&H0043A8D4\fscx112\fscy112}bookings
+Dialogue: 0,0:00:18.71,0:00:18.94,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}Rs {\c&H00C9C9C9\fscx100\fscy100}24 {\c&H00C9C9C9\fscx100\fscy100}crore {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}Opening-day
+Dialogue: 0,0:00:18.94,0:00:19.16,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Rs {\c&H0043A8D4\fscx112\fscy112}24 {\c&H00C9C9C9\fscx100\fscy100}crore {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}Opening-day
+Dialogue: 0,0:00:19.16,0:00:19.39,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Rs {\c&H00FFFFFF\fscx100\fscy100}24 {\c&H0043A8D4\fscx112\fscy112}crore {\c&H00C9C9C9\fscx100\fscy100}— {\c&H00C9C9C9\fscx100\fscy100}Opening-day
+Dialogue: 0,0:00:19.39,0:00:19.61,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Rs {\c&H00FFFFFF\fscx100\fscy100}24 {\c&H00FFFFFF\fscx100\fscy100}crore {\c&H0043A8D4\fscx112\fscy112}— {\c&H00C9C9C9\fscx100\fscy100}Opening-day
+Dialogue: 0,0:00:19.61,0:00:19.84,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Rs {\c&H00FFFFFF\fscx100\fscy100}24 {\c&H00FFFFFF\fscx100\fscy100}crore {\c&H00FFFFFF\fscx100\fscy100}— {\c&H0043A8D4\fscx112\fscy112}Opening-day
+Dialogue: 0,0:00:19.84,0:00:20.06,Caption,,0,0,0,,{\c&H0043A8D4\fscx107\fscy107}pre-sales {\c&H00C9C9C9\fscx96\fscy96}including {\c&H00C9C9C9\fscx96\fscy96}blocked {\c&H00C9C9C9\fscx96\fscy96}seats
+Dialogue: 0,0:00:20.06,0:00:20.29,Caption,,0,0,0,,{\c&H00FFFFFF\fscx96\fscy96}pre-sales {\c&H0043A8D4\fscx107\fscy107}including {\c&H00C9C9C9\fscx96\fscy96}blocked {\c&H00C9C9C9\fscx96\fscy96}seats
+Dialogue: 0,0:00:20.29,0:00:20.52,Caption,,0,0,0,,{\c&H00FFFFFF\fscx96\fscy96}pre-sales {\c&H00FFFFFF\fscx96\fscy96}including {\c&H0043A8D4\fscx107\fscy107}blocked {\c&H00C9C9C9\fscx96\fscy96}seats
+Dialogue: 0,0:00:20.52,0:00:20.74,Caption,,0,0,0,,{\c&H00FFFFFF\fscx96\fscy96}pre-sales {\c&H00FFFFFF\fscx96\fscy96}including {\c&H00FFFFFF\fscx96\fscy96}blocked {\c&H0043A8D4\fscx107\fscy107}seats
+Dialogue: 0,0:00:20.74,0:00:20.97,Caption,,0,0,0,,{\c&H0043A8D4\fscx101\fscy101}$2 {\c&H00C9C9C9\fscx91\fscy91}million {\c&H00C9C9C9\fscx91\fscy91}— {\c&H00C9C9C9\fscx91\fscy91}Overseas {\c&H00C9C9C9\fscx91\fscy91}opening-day
+Dialogue: 0,0:00:20.97,0:00:21.19,Caption,,0,0,0,,{\c&H00FFFFFF\fscx91\fscy91}$2 {\c&H0043A8D4\fscx101\fscy101}million {\c&H00C9C9C9\fscx91\fscy91}— {\c&H00C9C9C9\fscx91\fscy91}Overseas {\c&H00C9C9C9\fscx91\fscy91}opening-day
+Dialogue: 0,0:00:21.19,0:00:21.42,Caption,,0,0,0,,{\c&H00FFFFFF\fscx91\fscy91}$2 {\c&H00FFFFFF\fscx91\fscy91}million {\c&H0043A8D4\fscx101\fscy101}— {\c&H00C9C9C9\fscx91\fscy91}Overseas {\c&H00C9C9C9\fscx91\fscy91}opening-day
+Dialogue: 0,0:00:21.42,0:00:21.65,Caption,,0,0,0,,{\c&H00FFFFFF\fscx91\fscy91}$2 {\c&H00FFFFFF\fscx91\fscy91}million {\c&H00FFFFFF\fscx91\fscy91}— {\c&H0043A8D4\fscx101\fscy101}Overseas {\c&H00C9C9C9\fscx91\fscy91}opening-day
+Dialogue: 0,0:00:21.65,0:00:21.87,Caption,,0,0,0,,{\c&H00FFFFFF\fscx91\fscy91}$2 {\c&H00FFFFFF\fscx91\fscy91}million {\c&H00FFFFFF\fscx91\fscy91}— {\c&H00FFFFFF\fscx91\fscy91}Overseas {\c&H0043A8D4\fscx101\fscy101}opening-day
+Dialogue: 0,0:00:21.87,0:00:22.10,Caption,,0,0,0,,{\c&H0043A8D4\fscx87\fscy87}advance {\c&H00C9C9C9\fscx78\fscy78}bookings, {\c&H00C9C9C9\fscx78\fscy78}including {\c&H00C9C9C9\fscx78\fscy78}paid {\c&H00C9C9C9\fscx78\fscy78}premieres
+Dialogue: 0,0:00:22.10,0:00:22.32,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}advance {\c&H0043A8D4\fscx87\fscy87}bookings, {\c&H00C9C9C9\fscx78\fscy78}including {\c&H00C9C9C9\fscx78\fscy78}paid {\c&H00C9C9C9\fscx78\fscy78}premieres
+Dialogue: 0,0:00:22.32,0:00:22.55,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}advance {\c&H00FFFFFF\fscx78\fscy78}bookings, {\c&H0043A8D4\fscx87\fscy87}including {\c&H00C9C9C9\fscx78\fscy78}paid {\c&H00C9C9C9\fscx78\fscy78}premieres
+Dialogue: 0,0:00:22.55,0:00:22.77,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}advance {\c&H00FFFFFF\fscx78\fscy78}bookings, {\c&H00FFFFFF\fscx78\fscy78}including {\c&H0043A8D4\fscx87\fscy87}paid {\c&H00C9C9C9\fscx78\fscy78}premieres
+Dialogue: 0,0:00:22.77,0:00:23.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx78\fscy78}advance {\c&H00FFFFFF\fscx78\fscy78}bookings, {\c&H00FFFFFF\fscx78\fscy78}including {\c&H00FFFFFF\fscx78\fscy78}paid {\c&H0043A8D4\fscx87\fscy87}premieres
+Dialogue: 0,0:00:23.00,0:00:23.37,Caption,,0,0,0,,{\c&H0043A8D4\fscx95\fscy95}North {\c&H00C9C9C9\fscx85\fscy85}America {\c&H00C9C9C9\fscx85\fscy85}opening-day {\c&H00C9C9C9\fscx85\fscy85}pre-sales
+Dialogue: 0,0:00:23.37,0:00:23.74,Caption,,0,0,0,,{\c&H00FFFFFF\fscx85\fscy85}North {\c&H0043A8D4\fscx95\fscy95}America {\c&H00C9C9C9\fscx85\fscy85}opening-day {\c&H00C9C9C9\fscx85\fscy85}pre-sales
+Dialogue: 0,0:00:23.74,0:00:24.11,Caption,,0,0,0,,{\c&H00FFFFFF\fscx85\fscy85}North {\c&H00FFFFFF\fscx85\fscy85}America {\c&H0043A8D4\fscx95\fscy95}opening-day {\c&H00C9C9C9\fscx85\fscy85}pre-sales
+Dialogue: 0,0:00:24.11,0:00:24.47,Caption,,0,0,0,,{\c&H00FFFFFF\fscx85\fscy85}North {\c&H00FFFFFF\fscx85\fscy85}America {\c&H00FFFFFF\fscx85\fscy85}opening-day {\c&H0043A8D4\fscx95\fscy95}pre-sales
+Dialogue: 0,0:00:24.47,0:00:24.84,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}approaching {\c&H00C9C9C9\fscx100\fscy100}$1 {\c&H00C9C9C9\fscx100\fscy100}million
+Dialogue: 0,0:00:24.84,0:00:25.21,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}approaching {\c&H0043A8D4\fscx112\fscy112}$1 {\c&H00C9C9C9\fscx100\fscy100}million
+Dialogue: 0,0:00:25.21,0:00:25.58,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}approaching {\c&H00FFFFFF\fscx100\fscy100}$1 {\c&H0043A8D4\fscx112\fscy112}million
+Dialogue: 0,0:00:25.58,0:00:25.95,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}Book {\c&H00C9C9C9\fscx100\fscy100}early {\c&H00C9C9C9\fscx100\fscy100}for {\c&H00C9C9C9\fscx100\fscy100}December
+Dialogue: 0,0:00:25.95,0:00:26.32,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Book {\c&H0043A8D4\fscx112\fscy112}early {\c&H00C9C9C9\fscx100\fscy100}for {\c&H00C9C9C9\fscx100\fscy100}December
+Dialogue: 0,0:00:26.32,0:00:26.68,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Book {\c&H00FFFFFF\fscx100\fscy100}early {\c&H0043A8D4\fscx112\fscy112}for {\c&H00C9C9C9\fscx100\fscy100}December
+Dialogue: 0,0:00:26.68,0:00:27.05,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}Book {\c&H00FFFFFF\fscx100\fscy100}early {\c&H00FFFFFF\fscx100\fscy100}for {\c&H0043A8D4\fscx112\fscy112}December
+Dialogue: 0,0:00:27.05,0:00:27.42,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}24 {\c&H00C9C9C9\fscx100\fscy100}and {\c&H00C9C9C9\fscx100\fscy100}25 {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:27.42,0:00:27.79,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}24 {\c&H0043A8D4\fscx112\fscy112}and {\c&H00C9C9C9\fscx100\fscy100}25 {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:27.79,0:00:28.16,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}24 {\c&H00FFFFFF\fscx100\fscy100}and {\c&H0043A8D4\fscx112\fscy112}25 {\c&H00C9C9C9\fscx100\fscy100}—
+Dialogue: 0,0:00:28.16,0:00:28.53,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}24 {\c&H00FFFFFF\fscx100\fscy100}and {\c&H00FFFFFF\fscx100\fscy100}25 {\c&H0043A8D4\fscx112\fscy112}—
+Dialogue: 0,0:00:28.53,0:00:28.89,Caption,,0,0,0,,{\c&H0043A8D4\fscx109\fscy109}pre-sales {\c&H00C9C9C9\fscx98\fscy98}are {\c&H00C9C9C9\fscx98\fscy98}concentrated {\c&H00C9C9C9\fscx98\fscy98}there
+Dialogue: 0,0:00:28.89,0:00:29.26,Caption,,0,0,0,,{\c&H00FFFFFF\fscx98\fscy98}pre-sales {\c&H0043A8D4\fscx109\fscy109}are {\c&H00C9C9C9\fscx98\fscy98}concentrated {\c&H00C9C9C9\fscx98\fscy98}there
+Dialogue: 0,0:00:29.26,0:00:29.63,Caption,,0,0,0,,{\c&H00FFFFFF\fscx98\fscy98}pre-sales {\c&H00FFFFFF\fscx98\fscy98}are {\c&H0043A8D4\fscx109\fscy109}concentrated {\c&H00C9C9C9\fscx98\fscy98}there
+Dialogue: 0,0:00:29.63,0:00:30.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx98\fscy98}pre-sales {\c&H00FFFFFF\fscx98\fscy98}are {\c&H00FFFFFF\fscx98\fscy98}concentrated {\c&H0043A8D4\fscx109\fscy109}there
+Dialogue: 0,0:00:30.00,0:00:30.38,Caption,,0,0,0,,{\c&H0043A8D4\fscx97\fscy97}Advance {\c&H00C9C9C9\fscx87\fscy87}bookings {\c&H00C9C9C9\fscx87\fscy87}are {\c&H00C9C9C9\fscx87\fscy87}estimates, {\c&H00C9C9C9\fscx87\fscy87}not
+Dialogue: 0,0:00:30.38,0:00:30.77,Caption,,0,0,0,,{\c&H00FFFFFF\fscx87\fscy87}Advance {\c&H0043A8D4\fscx97\fscy97}bookings {\c&H00C9C9C9\fscx87\fscy87}are {\c&H00C9C9C9\fscx87\fscy87}estimates, {\c&H00C9C9C9\fscx87\fscy87}not
+Dialogue: 0,0:00:30.77,0:00:31.15,Caption,,0,0,0,,{\c&H00FFFFFF\fscx87\fscy87}Advance {\c&H00FFFFFF\fscx87\fscy87}bookings {\c&H0043A8D4\fscx97\fscy97}are {\c&H00C9C9C9\fscx87\fscy87}estimates, {\c&H00C9C9C9\fscx87\fscy87}not
+Dialogue: 0,0:00:31.15,0:00:31.54,Caption,,0,0,0,,{\c&H00FFFFFF\fscx87\fscy87}Advance {\c&H00FFFFFF\fscx87\fscy87}bookings {\c&H00FFFFFF\fscx87\fscy87}are {\c&H0043A8D4\fscx97\fscy97}estimates, {\c&H00C9C9C9\fscx87\fscy87}not
+Dialogue: 0,0:00:31.54,0:00:31.92,Caption,,0,0,0,,{\c&H00FFFFFF\fscx87\fscy87}Advance {\c&H00FFFFFF\fscx87\fscy87}bookings {\c&H00FFFFFF\fscx87\fscy87}are {\c&H00FFFFFF\fscx87\fscy87}estimates, {\c&H0043A8D4\fscx97\fscy97}not
+Dialogue: 0,0:00:31.92,0:00:32.31,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}final {\c&H00C9C9C9\fscx100\fscy100}collections: {\c&H00C9C9C9\fscx100\fscy100}the {\c&H00C9C9C9\fscx100\fscy100}real
+Dialogue: 0,0:00:32.31,0:00:32.69,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}final {\c&H0043A8D4\fscx112\fscy112}collections: {\c&H00C9C9C9\fscx100\fscy100}the {\c&H00C9C9C9\fscx100\fscy100}real
+Dialogue: 0,0:00:32.69,0:00:33.08,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}final {\c&H00FFFFFF\fscx100\fscy100}collections: {\c&H0043A8D4\fscx112\fscy112}the {\c&H00C9C9C9\fscx100\fscy100}real
+Dialogue: 0,0:00:33.08,0:00:33.46,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}final {\c&H00FFFFFF\fscx100\fscy100}collections: {\c&H00FFFFFF\fscx100\fscy100}the {\c&H0043A8D4\fscx112\fscy112}real
+Dialogue: 0,0:00:33.46,0:00:33.85,Caption,,0,0,0,,{\c&H0043A8D4\fscx112\fscy112}test {\c&H00C9C9C9\fscx100\fscy100}starts {\c&H00C9C9C9\fscx100\fscy100}December {\c&H00C9C9C9\fscx100\fscy100}24.
+Dialogue: 0,0:00:33.85,0:00:34.23,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}test {\c&H0043A8D4\fscx112\fscy112}starts {\c&H00C9C9C9\fscx100\fscy100}December {\c&H00C9C9C9\fscx100\fscy100}24.
+Dialogue: 0,0:00:34.23,0:00:34.62,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}test {\c&H00FFFFFF\fscx100\fscy100}starts {\c&H0043A8D4\fscx112\fscy112}December {\c&H00C9C9C9\fscx100\fscy100}24.
+Dialogue: 0,0:00:34.62,0:00:35.00,Caption,,0,0,0,,{\c&H00FFFFFF\fscx100\fscy100}test {\c&H00FFFFFF\fscx100\fscy100}starts {\c&H00FFFFFF\fscx100\fscy100}December {\c&H0043A8D4\fscx112\fscy112}24.

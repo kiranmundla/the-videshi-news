@@ -1,0 +1,118 @@
+[
+  {
+    "id": "39e915a8-d540-4476-b16f-e88d4ca2fa65",
+    "headline": "Police Stop Rahul Gandhi's Convoy About 3 Kilometres From Chinakuri Mine",
+    "slug": "police-stop-rahul-gandhi-convoy-chinakuri-mine",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Add the exact calendar date and year for \u201cWednesday\u201d and specify when the 36-body recovery figure was reported; the current wording is hard to verify in a breaking-news update.",
+        "Clarify the toll discrepancy with precise attribution: identify where and when Gandhi cited 42 deaths and 20 missing, and seek or quote the latest official rescue-agency or district-administration count. The article explains that the figures differ, but leaves readers without an authoritative current toll.",
+        "Trim the repeated opening: the first two paragraphs both say police stopped Gandhi\u2019s convoy at Niyamatpur. Use the lead for the stop and the next paragraph for his route, discussion with officers and turnback.",
+        "Attribute the Section 163 order directly to the issuing authority, if confirmed, and state its area and duration. The current account relies on Dainik Jagran for both the legal basis and the administration\u2019s rationale."
+      ],
+      "embed_opportunities": [
+        "Add an official district-administration, police or Eastern Coalfields update on the recovery count and access restrictions, if one is available; it would help readers assess the conflicting toll figures and the basis for the closure."
+      ]
+    }
+  },
+  {
+    "id": "9b950692-094d-4b43-a8b6-727100dc360d",
+    "headline": "Air India Puts New Boeing 787-9s on All Mumbai\u2013New York Flights From January 9",
+    "slug": "air-india-boeing-787-9-mumbai-new-york-january-9",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption names venue 'Battery Park' not supported by the image file name (NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated Premium Economy description and the duplicated announcement/date explanation; the opening and later sections currently restate the same facts.",
+        "Clean up the copy artifacts: the newsroom link is missing after \u201cannouncement,\u201d the X URL appears as raw text, a quotation mark is stranded before the repeated cabin description, and the \u201cBefore planning your trip\u201d section contains an image caption in the body.",
+        "Verify the flight numbers, operating days and local departure/arrival times against Air India\u2019s own schedule, then link that schedule directly. The detailed timings are currently attributed to Live From A Lounge, while the article says Air India lists them.",
+        "Make the change\u2019s scope explicit: say whether the aircraft swap applies to every scheduled flight on both routes from 9 January, and distinguish that from any aircraft changes before that date. This would make the booking advice less ambiguous. "
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "b9d48973-0cb7-4e1b-84e9-4446e1d51766",
+    "headline": "US GDP Growth Confirmed at 4.3% in Third Quarter, Unrevised",
+    "slug": "us-gdp-growth-confirmed-4-3-percent-third-quarter",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs restate the same 4.3% result before the article gets to what changed. Use one concise lead, then move directly to the revisions.",
+        "Add the release\u2019s calendar date alongside \u201cWednesday\u201d so readers can identify the announcement when the article is shared or read later.",
+        "Clarify that the GDP growth rates are annualized quarter-over-quarter rates. The article gives the figures but does not explain the basis, which can make the 4.3% rate easy to misread as growth over the quarter itself.",
+        "Tighten attribution around the forecasts: identify when Reuters\u2019 economist range was reported and distinguish it from the separate Reuters poll that expected no revision to the third-quarter estimate."
+      ],
+      "embed_opportunities": [
+        "If BEA published an official social post for the third estimate, embed that post; it would give readers a direct source for the release and its underlying figures."
+      ]
+    }
+  },
+  {
+    "id": "b9e49422-3957-4869-bf63-b7a830c5e2f8",
+    "headline": "He Arrived in 1975. The Modis Have Since Pledged $13 Million for Jain Studies",
+    "slug": "jasvant-meera-modi-13-million-jain-studies-pledge",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Revise the headline to make the timing clear: the $13 million commitment was announced in December 2023, not newly pledged. For example: \u201cModis\u2019 $13 Million Jain Studies Commitment, Announced in 2023, Spans 28 Institutions.\u201d",
+        "Resolve the scope discrepancy around the 28 institutions. The article says the foundation\u2019s commitment covers 28 institutions, while the PRWeb announcement describes 28 U.S. schools; specify which figure and geography the foundation currently reports, and distinguish confirmed commitments from programmes documented so far.",
+        "Clarify whether UCLA\u2019s $1.5 million pledge is included in the $13 million figure and whether the reported $30 million in total giving includes either amount. That would prevent readers from interpreting the figures as separate gifts.",
+        "Remove or replace the Los Angeles sunset caption: it does not identify the people or institutions shown, and the image description does not substantiate the adjacent claim about the Modis\u2019 careers. Use a properly captioned image or omit it."
+      ],
+      "embed_opportunities": [
+        "Embed UCLA\u2019s official announcement of the Bhagawan Abhinandan Endowed Chair to give readers a primary source for the October 2025 $1.5 million pledge and the professorship\u2019s stated purpose."
+      ]
+    }
+  },
+  {
+    "id": "548cefa1-b308-4502-87c1-f07306233d51",
+    "headline": "Cosmic Samson \u2013 Sandeep Pradeep Trailer Out",
+    "slug": "cosmic-samson-sandeep-pradeep-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the unsupported US-release framing; the copy only identifies a Netflix India premiere.",
+        "Avoid repeating the trailer\u2019s release date in the opening and again in the next sentence.",
+        "Fix the extra space before the period in \u201cNetflix India .\u201d"
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "6f9c74c8-7416-4db1-8bcc-8def8b2f48c5",
+    "headline": "Pehla Pyaar Doosri Baar \u2013 Luv Ranjan Trailer Out",
+    "slug": "pehla-pyaar-doosri-baar-luv-ranjan-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify whether December 24 is the film\u2019s Netflix India release date, and distinguish it from the December 23 trailer release.",
+        "Add verified details about the trailer\u2019s content and the film\u2019s premise; the current text largely repeats the announcement.",
+        "Replace the initials-only cast list with full names and roles, and clarify the director credit, which is ambiguous in the headline and film information.",
+        "Remove the unrelated audience framing and keep the focus on the announcement and verifiable film details."
+      ],
+      "embed_opportunities": [
+        "Keep the existing YouTube embed and identify it as the official trailer from Netflix India."
+      ]
+    }
+  }
+]

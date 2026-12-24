@@ -1,0 +1,138 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "king-advance-bookings-cross-rs-55-crore-shah-rukh-khan",
+  "trigger": {
+    "own_images": 1,
+    "target_distinct": 5,
+    "extras_needed": 4
+  },
+  "entities": [
+    "Shah Rukh Khan",
+    "King",
+    "Siddharth Anand",
+    "Sacnilk",
+    "Shah",
+    "Rukh"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'King' named 'Spain', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Sacnilk' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'Shah' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Rukh' named 'tree', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:Shah Rukh Khan graces the launch of the new Santro.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 369x529 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Amoghavarsha Shah Rukh Khan TED India 2019.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "USED (news)",
+      "reason": "3024x4032, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Anushka Sharma, Shahrukh Khan and Katrina Kaif at the premiere of JAB TAK HAI JAAN.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 546x282 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Audio Launch of Kal Ho Naa Ho.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 400x278 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Devdas CD-Rom Release.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 415x439 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Dmitry Medvedev in India 22 December 2010-12.jpeg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 304x322 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Dmitry Medvedev in India 22 December 2010-9.jpeg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 650x434 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Don premiere.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 300x400 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:KhanShahrukh.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 625x834 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Ra.One audio launch.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "resolution: 600x398 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:SRK Farah Khan and AB.jpg",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "verdict": "rejected",
+      "reason": "given-name: the file's evidence names multiple people (abhishek bachchan, farah khan, flickreviewr photographs, happy new \u2026) including a different person sharing the surname 'khan', and never names 'Shah Rukh Khan' in full \u2014 surname-only agreement is not identity (the Kevin Cramer NASA photo placed for Jim Cramer); fail closed"
+    },
+    {
+      "candidate": "File:Siddharth Anand at the special screening of \u2018Chaar Sahibzaade \u2013 Rise of Banda Singh Bahadur\u2019.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q684474)",
+      "verdict": "rejected",
+      "reason": "resolution: 585x878 \u2014 below the 1080x600 floor; would force an upscale"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "amoghavarsha-shah-rukh-khan-ted-india-2019",
+      "path": "amoghavarsha-shah-rukh-khan-ted-india-2019.jpg",
+      "size": [
+        4032,
+        3024
+      ],
+      "role": "establishing",
+      "subject": "Wildlife filmmaker Amoghavarsha with Shah Rukh Khan during the filming of TED India - Nayi Soch at YRF Studios, Mumbai 2019",
+      "route": "identity \u2014 depicts (P180=Q9535)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Amoghavarsha_Shah_Rukh_Khan_TED_India_2019.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Amoghavarsha_Shah_Rukh_Khan_TED_India_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Bhoopathiranga",
+      "entity": "Shah Rukh Khan",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Shah Rukh Khan"
+      ]
+    }
+  ]
+}

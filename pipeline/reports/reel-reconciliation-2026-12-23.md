@@ -1,14 +1,14 @@
 # Reel reconciliation — The Videshi (YouTube @the.videshi)
 
-Generated: 2026-12-23T05:17:15+00:00 · Tool: `pipeline/reel_reconcile.py` (read-only; nothing was changed on YouTube or in the database)
+Generated: 2026-12-23T23:15:51+00:00 · Tool: `pipeline/reel_reconcile.py` (read-only; nothing was changed on YouTube or in the database)
 
 ## Counts
 
-- Channel uploads (actual, via API): **302**
-- prebuilt_reels rows: 235 (205 with a yt_video_id)
+- Channel uploads (actual, via API): **303**
+- prebuilt_reels rows: 236 (206 with a yt_video_id)
 - Legacy youtube-log.json entries: 205
-- Phase 2 publish-log entries: 117
-- **In sync** (channel video backed by a DB/publish-log record): **184**
+- Phase 2 publish-log entries: 118
+- **In sync** (channel video backed by a DB/publish-log record): **185**
 - Unknown — legacy-logged only: 101
 - Unknown — no record anywhere: 17
 - Ghost DB rows (yt_video_id not on channel): 16
@@ -292,7 +292,7 @@ _None._
 - row `9cc51a36-a469-4ddf-96b3-3570fdcc497a` · slug infosys-doj-investigation-h1b-classifications-disclosure · yt_video_id `sVryrh31poY` · on channel: no
 - row `3c385175-84c2-48c0-afec-378bee1ba1d6` · slug ambani-adds-6-3-billion-reliance-shares-jump-record-profit · yt_video_id `B45MLVEFtk4` · on channel: no
 
-## (d) In sync (184)
+## (d) In sync (185)
 
 - `JK4WlKchwm8` · public · 2026-06-11 · India's Retail Investors Just Blinked. Equity Fund Inflows Crashed 40% in May. #Shorts [prebuilt_reels:4baf43f8-9ffb-4f73-bcb9-1897ed9da505]
 - `5rPRXIxjDVc` · public · 2026-06-17 · Three Indian Seafarers Are Dead Off Oman. India's Invisible Diaspora Just Became a Diploma #Shorts [prebuilt_reels:a6848d3d-0ebf-4353-81ac-7a0d7139d0ee]
@@ -478,4 +478,5 @@ _None._
 - `2h8R0aI1zX4` · public · 2026-12-19 · Lawmakers Propose Higher Visa Quotas and an End to Green Card Backlogs #Shorts #H1B [prebuilt_reels:3a7249cc-1d65-406b-8b72-fed67356c598]
 - `5t0gwzk-3fY` · public · 2026-12-19 · UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased People #Shorts #News [prebuilt_reels:a840bc1a-5aab-4d48-8b98-9178b3f85020]
 - `QsVU661Mpqo` · public · 2026-12-21 · Asian Stocks Edge Higher as US Inflation Test Looms for a Hawkish Fed #Shorts #Markets [prebuilt_reels:01afc2a3-c2c7-42a9-ae81-708272a218cc]
+- `45sinV5Ayjg` · public · 2026-12-23 · Rukh Khan's 'King' Crosses Rs 55 Crore in Advance Bookings Before Release #Shorts #Entertainment [prebuilt_reels:7bc9ee5c-be0e-44f2-ae05-bd417745f353]
 

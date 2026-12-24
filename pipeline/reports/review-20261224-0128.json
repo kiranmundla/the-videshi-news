@@ -1,0 +1,82 @@
+[
+  {
+    "id": "687d1ce6-07d5-47cb-ab00-f4de85d74e39",
+    "headline": "AI Hacking Tools Fuel a Global Surge in Cyberattacks That Breach Networks in Min",
+    "slug": "artex-ai-hacking-tools-global-cyberattack-surge",
+    "category": "technology",
+    "structural_issues": [
+      "Generic stock hero image: https://images.pexels.com/photos/34258667/pexels-photo-34258667.jpeg?auto=compre"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph largely restate the same surge, speed and impact claims. Use one concise lede, then move directly to what Artex is.",
+        "Reconcile CrowdStrike\u2019s figures: the opening says it \u201cresponded to 457 AI-assisted attacks,\u201d while the body says \u201cfive interventions\u201d in July and 457 \u201cattacks\u201d in November. Use CrowdStrike\u2019s exact metric and clarify what it counts and whether the comparison is July-to-November.",
+        "Tighten attribution and distinguish confirmed incidents from reported assessments. For example, identify which U.S. officials and which report support the CIA, FBI and Agriculture Department claims, and make clear that the College Board described Artex as a possibility rather than confirming its use.",
+        "Replace relative time references such as \u201cthis week\u201d with a date, and verify or explain the \u201cNemesIIS\u201d vulnerability name so readers can identify the specific flaw and assess the warning\u2019s currency."
+      ],
+      "embed_opportunities": [
+        "Embed or link the FBI\u2019s public alert on Artex, with its publication date, so readers can check the agency\u2019s exact warning and scope."
+      ]
+    }
+  },
+  {
+    "id": "17a836ed-f2ca-43eb-9b4c-ccfdf6575e12",
+    "headline": "Tesla Sued After Model 3 Detected Truck 11 Seconds Before Crash That Killed Indi",
+    "slug": "tesla-autopilot-lawsuit-syed-imam-illinois-doctor-crash",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Make the headline explicitly attribute the key finding to the lawsuit: the current wording says the Model 3 detected the truck as established fact, while the body says this is what the family\u2019s complaint alleges.",
+        "Replace \u201cfiled on Monday\u201d with the exact filing date and identify or link to the amended complaint or court docket. Also say when Tesla was asked for comment, since \u201chas not yet responded publicly\u201d is time-sensitive.",
+        "Remove the duplicated opening: the first paragraph and the later \u201cTesla has been added\u2026\u201d paragraph repeat the same news and key allegations. Use the space to clarify the timeline and what the complaint says happened in the seconds before impact.",
+        "Distinguish the onboard data from the family\u2019s interpretation of it. Explain whether the 11.2-second detection and 6.5-second path prediction are directly recorded data or conclusions drawn by the family\u2019s experts, and attribute each claim precisely."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "ee7aba75-251b-453d-8e55-eeb0cf509907",
+    "headline": "Inside Anthropic, Tens of Thousands of AI Agents Run the Company While Humans Tr",
+    "slug": "anthropic-ai-agents-shadow-company-metr-control-assessment",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Repair the final sentence: it currently ends with the broken fragment \u201cfinancial controls.ble to attest to business practices\u2026\u201d and appears to omit the point about Anthropic and EY not answering questions.",
+        "Clarify that the 861 cases were simulated attack trajectories injected into a monitoring pipeline, not real rogue deployments. State the sample and test conditions alongside the percentages so readers can assess what those results do\u2014and do not\u2014show.",
+        "Reconcile the headline\u2019s claim that agents \u201crun the company\u201d with the reported finding that only 3% of agent directions came directly from people. Specify that the claim concerns internal agent activity and oversight, not that agents independently make company-wide decisions.",
+        "Name and link METR\u2019s two reports, and make clear which findings come from METR, employees, Anthropic, or TechCrunch. The current references to \u201ctwo new reports\u201d and a \u201cpublished assessment\u201d make the evidence difficult to verify."
+      ],
+      "embed_opportunities": [
+        "Embed METR\u2019s published assessment or its official post announcing the reports, so readers can inspect the test methodology and findings directly."
+      ]
+    }
+  },
+  {
+    "id": "87dce939-c7f9-423d-91b8-bec26aa11719",
+    "headline": "January 2026 Visa Bulletin Advances Green Card Dates for Indians in Every Employ",
+    "slug": "january-2026-visa-bulletin-india-employment-green-card-dates-advance",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "The January 2026 bulletin is no longer breaking news as of December 2026. Update the article to the latest bulletin or clearly label this as an archived January 2026 report and remove the present-tense filing instructions.",
+        "Qualify the headline\u2019s \u201cevery employment category\u201d claim: the body says EB-5 set-aside categories remain current, rather than advancing. Specify that India\u2019s listed final-action cutoffs advanced, while set-aside categories remained current.",
+        "Link the exact January 2026 Department of State tables and USCIS chart-selection notice, and link Ogletree Deakins\u2019 analysis. This lets readers verify the cutoffs and the filing-chart decision directly.",
+        "Tighten the filing guidance: clarify that a priority date earlier than the cutoff is not by itself enough to establish I-485 eligibility, and direct readers to confirm all eligibility requirements before filing."
+      ],
+      "embed_opportunities": [
+        "Embed USCIS\u2019s official January 2026 notice designating the Dates for Filing chart for employment-based adjustment applications."
+      ]
+    }
+  }
+]

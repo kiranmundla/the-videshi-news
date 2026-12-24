@@ -1,0 +1,134 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "azim-premji-indira-gandhi-prize-2026",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Azim Premji",
+    "Wipro",
+    "Indira Gandhi Prize",
+    "Azim Premji Foundation",
+    "Shivshankar Menon",
+    "Indira Gandhi Prize for Peace"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Indira Gandhi Prize for Peace' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "File:Azim Premji - World Economic Forum Annual Meeting Davos 2009 (crop).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q380152)",
+      "verdict": "USED (news)",
+      "reason": "1904x2484, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Azim H. Premji World Economic Forum 2013.jpg",
+      "route": "identity \u2014 depicts (P180=Q380152)",
+      "verdict": "USED (grid)",
+      "reason": "3316x4621, CC BY-SA 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:S3 and S4 Building SJP2 Wipro Sarjapur office Photo 182805.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q1364176)",
+      "verdict": "USED (diaspora)",
+      "reason": "3264x2448, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Msc2011 SZ 004 Menon (cropped).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q3482398)",
+      "verdict": "rejected",
+      "reason": "resolution: 664x826 \u2014 below the 1080x600 floor; would force an upscale"
+    },
+    {
+      "candidate": "File:Chuck Hagel meets with India's National Security Advisor Shivshankar Menon, 2013.jpg",
+      "route": "identity \u2014 depicts (P180=Q3482398)",
+      "verdict": "accepted",
+      "reason": "4389x2519, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:India's National Security Advisor Shivshankar Menon, 2013.jpg",
+      "route": "identity \u2014 depicts (P180=Q3482398)",
+      "verdict": "accepted",
+      "reason": "4767x2832, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "azim-premji-world-economic-forum-annual-meet",
+      "path": "azim-premji-world-economic-forum-annual-meet.jpg",
+      "size": [
+        1904,
+        2484
+      ],
+      "role": "establishing",
+      "subject": "Azim Premji , chairman of Wipro, India, at the Annual Meeting 2009 of the World Economic Forum in Davos, Switzerland, January 31, 2009.",
+      "route": "identity \u2014 Wikidata P18 (Q380152)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Azim_Premji_-_World_Economic_Forum_Annual_Meeting_Davos_2009_(crop).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Azim_Premji_-_World_Economic_Forum_Annual_Meeting_Davos_2009_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "Monikia Flueckiger , World Economic Forum",
+      "entity": "Azim Premji",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Azim Premji",
+        "Azim Hashim Premji",
+        "Azim H. Premji",
+        "Azim Premji Hasham",
+        "Azim Hasham"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "azim-h-premji-world-economic-forum-2013",
+      "path": "azim-h-premji-world-economic-forum-2013.jpg",
+      "size": [
+        3316,
+        4621
+      ],
+      "role": "establishing",
+      "subject": "DAVOS/SWITZERLAND, 24JAN13 - Azim H. Premji, Chairman, Wipro, India, looks on during the session 'Unconventional Energy- Sustaining Natural Resources' at the Annual Meeting 2013 of the World Economic Forum in Davos, Switzerland, January 24,",
+      "route": "identity \u2014 depicts (P180=Q380152)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Azim_H._Premji_World_Economic_Forum_2013.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Azim_H._Premji_World_Economic_Forum_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "artist": "World Economic Forum",
+      "entity": "Azim Premji",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Azim Premji",
+        "Azim Hashim Premji",
+        "Azim H. Premji",
+        "Azim Premji Hasham",
+        "Azim Hasham"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "s3-and-s4-building-sjp2-wipro-sarjapur-offic",
+      "path": "s3-and-s4-building-sjp2-wipro-sarjapur-offic.jpg",
+      "size": [
+        3264,
+        2448
+      ],
+      "role": "interior",
+      "subject": "Photo from Wipro Sarjapur office",
+      "route": "identity \u2014 Wikidata P18 (Q1364176)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:S3_and_S4_Building_SJP2_Wipro_Sarjapur_office_Photo_182805.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S3_and_S4_Building_SJP2_Wipro_Sarjapur_office_Photo_182805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "artist": "Rameshng",
+      "entity": "Wipro",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Wipro"
+      ]
+    }
+  ]
+}

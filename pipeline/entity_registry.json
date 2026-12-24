@@ -425,7 +425,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "ciudad del cabo desde cabeza de león, sudáfrica, 2018-07-22, dd 34.jpg"
+    "ciudad del cabo desde cabeza de león, sudáfrica, 2018-07-22, dd 34.jpg",
+    "1983 kapstadt 33.jpg"
    ],
    "notes": "primary topic by sitelinks (368 vs 0)"
   },
@@ -768,7 +769,9 @@
    "p18_quality": 963,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "dec 18 1.png"
+   ],
    "notes": ""
   },
   {
@@ -1130,7 +1133,9 @@
    "p18_quality": 3456,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "oman 2014 (16222028112).jpg"
+   ],
    "notes": ""
   },
   {
@@ -1255,7 +1260,9 @@
    "p18_quality": 610,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "pexels-photo-33702738.jpeg"
+   ],
    "notes": ""
   },
   {
@@ -4357,7 +4364,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "manual-h-1b-hiring-cost-for-us-firms 1797999446.webp"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Indiaspora Warns Targeting H-1B Holders Poses 'Very Serious' Risk to US Economy The diaspora organisation's October 30 statement flagged five proposed curbs — and urged US leaders to reject anti-Indian rhetoric ahead of the midterms. The diaspora organisation's October 30 statement flagged five proposed curbs — and urged US leaders to reject anti-Indian rhetoric ahead of the midterms. INDIASPORA W",
@@ -7730,7 +7739,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "maxresdefault.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "low",
    "resolved_context": "Lawyers Say Midterm Result Brings No Immediate H-1B Relief   <div class=\"key-takeaways\"><ul><li>Lawyers say no H-1B rule changes automatically on January 3, 2027, when the new Congress convenes — fees, selection and processing are set by executive action, agency rules and the courts.</li><li>The $100,000 fee on new H-1B petitions came from a presidential proclamation, not a statute, so ending it w",
@@ -11737,7 +11748,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "acting u.s. secretary of labor julie su and representative alma adams equal pay day event at she built this city charlotte, north carolina on 14 march 2024 - 12.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "US Visa Curbs Push Indian IT Firms Toward Offshore Hiring, Analysts Say   US Labor Department suspended eight firms from PERM applications on October 8.    On October 8, the US Labor Department suspended eight employers — Microsoft, Adobe, TCS, Infosys, Wipro, HCLTech, Cognizant and Capgemini — from PERM, the first step in employer-sponsored green cards, accepting no new applications and processin",
@@ -18274,7 +18287,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "maxresdefault.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Anthropic IPO Said to Draw Orders Several Times the Shares on Offer   <div class=\"key-takeaways\"><ul>\n<li>Investors have placed orders for several times the shares Anthropic is selling in its initial public offering, Bloomberg reported on Wednesday, a day after the roadshow began — driven by large anchor-size indications of interest.</li>\n<li>The company is marketing 825 million shares at $70 to $",
@@ -33111,7 +33126,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "air kesucian.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Delhi AQI Hits 451 as Purifier Costs Put Clean Indoor Air Out of Reach   Air purifiers are costly, making clean air inaccessible for many.   \n Delhi's air quality index reached 451 on Tuesday, November 3, 2026, pushing the capital into the severe category, according to Herzindagi's report on the day's readings. \n Residents are rushing to buy air purifiers, but even sale-season prices — from about ",
@@ -43116,6 +43133,741 @@
    "resolved_confidence": "medium",
    "resolved_context": "Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal   <div class=\"key-takeaways\"><ul>\n<li>The Milwaukee Bucks fired general manager Jon Horst on Tuesday, the team announced.</li>\n<li>The firing came three days after the NBA suspended Horst through August 31, 2027 over the Gary Trent Jr. contract.</li>\n<li>Milwaukee was also fined $15 million and stripped of its first-round draft pick",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal   <div class=\"key-takeaways\"><ul>\\n<li>The Milwaukee Bucks fired general manager Jon Horst on Tuesday, the team announced.</li>\\n<li>The'; description: American basketball player (born 1999)"
+  },
+  {
+   "name": "fraud",
+   "aliases": [
+    "Fraud",
+    "fraud",
+    "commercial fraud",
+    "deceit",
+    "misrepresentation (Crime)",
+    "scam"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q28813",
+   "p18_file": "NS skimapparaat.jpg",
+   "p18_quality": 803,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "San Jose Chip CEO Pleads Guilty to H-1B Fraud Involving 85 Petitions",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'San Jose Chip CEO Pleads Guilty to H-1B Fraud Involving 85 Petitions'; description: intentional deception made for unfair or unlawful gain or damaging or depriving a victim"
+  },
+  {
+   "name": "renting",
+   "aliases": [
+    "Hiring",
+    "renting",
+    "hiring",
+    "letting",
+    "rental",
+    "Ijara"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q157171",
+   "p18_file": "Kaohsiung Mosque First Building.JPG",
+   "p18_quality": 725,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Hiring One H-1B Worker Could Cost US Firms Up to $55,000, NFAP Estimates",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Hiring One H-1B Worker Could Cost US Firms Up to $55,000, NFAP Estimates'; description: agreement where a payment is made for the temporary use of a good, service or property owned by another"
+  },
+  {
+   "name": "Anil Menon",
+   "aliases": [
+    "Anil Menon"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q109950137",
+   "p18_file": "Anil Menon portrait.jpg",
+   "p18_quality": 6200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "2007 december 24, fish sold in thouars, france.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Anil Menon to Lead Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Anil Menon to Lead Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop'; description: physician and NASA astronaut"
+  },
+  {
+   "name": "Christmas Eve",
+   "aliases": [
+    "Christmas Eve"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q106010",
+   "p18_file": "Julaftonen av Carl Larsson 1904.jpg",
+   "p18_quality": 4000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "2007 december 24, fish sold in thouars, france 2.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Anil Menon to Lead Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Anil Menon to Lead Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop'; description: evening or entire day before Christmas Day"
+  },
+  {
+   "name": "James T. Blair, Jr.",
+   "aliases": [
+    "James Blair",
+    "James T. Blair, Jr.",
+    "James T. Blair"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q1681160",
+   "p18_file": "James T. Blair.jpg",
+   "p18_quality": 1191,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Anil Menon to Lead Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop Date: 01-08-2026 Location: Bldg. 8, Room 183 - Photo Studio Subject: Anil Menon Official Military Photo - U.S. Space Force Photo Credit: NASA/James Blair Wikimedia Commons 3840px Col. Anil Menon USSF.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Anil Menon to Lead Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop Date: 01-08-2026 Location: Bldg. 8, Room 183 - Photo Studio Subject: Anil Menon Official Military Photo - U.S. Space Force Pho'; description: American politician (1902-1962)"
+  },
+  {
+   "name": "Centuries",
+   "aliases": [
+    "Centuries"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q18149349",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Mandhana and Shafali Hit Centuries as India Sweep South Africa 3-0",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Mandhana and Shafali Hit Centuries as India Sweep South Africa 3-0'; description: Fall Out Boy song"
+  },
+  {
+   "name": "Meg Lanning",
+   "aliases": [
+    "Meg Lanning",
+    "Meghann Moira Lanning"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q6807995",
+   "p18_file": "Meg Lanning playing at the 2025–26 WBBL Melbourne Stars v Perth Scorchers.jpg",
+   "p18_quality": 3330,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Mandhana and Shafali Hit Centuries as India Sweep South Africa 3-0   <div class=\"key-takeaways\"><ul>\n<li>India beat South Africa by 154 runs in the third ODI in Bloemfontein on December 22 to complete a 3-0 series sweep.</li>\n<li>Smriti Mandhana's 137 was her 15th ODI century, drawing her level with Meg Lanning for the most centuries in women's ODIs; Shafali Verma's 131 was her maiden ODI hundred.",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Mandhana and Shafali Hit Centuries as India Sweep South Africa 3-0   <div class=\"key-takeaways\"><ul>\\n<li>India beat South Africa by 154 runs in the third ODI in Bloemfontein on December 22 to complete'; description: Australian cricketer"
+  },
+  {
+   "name": "Small Business Administration",
+   "aliases": [
+    "Small Business Administration",
+    "SBA",
+    "U.S. Small Business Administration",
+    "United States Small Business Administration"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q495354",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "San Jose Chip CEO Pleads Guilty to H-1B Fraud Involving 85 Petitions   <div class=\"key-takeaways\"><ul>\n<li>Namrata Patnaik, 60, of Saratoga, California, chief executive of San Jose chip design firm PerfectVIPs, has pleaded guilty to visa fraud, conspiracy, money laundering and bank fraud, the U.S. Attorney's Office announced.</li>\n<li>Patnaik admitted overseeing the submission of about 85 fraudule",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'San Jose Chip CEO Pleads Guilty to H-1B Fraud Involving 85 Petitions   <div class=\"key-takeaways\"><ul>\\n<li>Namrata Patnaik, 60, of Saratoga, California, chief executive of San Jose chip design firm Pe'; description: United States government agency that supports entrepreneurs and small businesses"
+  },
+  {
+   "name": "Record of the Western Regions",
+   "aliases": [
+    "Pilgrimage",
+    "Record of the Western Regions",
+    "Life of Xuanzang",
+    "Life of Hiouen-Thsang",
+    "Xuanzang's Travels",
+    "Xuanzang's Itinerary",
+    "Report of a Journey to the West in the Epoch of the Great Tang",
+    "Datang Xiyu Ji",
+    "Datang Xiyuji",
+    "Da Tang Xiyuji",
+    "Da Tang Xiyu Ji",
+    "Da Tang Xi Yu Ji",
+    "Si-yu-ki",
+    "Si Yu Ki",
+    "Si-yu Ki",
+    "Xiyuji",
+    "Xiyu Ji",
+    "Xi Yu Ji",
+    "Records of the Western Regions of the Great Tang Dynasty",
+    "Da-Tang Xiyu Ji",
+    "A Report of the Countries West of China",
+    "Xuanzang's Pilgrimage",
+    "Xuanzang's Pilgrimage to India",
+    "Pilgrimage to India",
+    "Buddhist Records of the Western World",
+    "The Life of Hiuen-Tsiang",
+    "The Life of Hiuen-tsiang",
+    "The Great Tang Dynasty Record of the Western Regions",
+    "Great Tang Record of the Western Regions",
+    "On Yuan Chwang's Travels in India",
+    "Records from the Regions West of the Great Tang Empire",
+    "Great Tang Records on the Western Regions",
+    "A Record of the Western Regions in the Great Tang",
+    "Western Regions' Records during the Great Tang Dynasty",
+    "Xuanzang's Account of Western Regions",
+    "Xuanzang's Account of the Western Regions",
+    "Account of the Western Regions",
+    "Account of Western Regions",
+    "Xuanzang's Record",
+    "XJ",
+    "XYJ",
+    "Account on the Western Region during the Great Tang Dynasty",
+    "Account of the Western Region during the Great Tang Dynasty",
+    "Ta-T'ang-Si-Yu-Ki",
+    "Ta-T'ang Si-Yu-Ki",
+    "Ta T'ang Si-yu-ki",
+    "Memoirs on Western Countries Issued by the T'ang Dynasty"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1146069",
+   "p18_file": "大唐西域記（四庫）.jpg",
+   "p18_quality": 826,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "7世紀のタリム盆地（大唐西域記）.png"
+   ],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Pilgrimage and Solo Women Travellers Drove India's 2026 Travel Boom, ixigo Finds",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: \"Pilgrimage and Solo Women Travellers Drove India's 2026 Travel Boom, ixigo Finds\"; description: record of the travels of the Buddhist monk Xuanzang from Tang China to India and back"
+  },
+  {
+   "name": "annual general meeting",
+   "aliases": [
+    "Annual Meeting",
+    "annual general meeting",
+    "annual meeting",
+    "AGM"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2867074",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development DAVOS/SWITZERLAND, 24JAN13 - Azim H. Premji, Chairman, Wipro, India, looks on during the session 'Unconventional Energy- Sustaining Natural Resources' at the Annual Meeting 2013 of the World Economic Forum in Davos, Switzerland, January 24, 2013.. . Copyright by World Economic Forum. . swiss-image.ch/Photo Moritz Hage",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development DAVOS/SWITZERLAND, 24JAN13 - Azim H. Premji, Chairman, Wipro, India, looks on during the session 'Unconventional Energy\"; description: meeting of the general membership of a corporation or other organisation, held annually"
+  },
+  {
+   "name": "Christmas",
+   "aliases": [
+    "Christmas",
+    "X-mas",
+    "Xmas",
+    "Christmas celebration"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q19809",
+   "p18_file": "Adoration of the Shepherds, Murillo (Prado Museum).jpg",
+   "p18_quality": 5640,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "adoration of the shepherds, murillo (prado museum).jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "My Delhi Donates 500 Butter Chicken Meals to Six North East Charities Before Christmas",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'My Delhi Donates 500 Butter Chicken Meals to Six North East Charities Before Christmas'; description: holiday originating in Christianity, usually December 25"
+  },
+  {
+   "name": "Azim Premji Foundation",
+   "aliases": [
+    "Azim Premji Foundation",
+    "APF"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q136483588",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development   <div class=\"key-takeaways\"><ul><li>Azim Premji, founder chairman of Wipro, has been named the recipient of the Indira Gandhi Prize for Peace, Disarmament and Development for 2026, the award jury announced on Tuesday, December 22.</li><li>The international jury, chaired by former national security advisor Shivshankar",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development   <div class=\"key-takeaways\"><ul><li>Azim Premji, founder chairman of Wipro, has been named the recipient of the Indira'; description: Philanthropy from India"
+  },
+  {
+   "name": "progress",
+   "aliases": [
+    "Growth",
+    "progress",
+    "advancement",
+    "headway",
+    "growth"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2351730",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "US GDP Growth Confirmed at 4.3% in Third Quarter, Unrevised",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'US GDP Growth Confirmed at 4.3% in Third Quarter, Unrevised'; description: movement towards a refined, improved, or otherwise desired state"
+  },
+  {
+   "name": "studies",
+   "aliases": [
+    "Studies",
+    "studies"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q9347372",
+   "p18_file": "Mathematics lecture at the Helsinki University of Technology.jpg",
+   "p18_quality": 1200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "He Arrived in 1975. The Modis Have Since Pledged $13 Million for Jain Studies",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'He Arrived in 1975. The Modis Have Since Pledged $13 Million for Jain Studies'; description: scientific learning and research in higher education"
+  },
+  {
+   "name": "Boeing",
+   "aliases": [
+    "Boeing",
+    "United Aircraft and Transport Corp",
+    "The Boeing Company (Chicago, IL)"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q66",
+   "p18_file": "2004-09-14 1680x3000 chicago boeing building.jpg",
+   "p18_quality": 1680,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Puts New Boeing 787-9s on All Mumbai–New York Flights From January 9",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Puts New Boeing 787-9s on All Mumbai–New York Flights From January 9'; description: American global aerospace and defense corporation"
+  },
+  {
+   "name": "Google Flights",
+   "aliases": [
+    "Flights",
+    "Google Flights"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5583836",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Air India Puts New Boeing 787-9s on All Mumbai–New York Flights From January 9",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Air India Puts New Boeing 787-9s on All Mumbai–New York Flights From January 9'; description: online flight booking service from Google"
+  },
+  {
+   "name": "Dainik Jagran",
+   "aliases": [
+    "Dainik Jagran"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1318465",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Police Stop Rahul Gandhi's Convoy About 3 Kilometres From Chinakuri Mine   <div class=\"key-takeaways\"><ul><li>Police stopped Rahul Gandhi's convoy at Niyamatpur on Wednesday, about three kilometres from the Chinakuri No. 3 colliery in Kulti, West Bengal, citing prohibitory orders while rescue work continues.</li><li>By the latest update reported on Wednesday, 36 bodies had been recovered from the ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Police Stop Rahul Gandhi\\'s Convoy About 3 Kilometres From Chinakuri Mine   <div class=\"key-takeaways\"><ul><li>Police stopped Rahul Gandhi\\'s convoy at Niyamatpur on Wednesday, about three kilometres fr'; description: Indian Hindi language daily newspaper"
+  },
+  {
+   "name": "Indira Gandhi Peace Prize",
+   "aliases": [
+    "Indira Gandhi Prize",
+    "Indira Gandhi Peace Prize"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3241794",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development PREMJI WINS 2026 INDIRA GANDHI PRIZE Azim Premji, founder chairman of Wipro, has been named the recipient of the Indira Gandhi Prize for Peace, Disarmament and Development for 2026. The jury cited his outstanding contribution to ethical enterprise and transformative philanthropy. He built Wipro from a cooking oil comp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development PREMJI WINS 2026 INDIRA GANDHI PRIZE Azim Premji, founder chairman of Wipro, has been named the recipient of the Indira'; description: "
+  },
+  {
+   "name": "Shivshankar Menon",
+   "aliases": [
+    "Shivshankar Menon"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3482398",
+   "p18_file": "Msc2011 SZ 004 Menon (cropped).jpg",
+   "p18_quality": 664,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development PREMJI WINS 2026 INDIRA GANDHI PRIZE Azim Premji, founder chairman of Wipro, has been named the recipient of the Indira Gandhi Prize for Peace, Disarmament and Development for 2026. The jury cited his outstanding contribution to ethical enterprise and transformative philanthropy. He built Wipro from a cooking oil comp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Azim Premji Wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development PREMJI WINS 2026 INDIRA GANDHI PRIZE Azim Premji, founder chairman of Wipro, has been named the recipient of the Indira'; description: Indian diplomat"
+  },
+  {
+   "name": "shah",
+   "aliases": [
+    "Shah",
+    "shah",
+    "Shah of Persia",
+    "Shāh"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q184299",
+   "p18_file": "Mohammad Ali Shah.jpg",
+   "p18_quality": 564,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Shah Rukh Khan's 'King' Crosses Rs 55 Crore in Advance Bookings Before Release",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: \"Shah Rukh Khan's 'King' Crosses Rs 55 Crore in Advance Bookings Before Release\"; description: royal title of Iranian kings"
+  },
+  {
+   "name": "MUFG Bank",
+   "aliases": [
+    "MUFG Bank",
+    "The Bank of Tokyo-Mitsubishi UFJ",
+    "MUFG Bank, Ltd.",
+    "Bank of Tokyo Mitsubishi UFJ",
+    "Bank of Tokyo-Mitsubishi UFJ"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q988284",
+   "p18_file": "MUFG Bank HQ.jpg",
+   "p18_quality": 2431,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Japan's Megabanks Bet Billions on India's Credit Boom With Three Big Stakes   <div class=\"key-takeaways\"><ul>\n<li>Japan invested more than $7 billion in India from April to September, making it India's third-largest source of foreign direct investment after Singapore and Mauritius, according to Indian government data reported by CNBC.</li>\n<li>Most of that money went into banking and financial ser",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Japan\\'s Megabanks Bet Billions on India\\'s Credit Boom With Three Big Stakes   <div class=\"key-takeaways\"><ul>\\n<li>Japan invested more than $7 billion in India from April to September, making it India\\''; description: Japanese company"
+  },
+  {
+   "name": "principal research scientist",
+   "aliases": [
+    "Principal Research Scientist",
+    "principal research scientist"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q111014886",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Nvidia H-1B Filings Show Software Engineer Base Pay Up to $431,250   <div class=\"key-takeaways\"><ul>\n<li>Nvidia's H-1B filings list a Software Engineer base-pay range of $100,000 to $431,250, and a Principal Research Scientist range of $272,000 to $431,250, according to Department of Labor data reported by Business Insider.</li>\n<li>The highest ceiling in the filings is not an engineering role: a ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Nvidia H-1B Filings Show Software Engineer Base Pay Up to $431,250   <div class=\"key-takeaways\"><ul>\\n<li>Nvidia\\'s H-1B filings list a Software Engineer base-pay range of $100,000 to $431,250, and a Pr'; description: position"
+  },
+  {
+   "name": "Siddharth Anand",
+   "aliases": [
+    "Siddharth Anand"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q684474",
+   "p18_file": "Siddharth Anand at the special screening of ‘Chaar Sahibzaade – Rise of Banda Singh Bahadur’.jpg",
+   "p18_quality": 585,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Shah Rukh Khan's 'King' Crosses Rs 55 Crore in Advance Bookings Before Release KING ADVANCE BOOKINGS CROSS RS 55 CRORE Shah Rukh Khan's Hindi action film King, directed by Siddharth Anand, has crossed Rs 55 crore in advance bookings ahead of its December 24 worldwide release. Advance bookings are estimates, not final collections: the real test starts December 24. North America opening-day pre-sale",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Shah Rukh Khan's 'King' Crosses Rs 55 Crore in Advance Bookings Before Release KING ADVANCE BOOKINGS CROSS RS 55 CRORE Shah Rukh Khan's Hindi action film King, directed by Siddharth Anand, has crossed\"; description: Indian film director and writer"
+  },
+  {
+   "name": "newsletter",
+   "aliases": [
+    "Bulletin",
+    "newsletter",
+    "bulletin"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q264238",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "January 2026 Visa Bulletin Advances Green Card Dates for Indians in Every Employment Category",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'January 2026 Visa Bulletin Advances Green Card Dates for Indians in Every Employment Category'; description: printed or electronic report containing news concerning the activities of a business or an organization that is sent to its members, customers, employees or other subscribers"
+  },
+  {
+   "name": "model",
+   "aliases": [
+    "Model",
+    "model",
+    "sitter",
+    "poser"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4610556",
+   "p18_file": "Model Posing On Typical Studio Set.jpg",
+   "p18_quality": 2719,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Tesla Sued After Model 3 Detected Truck 11 Seconds Before Crash That Killed Indian American Doctor",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Tesla Sued After Model 3 Detected Truck 11 Seconds Before Crash That Killed Indian American Doctor'; description: person employed to display, advertise and promote products, or to serve as a visual aid"
+  },
+  {
+   "name": "U.S. Route 66",
+   "aliases": [
+    "U.S. Route",
+    "U.S. Route 66",
+    "the Mother Road",
+    "the Main Street of America",
+    "US 66",
+    "Rt. 66",
+    "US Highway 66",
+    "U.S. 66"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q79934",
+   "p18_file": "Route66 2004.jpg",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Tesla Sued After Model 3 Detected Truck 11 Seconds Before Crash That Killed Indian American Doctor   <div class=\"key-takeaways\"><ul>\n<li>The family of Dr. Syed Imam, a 44-year-old Peoria kidney specialist, has added Tesla to a wrongful death lawsuit over his May 15, 2025 crash on U.S. Route 67 near Monmouth, Illinois.</li>\n<li>The complaint alleges the 2025 Model 3's cameras detected the semi-truc",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Tesla Sued After Model 3 Detected Truck 11 Seconds Before Crash That Killed Indian American Doctor   <div class=\"key-takeaways\"><ul>\\n<li>The family of Dr. Syed Imam, a 44-year-old Peoria kidney specia'; description: former U.S. Numbered Highway in the United States"
+  },
+  {
+   "name": "ammunition",
+   "aliases": [
+    "Cargo",
+    "ammunition",
+    "ammo",
+    "munitions",
+    "Cargo 100"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q185785",
+   "p18_file": "A close up of 0.50 Caliber (12.7 mm) Browning Ball M33 Ammunition loaded onto a Browning M2 HB 0.50 caliber heavy machine.JPEG",
+   "p18_quality": 1312,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "India Airport Cargo Set to Grow 11.7% in 2026 as Freight Shifts From Sea to Air, Icra Estimates",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'India Airport Cargo Set to Grow 11.7% in 2026 as Freight Shifts From Sea to Air, Icra Estimates'; description: expendable weapons or weapon components dispersed from a weapon system, such as bombs, missiles, mines and projectiles"
+  },
+  {
+   "name": "Richmond",
+   "aliases": [
+    "Richmond",
+    "Richmond, Virginia",
+    "Richmond, VA",
+    "Richmond City",
+    "RVA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q43421",
+   "p18_file": "Richmond, Virginia - Facing West (32664969852).jpg",
+   "p18_quality": 2400,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Richmond Tenth Grader Wins Congressional App Challenge With AI Volunteer Platform Kindred",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Richmond Tenth Grader Wins Congressional App Challenge With AI Volunteer Platform Kindred'; description: independent city in and capital of the U.S. state of Virginia"
+  },
+  {
+   "name": "achievement",
+   "aliases": [
+    "Challenge",
+    "achievement",
+    "trophy",
+    "badge",
+    "award",
+    "stamp",
+    "medal",
+    "challenge",
+    "achievements",
+    "trophies",
+    "badges",
+    "awards",
+    "stamps",
+    "medals",
+    "challenges",
+    "video game achievement",
+    "video game trophy"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2988681",
+   "p18_file": "Achievement unlocked.svg",
+   "p18_quality": 709,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Richmond Tenth Grader Wins Congressional App Challenge With AI Volunteer Platform Kindred",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Richmond Tenth Grader Wins Congressional App Challenge With AI Volunteer Platform Kindred'; description: meta-goal in a video game"
+  },
+  {
+   "name": "Kindred",
+   "aliases": [
+    "Kindred",
+    "Kindred, North Dakota",
+    "Kindred, ND"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2447003",
+   "p18_file": "Silos in Kindred.jpg",
+   "p18_quality": 2048,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Richmond Tenth Grader Wins Congressional App Challenge With AI Volunteer Platform Kindred",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Richmond Tenth Grader Wins Congressional App Challenge With AI Volunteer Platform Kindred'; description: city in North Dakota, USA"
+  },
+  {
+   "name": "Sikhism",
+   "aliases": [
+    "Sikhs",
+    "Sikhism",
+    "Sikhi",
+    "Sikh",
+    "Gurmat",
+    "Nanakism"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q9316",
+   "p18_file": "Sikh pilgrim at the Golden Temple (Harmandir Sahib) in Amritsar, India.jpg",
+   "p18_quality": 3008,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Nearly One in Three Sikhs and 28% of Hindus in Canada Report Discrimination, Official Survey Finds",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Nearly One in Three Sikhs and 28% of Hindus in Canada Report Discrimination, Official Survey Finds'; description: monotheistic Indian religion"
+  },
+  {
+   "name": "Statistics Canada",
+   "aliases": [
+    "Statistics Canada",
+    "StatCan",
+    "Statistique Canada"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1155740",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Nearly One in Three Sikhs and 28% of Hindus in Canada Report Discrimination, Official Survey Finds   <div class=\"key-takeaways\"><ul>\n<li>31.1% of Sikhs and 28.0% of Hindus in Canada reported discrimination or unfair treatment in the previous 12 months, Statistics Canada said - above the 18.9% rate for Canadians overall.</li>\n<li>On religion specifically, 11.8% of Sikhs and 7.3% of Hindus reported ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Nearly One in Three Sikhs and 28% of Hindus in Canada Report Discrimination, Official Survey Finds   <div class=\"key-takeaways\"><ul>\\n<li>31.1% of Sikhs and 28.0% of Hindus in Canada reported discrimin'; description: Canada's principal government institution in charge of statistics and census data"
+  },
+  {
+   "name": "premium economy",
+   "aliases": [
+    "Premium Economy",
+    "premium economy",
+    "premium economy class"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7240477",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Trump Thanks Air India for Buying Boeing, Calls It a Great American Company   <div class=\"key-takeaways\"><ul>\n<li>US President Donald Trump thanked Air India for buying Boeing aircraft, writing on Truth Social: \"Thank you for buying Boeing - A Great American Company!\"</li>\n<li>Trump shared a post by US Ambassador to India Sergio Gor about Air India's new Boeing 787-9 Dreamliners on the Mumbai-New ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Trump Thanks Air India for Buying Boeing, Calls It a Great American Company   <div class=\"key-takeaways\"><ul>\\n<li>US President Donald Trump thanked Air India for buying Boeing aircraft, writing on Tru'; description: travel class offered on some airlines"
   }
  ]
 }

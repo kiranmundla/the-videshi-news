@@ -1,0 +1,71 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "frame_qa",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "canada-sikhs-hindus-discrimination-statistics-canada-2025-survey",
+  "name": "canada-sikhs-hindus-discrimination-statistics-canada-2025-survey",
+  "script": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/script.json",
+  "script_metrics": {
+    "spoken_words": 132,
+    "visual_states": 9,
+    "advisories": [
+      "script runs 132 spoken words \u2014 over the ~85\u201390 word guidance for a 35s reel; tighten the script rather than lengthening the reel"
+    ]
+  },
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000692
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "a-sudden-capture-charak-pujo",
+      "grid": "bathing-and-burning-the-hindu-dead-benares-i"
+    }
+  },
+  "stock": {
+    "eligible": true,
+    "reason": "concept entity \"Survey on Canadians' Safety\" has no identity to photograph",
+    "scenes": 3,
+    "provenance": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/stock/provenance.json"
+  },
+  "distinct_images": {
+    "usable": 6,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:a-sudden-capture-charak-pujo",
+      "extra:bathing-and-burning-the-hindu-dead-benares-i",
+      "stock:37899504",
+      "stock:32261878",
+      "stock:30981181"
+    ]
+  },
+  "finishing": {
+    "status": "applied",
+    "loudness_lufs": -14.02,
+    "true_peak_dbtp": -6.47,
+    "caption_word_events": 105,
+    "sfx_events": 7
+  },
+  "manifest": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/render-manifest.json",
+  "video": "reel-runs/2026-12-24-canada-sikhs-hindus-discrimination-statistics-canada-2025-survey/output2/canada-sikhs-hindus-discrimination-statistics-canada-2025-survey-finished.mp4",
+  "qa": {
+    "score": 7.0,
+    "passed": false,
+    "failing_checks": [
+      "edge_overflow:hook",
+      "edge_overflow:hero",
+      "edge_overflow:grid",
+      "edge_overflow:diaspora",
+      "edge_overflow:payoff"
+    ]
+  }
+}

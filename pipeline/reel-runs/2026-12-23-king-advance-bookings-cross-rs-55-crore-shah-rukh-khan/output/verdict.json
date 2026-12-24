@@ -1,0 +1,57 @@
+{
+  "driver": "reel_produce.py",
+  "status": "ready",
+  "stage": "complete",
+  "render": {
+    "renderer": "reel_renderer_v7.py",
+    "stage_color": "black",
+    "via": "v7 fallback \u2014 named-person distinct-image hold (Kiran 2026-11-22)"
+  },
+  "article_slug": "king-advance-bookings-cross-rs-55-crore-shah-rukh-khan",
+  "name": "king-advance-bookings-cross-rs-55-crore-shah-rukh-khan",
+  "script": "reel-runs/2026-12-23-king-advance-bookings-cross-rs-55-crore-shah-rukh-khan/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000666
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-23-king-advance-bookings-cross-rs-55-crore-shah-rukh-khan/output/supplementary/provenance.json",
+    "own_images": 1,
+    "extras": {
+      "news": "amoghavarsha-shah-rukh-khan-ted-india-2019"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Shah Rukh Khan, Siddharth Anand) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 2,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "extra:amoghavarsha-shah-rukh-khan-ted-india-2019"
+    ]
+  },
+  "fallback": {
+    "attempted": true,
+    "persons": [
+      "Shah Rukh Khan",
+      "Siddharth Anand"
+    ],
+    "reason": "v8 distinct-image hold: 2 distinct usable images for 6 scenes",
+    "qa_score": 10.0,
+    "qa_passed": true,
+    "result": "ready (QA 10.0)"
+  },
+  "manifest": "reel-runs/2026-12-23-king-advance-bookings-cross-rs-55-crore-shah-rukh-khan/output/render-manifest.json",
+  "video": "reel-runs/2026-12-23-king-advance-bookings-cross-rs-55-crore-shah-rukh-khan/output/king-advance-bookings-cross-rs-55-crore-shah-rukh-khan.mp4",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "failing_checks": []
+  },
+  "tiktok_pack": "reel-runs/2026-12-23-king-advance-bookings-cross-rs-55-crore-shah-rukh-khan/output/tiktok-caption.txt"
+}

@@ -1,0 +1,284 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+  "verdict": "fail",
+  "held_claims": [
+    "hook_stat.big",
+    "stats[1].label"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "ANIL MENON LEADS CHRISTMAS EVE SPACEWALK",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Anil Menon is leading the spacewalk on December 24.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk will make the first repair spacewalk at 7 a.m. EST on Thursday, December 24, after one of the International Space Station's two external cooling loops shut down on Monday, December 21.",
+      "numbers": [
+        7.0,
+        21.0,
+        24.0
+      ],
+      "entities": [
+        "Anil Menon",
+        "Canadian Space Agency",
+        "Joshua Kutryk",
+        "International Space Station's"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All details about the spacewalk and loop shutdown are accurate.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "6th",
+      "numbers": [
+        6.0
+      ],
+      "entities": [],
+      "deterministic": "fail",
+      "detail": {
+        "ungrounded_numbers": [
+          6.0
+        ]
+      },
+      "llm_reason": "This will be Menon's sixth spacewalk.",
+      "verdicts": {
+        "deterministic": "fail",
+        "llm": "supported"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Spacewalk for Anil Menon, set for December 24 on the International Space Station",
+      "numbers": [
+        24.0
+      ],
+      "entities": [
+        "Anil Menon",
+        "International Space Station"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The spacewalk is confirmed for December 24.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "780-lb",
+      "numbers": [
+        780.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The failed pump module weighs 780 pounds.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Failed pump module a spare already aboard the station will replace",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "A spare pump is already aboard to replace the failed module.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "33h 30m",
+      "numbers": [
+        30.0,
+        33.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Menon has logged 33 hours and 30 minutes across five spacewalks.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Time Menon has logged outside the station across five earlier spacewalks",
+      "numbers": [],
+      "entities": [
+        "Time Menon"
+      ],
+      "deterministic": "fail",
+      "detail": {
+        "ungrounded_entities": [
+          "Time Menon"
+        ]
+      },
+      "llm_reason": "This accurately reflects Menon's logged time.",
+      "verdicts": {
+        "deterministic": "fail",
+        "llm": "supported"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "7",
+      "numbers": [
+        7.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "There are seven crew members aboard the station.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Crew members aboard the station, all safe after the cooling loop shut down",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All crew members are confirmed safe.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Indian-origin NASA astronaut Anil Menon takes the lead role in the emergency Christmas Eve repair",
+      "numbers": [],
+      "entities": [
+        "Indian-origin NASA",
+        "Anil Menon",
+        "Christmas Eve"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Menon is leading the repair on Christmas Eve.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "NASA live coverage of the first spacewalk begins at 5:30 a.m. EST on December 24",
+      "numbers": [
+        5.0,
+        24.0,
+        30.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Live coverage starts at 5:30 a.m. EST on December 24.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "At least two spacewalks are planned to replace the failed pump with a 780-pound spare already aboard the station.",
+      "numbers": [
+        780.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "At least two spacewalks are confirmed for the pump replacement.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Anil Menon",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "International Space Station",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "NASA",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Joshua Kutryk",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000688,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

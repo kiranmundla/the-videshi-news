@@ -1,0 +1,43 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "distinct_images",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "nvidia-h1b-filings-software-engineer-pay-431250",
+  "name": "nvidia-h1b-filings-software-engineer-pay-431250",
+  "script": "reel-runs/2026-12-23-nvidia-h1b-filings-software-engineer-pay-431250/script.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000687
+  },
+  "sourcing": {
+    "mode": "ladder",
+    "provenance": "reel-runs/2026-12-23-nvidia-h1b-filings-software-engineer-pay-431250/output2/supplementary/provenance.json",
+    "own_images": 2,
+    "extras": {
+      "news": "12-march-2025-washington-dc-us-secretary-of",
+      "hero": "cebit-2005-nvidia-stand",
+      "grid": "nvidia-headquarters"
+    }
+  },
+  "stock": {
+    "eligible": false,
+    "reason": "named-person story (Nvidia H-) \u2014 stock fallback forbidden"
+  },
+  "distinct_images": {
+    "usable": 5,
+    "scenes": 6,
+    "labels": [
+      "hero",
+      "inline:1",
+      "extra:12-march-2025-washington-dc-us-secretary-of",
+      "extra:cebit-2005-nvidia-stand",
+      "extra:nvidia-headquarters"
+    ]
+  },
+  "detail": "only 5 distinct usable images for 6 photo scenes \u2014 holding rather than re-cropping one image across beats (2026-11-11 visa Short failure)"
+}

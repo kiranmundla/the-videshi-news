@@ -1,0 +1,275 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "nvidia-h1b-filings-software-engineer-pay-431250",
+  "verdict": "fail",
+  "held_claims": [
+    "stats[2].label"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "NVIDIA H-1B PAY TOPS $431,250",
+      "numbers": [
+        1.0,
+        431250.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states software engineer pay reaches $431,250.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Department of Labor filings reported by Business Insider list Nvidia software engineer base pay reaching $431,250, with nearly 1,800 H-1B applications certified in the second half of the fiscal year.",
+      "numbers": [
+        1.0,
+        1800.0,
+        431250.0
+      ],
+      "entities": [
+        "Business Insider"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Both claims about pay and applications are confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.big",
+      "text": "$431,250",
+      "numbers": [
+        431250.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "$431,250 is mentioned as the top software engineer base pay.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.sub",
+      "text": "Top of Nvidia's Software Engineer base-pay range in H-1B filings",
+      "numbers": [
+        1.0
+      ],
+      "entities": [
+        "Nvidia's Software Engineer"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim accurately reflects the pay range stated in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "hook_stat.eyebrow",
+      "text": "BY THE NUMBERS",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": null
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].big",
+      "text": "$661,250",
+      "numbers": [
+        661250.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions a legal VP ceiling of $661,250.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[0].label",
+      "text": "Highest ceiling in the filings \u2014 a Maryland-based VP Legal",
+      "numbers": [],
+      "entities": [
+        "Maryland-based VP Legal"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article identifies the highest ceiling as a Maryland-based VP Legal.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].big",
+      "text": "Nearly 1,800",
+      "numbers": [
+        1800.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states nearly 1,800 applications were certified.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[1].label",
+      "text": "Nvidia H-1B applications certified in the second half of the fiscal year",
+      "numbers": [
+        1.0
+      ],
+      "entities": [
+        "Nvidia H-1B"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The claim is directly supported by the article's content.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].big",
+      "text": "$100,000",
+      "numbers": [
+        100000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states this is the starting pay for software engineers.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "stats[2].label",
+      "text": "Where Nvidia's Software Engineer base-pay band starts",
+      "numbers": [],
+      "entities": [
+        "Where Nvidia's Software Engineer"
+      ],
+      "deterministic": "fail",
+      "detail": {
+        "ungrounded_entities": [
+          "Where Nvidia's Software Engineer"
+        ]
+      },
+      "llm_reason": "The claim accurately reflects the starting pay mentioned in the article.",
+      "verdicts": {
+        "deterministic": "fail",
+        "llm": "supported"
+      },
+      "verdict": "fail"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "For Indian engineers, the floor matters more than the ceiling",
+      "numbers": [],
+      "entities": [
+        "For Indian"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article advises Indian engineers to consider the starting pay.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Base pay only \u2014 equity, bonuses and perks are excluded",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article explicitly states that these are excluded from the filings.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "payoff",
+      "text": "The filings show demand, not outcomes: certification is not a visa approval or a hire.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article clarifies that certification does not guarantee visa approval.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "BY THE NUMBERS",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Nvidia",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "H-1B",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Department of Labor",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Business Insider",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000682,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

@@ -2141,5 +2141,16 @@
     "top_story_slug": "india-106-million-biryanis-swiggy-2026-report",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-23T14:58:12.505574+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 23, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "hsi-uscis-stem-opt-compliance-sweep-national-capital-region",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]

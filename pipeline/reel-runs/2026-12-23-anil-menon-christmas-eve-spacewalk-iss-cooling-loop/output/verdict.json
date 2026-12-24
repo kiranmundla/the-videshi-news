@@ -1,0 +1,20 @@
+{
+  "driver": "reel_produce.py",
+  "status": "held",
+  "stage": "factcheck",
+  "render": {
+    "renderer": "reel_renderer_v8.py",
+    "stage_color": "black"
+  },
+  "article_slug": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+  "name": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+  "script": "reel-runs/2026-12-23-anil-menon-christmas-eve-spacewalk-iss-cooling-loop/script.json",
+  "factcheck": {
+    "verdict": "fail",
+    "held_claims": [
+      "hook_stat.big",
+      "stats[1].label"
+    ],
+    "llm_cost_usd": 0.000688
+  }
+}

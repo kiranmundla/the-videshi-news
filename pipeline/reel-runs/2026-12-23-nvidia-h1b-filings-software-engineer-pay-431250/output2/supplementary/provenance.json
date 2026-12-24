@@ -1,0 +1,137 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "nvidia-h1b-filings-software-engineer-pay-431250",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Nvidia",
+    "H-1B",
+    "Department of Labor",
+    "Business Insider",
+    "Nvidia H-",
+    "Software Engineer"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "concept: 'H-1B' is a generic concept \u2014 concepts have no identity to photograph; identity sourcing for them only climbs to unrelated depictions; fail closed (2026-11-11)"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "identity: 'Nvidia H-' has no verified identity (no registry entry, no Wikidata resolution) \u2014 fail closed, no open-search fallback"
+    },
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'Software Engineer' named 'software engineering', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:NVIDIA Headquarters.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q182477)",
+      "verdict": "USED (grid)",
+      "reason": "4662x2852, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Asus X50N Specs.jpg",
+      "route": "identity \u2014 depicts (P180=Q182477)",
+      "verdict": "rejected",
+      "reason": "ui-capture: the file's own evidence marks it as a software screenshot / UI capture, or a device displaying content \u2014 not a photograph of 'Nvidia' (a Surface Laptop Go showing a Persian Word document as 'Microsoft'; a German Windows Update screenshot as the Windows Update P18 \u2014 X 2026-11-01); fail closed"
+    },
+    {
+      "candidate": "File:CeBIT 2005 Nvidia Stand.jpg",
+      "route": "identity \u2014 depicts (P180=Q182477)",
+      "verdict": "USED (hero)",
+      "reason": "2560x1920, CC BY-SA 4.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Frances Perkins Building.JPG",
+      "route": "identity \u2014 Wikidata P18 (Q628807)",
+      "verdict": "accepted",
+      "reason": "3548x1728, CC BY-SA 3.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:12 March 2025 - Washington, DC - US Secretary of Labor Lori M. Chavez-DeRemer arrives at the US Department of Labor and greets staff - 2.jpg",
+      "route": "identity \u2014 depicts (P180=Q628807)",
+      "verdict": "USED (news)",
+      "reason": "2500x1667, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "12-march-2025-washington-dc-us-secretary-of",
+      "path": "12-march-2025-washington-dc-us-secretary-of.jpg",
+      "size": [
+        2500,
+        1667
+      ],
+      "role": "establishing",
+      "subject": "12 March 2025 - Washington, DC - US Secretary of Labor Lori M. Chavez-DeRemer arrives at the US Department of Labor and greets staff. Official Department of Labor Photograph*** Photographs taken by the federal government are generally part ",
+      "route": "identity \u2014 depicts (P180=Q628807)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:12_March_2025_-_Washington,_DC_-_US_Secretary_of_Labor_Lori_M._Chavez-DeRemer_arrives_at_the_US_Department_of_Labor_and_greets_staff_-_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/12_March_2025_-_Washington%2C_DC_-_US_Secretary_of_Labor_Lori_M._Chavez-DeRemer_arrives_at_the_US_Department_of_Labor_and_greets_staff_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "artist": "US Department of Labor",
+      "entity": "Department of Labor",
+      "entity_type": "other",
+      "entity_aliases": [
+        "US Labor Department",
+        "United States Department of Labor",
+        "US Department of Labor",
+        "U.S. Department of Labor",
+        "Department of Labor",
+        "DOL"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "cebit-2005-nvidia-stand",
+      "path": "cebit-2005-nvidia-stand.jpg",
+      "size": [
+        2560,
+        1920
+      ],
+      "role": "establishing",
+      "subject": "CeBIT 2005 Nvidia Stand",
+      "route": "identity \u2014 depicts (P180=Q182477)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:CeBIT_2005_Nvidia_Stand.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/CeBIT_2005_Nvidia_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Strubbl",
+      "entity": "Nvidia",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Nvidia"
+      ]
+    },
+    {
+      "beat": "grid",
+      "label": "nvidia-headquarters",
+      "path": "nvidia-headquarters.jpg",
+      "size": [
+        4662,
+        2852
+      ],
+      "role": "establishing",
+      "subject": "Nvidia headquarters in Santa Clara, California. Photographed by user Coolcaesar on August 4, 2018.",
+      "route": "identity \u2014 Wikidata P18 (Q182477)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "artist": "Coolcaesar",
+      "entity": "Nvidia",
+      "entity_type": "company",
+      "entity_aliases": [
+        "Nvidia"
+      ]
+    }
+  ]
+}

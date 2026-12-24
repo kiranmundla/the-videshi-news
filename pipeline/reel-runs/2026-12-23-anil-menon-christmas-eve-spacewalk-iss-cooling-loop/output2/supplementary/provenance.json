@@ -1,0 +1,193 @@
+{
+  "built": "reel_entity_sourcing.py (production v7)",
+  "story": "anil-menon-christmas-eve-spacewalk-iss-cooling-loop",
+  "trigger": {
+    "own_images": 2,
+    "target_distinct": 5,
+    "extras_needed": 3
+  },
+  "entities": [
+    "Anil Menon",
+    "International Space Station",
+    "NASA",
+    "Joshua Kutryk",
+    "Christmas Eve"
+  ],
+  "candidate_ledger": [
+    {
+      "candidate": "(entity)",
+      "route": "identity \u2014 entity triage",
+      "verdict": "rejected",
+      "reason": "namesake: live resolution of 'NASA' named 'National Aeronautics and Space Administration', which does not bear the queried name \u2014 not an identity; fail closed"
+    },
+    {
+      "candidate": "File:Anil Menon portrait.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q109950137)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:2021 Astronaut Candidates reporting for duty.jpg",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "verdict": "USED (diaspora)",
+      "reason": "4975x2798, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:ASCAN 2021 Class Wilderness Survival Training (20).jpg",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASCAN 2021 Class Wilderness Survival Training (21).jpg",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASCAN 2021 Class Wilderness Survival Training - Anil Menon.jpg",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASCAN 2021 Class Wilderness Survival Training - Anil Menon (1).jpg",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASCAN 2021 Class Wilderness Survival Training - Anil Menon (2).jpg",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:ASCAN 2021 Class Wilderness Survival Training - Jack Hathaway, Christopher Williams and Anil Menon.jpg",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Airman Spotlight--Maj. (Dr.) Anil Menon 2.jpg",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "verdict": "USED (news)",
+      "reason": "4288x2848, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:The station pictured from the SpaceX Crew Dragon 5 (cropped).jpg",
+      "route": "identity \u2014 Wikidata P18 (Q25271)",
+      "verdict": "accepted",
+      "reason": "6633x3820, Public domain, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Comparison satellite navigation orbits.svg",
+      "route": "identity \u2014 depicts (P180=Q25271)",
+      "verdict": "rejected",
+      "reason": "not a photograph file (image/svg+xml)"
+    },
+    {
+      "candidate": "File:Dramatic Views of Hurricane Florence from the International Space Station From 9 12 (42828603210) (cropped).jpg",
+      "route": "identity \u2014 depicts (P180=Q25271)",
+      "verdict": "USED (hero)",
+      "reason": "4750x3250, CC BY 2.0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    },
+    {
+      "candidate": "File:Josh Kutryk official portrait.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q44059568)",
+      "verdict": "rejected",
+      "reason": "given-name: the file's evidence names multiple people (astronaut candidate, astronaut josh, bill stafford, canadian space \u2026) including a different person sharing the surname 'kutryk', and never names 'Joshua Kutryk' in full \u2014 surname-only agreement is not identity (the Kevin Cramer NASA photo placed for Jim Cramer); fail closed"
+    },
+    {
+      "candidate": "File:Astronaut candidates during earth and planetary science training (1).jpg",
+      "route": "identity \u2014 depicts (P180=Q44059568)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:Josh Kutryk official portrait (cropped).jpg",
+      "route": "identity \u2014 depicts (P180=Q44059568)",
+      "verdict": "rejected",
+      "reason": "given-name: the file's evidence names multiple people (astronaut candidate, astronaut josh, bill stafford, canadian space \u2026) including a different person sharing the surname 'kutryk', and never names 'Joshua Kutryk' in full \u2014 surname-only agreement is not identity (the Kevin Cramer NASA photo placed for Jim Cramer); fail closed"
+    },
+    {
+      "candidate": "File:Julaftonen av Carl Larsson 1904.jpg",
+      "route": "identity \u2014 Wikidata P18 (Q106010)",
+      "verdict": "rejected",
+      "reason": "identity: the file's subject is wildlife photographed AT the entity, not the entity itself (species-marked categories)"
+    },
+    {
+      "candidate": "File:2007 December 24, fish sold in Thouars, France.jpg",
+      "route": "identity \u2014 depicts (P180=Q106010)",
+      "verdict": "accepted",
+      "reason": "2048x1536, CC0, identity by construction (P18/depicts of the resolved Wikidata item)"
+    }
+  ],
+  "extras": [
+    {
+      "beat": "news",
+      "label": "airman-spotlight-maj-dr-anil-menon-2",
+      "path": "airman-spotlight-maj-dr-anil-menon-2.jpg",
+      "size": [
+        4288,
+        2848
+      ],
+      "role": "detail",
+      "subject": "Airman Spotlight - Maj. (Dr.) Anil Menon Maj. Anil Menon, 173rd Medical Group Flight Surgeon, poses in front of an F-15 Eagle at Kingsley Field in Klamath Falls, Ore. Menon is a member of the Critical Care Air Transport Team and has deploye",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Airman_Spotlight--Maj._(Dr.)_Anil_Menon_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Airman_Spotlight--Maj._%28Dr.%29_Anil_Menon_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "U.S. Air National Guard photo by Tech. Sgt. Jefferson Thompson/Major Anil Menon/",
+      "entity": "Anil Menon",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Anil Menon"
+      ]
+    },
+    {
+      "beat": "hero",
+      "label": "dramatic-views-of-hurricane-florence-from-th",
+      "path": "dramatic-views-of-hurricane-florence-from-th.jpg",
+      "size": [
+        4750,
+        3250
+      ],
+      "role": "establishing",
+      "subject": "iss056e162175 (Sept. 12, 2018) --- Cameras outside the International Space Station captured a stark and sobering view of Hurricane Florence the morning of Sept. 12 as it churned across the Atlantic in a west-northwesterly direction with win",
+      "route": "identity \u2014 depicts (P180=Q25271)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_(42828603210)_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "artist": "NASA/Goddard Space Flight Center",
+      "entity": "International Space Station",
+      "entity_type": "other",
+      "entity_aliases": [
+        "International Space Station",
+        "NA1SS",
+        "Station Alpha"
+      ]
+    },
+    {
+      "beat": "diaspora",
+      "label": "2021-astronaut-candidates-reporting-for-duty",
+      "path": "2021-astronaut-candidates-reporting-for-duty.jpg",
+      "size": [
+        4975,
+        2798
+      ],
+      "role": "people",
+      "subject": "NASA's 2021 astronaut candidate class reported for duty on Mon., Jan. 10, 2022. In a ceremony the same day, the civilian candidates, who have not already done so as part of their military experience, were sworn in an U.S. government employe",
+      "route": "identity \u2014 depicts (P180=Q109950137)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2021_Astronaut_Candidates_reporting_for_duty.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2021_Astronaut_Candidates_reporting_for_duty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "artist": "Josh Valcarcel",
+      "entity": "Anil Menon",
+      "entity_type": "person",
+      "entity_aliases": [
+        "Anil Menon"
+      ]
+    }
+  ]
+}
