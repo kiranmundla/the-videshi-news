@@ -46,7 +46,9 @@
    "blocked_files": [
     "armor and weapons in the national museum, new delhi - img 2245.jpg",
     "calendula, lodhi gardens, delhi.jpg",
-    "delhi, india, diwan-i-khas.jpg"
+    "delhi, india, diwan-i-khas.jpg",
+    "delhi, india, interiors of red fort, mughal architecture.jpg",
+    "delhi, india, interiors of red fort.jpg"
    ],
    "notes": "primary topic by sitelinks (221 vs 3) | 2026-11-15: armor-exhibit file blocklisted — it is a depicts-pool file for Q987 but depicts a museum exhibit, not the city; placed as an inline in a U19 cricket article (Kiran flag)."
   },
@@ -138,7 +140,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "A platinum Microsoft Surface Laptop Go.jpg"
+    "A platinum Microsoft Surface Laptop Go.jpg",
+    "aerial microsoft west campus august 2009.jpg"
    ],
    "notes": "blocked_files: the Surface Laptop Go photo (a depicts file of Q2283) shows the laptop displaying a Persian-language Word document — a device displaying unrelated content, not Microsoft; it reached a live X card AND an article inline on the 2026-11-01 exit-offer story."
   },
@@ -1511,7 +1514,9 @@
    "p18_quality": 2454,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "delhi, india, rain at night.jpg"
+   ],
    "notes": ""
   },
   {
@@ -43868,6 +43873,115 @@
    "resolved_confidence": "medium",
    "resolved_context": "Trump Thanks Air India for Buying Boeing, Calls It a Great American Company   <div class=\"key-takeaways\"><ul>\n<li>US President Donald Trump thanked Air India for buying Boeing aircraft, writing on Truth Social: \"Thank you for buying Boeing - A Great American Company!\"</li>\n<li>Trump shared a post by US Ambassador to India Sergio Gor about Air India's new Boeing 787-9 Dreamliners on the Mumbai-New ",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Trump Thanks Air India for Buying Boeing, Calls It a Great American Company   <div class=\"key-takeaways\"><ul>\\n<li>US President Donald Trump thanked Air India for buying Boeing aircraft, writing on Tru'; description: travel class offered on some airlines"
+  },
+  {
+   "name": "Chiapas",
+   "aliases": [
+    "Chiapas",
+    "Las Chiapas"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q60123",
+   "p18_file": "BridgeEcotourismareaChicoasen.jpg",
+   "p18_quality": 3872,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "bridgeecotourismareachicoasen.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "At Least 11 Killed as Minibus Plunges Into Ravine in Mexico's Chiapas",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"At Least 11 Killed as Minibus Plunges Into Ravine in Mexico's Chiapas\"; description: state of Mexico"
+  },
+  {
+   "name": "woman",
+   "aliases": [
+    "Women",
+    "woman",
+    "women",
+    "lady",
+    "adult woman",
+    "female adult human",
+    "adult human female",
+    "q467"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q467",
+   "p18_file": "Woman.svg",
+   "p18_quality": 470,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Women MPs Felicitate PM Modi at NDA Meet Over Women's Quota Law, Trade Deals",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Women MPs Felicitate PM Modi at NDA Meet Over Women's Quota Law, Trade Deals\"; description: female adult human"
+  },
+  {
+   "name": "Duke University West Campus",
+   "aliases": [
+    "West Campus",
+    "Duke University West Campus",
+    "Duke West Campus"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q55887495",
+   "p18_file": "New buildings 006.jpg",
+   "p18_quality": 3072,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Microsoft Read Attackers' Own AI Prompts. The Barrier to Hacking Has Collapsed The west campus of Microsoft, Redmond, Washington, taken from about 1,500'. The photo is looking south-east. The west campus is bounded on the west by 148th Ave, on the east by SR 520, and on the north (foreground) by 40th St. Wikimedia Commons 3840px Aerial Microsoft West Campus August 2009.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Microsoft Read Attackers' Own AI Prompts. The Barrier to Hacking Has Collapsed The west campus of Microsoft, Redmond, Washington, taken from about 1,500'. The photo is looking south-east. The west cam\"; description: portion of Duke's main campus with Collegiate Gothic architecture"
+  },
+  {
+   "name": "La Jornada",
+   "aliases": [
+    "La Jornada",
+    "jornada.com.mx"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2496821",
+   "p18_file": "La Jornada (2026).jpg",
+   "p18_quality": 2976,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "la jornada (2026).jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "At Least 11 Killed as Minibus Plunges Into Ravine in Mexico's Chiapas   <div class=\"key-takeaways\"><ul>\n<li>At least 11 people were killed when a public-transport minibus left the road and fell into a ravine in Unión Juárez, Chiapas, near Mexico's border with Guatemala.</li>\n<li>Mexican officials gave conflicting tolls: a municipal Civil Protection source put the dead at 11, while the State Civil ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'At Least 11 Killed as Minibus Plunges Into Ravine in Mexico\\'s Chiapas   <div class=\"key-takeaways\"><ul>\\n<li>At least 11 people were killed when a public-transport minibus left the road and fell into a'; description: Mexican daily newspaper"
+  },
+  {
+   "name": "civil defense",
+   "aliases": [
+    "Civil Protection",
+    "civil defense",
+    "civil defence",
+    "civil protection",
+    "civil defense by nation"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q10427676",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "At Least 11 Killed as Minibus Plunges Into Ravine in Mexico's Chiapas   <div class=\"key-takeaways\"><ul>\n<li>At least 11 people were killed when a public-transport minibus left the road and fell into a ravine in Unión Juárez, Chiapas, near Mexico's border with Guatemala.</li>\n<li>Mexican officials gave conflicting tolls: a municipal Civil Protection source put the dead at 11, while the State Civil ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'At Least 11 Killed as Minibus Plunges Into Ravine in Mexico\\'s Chiapas   <div class=\"key-takeaways\"><ul>\\n<li>At least 11 people were killed when a public-transport minibus left the road and fell into a'; description: protection of the citizens of a state (generally non-combatants) from military attack"
   }
  ]
 }
