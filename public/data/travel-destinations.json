@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "current_month": 12,
   "current_year": 2026,
   "destination_count": 50,
@@ -2897,39 +2897,9 @@
         12
       ],
       "season_note": "Bengaluru is mild year-round; Hampi and Coorg shine Oct\u2013Feb.",
-      "cheapest_month": {
-        "month": 2,
-        "year": 2027,
-        "price_min": 1010,
-        "route": "SFO-BLR",
-        "duration_days": 20,
-        "weeks": null,
-        "source": "fare data"
-      },
-      "fare_from": {
-        "price_min": 1010,
-        "route": "SFO-BLR",
-        "origin_metro": "Bay Area",
-        "dest_metro": "Bengaluru",
-        "date_range": "Feb 23 \u2192 Mar 15",
-        "duration_days": 20,
-        "weeks": null,
-        "as_of": "2026-12-24",
-        "cadence": "daily"
-      },
-      "fares_by_origin": {
-        "SFO": {
-          "price_min": 1010,
-          "route": "SFO-BLR",
-          "origin_metro": "Bay Area",
-          "dest_metro": "Bengaluru",
-          "date_range": "Feb 23 \u2192 Mar 15",
-          "duration_days": 20,
-          "weeks": null,
-          "as_of": "2026-12-24",
-          "cadence": "daily"
-        }
-      },
+      "cheapest_month": null,
+      "fare_from": null,
+      "fares_by_origin": {},
       "highlights": [
         {
           "title": "Hampi \u2014 The Ruined Empire",
@@ -2969,9 +2939,11 @@
         "12": 2
       },
       "data_quality": {
-        "fare_data": "tracked",
+        "fare_data": "none",
         "guide_highlights": 5,
-        "notes": []
+        "notes": [
+          "Fare route mapped but no fare data in the latest snapshot"
+        ]
       },
       "trending": {
         "month": 12,
@@ -5649,42 +5621,41 @@
     },
     "fares_by_origin": {
       "JFK": {
-        "price_min": 846,
-        "route": "JFK-DEL",
+        "price_min": 812,
+        "route": "JFK-BOM",
         "origin_metro": "New York",
+        "dest_metro": "Mumbai",
+        "date_range": "Feb 23 \u2192 Mar 15",
+        "duration_days": 20,
+        "as_of": "2026-12-25",
+        "cadence": "daily"
+      },
+      "ORD": {
+        "price_min": 958,
+        "route": "ORD-DEL",
+        "origin_metro": "Chicago",
         "dest_metro": "Delhi",
         "date_range": "Feb 23 \u2192 Mar 17",
         "duration_days": 22,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "cadence": "daily"
-      },
-      "SFO": {
-        "price_min": 1005,
-        "route": "SFO-HYD",
-        "origin_metro": "Bay Area",
-        "dest_metro": "Hyderabad",
-        "date_range": "Feb 23 \u2192 Mar 17",
-        "duration_days": 22,
-        "as_of": "2026-12-24",
-        "cadence": "weekly",
-        "indicative": true
-      },
-      "DFW": {
-        "price_min": 974,
-        "route": "DFW-BOM",
-        "origin_metro": "Dallas",
-        "dest_metro": "Mumbai",
-        "date_range": "Jan 26 \u2192 Feb 17",
-        "duration_days": 22,
-        "as_of": "2026-12-24",
-        "cadence": "weekly",
-        "indicative": true
       },
       "LAX": {
         "price_min": 950,
         "route": "LAX-BOM",
         "origin_metro": "Los Angeles",
         "dest_metro": "Mumbai",
+        "date_range": "Feb 23 \u2192 Mar 17",
+        "duration_days": 22,
+        "as_of": "2026-12-24",
+        "cadence": "weekly",
+        "indicative": true
+      },
+      "SFO": {
+        "price_min": 1005,
+        "route": "SFO-HYD",
+        "origin_metro": "Bay Area",
+        "dest_metro": "Hyderabad",
         "date_range": "Feb 23 \u2192 Mar 17",
         "duration_days": 22,
         "as_of": "2026-12-24",
@@ -5713,13 +5684,13 @@
         "cadence": "weekly",
         "indicative": true
       },
-      "ORD": {
-        "price_min": 963,
-        "route": "ORD-BLR",
-        "origin_metro": "Chicago",
-        "dest_metro": "Bengaluru",
-        "date_range": "Jan 26 \u2192 Feb 15",
-        "duration_days": 20,
+      "DFW": {
+        "price_min": 974,
+        "route": "DFW-BOM",
+        "origin_metro": "Dallas",
+        "dest_metro": "Mumbai",
+        "date_range": "Jan 26 \u2192 Feb 17",
+        "duration_days": 22,
         "as_of": "2026-12-24",
         "cadence": "weekly",
         "indicative": true
@@ -5769,7 +5740,7 @@
     "trending": {
       "month": 12,
       "year": 2026,
-      "score": 58,
+      "score": 85,
       "max_score": 100,
       "components": [
         {
@@ -5786,9 +5757,9 @@
         },
         {
           "id": "fare_drop",
-          "points": 0,
+          "points": 27,
           "max": 30,
-          "reason": "Fare routes tracked, no notable drop right now"
+          "reason": "Fares down 18.1% on LAX-DEL ($1693 \u2192 $1387) vs 2026-12-19"
         }
       ]
     },
