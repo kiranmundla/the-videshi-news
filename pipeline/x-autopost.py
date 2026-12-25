@@ -2,6 +2,7 @@
 """Post recently published Videshi articles to X as long-form posts."""
 
 import json, os, re, sys, time, tempfile, requests, tweepy, subprocess
+import flag_quarantine  # noqa: E402  (flagged-article exclusion)
 try:
     import x_spend
 except Exception:
@@ -137,6 +138,19 @@ resp = requests.get(
 resp.raise_for_status()
 all_articles = resp.json()
 print(f"Fetched {len(all_articles)} untweeted articles")
+
+# Flag quarantine (2026-12-24): never amplify an article whose most
+# recent review score is < 5. Same gate fb-autopost.py applies —
+# skipped articles are not posted and not stamped tweeted_at, so the
+# gate re-checks them on every run until a later review clears them.
+kept = []
+for r in all_articles:
+    if flag_quarantine.is_flagged(slug=r.get("slug"),
+                                  article_id=r.get("id")):
+        print(f"  SKIP flagged score<5: {r.get('slug')}")
+    else:
+        kept.append(r)
+all_articles = kept
 
 # Post ALL articles (Kiran 2026-11-21): plain posts cost $0.015, so
 # full coverage of the day's ~20-24 articles costs ~$10/mo. Only the
