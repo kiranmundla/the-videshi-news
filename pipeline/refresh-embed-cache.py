@@ -42,9 +42,16 @@ def load_env(path):
 
 load_env(os.path.expanduser("~/workspace/.env.twitterapi-io"))
 load_env(os.path.expanduser("~/workspace/.env.supabase"))
+load_env(os.path.expanduser("~/workspace/.env.twitter"))
 
 TWITTERAPI_IO_KEY = os.environ.get("TWITTERAPI_IO_KEY", "")
 TWITTERAPI_IO_BASE = os.environ.get("TWITTERAPI_IO_BASE", "https://api.twitterapi.io")
+
+# X reader selection: "official" routes the source-panel handles through
+# pipeline/x_official_reader.py (official X API v2, watermarked,
+# spend-capped) instead of the discontinued TwitterAPI.io service.
+# Default off until X read credits are confirmed on the account.
+X_READER = os.environ.get("X_READER", "").strip().lower()
 
 # Instagram reads use the Meta Accounts Center-backed connector, not a
 # developer-app token or scraper. Refreshes rotate through the registry:
@@ -415,11 +422,17 @@ def main():
     cache = load_cache()
 
     if do_x:
-        print("── X / TwitterAPI.io ──")
-        if not TWITTERAPI_IO_KEY:
-            print("  ⚠ TWITTERAPI_IO_KEY not set — skipping X")
+        if X_READER == "official":
+            print("── X / Official API (panel handles only) ──")
+            import x_official_reader
+            cache["x"], _summary = x_official_reader.refresh_panel_handles(
+                cache.get("x", {}))
         else:
-            cache["x"] = refresh_x_cache(x_handles, cache)
+            print("── X / TwitterAPI.io ──")
+            if not TWITTERAPI_IO_KEY:
+                print("  ⚠ TWITTERAPI_IO_KEY not set — skipping X")
+            else:
+                cache["x"] = refresh_x_cache(x_handles, cache)
 
     if do_ig:
         print("\n── Instagram / Meta connector ──")
