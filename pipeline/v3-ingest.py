@@ -19,7 +19,7 @@ Usage:
 import os, sys, json, hashlib, re, html, time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
-from urllib.parse import quote as urlquote, urlparse, parse_qs, urlencode
+from urllib.parse import quote as urlquote, urlparse, parse_qs, urlencode, urljoin
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from email.utils import parsedate_to_datetime
 import subprocess
@@ -347,15 +347,140 @@ def parse_feed_xml(xml_str):
 
     return items
 
+# ── HTML listing ("scrape") feeds ─────────────────────────────────────────────
+# Registry rows with type="scrape" (USCIS News, DHS News Releases) point at
+# HTML listing pages, not feeds — the XML parser returns 0 items for them.
+# Extraction approach ported from panel-coverage-audit.py's parse_listing_items
+# (proven daily against these pages), plus per-domain path allowlists so
+# nav/footer anchors can never become items, plus date recovery (DHS puts the
+# date in the URL path; USCIS prints it right after the headline).
+
+# Per-domain path allowlist for scrape listings. A str value must appear in
+# the item URL's path; a regex must match at the start of the path.
+SCRAPE_PATH_FILTERS = {
+    "uscis.gov": "/newsroom/news-releases/",
+    "dhs.gov": re.compile(r"^/news/\d{4}/\d{2}/\d{2}/"),
+}
+
+SCRAPE_NAV_STOPLIST = {
+    "read more", "learn more", "view all", "see all", "more news",
+    "news releases", "back to top", "skip to main content",
+}
+
+_MONTH_DATE_RE = re.compile(
+    r"(January|February|March|April|May|June|July|August|September|"
+    r"October|November|December)\s+\d{1,2},\s+\d{4}")
+_URL_DATE_RE = re.compile(r"/(\d{4})/(\d{2})/(\d{2})/")
+
+
+def _scrape_path_ok(domain, item_path, listing_path):
+    """True if an item URL path passes the domain's allowlist."""
+    rule = SCRAPE_PATH_FILTERS.get(domain)
+    if isinstance(rule, str):
+        return rule in item_path
+    if rule is not None:  # compiled regex
+        return bool(rule.match(item_path))
+    # No explicit rule: data-driven fallback — items must live UNDER the
+    # listing page's own path (children of the row URL, never the page
+    # itself, never siblings like /about or /topics).
+    base = listing_path.rstrip("/")
+    return item_path.startswith(base + "/")
+
+
+def parse_listing_html(html_text, page_url, source_name=""):
+    """Extract headline items from an HTML listing page.
+
+    Returns items in the same shape parse_feed_xml returns:
+    {title, url, pub, source_name, cluster_size, image_url, sub_articles}.
+    Page order is preserved (both target listings are newest-first); the
+    caller's sort/cap pass orders by recovered dates where present.
+    """
+    if not html_text:
+        return []
+    parsed = urlparse(page_url)
+    domain = parsed.netloc.lower()
+    if domain.startswith("www."):
+        domain = domain[4:]
+    listing_path = parsed.path or "/"
+
+    anchors = list(re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',
+                               html_text, re.S))
+    by_url = {}   # normalized url -> item (longest title wins)
+    order = []    # normalized urls in page order
+    for i, m in enumerate(anchors):
+        href = html.unescape(m.group(1)).strip()
+        if not href or href.startswith(("#", "javascript:", "mailto:")):
+            continue
+        abs_url = urljoin(page_url, href)
+        ap = urlparse(abs_url)
+        item_domain = ap.netloc.lower()
+        if item_domain.startswith("www."):
+            item_domain = item_domain[4:]
+        if item_domain != domain:
+            continue  # off-domain link (social icons, external resources)
+        if not _scrape_path_ok(domain, ap.path, listing_path):
+            continue
+        title = re.sub(r"<[^>]+>", " ", m.group(2))
+        title = html.unescape(title)
+        title = re.sub(r"\s+", " ", title).strip()
+        if len(title) < 25 or len(title) > 300:
+            continue
+        if title.lower() in SCRAPE_NAV_STOPLIST:
+            continue
+
+        # Date recovery: (1) /YYYY/MM/DD/ in the item URL (DHS pattern);
+        # (2) a "Month D, YYYY" string in the text right after the anchor
+        # (USCIS prints the release date beside each headline).
+        pub = ""
+        dm = _URL_DATE_RE.search(ap.path)
+        if dm:
+            pub = f"{dm.group(1)}-{dm.group(2)}-{dm.group(3)}"
+        else:
+            window_end = (anchors[i + 1].start() if i + 1 < len(anchors)
+                          else len(html_text))
+            following = re.sub(r"<[^>]+>", " ",
+                               html_text[m.end():min(window_end,
+                                                      m.end() + 2000)])
+            fm = _MONTH_DATE_RE.search(following)
+            if fm:
+                # Normalize to ISO: parse_pub_date's RFC-2822 parser
+                # rejects long-form "December 22, 2026".
+                try:
+                    pub = datetime.strptime(
+                        fm.group(0), "%B %d, %Y").strftime("%Y-%m-%d")
+                except ValueError:
+                    pub = fm.group(0)
+
+        key = normalize_url(abs_url)
+        existing = by_url.get(key)
+        if existing is None:
+            by_url[key] = {
+                'title': title, 'url': abs_url, 'pub': pub,
+                'source_name': source_name, 'cluster_size': 1,
+                'image_url': None, 'sub_articles': [],
+            }
+            order.append(key)
+        elif len(title) > len(existing['title']):
+            # Same release linked twice (e.g. DHS date chip + headline):
+            # keep the real headline text.
+            existing['title'] = title
+            if pub and not existing['pub']:
+                existing['pub'] = pub
+    return [by_url[k] for k in order]
+
+
 def fetch_single_feed(feed):
     name = feed.get("name", "?")
     url = feed.get("url", "")
     source_type = feed.get("source_type", "rss")
     try:
-        xml_str = fetch_url(url)
-        if not xml_str:
+        raw = fetch_url(url)
+        if not raw:
             return feed, []
-        items = parse_feed_xml(xml_str)
+        if source_type == "scrape":
+            items = parse_listing_html(raw, url, source_name=name)
+        else:
+            items = parse_feed_xml(raw)
         for item in items:
             item['feed_id'] = feed.get("id")
             item['feed_name'] = name
@@ -366,9 +491,11 @@ def fetch_single_feed(feed):
         # surface its newest items — dedup hashes only cover 14 days, so
         # without this, aged-out items 14–30 days old could resurface as
         # "new". Items with unparseable dates sort last but are kept.
+        # Scrape listings get the same treatment (2026-12-24): their
+        # recovered dates order them newest-first and the cap applies.
         # Google News result sets are exempt: they are query results, not
         # source feeds, and capping them would drop cluster coverage.
-        if source_type == "rss" and len(items) > 1:
+        if source_type in ("rss", "scrape") and len(items) > 1:
             def _pub_ts(it):
                 parsed = parse_pub_date(it.get("pub") or "")
                 if parsed:
@@ -784,13 +911,17 @@ def main():
 
     if not GOOGLE_ONLY:
         rss_feeds = sb_get("p2_feed_sources", {
-            "select": "id,name,url",
+            "select": "id,name,url,type",
             "is_active": "eq.true",
             "limit": "200",
         })
         if isinstance(rss_feeds, list):
             for f in rss_feeds:
-                f["source_type"] = "rss"
+                # Registry type drives the fetch branch: "scrape" rows are
+                # HTML listing pages; everything else parses as XML (the
+                # historical behavior, incl. the one rss2json row).
+                f["source_type"] = ("scrape" if (f.get("type") or "").lower()
+                                    == "scrape" else "rss")
             all_feeds.extend(rss_feeds)
             print(f"  RSS feeds: {len(rss_feeds)}")
 
