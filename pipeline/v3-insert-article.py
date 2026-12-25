@@ -151,6 +151,33 @@ def main():
               file=sys.stderr)
         sys.exit(2)
 
+    # Originating-document soft check (2026-12-24, sourcing critiques):
+    # every article should record the primary document it originates
+    # from — `originating_document`: {"url", "publisher"} in the staged
+    # JSON (V3-WRITER-INSTRUCTIONS.md §3b SOURCE INDEPENDENCE RULE, §3e).
+    # WARN ONLY — this never holds the article. The warning is printed
+    # and logged so the gap is visible in aggregate.
+    _od = article.get('originating_document')
+    _od_ok = isinstance(_od, dict) and bool((_od.get('url') or '').strip())
+    if not _od_ok:
+        print(f"⚠️  originating_document missing or malformed — "
+              f"inserting anyway (soft check): {article.get('headline')}",
+              file=sys.stderr)
+        try:
+            _od_log = os.path.join(
+                os.path.dirname(os.path.abspath(__file__)),
+                '.state', 'agentic-pilot-log.jsonl')
+            os.makedirs(os.path.dirname(_od_log), exist_ok=True)
+            with open(_od_log, 'a') as _lf:
+                _lf.write(json.dumps({
+                    'ts': datetime.now(timezone.utc).isoformat(),
+                    'slug': article.get('slug'),
+                    'stage': 'originating_document',
+                    'outcome': 'warn-missing',
+                }) + '\n')
+        except Exception:
+            pass
+
     # Pre-publish content gate (ROOT-CAUSE PROGRAM part 2, 2026-10-30):
     # deterministic failure-case checks — unknown-value comparisons,
     # inferred free admission, sub-event start-time invention,

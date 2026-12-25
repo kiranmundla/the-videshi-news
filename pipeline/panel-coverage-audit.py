@@ -22,6 +22,15 @@ tokens, either (a) a p2_articles headline published in the last 24h with
 category=immigration, or (b) an immigration candidate in the current
 selector output (pipeline/.state/v3-candidates.json).
 
+Two additions (2026-12-24, from the sourcing critiques):
+  - HEARTBEAT: a panel member from which zero items were extracted is
+    flagged as a possible dead route — a silent feed/scrape failure
+    looks identical to a quiet news day in the missed counts alone.
+  - EXTERNAL LEG: a Google News RSS sweep of general category coverage
+    is diffed against both our published articles and the panel items;
+    headlines matching NEITHER are external misses — stories the whole
+    panel missed (the panel audit alone cannot see those).
+
 Output: JSON report + printed summary. Writes to
 ~/workspace/goals/immigration-source-panel-pilot/hidden_files/audit-YYYY-MM-DD.json
 Exits 0 even when individual feeds fail — failures are logged per source.
@@ -74,6 +83,14 @@ LISTING_PATH_HINTS = {
 NAV_TEXT_STOPLIST = {
     "read more", "learn more", "view all", "see all", "more news",
     "news releases", "back to top", "skip to main content",
+}
+
+# External-leg Google News queries per category (broad general coverage,
+# not panel-shaped — that is the point of the benchmark).
+EXTERNAL_QUERIES = {
+    "immigration": "US immigration visa H-1B USCIS green card",
+    "technology": "technology news AI startups",
+    "entertainment": "Bollywood entertainment news films box office",
 }
 
 STOPWORDS = {
@@ -289,12 +306,14 @@ def main():
 
     # ── Fetch each panel source and score coverage ──────────────────────────
     total_items = covered_items = 0
+    panel_item_titles = []
     for src in panel:
         channels = src.get("channels") or {}
         name = src.get("name", "")
         domain = (channels.get("domain") or src.get("domain") or "").lower()
         entry = {"name": name, "domain": domain, "fetch_status": "",
                  "feed_url": "", "items": [], "items_found": 0,
+                 "items_extracted": 0, "heartbeat_zero": True,
                  "covered": 0, "missed": 0}
         # A domain may have several feed rows (e.g. TechCrunch main +
         # India tag feed, Pinkvilla's two feeds) — fetch and merge all.
@@ -359,6 +378,10 @@ def main():
             if key not in _seen_titles:
                 _seen_titles.add(key)
                 _deduped.append(it)
+        # Heartbeat counts everything extracted this run, before the
+        # recency window — an all-old feed is alive; zero extracted is not.
+        entry["items_extracted"] = len(_deduped)
+        entry["heartbeat_zero"] = len(_deduped) == 0
         recent = [it for it in _deduped
                   if it["date"] is None or it["date"] >= CUTOFF]
         entry["fetch_status"] = f"ok via {via}"
@@ -381,6 +404,7 @@ def main():
             })
             entry["items_found"] += 1
             total_items += 1
+            panel_item_titles.append(it["title"])
             if is_covered:
                 entry["covered"] += 1
                 covered_items += 1
@@ -388,10 +412,72 @@ def main():
                 entry["missed"] += 1
         report["sources"].append(entry)
 
+    heartbeat_flags = [e["name"] for e in report["sources"]
+                       if e.get("heartbeat_zero")]
+
+    # ── External leg: Google News benchmark vs panel + published ───────────
+    # Stories the whole panel missed are invisible to the panel audit;
+    # diff general category coverage against BOTH our last-24h published
+    # articles and the panel items. One RSS fetch, exit-0 on failure.
+    external = {"query": EXTERNAL_QUERIES.get(
+                    CATEGORY, f"{CATEGORY} news"),
+                "items_checked": 0, "misses": 0, "miss_items": [],
+                "status": ""}
+    try:
+        gnews_url = ("https://news.google.com/rss/search?q="
+                     + urlquote(external["query"])
+                     + "&hl=en-US&gl=US&ceid=US:en")
+        raw_gn, gn_err = curl_fetch(gnews_url)
+        if raw_gn is None:
+            external["status"] = f"fetch failed: {gn_err}"
+        else:
+            gn_items = parse_feed_items(raw_gn)
+            seen_ext = set()
+            ext_targets = ([("article", t, tokens(t))
+                            for t in article_titles] +
+                           [("panel", t, tokens(t))
+                            for t in panel_item_titles])
+            checked = 0
+            for it in gn_items:
+                if checked >= 25:
+                    break
+                key = re.sub(r"\s+", " ", it["title"].lower()).strip()
+                if not key or key in seen_ext:
+                    continue
+                seen_ext.add(key)
+                checked += 1
+                it_tokens = tokens(it["title"])
+                best_kind, best_title, best_score = None, None, 0.0
+                for kind, t, tt in ext_targets:
+                    s = jaccard(it_tokens, tt)
+                    if s > best_score:
+                        best_kind, best_title, best_score = kind, t, s
+                if best_score < MATCH_THRESHOLD:
+                    external["miss_items"].append({
+                        "title": it["title"],
+                        "link": it["link"],
+                        "date": (it["date"].isoformat()
+                                 if it["date"] else None),
+                        "best_match_kind": best_kind,
+                        "best_match_title": best_title,
+                        "best_match_score": round(best_score, 3),
+                    })
+            external["items_checked"] = checked
+            external["misses"] = len(external["miss_items"])
+            external["status"] = "ok"
+    except Exception as e:  # noqa: BLE001 — benchmark must never kill audit
+        external["status"] = f"error: {type(e).__name__}: {e}"
+        report["errors"].append(f"external leg failed: {e}")
+    report["external_benchmark"] = external
+
     report["summary"] = {
         "panel_items_24h": total_items,
         "covered": covered_items,
         "missed": total_items - covered_items,
+        "heartbeat_flags": heartbeat_flags,
+        "external_items_checked": external["items_checked"],
+        "external_misses": (external["misses"]
+                            if external["status"] == "ok" else None),
     }
     # Panel members are entities with channels (rss/domain/instagram/
     # threads/youtube/x) in category-panels.json. This pilot audits the
@@ -417,11 +503,25 @@ def main():
         print(f"  {e['name']}: {e['fetch_status']} — "
               f"{e['items_found']} items, {e['covered']} covered, "
               f"{e['missed']} missed")
+        if e.get("heartbeat_zero"):
+            print(f"    ⚠ HEARTBEAT: zero items extracted — possible "
+                  f"dead route, not just a quiet day ({e['name']})")
         for it in e["items"]:
             if not it["covered"]:
                 print(f"    ✗ MISSED: {it['title'][:100]}")
     print(f"TOTAL: {s['panel_items_24h']} panel items, "
           f"{s['covered']} covered, {s['missed']} missed")
+    if heartbeat_flags:
+        print("HEARTBEAT flags (zero items extracted): "
+              + ", ".join(heartbeat_flags))
+    ext = report.get("external_benchmark") or {}
+    if ext.get("status") == "ok":
+        print(f"EXTERNAL: {ext['items_checked']} Google News headlines "
+              f"checked, {ext['misses']} with no panel or published match")
+        for m in ext["miss_items"][:5]:
+            print(f"    ✗ EXTERNAL MISS: {m['title'][:100]}")
+    else:
+        print(f"EXTERNAL: benchmark unavailable ({ext.get('status')})")
     print(f"Note: {report['social_channels_note']}")
     if report["errors"]:
         print("Errors: " + "; ".join(report["errors"]))
