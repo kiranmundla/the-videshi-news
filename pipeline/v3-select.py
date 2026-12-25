@@ -973,6 +973,12 @@ def apply_panel_picks(balanced):
                          for s in (c.get("all_signals") or [])]
             names = []
             for src in sources:
+                if src.get("panel_role") == "tipoff":
+                    # Tip-off-only member (e.g. Fragomen, demoted 2026-12-24:
+                    # no machine-readable feed, social-only monitoring):
+                    # its channels stay tracked for coverage/audit, but it
+                    # never earns a guaranteed panel_pick lane marking.
+                    continue
                 channels = src.get("channels") or {}
                 dom = (channels.get("domain") or src.get("domain")
                        or "").lower()

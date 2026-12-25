@@ -360,6 +360,10 @@ def parse_feed_xml(xml_str):
 SCRAPE_PATH_FILTERS = {
     "uscis.gov": "/newsroom/news-releases/",
     "dhs.gov": re.compile(r"^/news/\d{4}/\d{2}/\d{2}/"),
+    # AILA Think Immigration blog listing (Tier 2 counterweight, 2026-12-24):
+    # AILA's feeds are 403/member-gated, but the public /blog listing yields
+    # clean headline items; posts live directly under /blog/<slug>.
+    "aila.org": "/blog/",
 }
 
 SCRAPE_NAV_STOPLIST = {
