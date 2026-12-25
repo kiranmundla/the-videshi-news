@@ -685,6 +685,32 @@
       "fandango_url": "https://www.fandango.com/maatrubhumi-may-war-rest-in-peace-248550/movie-overview"
     },
     {
+      "title": "Eetha",
+      "slug": "eetha-2026",
+      "release_date": "2026-12-04",
+      "status": "now_playing",
+      "language": "Hindi",
+      "director": "Laxman Utekar",
+      "cast": [
+        "Shraddha Kapoor Randeep Hooda Mohammed Zeeshan Ayyub Siddharth Jadhav Ishtiyak Khan Anant Joshi"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2026,
+      "ticket_url": "https://www.google.com/search?q=Eetha%20showtimes%20near%20me",
+      "why_watch": "Eetha is a Hindi film directed by Laxman Utekar, starring Shraddha Kapoor Randeep Hooda Mohammed Zeeshan Ayyub Siddharth Jadhav Ishtiyak Khan Anant Joshi.",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster_width": 283,
+      "poster_height": 354,
+      "trailer_url": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
+      "cast_details": [
+        {
+          "name": "Shraddha Kapoor Randeep Hooda Mohammed Zeeshan Ayyub Siddharth Jadhav Ishtiyak Khan Anant Joshi",
+          "photo_url": ""
+        }
+      ]
+    },
+    {
       "title": "Ganesh: Dust to Stardust",
       "slug": "ganesh-dust-to-stardust-2026",
       "release_date": "2026-12-11",
