@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T00:13:39Z",
-  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T01:12:56Z",
+  "as_of": "2026-12-25",
   "market": "india-metros",
   "band": {
     "id": "in-3wk",
@@ -691,16 +691,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-12-29 \u2192 2027-01-20",
-          "dep_date": "2026-12-29",
-          "ret_date": "2027-01-20",
+          "date_range": "2026-12-31 \u2192 2027-01-22",
+          "dep_date": "2026-12-31",
+          "ret_date": "2027-01-22",
           "duration_days": 22,
           "band": "in-3wk",
-          "price_min": 1489,
-          "price_max": 4552,
+          "price_min": 1334,
+          "price_max": 1983,
           "cheapest_airline": "Delta Air Lines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-05",
+          "fetched_as_of": "2026-12-25",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -708,69 +708,75 @@
           "origin_metro": "Seattle",
           "dest_metro": "Mumbai",
           "change_vs_prev": {
-            "prev_price_min": 1541,
-            "prev_as_of": "2026-11-20",
-            "delta": 52,
-            "delta_pct": 3.4,
-            "trailing_avg_price_min": 1524,
-            "delta_vs_trailing_avg": 35,
-            "delta_vs_trailing_avg_pct": 2.3
+            "prev_price_min": 1489,
+            "prev_as_of": "2026-12-05",
+            "delta": 155,
+            "delta_pct": 10.4,
+            "trailing_avg_price_min": 1519,
+            "delta_vs_trailing_avg": 185,
+            "delta_vs_trailing_avg_pct": 12.2
           }
         },
         {
-          "date_range": "2027-01-26 \u2192 2027-02-17",
+          "date_range": "2027-01-26 \u2192 2027-02-15",
           "dep_date": "2027-01-26",
-          "ret_date": "2027-02-17",
-          "duration_days": 22,
+          "ret_date": "2027-02-15",
+          "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1136,
-          "price_max": 1189,
-          "cheapest_airline": "KLM",
+          "price_min": 1105,
+          "price_max": 1352,
+          "cheapest_airline": "Emirates",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-05",
+          "fetched_as_of": "2026-12-25",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
           "route": "SEA-BOM",
           "origin_metro": "Seattle",
           "dest_metro": "Mumbai",
-          "cheapest_month": true,
           "change_vs_prev": {
-            "prev_price_min": 1095,
-            "prev_as_of": "2026-11-20",
-            "delta": -41,
-            "delta_pct": -3.7,
-            "trailing_avg_price_min": 1074,
-            "delta_vs_trailing_avg": -62,
-            "delta_vs_trailing_avg_pct": -5.8
+            "prev_price_min": 1136,
+            "prev_as_of": "2026-12-05",
+            "delta": 31,
+            "delta_pct": 2.7,
+            "trailing_avg_price_min": 1086,
+            "delta_vs_trailing_avg": -19,
+            "delta_vs_trailing_avg_pct": -1.7
           }
         },
         {
-          "date_range": "2027-02-23 \u2192 2027-03-17",
+          "date_range": "2027-02-23 \u2192 2027-03-15",
           "dep_date": "2027-02-23",
-          "ret_date": "2027-03-17",
-          "duration_days": 22,
+          "ret_date": "2027-03-15",
+          "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1136,
-          "price_max": 1155,
-          "cheapest_airline": "KLM",
+          "price_min": 1036,
+          "price_max": 1122,
+          "cheapest_airline": "Singapore Airlines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-05",
+          "fetched_as_of": "2026-12-25",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
           "route": "SEA-BOM",
           "origin_metro": "Seattle",
-          "dest_metro": "Mumbai"
+          "dest_metro": "Mumbai",
+          "cheapest_month": true,
+          "change_vs_prev": {
+            "prev_price_min": 1136,
+            "prev_as_of": "2026-12-05",
+            "delta": 100,
+            "delta_pct": 8.8
+          }
         }
       ],
       "cheapest_overall": {
         "year": 2027,
-        "month": 1,
+        "month": 2,
         "band": "in-3wk",
-        "duration_days": 22,
-        "price_min": 1136,
-        "date_range": "2027-01-26 \u2192 2027-02-17"
+        "duration_days": 20,
+        "price_min": 1036,
+        "date_range": "2027-02-23 \u2192 2027-03-15"
       }
     },
     "SEA-BLR": {
@@ -781,16 +787,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-12-29 \u2192 2027-01-20",
+          "date_range": "2026-12-29 \u2192 2027-01-18",
           "dep_date": "2026-12-29",
-          "ret_date": "2027-01-20",
-          "duration_days": 22,
+          "ret_date": "2027-01-18",
+          "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1433,
-          "price_max": 4886,
+          "price_min": 1497,
+          "price_max": 2228,
           "cheapest_airline": "Delta Air Lines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-05",
+          "fetched_as_of": "2026-12-25",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -798,13 +804,13 @@
           "origin_metro": "Seattle",
           "dest_metro": "Bengaluru",
           "change_vs_prev": {
-            "prev_price_min": 1815,
-            "prev_as_of": "2026-11-20",
-            "delta": 382,
-            "delta_pct": 21.0,
-            "trailing_avg_price_min": 1859,
-            "delta_vs_trailing_avg": 426,
-            "delta_vs_trailing_avg_pct": 22.9
+            "prev_price_min": 1433,
+            "prev_as_of": "2026-12-05",
+            "delta": -64,
+            "delta_pct": -4.5,
+            "trailing_avg_price_min": 1798,
+            "delta_vs_trailing_avg": 301,
+            "delta_vs_trailing_avg_pct": 16.8
           }
         },
         {
@@ -813,11 +819,11 @@
           "ret_date": "2027-02-15",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1099,
-          "price_max": 1480,
+          "price_min": 1168,
+          "price_max": 1723,
           "cheapest_airline": "Singapore Airlines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-05",
+          "fetched_as_of": "2026-12-25",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
@@ -825,13 +831,13 @@
           "origin_metro": "Seattle",
           "dest_metro": "Bengaluru",
           "change_vs_prev": {
-            "prev_price_min": 995,
-            "prev_as_of": "2026-11-20",
-            "delta": -104,
-            "delta_pct": -10.5,
-            "trailing_avg_price_min": 1077,
-            "delta_vs_trailing_avg": -22,
-            "delta_vs_trailing_avg_pct": -2.1
+            "prev_price_min": 1099,
+            "prev_as_of": "2026-12-05",
+            "delta": -69,
+            "delta_pct": -6.3,
+            "trailing_avg_price_min": 1081,
+            "delta_vs_trailing_avg": -87,
+            "delta_vs_trailing_avg_pct": -8.0
           }
         },
         {
@@ -840,18 +846,24 @@
           "ret_date": "2027-03-15",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1043,
-          "price_max": 1423,
+          "price_min": 1042,
+          "price_max": 1406,
           "cheapest_airline": "Singapore Airlines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-05",
+          "fetched_as_of": "2026-12-25",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
           "route": "SEA-BLR",
           "origin_metro": "Seattle",
           "dest_metro": "Bengaluru",
-          "cheapest_month": true
+          "cheapest_month": true,
+          "change_vs_prev": {
+            "prev_price_min": 1043,
+            "prev_as_of": "2026-12-05",
+            "delta": 1,
+            "delta_pct": 0.1
+          }
         }
       ],
       "cheapest_overall": {
@@ -859,7 +871,7 @@
         "month": 2,
         "band": "in-3wk",
         "duration_days": 20,
-        "price_min": 1043,
+        "price_min": 1042,
         "date_range": "2027-02-23 \u2192 2027-03-15"
       }
     },
@@ -3411,7 +3423,40 @@
       }
     }
   },
-  "biggest_drops": [],
+  "biggest_drops": [
+    {
+      "route": "SEA-BOM",
+      "origin_metro": "Seattle",
+      "dest_metro": "Mumbai",
+      "year": 2026,
+      "month": 12,
+      "band": "in-3wk",
+      "duration_days": 22,
+      "date_range": "2026-12-31 \u2192 2027-01-22",
+      "was": 1489,
+      "now": 1334,
+      "drop_abs": 155,
+      "drop_pct": 10.4,
+      "baseline_as_of": "2026-12-05",
+      "cheapest_airline": "Delta Air Lines"
+    },
+    {
+      "route": "SEA-BOM",
+      "origin_metro": "Seattle",
+      "dest_metro": "Mumbai",
+      "year": 2027,
+      "month": 2,
+      "band": "in-3wk",
+      "duration_days": 20,
+      "date_range": "2027-02-23 \u2192 2027-03-15",
+      "was": 1136,
+      "now": 1036,
+      "drop_abs": 100,
+      "drop_pct": 8.8,
+      "baseline_as_of": "2026-12-05",
+      "cheapest_airline": "Singapore Airlines"
+    }
+  ],
   "festival_seasons": [
     {
       "id": "diwali-2026",
@@ -3509,6 +3554,6 @@
   },
   "cadence": "weekly",
   "indicative": true,
-  "fetched_as_of_oldest": "2026-12-05",
-  "fetched_as_of_newest": "2026-12-24"
+  "fetched_as_of_oldest": "2026-12-06",
+  "fetched_as_of_newest": "2026-12-25"
 }
