@@ -37,6 +37,7 @@ NOW_ISO      = NOW.isoformat()
 HASH_WINDOW  = 14  # days of hashes to load for dedup
 FEED_TIMEOUT = 15  # seconds per feed (proxy needs headroom)
 MAX_WORKERS  = 5   # parallel feed fetches (proxy saturates above 5)
+MAX_ITEMS_PER_FEED = 40  # newest items kept per registry feed per fetch (BAL bloat guard, 2026-12-24)
 TOPIC_WINDOW = 336  # hours (14 days) — match against topics in this window; Google News can resurface stories for weeks
 
 # ── Supabase ──────────────────────────────────────────────────────────────────
@@ -359,6 +360,29 @@ def fetch_single_feed(feed):
             item['feed_id'] = feed.get("id")
             item['feed_name'] = name
             item['source_type'] = source_type
+        # Registry-feed hygiene (2026-12-24, BAL bloat guard): process
+        # newest-first and cap oversized feeds, so a feed carrying a deep
+        # back-catalog (BAL: 381 items back to Jul 2026) can only ever
+        # surface its newest items — dedup hashes only cover 14 days, so
+        # without this, aged-out items 14–30 days old could resurface as
+        # "new". Items with unparseable dates sort last but are kept.
+        # Google News result sets are exempt: they are query results, not
+        # source feeds, and capping them would drop cluster coverage.
+        if source_type == "rss" and len(items) > 1:
+            def _pub_ts(it):
+                parsed = parse_pub_date(it.get("pub") or "")
+                if parsed:
+                    try:
+                        return datetime.fromisoformat(parsed).timestamp()
+                    except ValueError:
+                        return 0.0
+                return 0.0
+            items.sort(key=_pub_ts, reverse=True)
+            if len(items) > MAX_ITEMS_PER_FEED:
+                if VERBOSE:
+                    print(f"  ✂ {name}: capped {len(items)} → "
+                          f"{MAX_ITEMS_PER_FEED} newest items")
+                items = items[:MAX_ITEMS_PER_FEED]
         if VERBOSE and items:
             print(f"  ✓ {name}: {len(items)} items")
         return feed, items
