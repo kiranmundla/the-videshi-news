@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ec18d27d-ed6d-4965-a2f6-8c4b0692631a",
+    "headline": "Agarkar Calls Dropping World Cup-Winning Captain Suryakumar His Toughest Call",
+    "slug": "agarkar-suryakumar-yadav-captaincy-exit-toughest-call",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Clarify the two separate decisions: when Suryakumar lost the captaincy and when he was omitted from the T20I squad. The headline\u2019s \u201cdropping\u201d could mean either, while the body says both happened in June; give the dates and identify the selection announcement that confirms them.",
+        "Pin down the timing of the interview. Name the date of the Sri Lanka second T20I and link to the JioStar broadcast or a transcript; \u201con Thursday\u201d and secondhand attribution through SportsTak/ANI/New Kerala make the central quote difficult to verify.",
+        "Support the present-tense claims about Suryakumar\u2019s status and India\u2019s 2-0 series win with a dated squad announcement or match report. As written, \u201chas not regained his place\u201d and \u201congoing series\u201d are time-sensitive and lack a clear cutoff."
+      ],
+      "embed_opportunities": [
+        "Embed the JioStar broadcast clip of Agarkar answering the question about his toughest selection call, if the clip is available; it would let readers verify the quote and its context."
+      ]
+    }
+  },
+  {
+    "id": "9798e9ac-ed5e-4408-8903-c8f14de6cc82",
+    "headline": "Chadha Says Platform Fee Rose From Rs 1-2 to Rs 15 on Food Apps",
+    "slug": "raghav-chadha-zomato-swiggy-hidden-fees-transparency",
+    "category": "food",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Chadha told Parliament that food delivery platform fees had risen from Rs 1-2 to\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify that the Rs 1\u20132 to Rs 15 increase is Chadha\u2019s account, not a verified change applying uniformly across both apps. State whether the fee varies by platform, city or order, and give the date or examples behind the comparison if available.",
+        "Add the date of Chadha\u2019s Special Mention and link to the Rajya Sabha record or video so readers can verify his remarks. The article currently gives no date for the parliamentary statement.",
+        "Remove the repeated X quote and overlapping opening passages; the same accusation appears multiple times, obscuring the distinction between what Chadha said about customers and what he alleged about restaurant payouts.",
+        "The article says Zomato and Swiggy did not respond in reports, but does not indicate whether The Videshi sought comment. State whether the newsroom contacted them and include any response or say that one was sought and not received by publication."
+      ],
+      "embed_opportunities": [
+        "Embed Chadha\u2019s original X post referenced in the article, if it contains the relevant claims, and label it as his statement rather than independent verification."
+      ]
+    }
+  },
+  {
+    "id": "a6d8f462-4d43-43e1-ae2d-b9dbd8ca5c5e",
+    "headline": "Things 3.26 Lets ChatGPT and Claude Work With Your To-Do Lists",
+    "slug": "things-3-26-chatgpt-claude-mcp-support",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Things 3.26 adds MCP support in public beta so ChatGPT and Claude can work with \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify which AI clients support each server and on which platforms. The headline names ChatGPT and Claude, while the body also names Grok; specify whether Grok supports the cloud server and whether the local server is limited to Mac-based AI apps.",
+        "Make the cloud server\u2019s access limits precise: explain what \u201cedit items it created during the same conversation\u201d means, and whether that access persists after the conversation ends. This distinction is central to the privacy claim.",
+        "Add the release date and link directly to Cultured Code\u2019s 3.26 release notes and setup instructions. The article says setup is manual and the update sequence is critical, but readers cannot verify the steps from the links as presented.",
+        "Tighten attribution around the privacy warning: distinguish Cultured Code\u2019s own guidance from MacRumors\u2019 reporting, and remove or properly format the standalone quote, which currently reads like a direct quote without a clear source citation."
+      ],
+      "embed_opportunities": [
+        "Embed Cultured Code\u2019s official Things 3.26 announcement or setup guide, especially the instructions showing how to enable each MCP server and the warning to update all devices before connecting the cloud server."
+      ]
+    }
+  }
+]

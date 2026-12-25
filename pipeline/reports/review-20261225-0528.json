@@ -1,0 +1,58 @@
+[
+  {
+    "id": "49cb06f1-f4c3-4bbc-a088-199c15dee49f",
+    "headline": "Citi Sees Fed Cutting Rates in Second Half of 2027 as AI Investment Cools",
+    "slug": "citi-fed-rate-cuts-second-half-2027-ai-investment-slowdown",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Link Citi\u2019s December 23 report directly, if available, and link the Census Bureau\u2019s November durable-goods release. The key figures and quote are currently attributed through reports by Macrostream and Longbridge, making it hard for readers to check the original analysis and data.",
+        "Add the current federal-funds target range and the date it took effect where the article says \u201cnothing changes yet.\u201d That would give readers a concrete baseline and make clear that the late-2027 cuts are Citi\u2019s forecast, not a change to rates now.",
+        "Remove the repeated opening: the first paragraph already summarizes Citi\u2019s forecast, while the next paragraph restates it before adding detail. Use the space to clarify that computers and electronic equipment are only Citi\u2019s proxy for AI-related investment, not a direct measure of total AI spending."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "3913712e-c3d0-44e5-a2f1-fba5255e47dc",
+    "headline": "Sam Altman Proposes New US Federal Agency to Oversee Most Advanced AI Systems",
+    "slug": "sam-altman-proposes-federal-agency-advanced-ai",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated \u201cmodels are now smarter than people\u201d quotation; it appears twice in succession and interrupts the article\u2019s flow.",
+        "Link directly to Altman\u2019s December 23 X post and identify the year. The article relies on a secondary reproduction for the proposal\u2019s text, so readers should be able to check the primary source and its full context.",
+        "Clarify the proposal\u2019s status and timing more precisely: say when the article was filed, and replace \u201cother AI leaders had yet to respond\u201d with the leaders or organizations checked and the time of that check, or omit the time-sensitive claim.",
+        "Explain what \u201ccommon capability limits\u201d and an \u201capproved safety case\u201d would mean in practice, using Altman\u2019s stated examples and making clear that the post does not specify who would approve cases or how those limits would be set. This would help readers distinguish the outlined principles from an operational regulatory plan."
+      ],
+      "embed_opportunities": [
+        "Embed Altman\u2019s original December 23 X post containing the agency proposal, with a brief caption noting that it is a proposal and does not establish an agency or create legal requirements."
+      ]
+    }
+  },
+  {
+    "id": "4276fae5-3c5c-4895-b0ab-f075798bc1e9",
+    "headline": "Canada Warns Travellers That Joining Protests in India Could Bring Deportation",
+    "slug": "canada-warns-protests-india-deportation-oci-order",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both say Canada updated its advisory. Use one concise lead, then move straight to what the order prohibits and who it covers.",
+        "Link directly to the Canadian government\u2019s India travel advisory and the December 21 Gazette order. The article currently relies on ANI and coverage of the Gazette for key claims; primary documents would let readers check the advisory\u2019s wording and the order\u2019s scope.",
+        "Clarify that deportation is a possible consequence, not an automatic one. The article moves between the advisory\u2019s warning, a visa-condition violation and refusal of entry or permission to stay; explain which consequences the order expressly provides and which are described as possible enforcement outcomes.",
+        "Tighten the headline so it does not sound as if joining any protest in India risks deportation. The article says the restriction concerns specified activities, including protests against the State or its development works; reflect that scope in the headline."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

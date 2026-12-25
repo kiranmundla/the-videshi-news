@@ -1,0 +1,63 @@
+[
+  {
+    "id": "9d17b60b-0de6-4300-bcb4-53a9b4610229",
+    "headline": "Indian Banks Hit by Cyber Incidents: How to Protect Your Money and Documents",
+    "slug": "indian-banks-cyberattacks-protect-money-aadhaar-documents",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add the year to the December 22\u201324 dates and state whether Bank of India\u2019s transfer, beneficiary-addition, mobile-banking and QR-payment restrictions are still in force. The current wording leaves readers unsure what services they can use now.",
+        "Clarify what the reported Rs 92.54 crore at Bank of Maharashtra represents: suspected attempted amount, amount actually debited, or confirmed loss\u2014and whether any funds were recovered. As written, readers could mistake the figure for a confirmed loss.",
+        "Tighten the opening, which repeats the incident roundup and safety advice before the article begins. Lead once with the latest confirmed development, then give the other banks\u2019 incidents in a dated, clearly attributed list.",
+        "Qualify the DigiLocker passage: legal equivalence for documents issued or shared through the service does not establish that every property paper can be stored there or that sharing documents that way is always safer. Specify which document types the advice applies to, or keep the recommendation limited to documents available in DigiLocker."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "8494fb2f-d543-4e64-8285-6509481814bc",
+    "headline": "Purnima Desai Has Run a Queens Cultural School From Her Home for 38 Years",
+    "slug": "purnima-desai-queens-cultural-school-shikshayatan-38-years",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Repair the corrupted anniversary paragraph: \u201cDecember 18, 2026, [Incomplete sentence; the source text ends here.]d Lakshmi Hall\u201d is visibly broken and interrupts the article. Verify the venue and event details against the original source before publishing.",
+        "Clarify the dates: the school was founded on October 20, 1988, so its 38th anniversary fell on October 20, 2026\u2014not December 18. Say that it celebrated the anniversary at a December 18 gathering, if that is what happened, and replace \u201cthis month completed 38 years\u201d with precise wording.",
+        "Remove the duplicated opening: the first paragraph and the next paragraph both introduce Desai, the school\u2019s founding, and its 38-year history. Use one concise lead, then move directly into her background.",
+        "Check the claims about the school\u2019s current address, classes and anniversary programme against the centre\u2019s own site or event materials, and distinguish those verified details from claims attributed only to The Indian Panorama."
+      ],
+      "embed_opportunities": [
+        "If Shikshayatan or an event participant posted a video or official post from the December 18 anniversary gathering, embed that specific item to document the celebration and programme."
+      ]
+    }
+  },
+  {
+    "id": "96cd6728-8b17-465c-9850-272d53d89dad",
+    "headline": "EB-5 Minimum Investment Rises to $1.25 Million From January 1, 2027",
+    "slug": "eb5-minimum-investment-rises-125-million-january-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the status of the government notice: as of December 25, the article says the Federal Register notice is only scheduled for publication on December 28. Attribute the figures to the advance copy and update the story after publication, linking to the published notice rather than implying it is already final and available.",
+        "Define what counts as the filing date for the December 31 cutoff. Readers need to know whether USCIS must receive the petition by that date or whether mailing/submission is sufficient; verify this against USCIS instructions and state it explicitly.",
+        "Remove the duplicated opening: the first paragraph repeats the same figures and filing-date point in the next section. Also repair the broken ending, \u201cNothing in the USCIS alert changes who is eligible or the 10-job creation requirement. or the regional center program,\u201d which currently leaves the final thought grammatically incomplete.",
+        "Tighten the headline or deck to identify the source and status of the change\u2014for example, that the amounts are scheduled to rise under the five-year inflation adjustment\u2014so readers can distinguish an automatic adjustment from a newly announced policy."
+      ],
+      "embed_opportunities": [
+        "After the Federal Register notice is published, embed or link the official notice covering the new minimums and effective date. If USCIS publishes a specific announcement, use that official post instead of a general EB-5 program page."
+      ]
+    }
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "403c1579-008e-4ee8-a366-2e471852a4f6",
+    "headline": "Fake Immigration Attorney in Tampa Indicted Over 1,200 USCIS Filings",
+    "slug": "tampa-fake-immigration-attorney-indicted-1200-uscis-filings",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the following lede largely restate the same indictment, counts and filing total. Use one concise lead, then move directly to who may be affected.",
+        "Fix the broken sentence \u201cing should watch the case page\u2026\u201d in the section about the unresolved status of filings; restore its missing subject and check the article for stray spaces before punctuation in links and references.",
+        "Tighten the explanation of who may legally represent someone. The article says representation requires \u201cexactly those two credentials\u201d and describes accreditation for immigration court, which may overstate or blur the rules. Specify that attorneys must be licensed and in good standing, while non-attorney representatives must be accredited and work through a recognized organization; distinguish representation before USCIS from representation before immigration court.",
+        "Make the headline reflect that the case is an allegation: consider \u201cTampa Woman Indicted in Alleged Fake Immigration Attorney Scheme Involving 1,200+ Filings.\u201d The current \u201cFake Immigration Attorney\u201d wording states the accusation as fact despite the article\u2019s presumption-of-innocence caveat."
+      ],
+      "embed_opportunities": [
+        "Embed the official U.S. Attorney\u2019s Office announcement or its verified social post about the indictment, if available, so readers can check the charges and case details at the source."
+      ]
+    }
+  }
+]

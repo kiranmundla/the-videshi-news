@@ -861,7 +861,9 @@
    "p18_quality": 1164,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "claude ru wiki.png"
+   ],
    "notes": ""
   },
   {
@@ -9318,7 +9320,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "nasa astronaut scott kelly took this aurora image over canada on jan. 21, 2016 01.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Canada Holds PR Target at 380,000, Opens Path for 200,000 Already There   <div class=\"key-takeaways\"><ul>\n<li>Canada will admit 380,000 permanent residents a year in each of 2027, 2028 and 2029, holding the target flat in the 2027–2029 Immigration Levels Plan released with Budget 2026 on November 5.</li>\n<li>The budget's one new opening is a one-time measure to transition up to 200,000 temporary r",
@@ -44242,6 +44246,266 @@
    "resolved_confidence": "medium",
    "resolved_context": "Kishan's 82 and Arshdeep's Early Strikes Seal T20I Series for India   <div class=\"key-takeaways\"><ul><li>India beat Sri Lanka by 30 runs in the second T20I in Cuttack on Thursday, December 24, to take an unassailable 2-0 lead in the three-match series.</li><li>Ishan Kishan made 82 off 54 balls as India recovered from 36/3 to post 191/8, the highest T20I total at Barabati Stadium, according to Cric",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Kishan\\'s 82 and Arshdeep\\'s Early Strikes Seal T20I Series for India   <div class=\"key-takeaways\"><ul><li>India beat Sri Lanka by 30 runs in the second T20I in Cuttack on Thursday, December 24, to take'; description: sports stadium in Cuttack Odisha"
+  },
+  {
+   "name": "ChatGPT",
+   "aliases": [
+    "ChatGPT",
+    "Chat Generative Pre-trained Transformer",
+    "Chatbot Generative Pre-trained Transformer",
+    "Chat generative pre-trained transformer",
+    "Chat GPT",
+    "Chatgpt"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q115564437",
+   "p18_file": "ChatGPT 5.2 Thinking Wikipedia historia PDF screenshot.png",
+   "p18_quality": 1919,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Things 3.26 Lets ChatGPT and Claude Work With Your To-Do Lists",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Things 3.26 Lets ChatGPT and Claude Work With Your To-Do Lists'; description: artificial intelligence chatbot developed by OpenAI"
+  },
+  {
+   "name": "Ajit Agarkar",
+   "aliases": [
+    "Ajit Agarkar",
+    "Ajit Bhalchandra Agarkar",
+    "Ajit agarkar"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3520013",
+   "p18_file": "Ajit Agarkar.jpg",
+   "p18_quality": 270,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Agarkar Calls Dropping World Cup-Winning Captain Suryakumar His Toughest Call   <div class=\"key-takeaways\"><ul>\n<li>Former chief selector Ajit Agarkar said removing Suryakumar Yadav as T20I captain, barely three months after he led India to the 2026 T20 World Cup title, was the toughest call of his tenure.</li>\n<li>Suryakumar was also dropped from the squad in June 2026. Shreyas Iyer took over as ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Agarkar Calls Dropping World Cup-Winning Captain Suryakumar His Toughest Call   <div class=\"key-takeaways\"><ul>\\n<li>Former chief selector Ajit Agarkar said removing Suryakumar Yadav as T20I captain, b'; description: former Indian Cricketer"
+  },
+  {
+   "name": "Model Context Protocol",
+   "aliases": [
+    "Model Context Protocol",
+    "MCP"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q133436854",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Things 3.26 Lets ChatGPT and Claude Work With Your To-Do Lists   <div class=\"key-takeaways\"><ul>\n<li>Things 3.26 adds Model Context Protocol (MCP) support in public beta, so ChatGPT and Claude can now work directly with the popular to-do app.</li>\n<li>There are two servers with different powers: a local Mac server with full access to your Things data, and a Things Cloud server that can create to-d",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Things 3.26 Lets ChatGPT and Claude Work With Your To-Do Lists   <div class=\"key-takeaways\"><ul>\\n<li>Things 3.26 adds Model Context Protocol (MCP) support in public beta, so ChatGPT and Claude can now'; description: protocol for applications to provide context to LLMs"
+  },
+  {
+   "name": "Kangana Ranaut",
+   "aliases": [
+    "Kangana Ranaut",
+    "Kangna Ranaut",
+    "Kangana Ranawat",
+    "Kangna Amardeep Ranaut"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q2737207",
+   "p18_file": "Kangana Ranaut at Ira Khan's wedding reception (cropped).jpg",
+   "p18_quality": 385,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "'Your Time Is Here': Kangana Praises Shraddha as Eetha Crosses Rs 100 Crore   Kangana Ranaut praised Shraddha Kapoor as Eetha crossed Rs 100 crore in domestic net collections.   \n Kangana Ranaut praised Shraddha Kapoor on Instagram Stories as Eetha crossed Rs 100 crore, writing: \"Your time is here my friend, shine on.\" \n Eetha, a Hindi-language musical biographical film directed by Laxman Utekar, ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"'Your Time Is Here': Kangana Praises Shraddha as Eetha Crosses Rs 100 Crore   Kangana Ranaut praised Shraddha Kapoor as Eetha crossed Rs 100 crore in domestic net collections.   \\n Kangana Ranaut prais\"; description: Indian actress"
+  },
+  {
+   "name": "India and Sri Lanka",
+   "aliases": [
+    "India and Sri Lanka"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q112311063",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "India vs Sri Lanka: ODI Clash at Barabati Stadium Today   India and Sri Lanka meet in a vital ODI match today in Cuttack.  Today, December 24, 2026, India will take on Sri Lanka in a One Day International (ODI) match at the Barabati Stadium in Cuttack. The match is set to begin at 6:30 AM PT.  This encounter is part of a series that holds significant importance for both teams as they look to impro",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'India vs Sri Lanka: ODI Clash at Barabati Stadium Today   India and Sri Lanka meet in a vital ODI match today in Cuttack.  Today, December 24, 2026, India will take on Sri Lanka in a One Day Internati'; description: scientific article published on 8 March 2013"
+  },
+  {
+   "name": "National Democratic Alliance",
+   "aliases": [
+    "NDA",
+    "National Democratic Alliance"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q129815",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Women MPs Felicitate PM Modi at NDA Meet Over Women's Quota Law, Trade Deals   NDA women MPs felicitated Prime Minister Narendra Modi at a parliamentary party meeting in New Delhi.   \n Women MPs of the ruling NDA felicitated Prime Minister Narendra Modi at a parliamentary party meeting in New Delhi on Thursday, December 24, over the women's reservation law and recent trade deals, PTI reported. \n T",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Women MPs Felicitate PM Modi at NDA Meet Over Women's Quota Law, Trade Deals   NDA women MPs felicitated Prime Minister Narendra Modi at a parliamentary party meeting in New Delhi.   \\n Women MPs of th\"; description: political coalition in India, led by the BJP"
+  },
+  {
+   "name": "Luv Ranjan",
+   "aliases": [
+    "Luv Ranjan"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q16799357",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Pehla Pyaar Doosri Baar – Luv Ranjan Trailer Out   Official trailer for Pehla Pyaar Doosri Baar – Luv Ranjan — premieres Dec 24, 2026.    The trailer for  Pehla Pyaar Doosri Baar – Luv Ranjan  dropped December 23, 2026.  New movie premiering Dec 24, 2026 on  Netflix India .  Time to reunite with your pehla pehla pyaar    The makers of  Pehla Pyaar Doosri Baar – Luv Ranjan  have released the offici",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Pehla Pyaar Doosri Baar – Luv Ranjan Trailer Out   Official trailer for Pehla Pyaar Doosri Baar – Luv Ranjan — premieres Dec 24, 2026.    The trailer for  Pehla Pyaar Doosri Baar – Luv Ranjan  dropped'; description: Indian film and producer director"
+  },
+  {
+   "name": "Citigroup",
+   "aliases": [
+    "Citi",
+    "Citigroup",
+    "Citigroup Inc.",
+    "Citi Bank",
+    "City Bank of New York"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q219508",
+   "p18_file": "388 Greenwich Street from Battery Park City North Esplanade.jpg",
+   "p18_quality": 2637,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Citi Sees Fed Cutting Rates in Second Half of 2027 as AI Investment Cools",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Citi Sees Fed Cutting Rates in Second Half of 2027 as AI Investment Cools'; description: American investment bank and financial services corporation"
+  },
+  {
+   "name": "Government of India",
+   "aliases": [
+    "Government of India",
+    "Union Government",
+    "Central Government",
+    "Govt. of India",
+    "GoI",
+    "Bhārat Sarkār",
+    "Indian Government",
+    "India government"
+   ],
+   "type": "org",
+   "wikidata_qid": "Q2767140",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Canada Warns Travellers That Joining Protests in India Could Bring Deportation   \n<div class=\"key-takeaways\"><ul>\n<li>Canada has updated its travel advisory for India to warn that foreigners, including Overseas Citizen of India (OCI) cardholders, who join demonstrations against the Government of India or its projects could be deported.</li>\n<li>The warning follows India's Immigration and Foreigner",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Canada Warns Travellers That Joining Protests in India Could Bring Deportation   \\n<div class=\"key-takeaways\"><ul>\\n<li>Canada has updated its travel advisory for India to warn that foreigners, includin'; description: legislative, executive and judiciary authority of India"
+  },
+  {
+   "name": "Homeland Security Investigations",
+   "aliases": [
+    "Homeland Security Investigations",
+    "HSI"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q120064281",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Fake Immigration Attorney in Tampa Indicted Over 1,200 USCIS Filings   <div class=\"key-takeaways\"><ul>\n<li>Dayana Barreto-Garcia, 44, of Tampa, has been indicted on five counts of mail fraud, six counts of wire fraud and one count of aggravated identity theft after allegedly posing as a licensed immigration attorney.</li>\n<li>USCIS received more than 1,200 filings associated with Barreto-Garcia an",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Fake Immigration Attorney in Tampa Indicted Over 1,200 USCIS Filings   <div class=\"key-takeaways\"><ul>\\n<li>Dayana Barreto-Garcia, 44, of Tampa, has been indicted on five counts of mail fraud, six coun'; description: directorate of U.S. Immigration and Customs Enforcement (ICE)"
+  },
+  {
+   "name": "school",
+   "aliases": [
+    "School",
+    "school",
+    "schools"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3914",
+   "p18_file": "Plato's Academy mosaic from Pompeii.jpg",
+   "p18_quality": 1614,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Purnima Desai Has Run a Queens Cultural School From Her Home for 38 Years",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Purnima Desai Has Run a Queens Cultural School From Her Home for 38 Years'; description: institution, facility or building for the education of students by teachers"
+  },
+  {
+   "name": "Purnima Desai",
+   "aliases": [
+    "Purnima Desai"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q125349878",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Purnima Desai Has Run a Queens Cultural School From Her Home for 38 Years",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Purnima Desai Has Run a Queens Cultural School From Her Home for 38 Years'; description: researcher"
+  },
+  {
+   "name": "Punjab & Sind Bank",
+   "aliases": [
+    "Punjab & Sind Bank"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q2003302",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Banks Hit by Cyber Incidents: How to Protect Your Money and Documents   <div class=\"key-takeaways\"><ul><li>Bank of India suspended fund transfers and new beneficiary additions on December 24 after detecting an attempted cyberattack and suspecting that a few customers' login credentials may have been compromised.</li><li>Bank of Maharashtra reported a suspected cyber fraud of Rs 92.54 crore ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian Banks Hit by Cyber Incidents: How to Protect Your Money and Documents   <div class=\"key-takeaways\"><ul><li>Bank of India suspended fund transfers and new beneficiary additions on December 24 af'; description: Indian public sector bank"
   }
  ]
 }
