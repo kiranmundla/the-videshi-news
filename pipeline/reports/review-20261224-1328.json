@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1751a874-f27c-4cd4-a1c5-c9520bdf8792",
+    "headline": "College at 13, PhD at 20: Kabir Nagrecha, 22, Runs a $320 Million AI Startup",
+    "slug": "kabir-nagrecha-college-13-phd-20-tessera-labs-320-million",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Verify the 2027 Forbes listing and the May 2026 funding details against Forbes and the company or lead investor\u2019s original announcement. The article currently relies on two secondary reports that attribute figures to Forbes and the Times of India; link to the underlying reporting and distinguish clearly between reported valuation and confirmed funding terms.",
+        "Name the institution that awarded Nagrecha\u2019s PhD and specify the degree and field. The article gives detailed education claims but leaves this central credential difficult to check; attribute the Meta fellowship and prior roles precisely as well.",
+        "Remove the duplicated opening: the first paragraph and the next paragraph repeat the age, Forbes listing and $320 million valuation. Use the space for a clear chronology and a more precise headline, such as \u201cKabir Nagrecha, 22, Named to Forbes 30 Under 30 as Tessera Labs\u2019 Valuation Reportedly Reaches $320 Million.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the original Tessera Labs or Andreessen Horowitz announcement of the $60 million Series A, if one is publicly available; it would let readers check the round size, participants and company description directly."
+      ]
+    }
+  },
+  {
+    "id": "b59a33bc-a9d2-4ae9-9cd6-ee9eba1215e2",
+    "headline": "Air India Plans Major Mumbai Hub Expansion, With Manchester Flights Tipped",
+    "slug": "air-india-mumbai-expansion-manchester-flights-tipped",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Verify or remove the quote attributed to Tewolde Gebremariam as Air India\u2019s CEO and managing director. That attribution appears inconsistent with his role, and the article does not identify where the quote came from; do not publish it as an Air India statement unless confirmed against an official source.",
+        "Clarify which expansion figures Air India confirmed directly and which were reported by Travel Gossip. The article says Air India has not published the details in its own release, yet presents the 21-to-43 increase and April 2027 start prominently; attribute those figures precisely to the press-conference reporting or link to an official transcript or release.",
+        "Remove the repeated announcement copy: the opening summary and the later paragraph beginning \u201cAir India today announced\u201d substantially duplicate each other. Keep the booking caveat once, near the top, and use the space to distinguish the April 2027 expansion start from the analyst\u2019s separate, unconfirmed Manchester and Heathrow claims.",
+        "Add a publication-time check or timestamp for the route status. The article makes time-sensitive claims that the flights are not bookable \u201cas of December 24, 2026\u201d; a clear update timestamp would help readers judge whether that information is still current."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "de669421-c56c-46f2-b1f2-83c321136fc7",
+    "headline": "US-China Trade Truce Extended Six Months, Giving Stocks a Christmas Lift",
+    "slug": "us-china-trade-truce-extended-six-months-stocks-christmas",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Clarify the agreement\u2019s timeline: the article says the Busan pact was agreed in October 2025 and its extension runs to July 10, but does not state the original expiry date or the year of July 10. Give the full dates so readers can understand what was extended and for how long.",
+        "Verify and date the inflation, currency and bond-market figures. The piece calls the November core-inflation figure a three-year high and describes annual dollar and Treasury-yield moves, but does not identify the data release or clearly tie those comparisons to a calendar year. Add the release date and comparison period, or correct any figures that are from a different period.",
+        "Tighten the opening: the first paragraph and the next paragraph repeat the Christmas Eve market gains and the truce extension. Use the opening for the agreement\u2019s key terms and immediate market reaction, then move the detailed index moves into the markets section."
+      ],
+      "embed_opportunities": [
+        "Embed Bessent and Greer\u2019s joint statement announcing the extension, ideally the original post on social media, so readers can check the official wording and dates."
+      ]
+    }
+  },
+  {
+    "id": "9f66ad42-4d33-4e73-a64c-9185131ab638",
+    "headline": "Suicide Bomber Kills at Least 27 at Funeral in Pakistan's Khyber Pakhtunkhwa",
+    "slug": "suicide-bomber-kills-27-funeral-khyber-pakhtunkhwa-pakistan",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated account of the bombing: the opening paragraph and the next paragraph both report the bomber, funeral, deaths and injuries. Keep one concise lead, then use the space for verified updates.",
+        "Clarify the location with a consistent, sourced description. The article identifies Qambar Khel as a village in Khyber Pakhtunkhwa, while the Xinhua account refers to Khyber district; explain how the two descriptions relate or attribute the discrepancy.",
+        "Make the casualty timeline easier to follow by attaching each count to its source and time. The article cites Xinhua's 12, an earlier official count of 14 and Bilour's later count of 27, but does not give times for those updates.",
+        "Tighten the attribution around the official response: identify whether the emergency declaration and doctors' recall apply to the whole province or only local facilities, and clearly distinguish what officials ordered from what the Prime Minister's Office said."
+      ],
+      "embed_opportunities": [
+        "If available, embed the provincial government's or Prime Minister's Office's official statement on the attack and response; it would let readers verify the condemnation and investigation details directly."
+      ]
+    }
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ec119291-b784-4afb-84da-d8a00b57f43d",
+    "headline": "'Your Time Is Here': Kangana Praises Shraddha as Eetha Crosses Rs 100 Crore",
+    "slug": "kangana-ranaut-praises-shraddha-kapoor-eetha-crosses-100-crore",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Tighten the headline to identify the milestone precisely\u2014for example, say Eetha crossed Rs 100 crore in domestic net collections in 13 days. The current wording leaves the box-office measure and timing unclear.",
+        "Remove the duplicated opening: the first paragraph and the later Kangana section repeat the praise, quote and box-office milestone. Use one concise lead, then move into the film and its box-office performance.",
+        "Make the sourcing auditable. The article names Sacnilk, SheThePeople, Zoom TV and IANS in the text, but the source line lists only Wikipedia; link the cited reports and replace the generic \u201cbox-office reports\u201d attribution with the specific source for the 13-day milestone.",
+        "Clarify the status of the Bombay High Court matter: say whether the Centre has since reviewed the family\u2019s grievances, or date the reported court direction so readers know whether it is still the latest update."
+      ],
+      "embed_opportunities": [
+        "If available, embed the official Eetha trailer from Maddock Films\u2019 YouTube channel to give readers a direct, relevant look at the film."
+      ]
+    }
+  },
+  {
+    "id": "ac38883d-d8fc-454d-a49c-04856f30ed3d",
+    "headline": "Stuck Clamp Halts ISS Pump Swap After Menon and Kutryk's Christmas Eve Spacewalk",
+    "slug": "stuck-clamp-halts-iss-pump-swap-menon-kutryk-spacewalk",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated lede and the duplicated sentence beginning \u201cThe spacewalkers successfully removed two of four\u2026\u201d; the current structure repeats the central update and interrupts the flow.",
+        "Fix the stray punctuation and quotation marks around the repeated line, and link \u201cNASA\u2019s space station blog,\u201d \u201cNASA\u2019s December 24 update,\u201d and the Spaceflight Now account so readers can verify which details come from each source.",
+        "Clarify the repair sequence in one concise explanation: two lines were removed, one remained blocked by the clamp, and the fourth was not attempted. Then state plainly that both remaining lines must be disconnected before the spare pump can be installed.",
+        "Add a clear update timestamp or \u201cas of\u201d line for the follow-up spacewalk schedule. Since the previously planned December 26 and 29 dates have been superseded, readers need to know when NASA last confirmed that the dates were under review."
+      ],
+      "embed_opportunities": [
+        "Consider embedding NASA\u2019s official spacewalk coverage or replay, if available, alongside the account of the stuck clamp; it would give readers direct context for the operation."
+      ]
+    }
+  },
+  {
+    "id": "a89d357c-3652-4382-885a-005d5ddc6f31",
+    "headline": "Kishan's 82 and Arshdeep's Early Strikes Seal T20I Series for India",
+    "slug": "kishan-82-arshdeep-india-beat-sri-lanka-30-runs-seal-t20i-series-cuttack",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Delete the repeated opening: the first two paragraphs both say India won by 30 runs, took a 2-0 lead and describe Kishan\u2019s 82 and Arshdeep\u2019s wickets.",
+        "Clarify the sourcing for the record claims. Identify which outlet supports the Barabati Stadium total record, Kishan\u2019s calendar-year run mark and India\u2019s seven-year home-series streak, and give a start date or scope for the streak.",
+        "Check the file-photo caption against the published image and make clear it is not a photograph from this match; the caption currently shifts abruptly into match coverage."
+      ],
+      "embed_opportunities": [
+        "If available, embed the BCCI\u2019s official post-match result or scorecard post so readers can check the full score and key figures."
+      ]
+    }
+  }
+]

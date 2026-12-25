@@ -1,0 +1,84 @@
+[
+  {
+    "id": "eefe2b7f-2694-4ab6-b520-663e0789c2d5",
+    "headline": "ICC U19 Women's T20 World Cup 2027 Launched in Dhaka; India to Defend Title",
+    "slug": "icc-u19-womens-t20-world-cup-2027-launched-dhaka-india-defend",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the duplicated launch summary: the opening paragraph and the next paragraph both say the tournament was launched in Dhaka and give the dates, co-hosts and ambassadors. Use the space for new detail instead.",
+        "Clarify how teams qualify for the Super Six stage\u2014for example, how many advance from each group\u2014and briefly explain the format so readers can understand what follows the group stage.",
+        "Make \u201cThe full schedule is on the ICC website\u201d a direct, working hyperlink and verify it points to the 2027 tournament schedule; the current text has a stray space before the period and gives readers no usable link."
+      ],
+      "embed_opportunities": [
+        "Replace or supplement the Instagram embed with the ICC\u2019s official tournament announcement or schedule post, if available, so readers can check fixture dates and venues directly."
+      ]
+    }
+  },
+  {
+    "id": "d4b2a3d1-2919-4420-8011-b24753d0d8e4",
+    "headline": "ICICI Life Launches Dollar Fund Letting NRIs Invest in Indian Equities via GIFT ",
+    "slug": "icici-life-india-leaders-advantage-fund-nri-usd-gift-city",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'ICICI Life's new India Leaders Advantage Fund lets NRI customers invest in India\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Clarify the New Fund Offer dates: \u201cavailable from December 15, 2026 onwards\u201d does not say when the offer closes or whether it is still open. Give the closing date and the date investors can first buy units at the stated $10 NAV.",
+        "Add the key purchase terms readers need to assess the product, especially minimum premium or investment, policy charges, and any lock-in or withdrawal restrictions. The article currently directs readers to policy documents without stating these basics.",
+        "Remove the duplicated launch description in the opening and distinguish company claims from independently verifiable facts. In particular, attribute the 85% market-coverage figure and the company-performance statistics explicitly, or trim the company profile if it does not add context to the launch. "
+      ],
+      "embed_opportunities": [
+        "If available, embed ICICI Life\u2019s official social post announcing the India Leaders Advantage Fund, so readers can verify the launch date and access the company\u2019s product details."
+      ]
+    }
+  },
+  {
+    "id": "ef863f08-830c-4955-9e38-1f56d8fafe52",
+    "headline": "Two Indian Seafarers Missing After Tanker Hit by Projectile Off Oman",
+    "slug": "tanker-projectile-oman-two-indian-seafarers-missing-mea",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two sentences restate the same strike and missing-crew details before the article starts again.",
+        "Clarify whether the three injured seafarers are included among the eight Indian crew members evacuated ashore. As written, readers may not know whether the figures overlap.",
+        "Attribute the strike details directly to UKMTO and link its advisory, if available; the current wording routes a key operational detail through a Times of India report. Add the advisory\u2019s publication time or the latest confirmed search update so readers can judge how current the information is.",
+        "Either source the line telling families to expect updates from the MEA and embassy or replace it with a concrete, verified update channel. The article does not establish that those bodies have made that specific commitment. "
+      ],
+      "embed_opportunities": [
+        "Embed Sarbananda Sonowal\u2019s X post confirming the rescued Indian crew members, with a caption noting that the post is the source for the evacuation figures."
+      ]
+    }
+  },
+  {
+    "id": "7caae83d-aaae-42d0-a1b4-519762152f7c",
+    "headline": "Sharjah Bus Crash Death Toll Rises to 14, With 11 Indians Among the Dead",
+    "slug": "sharjah-bus-crash-death-toll-rises-to-14-11-indians",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Verify and state the year alongside the crash and update dates. \u201cMonday, December 21\u201d and \u201cTuesday, December 22\u201d are not enough to establish when this happened, and readers need a clear, consistent timeline.",
+        "Reconcile the sourcing: the body attributes details to Gulf News, Al Khaleej, Khaleej Times and The National, but the source line lists only Dubai Currents and ISH News. Link the underlying MEA and Sharjah Police statements where available, and identify the source for the quoted casualty breakdown.",
+        "Remove the duplicated opening: the first paragraph repeats key facts that are restated almost verbatim in the next paragraph and again under \u201cHow the toll changed.\u201d Use one concise lead, then move directly to the timeline and confirmed details.",
+        "Clarify what the Dh1 million assistance covers and who can receive it. The article says it is for bereaved families and injured employees but gives no allocation, eligibility or application details; if those have not been announced, say so explicitly."
+      ],
+      "embed_opportunities": [
+        "Embed the MEA\u2019s official post or statement confirming the 11 Indian fatalities, if one is available; otherwise, use a link to the official statement rather than an unsourced social post."
+      ]
+    }
+  }
+]
