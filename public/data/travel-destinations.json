@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "current_month": 12,
   "current_year": 2026,
   "destination_count": 50,
@@ -5615,11 +5615,22 @@
       "dest_metro": "Hyderabad",
       "date_range": "Feb 23 \u2192 Mar 17",
       "duration_days": 22,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "cadence": "weekly",
       "indicative": true
     },
     "fares_by_origin": {
+      "SFO": {
+        "price_min": 1005,
+        "route": "SFO-HYD",
+        "origin_metro": "Bay Area",
+        "dest_metro": "Hyderabad",
+        "date_range": "Feb 23 \u2192 Mar 17",
+        "duration_days": 22,
+        "as_of": "2026-12-25",
+        "cadence": "weekly",
+        "indicative": true
+      },
       "JFK": {
         "price_min": 812,
         "route": "JFK-BOM",
@@ -5627,7 +5638,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "cadence": "daily"
       },
       "ORD": {
@@ -5637,7 +5648,7 @@
         "dest_metro": "Delhi",
         "date_range": "Feb 23 \u2192 Mar 17",
         "duration_days": 22,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "cadence": "daily"
       },
       "LAX": {
@@ -5647,29 +5658,18 @@
         "dest_metro": "Mumbai",
         "date_range": "Feb 23 \u2192 Mar 17",
         "duration_days": 22,
-        "as_of": "2026-12-24",
-        "cadence": "weekly",
-        "indicative": true
-      },
-      "SFO": {
-        "price_min": 1005,
-        "route": "SFO-HYD",
-        "origin_metro": "Bay Area",
-        "dest_metro": "Hyderabad",
-        "date_range": "Feb 23 \u2192 Mar 17",
-        "duration_days": 22,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "cadence": "weekly",
         "indicative": true
       },
       "SEA": {
-        "price_min": 1043,
-        "route": "SEA-BLR",
+        "price_min": 1036,
+        "route": "SEA-BOM",
         "origin_metro": "Seattle",
-        "dest_metro": "Bengaluru",
+        "dest_metro": "Mumbai",
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5680,7 +5680,7 @@
         "dest_metro": "Hyderabad",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5691,7 +5691,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5702,7 +5702,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5713,7 +5713,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Feb 9 \u2192 Mar 1",
         "duration_days": 20,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5724,7 +5724,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "cadence": "weekly",
         "indicative": true
       }
@@ -5740,7 +5740,7 @@
     "trending": {
       "month": 12,
       "year": 2026,
-      "score": 85,
+      "score": 74,
       "max_score": 100,
       "components": [
         {
@@ -5757,9 +5757,9 @@
         },
         {
           "id": "fare_drop",
-          "points": 27,
+          "points": 16,
           "max": 30,
-          "reason": "Fares down 18.1% on LAX-DEL ($1693 \u2192 $1387) vs 2026-12-19"
+          "reason": "Fares down 10.4% on SEA-BOM ($1489 \u2192 $1334) vs 2026-12-05"
         }
       ]
     },
