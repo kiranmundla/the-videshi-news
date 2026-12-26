@@ -1,0 +1,84 @@
+[
+  {
+    "id": "207ee9a9-fb74-4729-94ef-ddc1b341d5a5",
+    "headline": "Anil Kapoor Turns 70 as Dragon Makers Unveil His First Look as Raghuveer Rathod",
+    "slug": "anil-kapoor-70-dragon-first-look-raghuveer-rathod",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Kapoor turned 70 on December 24, 2026, the day the makers of Dragon unveiled his\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Remove the repeated opening and duplicated lines, including the second birthday paragraph and the repeated poster description; the current copy reads like multiple drafts stitched together.",
+        "Clean up the image-caption text embedded in the article body (for example, \u201cArchival photograph\u201d and \u201cPrashanth Neel at a KGF Chapter 2 promotion\u201d) and format any captions separately from the story.",
+        "Tighten attribution and verify the key release and birthday claims against primary posts or official announcements. The text currently has a malformed \u201cBollywood Hungama reported .\u201d citation and leaves readers unable to distinguish confirmed details from claims attributed to other outlets.",
+        "Make the headline more precise by calling this a character-poster reveal rather than a \u201cfirst look\u201d unless the makers have described it as the film\u2019s first look."
+      ],
+      "embed_opportunities": [
+        "Embed Jr NTR\u2019s original social-media post with the poster and birthday message; it is the central announcement and lets readers see the image and verify the quoted joke."
+      ]
+    }
+  },
+  {
+    "id": "2b16bf6d-71fb-4fdc-b2c8-44e7517cc73f",
+    "headline": "Failed UPI Payment? RBI Sets Reversal Deadlines and Rs 100-a-Day Compensation",
+    "slug": "rbi-failed-upi-payment-reversal-deadlines-compensation",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Link the official RBI Directions (RBI/DPSS/2026-27/484) and verify the quoted deadlines, scope and effective date against the document; the article currently relies on a BusinessLine reference without a direct primary-source link.",
+        "Clarify the Ombudsman trigger: \u201cunresolved for up to one month\u201d is ambiguous. State the exact waiting period and whether customers can escalate sooner if the bank rejects the complaint or does not respond, and explain where to file.",
+        "Remove the repeated announcement in the opening paragraphs: the first two paragraphs restate the issue date, title and effective date. Use the space to specify how customers can check whether the automatic reversal or compensation has been credited."
+      ],
+      "embed_opportunities": [
+        "Embed the RBI\u2019s official announcement or the Directions PDF, so readers can verify the rules and find the exact complaint and escalation provisions."
+      ]
+    }
+  },
+  {
+    "id": "e15d13fd-eaf9-425f-baea-dd24905ea7f0",
+    "headline": "British Indian Student Anusha Salhan Elected Cambridge Union President for Easte",
+    "slug": "anusha-salhan-elected-cambridge-union-president-easter-2027",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs report the election and 65-vote result twice. Use one lead, then move directly to the result and what the ballot involved.",
+        "Clarify the ballot wording. The story calls it uncontested but also reports six votes to re-open nominations; state the 65 votes for Salhan and six for re-open nominations together, and explain what that option meant in this election.",
+        "Add the election date and, if available, the official result or turnout figure. \u201cMarch this year\u201d is ambiguous, and readers need a clear timeline for an Easter 2027 term.",
+        "Attribute the claims consistently: identify which details come from Varsity and which from PTI, and link to the specific reporting or official Union material supporting the age and 60-year claims."
+      ],
+      "embed_opportunities": [
+        "If available, embed the Cambridge Union\u2019s official election announcement or results post so readers can check the vote outcome and term details."
+      ]
+    }
+  },
+  {
+    "id": "8ccd3f60-cf58-4f50-bbdc-2a1bcd6fb4e3",
+    "headline": "San Jose CEO Pleads Guilty to H-1B Visa Fraud, Agrees to Forfeit Over $5.6 Milli",
+    "slug": "san-jose-ceo-namrata-patnaik-pleads-guilty-h1b-visa-fraud",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both identify Patnaik and summarize her guilty plea. Use one concise lead, then move directly into how the H-1B scheme worked.",
+        "Name and link the source for the case\u2019s earlier dismissal and the Ninth Circuit reversal. \u201cAccording to immigration law coverage\u201d is too vague for this key procedural history; cite the court opinion or docket if available.",
+        "Clarify the financial figures in the headline and body: the $5.27 million and $368,742 are separate forfeitures tied to different schemes, while the $284,748.78 (potentially up to $305,000) is restitution. A brief sentence distinguishing these obligations would prevent readers from treating them as one payment.",
+        "Fix the broken attribution in the second paragraph (\u201cannouncement .\u201d) and specify the year of the December 21 announcement, since the article also refers to December 16, 2026, and sentencing in 2027."
+      ],
+      "embed_opportunities": [
+        "If the U.S. Attorney\u2019s Office for the Northern District of California posted the plea announcement on social media, embed that post to give readers a direct link to the primary source."
+      ]
+    }
+  }
+]

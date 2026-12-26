@@ -621,7 +621,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "reserve bank of india building.jpg"
+    "reserve bank of india building.jpg",
+    "maxresdefault.jpg"
    ],
    "notes": "primary topic by sitelinks (47 vs 0)"
   },
@@ -2292,7 +2293,9 @@
    "p18_quality": 585,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "anil-kapoor-dragon-raghuveer-rathod.png"
+   ],
    "notes": "primary topic by sitelinks (62 vs 0)"
   },
   {
@@ -8401,7 +8404,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "female sambalpuri folk dancers.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Tanvi Patri, 15, First Indian Woman to Reach Youth Olympic Badminton Final The Odisha shuttler beat Japan's second seed Yuzuno Watanabe 21-14, 11-21, 21-19 in 54 minutes, assuring India its first women's singles medal at the Youth Olympic Games. China's Yi Xin Zhang awaits in the final. The Odisha shuttler beat Japan's second seed Yuzuno Watanabe 21-14, 11-21, 21-19 in 54 minutes, assuring India i",
@@ -9124,7 +9129,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "uscis hq groundbreaking ceremony (38096356021).jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "DeSantis Blames Midterm Rout on GOP Failure to 'Shut Off H-1B Visas' Florida's governor called the Republican defeat 'close to an extinction-level event' and faulted Senate Republicans for not ending the H-1B programme — the route used by most Indian tech professionals in the US — while they held Congress. Florida's governor called the Republican defeat 'close to an extinction-level event' and fau",
@@ -10118,7 +10125,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "elephanta caves trimurti.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Maharashtra FDA Seizes Rs 44.37 Crore of Food Stock in Diwali Drive, Suspends 326 Licences   <div class=\"key-takeaways\"><ul><li>Maharashtra's Food and Drug Administration seized food stock worth Rs 44.37 crore — 1,886.44 metric tonnes — and suspended 326 licences and registrations in its Diwali drive from October 15 to November 3.</li><li>The drive covered 3,332 establishments, issued 1,501 improv",
@@ -10415,7 +10424,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "dal lake, guptaele (142).jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "India's Only Floating Post Office on Dal Lake Extends Hours   <p>SRINAGAR — India's only floating post office, operating from a houseboat on Dal Lake in Srinagar, will now stay open for 12 hours a day, from 9 a.m. to 9 p.m., the Department of Posts has announced.</p>\n<p>The working hours have been extended from five hours to 12 hours, Jammu News Portal reported on Friday, citing the department's a",
@@ -15897,7 +15908,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "goldengatebridge bakerbeach mc.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Leicester Diwali Draws an Estimated 30,000 as Golden Mile Lights Up   <div class=\"key-takeaways\"><ul>\n<li>Leicester's Diwali Day celebrations on Sunday, November 8, 2026 drew about 30,000 people, Leicester City Council said — an estimate, with City Mayor Sir Peter Soulsby describing the event as \"enjoyed by an estimated 30,000 people.\"</li>\n<li>The Golden Mile along Belgrave Road was illuminated, ",
@@ -44506,6 +44519,239 @@
    "resolved_confidence": "medium",
    "resolved_context": "Indian Banks Hit by Cyber Incidents: How to Protect Your Money and Documents   <div class=\"key-takeaways\"><ul><li>Bank of India suspended fund transfers and new beneficiary additions on December 24 after detecting an attempted cyberattack and suspecting that a few customers' login credentials may have been compromised.</li><li>Bank of Maharashtra reported a suspected cyber fraud of Rs 92.54 crore ",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian Banks Hit by Cyber Incidents: How to Protect Your Money and Documents   <div class=\"key-takeaways\"><ul><li>Bank of India suspended fund transfers and new beneficiary additions on December 24 af'; description: Indian public sector bank"
+  },
+  {
+   "name": "Cambridge Union Society",
+   "aliases": [
+    "Cambridge Union",
+    "Cambridge Union Society",
+    "the Cambridge Union",
+    "the Union"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5025566",
+   "p18_file": "Cambridge Union Society.jpg",
+   "p18_quality": 2048,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "fidelis morgan and celia imrie at cambridge union society spring wordfest.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "British Indian Student Anusha Salhan Elected Cambridge Union President for Easter 2027",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'British Indian Student Anusha Salhan Elected Cambridge Union President for Easter 2027'; description: debating society in Cambridge, England"
+  },
+  {
+   "name": "payment",
+   "aliases": [
+    "Payment",
+    "payment",
+    "pay",
+    "paying"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1148747",
+   "p18_file": "Airmen at Kirkuk Regional Air Base DVIDS174799.jpg",
+   "p18_quality": 1200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Failed UPI Payment? RBI Sets Reversal Deadlines and Rs 100-a-Day Compensation",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Failed UPI Payment? RBI Sets Reversal Deadlines and Rs 100-a-Day Compensation'; description: transfer of an item of value from one party (such as a person or company) to another, in exchange for goods or services or to fulfill a legal obligation"
+  },
+  {
+   "name": "dragon",
+   "aliases": [
+    "Dragon",
+    "dragon",
+    "drake"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7559",
+   "p18_file": "Hokusai Dragon.jpg",
+   "p18_quality": 1634,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Anil Kapoor Turns 70 as Dragon Makers Unveil His First Look as Raghuveer Rathod",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Anil Kapoor Turns 70 as Dragon Makers Unveil His First Look as Raghuveer Rathod'; description: legendary winged, fire-breathing reptile"
+  },
+  {
+   "name": "Saint George",
+   "aliases": [
+    "St George",
+    "Saint George",
+    "Georgios",
+    "St. George",
+    "Georgius",
+    "Saint Georgios",
+    "George",
+    "Red Cross Knight",
+    "George of Lydda"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q48438",
+   "p18_file": "Martorell - Sant Jordi.jpg",
+   "p18_quality": 1401,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Anil Kapoor Turns 70 as Dragon Makers Unveil His First Look as Raghuveer Rathod St Catherine / St George and the Dragon. Brightened from the original . Wikimedia Commons St Catherine%2C St George and the Dragon %28M%C3%A4staren fr%C3%A5n Kappenberg%29 Nationalmuseum 18337 %28brightened%29%2C draken.png",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Anil Kapoor Turns 70 as Dragon Makers Unveil His First Look as Raghuveer Rathod St Catherine / St George and the Dragon. Brightened from the original . Wikimedia Commons St Catherine%2C St George and '; description: Christian saint and martyr (died 303)"
+  },
+  {
+   "name": "Prashanth Neel",
+   "aliases": [
+    "Prashanth Neel",
+    "Prashanth Neelakantapuram"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q19894727",
+   "p18_file": "Prashanth Neel Promotes KGF Chapter 2 In Chennai.jpg",
+   "p18_quality": 2048,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Anil Kapoor Turns 70 as Dragon Makers Unveil His First Look as Raghuveer Rathod   <div class=\"key-takeaways\"><ul>\n<li>Anil Kapoor turned 70 on December 24, and the makers of Dragon marked the day by unveiling his character poster as Raghuveer Rathod.</li>\n<li>Dragon is a Telugu action entertainer directed by Prashanth Neel, starring Jr NTR as Luger, an assassin in a story set in India in 1967 arou",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Anil Kapoor Turns 70 as Dragon Makers Unveil His First Look as Raghuveer Rathod   <div class=\"key-takeaways\"><ul>\\n<li>Anil Kapoor turned 70 on December 24, and the makers of Dragon marked the day by u'; description: Indian filmmaker (born 1980)"
+  },
+  {
+   "name": "British Indians",
+   "aliases": [
+    "British Indian",
+    "British Indians",
+    "Indians in the United Kingdom",
+    "Indians in the UK",
+    "Indians in Britain",
+    "Indian Briton",
+    "Indian Britons",
+    "Indian-British",
+    "Indian British"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4115170",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "British Indian Student Anusha Salhan Elected Cambridge Union President for Easter 2027   <div class=\"key-takeaways\"><ul>\n<li>Anusha Salhan, a British Indian History undergraduate at Newnham College, has been elected President of the Cambridge Union for Easter 2027, winning 65 votes in an uncontested ballot.</li>\n<li>She will be the society's youngest president in over a decade and will end a run o",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'British Indian Student Anusha Salhan Elected Cambridge Union President for Easter 2027   <div class=\"key-takeaways\"><ul>\\n<li>Anusha Salhan, a British Indian History undergraduate at Newnham College, h'; description: ethnic group; British citizens with Indian ancestry"
+  },
+  {
+   "name": "Organisation of Islamic Cooperation",
+   "aliases": [
+    "OCI",
+    "Organisation of Islamic Cooperation",
+    "OIC",
+    "Organization of Islamic Cooperation"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q47543",
+   "p18_file": "Organization of Islamic Cooperation (OIC) Conference 3.jpg",
+   "p18_quality": 2896,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Canada Warns Travellers That Joining Protests in India Could Bring Deportation   India’s amended immigration rules bar foreign nationals, including OCI cardholders, from joining anti-government protests. \n  \n Canada has updated its travel advisory for India to warn that foreigners, including Overseas Citizen of India (OCI) cardholders, who join demonstrations against the Government of India or its",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Canada Warns Travellers That Joining Protests in India Could Bring Deportation   India’s amended immigration rules bar foreign nationals, including OCI cardholders, from joining anti-government protes'; description: international organization"
+  },
+  {
+   "name": "Mansfield",
+   "aliases": [
+    "Mansfield",
+    "Mansfield, Ohio",
+    "Mansfield, OH"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q983698",
+   "p18_file": "Mansfield skyline.jpg",
+   "p18_quality": 4320,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Mansfield Man Charged With Murder After Wife Found Dead in Their Apartment",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Mansfield Man Charged With Murder After Wife Found Dead in Their Apartment'; description: city in and county seat of Richland County, Ohio, United States"
+  },
+  {
+   "name": "agriculture",
+   "aliases": [
+    "Agriculture",
+    "agriculture",
+    "farming",
+    "husbandry"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q11451",
+   "p18_file": "Unload wheat by the combine Claas Lexion 584.jpg",
+   "p18_quality": 2450,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Mani Grewal Picked to Lead California Agriculture Department by Governor-elect Becerra",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Mani Grewal Picked to Lead California Agriculture Department by Governor-elect Becerra'; description: practice of cultivating plants and raising animals to produce food, fiber, fuel, and other products; one of humanity's oldest and most widespread activities, forming the foundation of most human civilizations"
+  },
+  {
+   "name": "Stanislaus County Board of Supervisors",
+   "aliases": [
+    "Stanislaus County Board of Supervisors"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q113531484",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Mani Grewal Picked to Lead California Agriculture Department by Governor-elect Becerra   <div class=\"key-takeaways\"><ul>\n<li>California Governor-elect Xavier Becerra has selected Mani Grewal, a Stanislaus County supervisor and almond grower, as Secretary of the California Department of Food and Agriculture.</li>\n<li>Grewal is not in office yet: Becerra is due to be sworn in on January 4, 2027, and",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Mani Grewal Picked to Lead California Agriculture Department by Governor-elect Becerra   <div class=\"key-takeaways\"><ul>\\n<li>California Governor-elect Xavier Becerra has selected Mani Grewal, a Stanis'; description: legislative body of the government of Stanislaus County, California, United States"
+  },
+  {
+   "name": "Sturdy Memorial Hospital",
+   "aliases": [
+    "Sturdy Memorial Hospital"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q30280961",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Mansfield Man Charged With Murder After Wife Found Dead in Their Apartment   <div class=\"key-takeaways\"><ul>\n<li>Suchitkumar Patel, 40, of Mansfield, Massachusetts, is charged with one count of murder in the death of his wife, Avnikaben Patel, 37, the Bristol County District Attorney's office said.</li>\n<li>He was arraigned on Wednesday, December 23, 2026 at Sturdy Memorial Hospital in Attleboro a",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Mansfield Man Charged With Murder After Wife Found Dead in Their Apartment   <div class=\"key-takeaways\"><ul>\\n<li>Suchitkumar Patel, 40, of Mansfield, Massachusetts, is charged with one count of murder'; description: healthcare organization in Attleboro, United States"
   }
  ]
 }

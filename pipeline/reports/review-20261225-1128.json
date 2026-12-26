@@ -1,0 +1,42 @@
+[
+  {
+    "id": "4e0174b0-fd09-44a5-b904-84161cce51d0",
+    "headline": "US Stock Markets Closed for Christmas Holiday",
+    "slug": "happening-2026-12-25-us-stock-markets-closed-holiday",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 2,
+      "suggestions": [
+        "Correct the resumption date: December 26, 2026 is a Saturday, so regular NYSE and Nasdaq trading is expected to resume Monday, December 28. State the date clearly so readers don\u2019t plan around a non-trading day.",
+        "Add a concrete NRI takeaway: explain that US-listed shares and ETFs cannot be traded on December 25, and identify the next session in both ET and IST. This would help Indian-based investors plan orders across time zones.",
+        "Make the headline more useful and specific, for example: \u201cUS Markets Closed Dec. 25; Trading Resumes Dec. 28\u201d \u2014 after verifying the schedule.",
+        "Replace the generic advice to monitor trends with practical context, such as whether pending or after-hours orders are affected and where readers can check their broker\u2019s holiday order rules."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "a3d41d34-25fc-4932-94ac-b99577422d2f",
+    "headline": "Celebrating Christmas: A Festival of Joy and Togetherness",
+    "slug": "happening-2026-12-25-christmas",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 3,
+      "suggestions": [
+        "Replace the broad headline with a diaspora-specific one, such as \u201cChristmas 2026 for Indian Diaspora Families: Bay Area, Dallas, Chicago and Virginia Events.\u201d The current headline could describe almost any Christmas feature.",
+        "Make the NRI angle useful beyond a general mention of mixing Indian and Western food: add practical details for readers celebrating away from family, such as how to find an Indian-language church service or community gathering, and what the listed events offer. Include ticket prices or registration links where available so readers can decide what to do.",
+        "Clarify that the event listings are for December 25, 2026, and verify each event\u2019s date, venue and current availability. Add direct event links and any ticket deadlines or age restrictions; the listing currently gives readers no way to assess or act on them.",
+        "Rework the article\u2019s progression: the broad description of Christmas takes up most of the piece before the locally useful event listings appear. Lead with the diaspora-focused angle and the 2026 event guide, then use a shorter background section if needed."
+      ],
+      "embed_opportunities": [
+        "Add an Instagram post or event announcement from the organizer of one listed celebration\u2014such as Bollywood SantaCon in Mountain View\u2014with the date, venue and ticket information visible. This would give readers a concrete preview and a direct route to details."
+      ]
+    }
+  }
+]

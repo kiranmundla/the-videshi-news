@@ -2163,5 +2163,16 @@
     "top_story_slug": "suicide-bomber-kills-27-funeral-khyber-pakhtunkhwa-pakistan",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-25T14:58:15.967639+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 25, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "kangana-ranaut-praises-shraddha-kapoor-eetha-crosses-100-crore",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]

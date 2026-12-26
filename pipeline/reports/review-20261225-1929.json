@@ -1,0 +1,81 @@
+[
+  {
+    "id": "62af5936-3937-4564-b30f-bcd64af900ba",
+    "headline": "Mani Grewal Picked to Lead California Agriculture Department by Governor-elect B",
+    "slug": "mani-grewal-california-agriculture-secretary-becerra",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Governor-elect Xavier Becerra selected Grewal on December 23, 2026 to lead the C\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and \u201cSelected, not yet in office\u201d section repeat the selection, inauguration date and confirmation caveat. Use one concise lede, then move directly to what the department does and what happens next.",
+        "Make the sourcing auditable by linking the December 23 appointment announcement and the cited PTI, Modesto Bee and Agri-Pulse reports at the relevant claims. The current \u201cNewKerala .\u201d formatting is also a visible citation/punctuation error.",
+        "Clarify the confirmation status in one place and distinguish what is confirmed from what remains unknown: state that no Senate vote date has been announced, and avoid implying a vote is scheduled."
+      ],
+      "embed_opportunities": [
+        "If available, embed Becerra\u2019s December 23 official announcement or the social post carrying Grewal\u2019s selection statement; either would let readers verify the announcement directly."
+      ]
+    }
+  },
+  {
+    "id": "361752a7-de4a-4bee-9fca-48fa73c82194",
+    "headline": "Mansfield Man Charged With Murder After Wife Found Dead in Their Apartment",
+    "slug": "mansfield-man-charged-murder-wife-suchitkumar-patel",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph repeats the charge, arraignment, bail decision and hearing date covered again in the next paragraph.",
+        "Clarify the timeline around the 6:50 a.m. emergency call and the daughter finding her mother at about 7 a.m. The article says a third party called but also says officials have not identified the caller; explain whether those details come from separate accounts and avoid implying the daughter placed the call.",
+        "Recheck the Gujarati-note passage against the original court report. The quoted text (\u201cIt's in Gujurati translate in English\u201d) reads like a transcription or translation artifact; label it as such or omit it, and correct \u201cGujurati\u201d to \u201cGujarati.\u201d Also make the source chain for the police-report details clearer than \u201cHerald Newswatch from Boston Globe reporting.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed Mansfield Police\u2019s Tuesday post stating there was no ongoing threat to the public, with the post date and account clearly identified."
+      ]
+    }
+  },
+  {
+    "id": "b446cd8c-09f8-4967-83c4-f38bdcd266a8",
+    "headline": "Dal Lake Fire Damages Seven Houseboats and Nine Sheds; Around 50 Tourists Rescue",
+    "slug": "dal-lake-fire-seven-houseboats-nine-sheds-50-tourists-rescued",
+    "category": "travel",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph restate the location, date, damage count, evacuation and casualty status. Keep one concise lead, then move directly to the response timeline.",
+        "Clarify the K9 search wording. The opening says the search found no one trapped, while the later section says the squad searched for human remains and recovered no body. Attribute each finding and explain whether officials confirmed the search was complete and what it established.",
+        "Tighten attribution around the cause and damage status. Identify which department account reported the LPG explosions and inadequate separation gaps, and make clear that these are reported contributing factors\u2014not a confirmed ignition cause. Give the time of the latest damage assessment or state when officials expect one, if available.",
+        "Replace vague source references such as \u201caccounts read for this article\u201d and \u201cthe department\u2019s account published by StateVision\u201d with direct, clearly attributed links or named statements. This would let readers verify the key claims and see whether the fire remains under control."
+      ],
+      "embed_opportunities": [
+        "Embed the Fire and Emergency Services Department\u2019s official statement or post on the Ghat No. 10 fire, if one is available; it could confirm the damage count, evacuation and latest status."
+      ]
+    }
+  },
+  {
+    "id": "c454f767-c1c8-4e98-9668-6c78080be05b",
+    "headline": "Shraddha Pokharkar Takes 8 for 9 as Maharashtra Rout Odisha by 10 Wickets",
+    "slug": "shraddha-pokharkar-8-for-9-maharashtra-odisha",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Pokharkar took 8 wickets for 9 runs for Maharashtra against Odisha in the Senior\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated match summary: the opening paragraph and the next paragraph report the same result and figures. Use one concise lede, then move directly to Pokharkar\u2019s spell and the historical context.",
+        "Add calendar dates for Friday\u2019s match and Sunday\u2019s next fixture. The article also refers to the 2026\u201327 tournament and the WPL 2027 auction; verify those details and make the timeline explicit so readers can place the result and the auction status.",
+        "Clarify the record comparison. Specify that 8 for 9 is the second-best return in women\u2019s List A cricket and explain the basis for comparing it with Shahbaz Nadeem\u2019s men\u2019s List A figures, rather than implying the records are directly equivalent."
+      ],
+      "embed_opportunities": [
+        "Embed the official match scorecard from the relevant cricket association or tournament page, if available, so readers can verify the bowling figures, fall of wickets and chase."
+      ]
+    }
+  }
+]
