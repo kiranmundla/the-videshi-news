@@ -1308,6 +1308,75 @@ def apply_audit_miss_lane(balanced, now=None):
     return injected
 
 
+DEADLINE_CAP = 2
+DEADLINE_FILE_MAX_AGE_HOURS = 36
+DEADLINE_CANDIDATES_PATH = os.path.join(STATE_DIR, "deadline-candidates.json")
+
+
+def apply_deadline_lane(balanced, now=None):
+    """Step 6g — diaspora deadline lane (Kiran, 2026-12-26).
+
+    pipeline/deadline_watch.py (daily cron videshi-deadline-watch)
+    computes uncovered diaspora deadlines ≤14 days out from
+    pipeline/deadline-registry.json and writes ready-made candidates
+    to .state/deadline-candidates.json, tagged deadline_watch with
+    days_remaining. This lane injects them (cap DEADLINE_CAP per run)
+    when the watcher file is fresh (<36h). Deadline stories previously
+    never entered the pipeline at all — the Dec 31, 2026 belated-ITR
+    and OCI-waiver deadlines were both surfaced by the Muse Feed, not
+    by us. The candidate carries the PRIMARY source URL; the writer
+    verifies the date and rules against it and the usual gates apply
+    unchanged. Deduped against candidates already in this run by
+    deadline_id and by title match. Additive only. A missing, stale or
+    unreadable watcher file is a no-op. Mutates `balanced`; returns
+    the count injected.
+    """
+    now = now or NOW
+    try:
+        with open(DEADLINE_CANDIDATES_PATH) as fh:
+            data = json.load(fh)
+        generated = datetime.fromisoformat(
+            str(data.get("generated_at", "")).replace("Z", "+00:00"))
+        if generated.tzinfo is None:
+            generated = generated.replace(tzinfo=timezone.utc)
+        age_h = (now - generated).total_seconds() / 3600.0
+        if age_h < 0 or age_h > DEADLINE_FILE_MAX_AGE_HOURS:
+            print(f"  Deadline file stale ({age_h:.0f}h old) — lane skipped")
+            return 0
+        cands = data.get("candidates", [])
+    except (OSError, ValueError):
+        return 0
+
+    have_ids = {c.get("deadline_id") for c in balanced
+                if c.get("deadline_id")}
+    balanced_tokens = [_audit_tokens(c.get("title", "")) for c in balanced]
+    injected = 0
+    for cand in cands:
+        if injected >= DEADLINE_CAP:
+            break
+        if not isinstance(cand, dict) or not cand.get("deadline_watch"):
+            continue
+        if cand.get("deadline_id") in have_ids:
+            continue
+        if cand.get("category") not in SITE_CATEGORIES:
+            continue
+        toks = _audit_tokens(cand.get("title", ""))
+        if any(_audit_jaccard(toks, bt) >= AUDIT_MATCH_THRESHOLD
+               for bt in balanced_tokens):
+            print(f"  ⏰ Deadline '{cand.get('title', '')[:70]}' "
+                  f"already a candidate this run, skipped")
+            continue
+        balanced.append(cand)
+        balanced_tokens.append(toks)
+        have_ids.add(cand.get("deadline_id"))
+        injected += 1
+        print(f"  ⏰ Deadline [{cand.get('category')}]: "
+              f"'{cand.get('title', '')[:70]}' "
+              f"({cand.get('days_remaining')}d to "
+              f"{cand.get('deadline_date')})")
+    return injected
+
+
 # ── Step 1: pending-topic fetch (fail-loud) ───────────────────────────────────
 # 57014 = Postgres statement timeout. The p2_topics pending scan
 # (~10k rows) intermittently dies on it (Dec 20–22 2026: every first
@@ -2161,6 +2230,16 @@ def main():
     print(f"\n── Step 6f: Audit-miss lane ──")
     _audit_injected = apply_audit_miss_lane(balanced)
     print(f"  Audit-miss candidates injected: {_audit_injected}")
+
+    # ── Step 6g: Diaspora deadline lane (Kiran, 2026-12-26) ────────────────
+    # Uncovered deadlines ≤14 days out, pre-computed by deadline_watch.py
+    # into .state/deadline-candidates.json, are injected as
+    # deadline_watch candidates. Additive only — the writer verifies
+    # the date against the primary source and the usual gates apply.
+    # See apply_deadline_lane.
+    print(f"\n── Step 6g: Deadline lane ──")
+    _deadline_injected = apply_deadline_lane(balanced)
+    print(f"  Deadline candidates injected: {_deadline_injected}")
 
     # ── Write candidates JSON FIRST (before DB updates, so timeout doesn't lose them) ──
     output = {

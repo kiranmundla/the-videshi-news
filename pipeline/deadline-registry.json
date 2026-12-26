@@ -1,0 +1,167 @@
+{
+  "entries": [
+    {
+      "category": "markets-finance",
+      "day": 31,
+      "id": "india-belated-itr",
+      "kind": "annual",
+      "lead_days": 14,
+      "match_keywords": [
+        "belated",
+        "itr",
+        "income tax return",
+        "income-tax return"
+      ],
+      "month": 12,
+      "name": "India belated income-tax return (ITR) filing deadline",
+      "notes": "Belated and revised returns for the assessment year close Dec 31 (the miss class from the Dec 26, 2026 feed check: NRIs with Indian income had 5 days left and we had nothing). CBDT can extend by notification \u2014 verify on the primary source.",
+      "primary_source": {
+        "name": "Income Tax Department, Government of India",
+        "url": "https://www.incometax.gov.in/"
+      }
+    },
+    {
+      "category": "markets-finance",
+      "day": 31,
+      "id": "india-itr-original-due-date",
+      "kind": "annual",
+      "lead_days": 14,
+      "match_keywords": [
+        "itr",
+        "income tax return",
+        "income-tax return",
+        "tax filing"
+      ],
+      "month": 7,
+      "name": "India income-tax return (ITR) original filing due date",
+      "notes": "Standard due date for individuals; frequently extended by CBDT notification \u2014 verify the current year's date on the primary source before writing.",
+      "primary_source": {
+        "name": "Income Tax Department, Government of India",
+        "url": "https://www.incometax.gov.in/"
+      }
+    },
+    {
+      "category": "immigration",
+      "id": "oci-misc-services-windows",
+      "kind": "watch",
+      "match_keywords": [
+        "oci"
+      ],
+      "name": "OCI miscellaneous services fee / waiver windows",
+      "notes": "Class entry: OCI passport-particulars updates, fee waivers and service windows are announced by MEA / Indian consulates / VFS as dated windows. When one is announced, add a dated 'once' entry (see the 2026 instance below). This class produced a real miss on Dec 26, 2026 (waiver expiring Dec 31, uncovered).",
+      "primary_source": {
+        "name": "Ministry of External Affairs \u2014 OCI services",
+        "url": "https://ociservices.gov.in/"
+      }
+    },
+    {
+      "category": "immigration",
+      "date": "2026-12-31",
+      "id": "oci-passport-update-waiver-2026",
+      "kind": "once",
+      "lead_days": 14,
+      "match_keywords": [
+        "late fee",
+        "passport particulars",
+        "fee waiver",
+        "passport-update",
+        "passport update"
+      ],
+      "name": "OCI passport-update late-fee waiver ends",
+      "notes": "OCI cardholders who missed the free three-month window after a new passport could update details online without the US$25 late fee through Dec 31, 2026 (online only, OCI Miscellaneous Services \u2014 Passport Particulars Updation). The instance that exposed the missing watcher.",
+      "primary_source": {
+        "name": "Embassy of India / OCI Miscellaneous Services",
+        "url": "https://ociservices.gov.in/"
+      }
+    },
+    {
+      "category": "immigration",
+      "id": "uscis-fee-form-editions",
+      "kind": "watch",
+      "match_keywords": [
+        "uscis fee",
+        "form edition",
+        "filing fee"
+      ],
+      "name": "USCIS fee changes and form-edition effective dates",
+      "notes": "Class entry: fee-rule effective dates and mandatory new form editions are announced with dated effect. Add a dated 'once' entry per announcement. (The immigration source panel watches USCIS/Federal Register directly; this class is the deadline-shaped subset.)",
+      "primary_source": {
+        "name": "USCIS Newsroom",
+        "url": "https://www.uscis.gov/newsroom"
+      }
+    },
+    {
+      "category": "markets-finance",
+      "day": 15,
+      "id": "us-federal-tax-day",
+      "kind": "annual",
+      "lead_days": 14,
+      "match_keywords": [
+        "tax day",
+        "irs",
+        "tax filing",
+        "tax deadline"
+      ],
+      "month": 4,
+      "name": "US federal income tax filing deadline",
+      "notes": "Applies to diaspora readers filing in the US, including those with Indian income to report. Shifts when Apr 15 falls on a weekend/DC holiday \u2014 verify on the IRS site.",
+      "primary_source": {
+        "name": "Internal Revenue Service (IRS)",
+        "url": "https://www.irs.gov/"
+      }
+    },
+    {
+      "category": "markets-finance",
+      "day": 15,
+      "id": "fbar-deadline",
+      "kind": "annual",
+      "lead_days": 14,
+      "match_keywords": [
+        "fbar",
+        "fincen",
+        "foreign bank account"
+      ],
+      "month": 4,
+      "name": "FBAR (FinCEN Form 114) filing deadline for foreign accounts",
+      "notes": "US persons (including H-1B/green-card holders) with Indian accounts aggregating over $10,000 must file; automatic extension to Oct 15 exists but the April date is the action deadline readers miss.",
+      "primary_source": {
+        "name": "Financial Crimes Enforcement Network (FinCEN)",
+        "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts"
+      }
+    },
+    {
+      "category": "nri-world",
+      "id": "indian-consular-camps",
+      "kind": "watch",
+      "match_keywords": [
+        "consular camp",
+        "consulate camp"
+      ],
+      "name": "Indian consular camp announcements (passport / OCI services)",
+      "notes": "Class entry: consulates announce one-day service camps in diaspora metros with dated effect. Add a dated 'once' entry per camp (see the Fresno instance below).",
+      "primary_source": {
+        "name": "Consulate General of India, San Francisco",
+        "url": "https://www.cgisf.gov.in/"
+      }
+    },
+    {
+      "category": "nri-world",
+      "date": "2027-01-10",
+      "id": "cgi-sf-fresno-camp-2027-01-10",
+      "kind": "once",
+      "lead_days": 14,
+      "match_keywords": [
+        "fresno",
+        "consular camp"
+      ],
+      "name": "Indian consulate brings passport and OCI services to Fresno",
+      "notes": "Consular camp and open house in Fresno on Jan 10, 2027 \u2014 surfaced by the Muse Feed on Dec 25, 2026; The Videshi had no coverage.",
+      "primary_source": {
+        "name": "Consulate General of India, San Francisco",
+        "url": "https://www.cgisf.gov.in/"
+      }
+    }
+  ],
+  "notes": "Recurring public deadlines for the Indian diaspora in the US, watched by pipeline/deadline_watch.py (Kiran, 2026-12-26). Kinds: 'annual' (month/day recur every year), 'once' (a dated instance), 'watch' (a class with no fixed date \u2014 dated instances are added as 'once' entries when a window is announced; watch entries never emit candidates themselves). Every candidate the watcher emits carries the primary source; the writer must verify the date and rules against that primary document before writing (V3-WRITER-INSTRUCTIONS.md \u00a73b). Dates can shift by official notification (e.g. CBDT extensions) \u2014 the registry is the reminder, the primary source is the truth.",
+  "version": 1
+}
