@@ -479,6 +479,26 @@ def main():
         "external_misses": (external["misses"]
                             if external["status"] == "ok" else None),
     }
+
+    # ── Story-chain follow-ups: overdue beats (2026-12-25, report-only) ────
+    # The panel audit answers "did we miss a story?"; this section
+    # answers the twin question "did we miss what happened NEXT on a
+    # story we already covered?" — open beats in the story-chain
+    # register (pipeline/story_followups.py) overdue by more than 24h
+    # with no published follow-up. The register is cross-category, so
+    # this section runs identically under any --category. Report-only:
+    # nothing is auto-published or auto-unpublished from here.
+    followups = {"status": "", "overdue": [], "overdue_count": 0}
+    try:
+        sys.path.insert(0, PIPELINE_DIR)
+        import story_followups as _sf
+        _ov = _sf.overdue_beats(_sf.load_register(), now=NOW, hours=24)
+        followups["overdue"] = _ov
+        followups["overdue_count"] = len(_ov)
+        followups["status"] = "ok"
+    except Exception as e:  # noqa: BLE001 — section must never kill audit
+        followups["status"] = f"error: {type(e).__name__}: {e}"
+    report["story_followups"] = followups
     # Panel members are entities with channels (rss/domain/instagram/
     # threads/youtube/x) in category-panels.json. This pilot audits the
     # RSS/listing channels only — social channels are recorded, not audited.
@@ -511,6 +531,16 @@ def main():
                 print(f"    ✗ MISSED: {it['title'][:100]}")
     print(f"TOTAL: {s['panel_items_24h']} panel items, "
           f"{s['covered']} covered, {s['missed']} missed")
+    fu = report.get("story_followups") or {}
+    if fu.get("status") == "ok":
+        print(f"STORY FOLLOW-UPS: {fu['overdue_count']} beat(s) overdue "
+              f"by >24h with no published follow-up")
+        for r in fu["overdue"]:
+            print(f"    ⏰ OVERDUE FOLLOW-UP: {r['entity']} — "
+                  f"{r['beat_label']} (due {r['due_date']}, "
+                  f"{r['days_overdue']}d overdue)")
+    else:
+        print(f"STORY FOLLOW-UPS: unavailable ({fu.get('status')})")
     if heartbeat_flags:
         print("HEARTBEAT flags (zero items extracted): "
               + ", ".join(heartbeat_flags))

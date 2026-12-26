@@ -1012,6 +1012,83 @@ def apply_panel_picks(balanced):
     return marked
 
 
+FOLLOWUP_PER_CAT_CAP = 2
+
+
+def apply_followup_lane(balanced, now=None):
+    """Step 6e — story-chain follow-up lane (Kiran, 2026-12-25).
+
+    Open beats in the story-chain register (pipeline/story_followups.py)
+    whose due date has arrived are INJECTED as priority candidates,
+    carrying the entity, the beat type and the previous stage's slug, so
+    the writer claims them first within their category — the register,
+    not the news cycle, decides that a follow-up is owed (King's Dec 23
+    advance-booking piece sat stale through release day because nothing
+    was assigned to look for the review / Day 1 numbers). Additive
+    only: no existing candidate's score, gate, cap or order changes;
+    at most FOLLOWUP_PER_CAT_CAP injected candidates per category.
+    A missing or unreadable register makes this a no-op.
+    Mutates `balanced`; returns the count injected.
+    """
+    try:
+        import story_followups as sf
+    except Exception:
+        return 0
+    try:
+        reg = sf.load_register()
+        due = sf.due_beats(reg, (now or NOW).date())
+    except Exception:
+        return 0
+    injected = 0
+    per_cat = {}
+    for entry, beat in due:
+        cat = entry.get("category")
+        if not cat or per_cat.get(cat, 0) >= FOLLOWUP_PER_CAT_CAP:
+            continue
+        prev = sf.previous_stage(entry, beat["type"])
+        prev_slug = prev.get("published_slug") if prev else None
+        label = sf.beat_label(beat["type"])
+        balanced.append({
+            "topic_id": None,
+            "title": f"{entry['entity']} — {label} (story follow-up)",
+            "category": cat,
+            "llm_score": 5,
+            "coverage": "update",
+            "description": (
+                f"Story-chain follow-up owed for {entry['entity']}: "
+                f"{label}, due {beat.get('due_date')}. Previous stage: "
+                f"{prev_slug or 'none published yet'}. Write this beat "
+                f"to the full standard and carry followup_of/"
+                f"followup_beat in the article JSON (see "
+                f"V3-WRITER-INSTRUCTIONS.md §3e1)."),
+            "event_date": beat.get("due_date"),
+            "story_mode": "followup",
+            "new_development": label,
+            "source_urls": ([f"/articles/{prev_slug}"] if prev_slug
+                            else []),
+            "all_signals": [],
+            "signal_count": 0,
+            "source_diversity": 0,
+            "source_types": [],
+            "ig_handles": [],
+            "kids_relevant": False,
+            "llm_reason": ("Story-chain follow-up due "
+                           f"{beat.get('due_date')} — registered beat, "
+                           "not LLM-scored."),
+            "followup_pick": True,
+            "followup_entity": entry["entity"],
+            "followup_beat": beat["type"],
+            "followup_due_date": beat.get("due_date"),
+            "previous_slug": prev_slug,
+        })
+        per_cat[cat] = per_cat.get(cat, 0) + 1
+        injected += 1
+        print(f"  🔗 Follow-up [{cat}]: '{entry['entity']}' — {label} "
+              f"(due {beat.get('due_date')}, previous: "
+              f"{prev_slug or '—'})")
+    return injected
+
+
 # ── Step 1: pending-topic fetch (fail-loud) ───────────────────────────────────
 # 57014 = Postgres statement timeout. The p2_topics pending scan
 # (~10k rows) intermittently dies on it (Dec 20–22 2026: every first
@@ -1847,6 +1924,15 @@ def main():
     _panel_marked = apply_panel_picks(balanced)
     print(f"  Panel picks marked: {_panel_marked}")
 
+    # ── Step 6e: Story-chain follow-up lane (Kiran, 2026-12-25) ─────────────
+    # Due beats from the story-chain register are injected as priority
+    # candidates (followup_pick) so the writer claims them first in
+    # their category. Additive only — no score, gate, cap or ordering
+    # change for topic candidates. See apply_followup_lane.
+    print(f"\n── Step 6e: Story-chain follow-up lane ──")
+    _followup_injected = apply_followup_lane(balanced)
+    print(f"  Follow-up candidates injected: {_followup_injected}")
+
     # ── Write candidates JSON FIRST (before DB updates, so timeout doesn't lose them) ──
     output = {
         "timestamp": NOW_ISO,
@@ -1907,6 +1993,9 @@ def main():
             coverage_tag += f" [FLOOR: {c.get('floor_reason', '')}]"
         if c.get("panel_pick"):
             coverage_tag += f" [PANEL: {', '.join(c.get('panel_sources', []))}]"
+        if c.get("followup_pick"):
+            coverage_tag += (f" [FOLLOW-UP: {c.get('followup_entity')} — "
+                             f"{c.get('followup_beat')}]")
         print(f"  {i}. [{c['category']}]{coverage_tag} {c['title'][:70]}")
         print(f"     Score: {stars} ({score}) | Signals: {c['signal_count']} | Sources: {c['source_diversity']}")
         if c.get("llm_reason"):

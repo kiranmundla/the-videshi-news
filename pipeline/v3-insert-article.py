@@ -29,6 +29,19 @@ def supabase_post(path, data):
 def supabase_patch(path, data):
     return _curl('PATCH', path, data)
 
+def supabase_get(path):
+    """GET via curl (same proxy constraint as _curl). Returns parsed JSON."""
+    url = f"{BASE}/rest/v1/{path}"
+    result = subprocess.run([
+        'curl', '-sS', url,
+        '-H', f'apikey: {KEY}',
+        '-H', f'Authorization: Bearer {KEY}',
+    ], capture_output=True, text=True, timeout=60)
+    if result.returncode != 0:
+        raise RuntimeError(f"curl GET {path} failed: {result.stderr[:300]}")
+    out = result.stdout.strip()
+    return json.loads(out) if out else []
+
 # Domain -> publication name for source labels. Falls back to a title-cased
 # domain root (scoopfeeds.com -> Scoopfeeds) so the Sources footer never shows
 # a raw URL (2026-10-07: most articles stored bare URLs as source names).
@@ -213,6 +226,27 @@ def main():
               f"anchored={_link_report['anchored']} "
               f"footer={_link_report['footer']}")
 
+    # Story-chain back-link (2026-12-25): a follow-up article
+    # (`followup_of` + `followup_beat` in the JSON) links back to the
+    # previous stage of its story chain. The line is appended to the
+    # body BEFORE insert (the related-coverage block lands after it).
+    # Marker-guarded/idempotent. See pipeline/story_followups.py and
+    # V3-WRITER-INSTRUCTIONS.md §3e1.
+    try:
+        import story_followups as _sf
+        if _sf.parse_followup_of(article):
+            _prev = _sf.previous_stage_for_article(article)
+            if _prev and _prev.get('published_slug'):
+                _nb, _bl_changed = _sf.apply_backlink(
+                    article.get('body', ''), _prev['published_slug'],
+                    _prev.get('published_headline'))
+                if _bl_changed:
+                    article['body'] = _nb
+                    print(f"   Story follow-up: back-link to previous "
+                          f"stage {_prev['published_slug']}")
+    except Exception as _e:
+        print(f"   Story follow-up back-link skipped: {_e}")
+
     # Rung 0 intent (image rebuild, 2026-10-30): state what the
     # article's image must show, at insert, in the schema's intent
     # columns. Writer-supplied values win; derivation fills gaps.
@@ -290,6 +324,47 @@ def main():
                 print(f"   Related coverage: linked {n} articles")
         except Exception as e:
             print(f"   Related coverage skipped: {e}")
+
+        # Story-chain follow-ups (2026-12-25): (a) a `followups` spec
+        # registers the story's remaining beats; (b) a follow-up piece
+        # (`followup_of` + `followup_beat`) closes its beat and adds a
+        # dated update line at the top of the PREVIOUS stage article
+        # linking forward to this piece. Register-only bookkeeping —
+        # never holds or alters the article. See
+        # pipeline/story_followups.py, V3-WRITER-INSTRUCTIONS.md §3e1.
+        try:
+            import story_followups as _sf
+            _entry = _sf.register_from_spec(article)
+            if _entry:
+                print(f"   Story follow-ups: chain registered for "
+                      f"{_entry['entity']} "
+                      f"({len(_entry['beats'])} beats)")
+            _fo = _sf.parse_followup_of(article)
+            if _fo:
+                _entry2, _prev = _sf.close_beat_for_article(article)
+                if _entry2:
+                    print(f"   Story follow-ups: beat {_fo[1]} closed "
+                          f"for {_fo[0]}")
+                    if _prev and _prev.get('published_slug'):
+                        _prows = supabase_get(
+                            "p2_articles?select=id,body&slug=eq."
+                            + urllib.parse.quote(_prev['published_slug'],
+                                                 safe='')
+                            + "&limit=1")
+                        if _prows:
+                            _ub, _ul_changed = _sf.apply_update_line(
+                                _prows[0].get('body') or '',
+                                article.get('slug'),
+                                article.get('headline'))
+                            if _ul_changed:
+                                supabase_patch(
+                                    f"p2_articles?id=eq.{_prows[0]['id']}",
+                                    {'body': _ub})
+                                print(f"   Story follow-ups: update "
+                                      f"line added to previous stage "
+                                      f"{_prev['published_slug']}")
+        except Exception as e:
+            print(f"   Story follow-ups skipped: {e}")
 
         return article_id
     else:
