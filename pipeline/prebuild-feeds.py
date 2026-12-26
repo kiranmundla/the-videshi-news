@@ -718,6 +718,29 @@ def build_homepage_feed(articles: list[dict], url: str = "", key: str = "") -> d
     since_7d = (now - timedelta(days=7)).isoformat()
     since_45d = (now - timedelta(days=45)).isoformat()
 
+    # Flag quarantine (Kiran, 2026-12-26): articles whose latest review
+    # scored <5/10 stay live at their URLs but must not be amplified on
+    # the homepage — exclude them from featured, carousel, Just In and
+    # the category rails (every surface this builder produces). Same
+    # gate the newsletter / WhatsApp / X / Threads paths consult via
+    # flag_quarantine.py; the homepage feed was the one surface it never
+    # covered (Dec 26: two flagged pieces held carousel slots and a
+    # third led a category rail). Fail-open with a warning, matching the
+    # storyline fetch below — a broken gate must not blank the homepage.
+    try:
+        import flag_quarantine
+        _flagged_slugs = flag_quarantine.flagged_slugs()
+    except Exception as e:
+        print(f"  ⚠️  Flag quarantine unavailable, homepage unfiltered: {e}")
+        _flagged_slugs = set()
+    if _flagged_slugs:
+        _n_before = len(articles)
+        articles = [a for a in articles
+                    if a.get("slug") not in _flagged_slugs]
+        print(f"  🚩 Flag quarantine: excluded "
+              f"{_n_before - len(articles)} flagged article(s) "
+              f"from homepage surfaces")
+
     # Fetch article IDs already in active developing stories — exclude from featured/hero
     storyline_article_ids: set[str] = set()
     if url and key:
