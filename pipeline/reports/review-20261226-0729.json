@@ -1,0 +1,78 @@
+[
+  {
+    "id": "b46846eb-826c-421f-be37-db783141bfbf",
+    "headline": "Amazon Leads Employers for New US Work-Visa Approvals in FY 2026",
+    "slug": "amazon-tops-fy2026-h1b-approvals-google-infosys-tcs-nfap",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Clarify the $100,000-fee claim before using it to explain registration changes. The article calls it a fee on \u201cnew H-1B visa holders,\u201d but does not specify who is covered, when it applies, or whether it applies to petitions for workers already in the US. State the exact scope and effective date, and attribute the policy details to an official source.",
+        "Tighten the opening: the first two paragraphs repeat Amazon\u2019s ranking and the same NFAP/USCIS attribution. Keep one concise lead, then move directly to the employer figures and the caveat about delayed approvals.",
+        "Fix the quotation and attribution around the university and hospital declines. The figures appear in quotation marks without a clear speaker or source, and are repeated in the following section; present them once as reported NFAP findings and retain the FY 2025 comparison.",
+        "Make the headline more precise by naming H-1B rather than the broader \u201cUS Work-Visa,\u201d and consider \u201cinitial-employment petition approvals\u201d so readers do not confuse this list with all H-1B approvals."
+      ],
+      "embed_opportunities": [
+        "Embed or link directly to the USCIS H-1B Employer Data Hub, with a note that readers should search by the employer\u2019s legal name; this supports the article\u2019s specific instruction for checking employer-level approvals."
+      ]
+    }
+  },
+  {
+    "id": "159d2542-7e10-4e28-930a-bcf98b9220c5",
+    "headline": "King Box Office Day 2: Rs 95 Crore India Net, Rs 188.90 Crore Worldwide in Two D",
+    "slug": "king-box-office-day-2-rs-95-crore-india-net-worldwide",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the duplicated opening summary: the first paragraph repeats the next paragraph\u2019s cast, Day 2 total, date and drop, slowing the article immediately.",
+        "Reconcile the tracker comparison. The article says Pinkvilla\u2019s two-day Hindi total of about Rs 92 crore is within roughly 3% of Sacnilk\u2019s India figures, but later compares it with Sacnilk\u2019s Hindi-only Rs 93.25 crore total; state the like-for-like comparison and use the matching percentage.",
+        "Label the Rs 21.44 crore Day 3 advance-booking figure more precisely (including whether it is gross or net) and keep it distinct from collections already earned. Also frame crossing Rs 200 crore as a forecast, not an expected result.",
+        "Delete the stray quotation marks around \u201cSacnilk's corresponding Hindi two-day figure is Rs 93.25 crore\u201d and replace \u201cBox-office reporting is only useful when two independent trackers agree\u201d with a neutral description of what the trackers report; the current phrasing is unsupported and overstates what agreement establishes."
+      ],
+      "embed_opportunities": [
+        "If available, embed Sacnilk\u2019s original post or tracker page showing the Day 2 language split and worldwide gross; it would let readers inspect the estimates and their basis directly."
+      ]
+    }
+  },
+  {
+    "id": "73d019ee-5114-4d79-a195-f543617015a3",
+    "headline": "Air India Puts A350-900 on Daily Delhi\u2013Toronto Flights, Non-Stop From January 1",
+    "slug": "air-india-a350-delhi-toronto-nonstop-january-2027",
+    "category": "travel",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Name the intermediate stop on the previous AI187/188 routing and clarify whether it applied in both directions; that detail helps readers understand what is changing.",
+        "Resolve the conflicting descriptions of AI189/190: state exactly which days and direction(s) operate via Vienna, and explain why the filed schedule is being treated as more current than earlier trade reports.",
+        "Trim the repeated opening and the second restatement of the January 1 change. Use the space to distinguish what is filed from what Air India has confirmed, and link directly to the airline\u2019s flight-status or booking page for date-specific checks."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "ebf9a65f-9604-48ef-afb7-6889746e65b9",
+    "headline": "Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment S",
+    "slug": "kansas-neha-thakur-charged-brother-ishaan-killed-overland-park",
+    "category": "nri-world",
+    "structural_issues": [
+      "Inline caption names venue 'Overland Park' not supported by the image file name (OPK_beltway2.JPG\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Remove the repeated opening summary and the duplicated bond/court-date reporting; the same details appear multiple times and interrupt the story\u2019s flow.",
+        "Delete or repair the stray fragment beginning \u201cI-435, Overland Park, Kansas,\u201d which appears to be unrelated text accidentally inserted into the police account.",
+        "Correct the timing: December 22 is three days before Christmas, not two. Also make clear which details come from police, court documents, and the Johnson County Post rather than repeating the same outlet attribution."
+      ],
+      "embed_opportunities": [
+        "If Overland Park police published a social post or the cited news release online, embed that official statement to give readers a direct source for the reported timeline and police account."
+      ]
+    }
+  }
+]

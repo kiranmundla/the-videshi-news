@@ -1,0 +1,21 @@
+[
+  {
+    "id": "59eb0d32-9bae-460b-ab35-170c1d56df14",
+    "headline": "Infosys and TCS H-1B Approvals Jump in FY26 as FY27 Registrations Plunge Over 90",
+    "slug": "infosys-tcs-h1b-approvals-fy26-registrations-plunge",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Clarify the $100,000 fee\u2019s scope before attributing the registration decline to it. Specify which petitions and workers the September 2025 measure covers, its effective date, and any exceptions; \u201cnew H-1B visa holders\u201d may imply it applies more broadly than it does. Attribute the causal link to NFAP rather than presenting it as established fact.",
+        "Reconcile the article\u2019s descriptions of the approval data. It alternates among \u201cinitial employment,\u201d \u201cnew employment\u201d and \u201cnew H-1B petitions\u201d; define the USCIS category once and make clear that approvals are petition decisions, not necessarily new hires or unique workers.",
+        "Fix the damaged ending: \u201che registration figures\u201d is missing its opening letter, and the final sentence repeats figures already stated. Remove the repetition and end with a clean, concise summary of what the FY27 registration counts indicate.",
+        "Add the exact publication or retrieval date for the USCIS Employer Data Hub figures and link directly to the underlying NFAP analysis or USCIS dataset. This would let readers verify the FY26 and FY27 comparisons and understand the data\u2019s cutoff."
+      ],
+      "embed_opportunities": [
+        "Embed the official USCIS announcement or guidance explaining the $100,000 fee\u2019s effective date, covered petitions and exceptions, so readers can check whether it applies to their situation."
+      ]
+    }
+  }
+]

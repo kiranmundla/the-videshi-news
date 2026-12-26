@@ -1,0 +1,79 @@
+[
+  {
+    "id": "d9b50317-9adf-4b93-9736-df250dc0c688",
+    "headline": "King Review: Shah Rukh Khan Rules a Stylish, Overlong Revenge Saga",
+    "slug": "king-review-shah-rukh-khan-suhana-khan",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Hindi action thriller released in theatres on December 24, 2026.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Attribute the Dec. 26 opening-day estimate of Rs 49.25 crore to a named source and clarify whether it is a net or gross India figure; the current update presents a precise number without explaining its basis.",
+        "Add a direct link to the cited sources and identify which claims they support. The bare list of Bollywood Hungama, Filmfare and Pinkvilla makes it hard to verify the box-office update, runtime and age rating.",
+        "Verify and clearly attribute the UA16+ rating and the claim that US and Canadian screenings have English subtitles, ideally with a link to the relevant certification or current listings. These details affect the viewing recommendation."
+      ],
+      "embed_opportunities": [
+        "If available, embed the named trade source\u2019s Dec. 26 post reporting the Rs 49.25 crore estimate, so readers can see the original figure and its caveats."
+      ]
+    }
+  },
+  {
+    "id": "a1c74ba7-03e1-4b04-a55d-dcbc4adf2c97",
+    "headline": "'King' Collects an Estimated Rs 49.25 Crore in India on Opening Day",
+    "slug": "king-box-office-day-1-49-crore-two-day-india-net-94-crore",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph already gives the opening-day and two-day figures, then the next paragraph repeats the opening-day total and ranking. Use one concise lede and move the detailed breakdown below it.",
+        "Clarify what the Rs 55 crore advance-booking figure covers (India or worldwide, gross or net) and link or name the earlier report it references; as written, readers cannot compare it with the India net figures in this story.",
+        "Tighten attribution around the claims that occupancy rose because of word of mouth and that a 15\u201317-minute shorter cut will arrive Sunday. Occupancy alone does not establish why audiences came, and the recut claim needs a clearly identified source and confirmation of its timing.",
+        "Recheck the ranking language: the story says King is SRK's third-biggest opening, then cites a tracker calling it the third-highest Bollywood opening of the year. Specify the relevant comparison set and year so readers can tell exactly what each ranking means."
+      ],
+      "embed_opportunities": [
+        "Embed Sacnilk's specific post or box-office update with its opening-day and Christmas Day estimates, if available, so readers can see the tracker figures and attribution alongside the story."
+      ]
+    }
+  },
+  {
+    "id": "b2c32492-94bb-441b-ba87-9238f003213c",
+    "headline": "Shah Rukh Khan's 'King' Takes LED Trucks Through Four US Cities",
+    "slug": "king-led-trucks-four-us-cities-prathyangira",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both recount the December 23 truck campaign, so the article can move more quickly to the premiere and release details.",
+        "Add the year to the December 23 and 24 dates. Without it, readers cannot tell when the campaign and release occurred, especially in a breaking-news item.",
+        "Tighten the \u201cfirst Indian film\u201d claim: identify exactly what \u201csecure a theatrical release\u201d means and seek confirmation from AMC Lincoln Square or AMC; otherwise keep the claim explicitly attributed to the distributor wherever it appears.",
+        "Clarify the article\u2019s timing. \u201cIs now playing\u201d can quickly become stale; give the publication date and either verify current showtimes or direct readers to a specific, current listings page. Also clean up stray spaces before punctuation around the Instagram link and source references."
+      ],
+      "embed_opportunities": [
+        "Embed Prathyangira Cinemas\u2019 Instagram reel already linked in the story (https://www.instagram.com/reel/DhS0i_NBt4m/) alongside the description of the LED trucks."
+      ]
+    }
+  },
+  {
+    "id": "26823575-2336-4e3d-a468-ad2ba17d8c2c",
+    "headline": "Hyderabad's Estimated Work-Visa Interview Wait Is Seven Months; Kolkata's Is One",
+    "slug": "us-visa-interview-waits-india-hyderabad-seven-months",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Fix the broken sentence \u201ct posts release additional slots regularly\u201d and clarify that applicants can keep checking for new slots, while appointment changes are limited as described in the next sentence.",
+        "Link the December 18 State Department wait-times page and the appointment-service rules supporting the claims that applicants may book at any Indian post and can change an appointment once without a new fee. These are central to the article\u2019s practical advice.",
+        "Clarify the sourcing for the December 17 rescheduling reports: identify whether VisaMoves independently verified the calls or is relaying applicant submissions, and link to the underlying report if available.",
+        "Add a precise year to \u201cOctober,\u201d \u201cNovember\u201d and the December 2025 policy reference in the historical comparisons, so readers can follow the timeline without inferring it."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

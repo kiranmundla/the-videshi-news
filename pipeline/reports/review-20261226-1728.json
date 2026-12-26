@@ -1,0 +1,43 @@
+[
+  {
+    "id": "e1e064b2-4bea-4abe-9b2e-78431ec6d017",
+    "headline": "Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing",
+    "slug": "jackie-shroff-bishnoi-convention-jodhpur-tiger-firing",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Shroff spoke at the Bishnoi Global Convention in Jodhpur on December 25, praisin\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Revise the headline: \u201cAfter Tiger Shroff Car Firing, Jackie Shroff Praises Bishnoi Community\u2019s Conservation Work\u201d is more specific, while making clear the connection is timing\u2014not a link established by reporting.",
+        "Remove the repeated opening: the first paragraph and the later \u201cJackie Shroff went to Jodhpur to plant trees\u201d section repeat the event and its key details. Use the space for a tighter chronology and the most newsworthy remarks.",
+        "Strengthen attribution for the speech and the October attack. Identify which outlet reported each key detail, and distinguish direct quotes from paraphrases\u2014especially the translated convention remarks and the claim that suspects were influenced by fan reels.",
+        "Cut the \u201cWhat to watch\u201d paragraph and the archival-photo description from the body, or move the photo caption to the image. They add little to this breaking report and distract from the speech and the status of the police investigation."
+      ],
+      "embed_opportunities": [
+        "Embed a verified video of Shroff\u2019s speech from the convention\u2019s official account or organizer, with a caption identifying the date and noting that the remarks concern conservation."
+      ]
+    }
+  },
+  {
+    "id": "748c9978-9702-4b36-97b5-c764aaf0e0b1",
+    "headline": "Vance Warns GOP Faces Revolution If It Ignores Working Americans",
+    "slug": "vance-warns-gop-revolution-populism-housing-affordability",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add the date of the Wall Street Journal interview and the Samford speech. Phrases such as \u201cearlier this month\u201d and \u201cearlier this year\u201d make this fast-moving political story hard to place and verify.",
+        "Clarify the midterm-election reference: give the election date and specify which chambers and state governments Democrats won. \u201cSwept both houses of Congress\u201d is a consequential claim that needs precise wording and attribution.",
+        "Replace the closing \u201cfirst 100 days\u201d forecast with a dated, concrete next step\u2014or explain that no specific legislative deadline has been announced. As written, it implies a defined test without identifying when the period begins or what action to watch for.",
+        "Make the headline more precise about the news: for example, \u201cVance Warns Republicans Risk \u2018Revolution\u2019 If They Fail to Address Affordability.\u201d This signals that the quote concerns his economic argument, rather than suggesting a direct threat or a formal party position."
+      ],
+      "embed_opportunities": [
+        "Embed the official Samford University video of Vance\u2019s speech, if available, with a timestamp for his comments on wealth inequality; it would let readers hear the remarks that the article says set off the debate."
+      ]
+    }
+  }
+]

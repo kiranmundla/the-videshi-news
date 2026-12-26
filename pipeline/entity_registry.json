@@ -124,7 +124,8 @@
     }
    ],
    "blocked_files": [
-    "equatex, vulkanstrasse 106 zurich (ank kumar).jpg"
+    "equatex, vulkanstrasse 106 zurich (ank kumar).jpg",
+    "infosys zurich obsgartenstrasse 27 ank kumar.jpg"
    ],
    "notes": "Label-exact item Q134655575 is 'a foreign company wholesaling computers in France'. The Indian IT company is Q26989 ('Infosys limited', 44 sitelinks), which HAS a P18 photo ('Infosys (4911287704).jpg'). Label-exact matching actively misleads; sitelink primacy over all hits fixes it."
   },
@@ -717,7 +718,8 @@
     "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 197.jpg",
     "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 109.jpg",
     "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 148.jpg",
-    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 154.jpg"
+    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 154.jpg",
+    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 200.jpg"
    ],
    "notes": ""
   },
@@ -1726,7 +1728,9 @@
    "p18_quality": 369,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "amoghavarsha shah rukh khan ted india 2019.jpg"
+   ],
    "notes": ""
   },
   {
@@ -3226,7 +3230,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "delhi, india, interiors of red fort.jpg"
+    "delhi, india, interiors of red fort.jpg",
+    "26 01 2020 cerimônia de apresentação de altos dignitários (49443924038).jpg"
    ],
    "notes": "Curated 2026-10-31 from corpus-replay-live.json curation list: single-token place eligibility generally (#23 was served via its person subject regardless). P18 is the Red Fort (5387px); its license is the Free Art License — recorded as a curation fact; it sits outside the CC0/PD/BY/BY-SA set the depicts route filters by."
   },
@@ -44752,6 +44757,235 @@
    "resolved_confidence": "low",
    "resolved_context": "Mansfield Man Charged With Murder After Wife Found Dead in Their Apartment   <div class=\"key-takeaways\"><ul>\n<li>Suchitkumar Patel, 40, of Mansfield, Massachusetts, is charged with one count of murder in the death of his wife, Avnikaben Patel, 37, the Bristol County District Attorney's office said.</li>\n<li>He was arraigned on Wednesday, December 23, 2026 at Sturdy Memorial Hospital in Attleboro a",
    "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Mansfield Man Charged With Murder After Wife Found Dead in Their Apartment   <div class=\"key-takeaways\"><ul>\\n<li>Suchitkumar Patel, 40, of Mansfield, Massachusetts, is charged with one count of murder'; description: healthcare organization in Attleboro, United States"
+  },
+  {
+   "name": "King Review",
+   "aliases": [
+    "King Review"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6411994",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "'King' Collects an Estimated Rs 49.25 Crore in India on Opening Day bollywoodhungama.com King Review.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"'King' Collects an Estimated Rs 49.25 Crore in India on Opening Day bollywoodhungama.com King Review.jpg\"; description: "
+  },
+  {
+   "name": "Suhana Khan",
+   "aliases": [
+    "Suhana Khan",
+    "Suhana"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q21122386",
+   "p18_file": "Suhana Khan at the premiere of her film The Archies (cropped).jpg",
+   "p18_quality": 362,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "King Review: Shah Rukh Khan Rules a Stylish, Overlong Revenge Saga   Shah Rukh Khan commands a lavish revenge thriller, while Suhana Khan’s debut provides its emotional core.    Update Dec 26:   &#x27;King&#x27; Collects an Estimated Rs 49.25 Crore in India on Opening Day   \n   Shah Rukh Khan, older and weathered, is in commanding form — and Suhana Khan's big-screen debut is the film's second engi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'King Review: Shah Rukh Khan Rules a Stylish, Overlong Revenge Saga   Shah Rukh Khan commands a lavish revenge thriller, while Suhana Khan’s debut provides its emotional core.    Update Dec 26:   &#x27'; description: Indian model and actress"
+  },
+  {
+   "name": "Opening Day",
+   "aliases": [
+    "Opening Day"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q903416",
+   "p18_file": "Wilson opening day 1916.jpg",
+   "p18_quality": 3239,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "King Review: Shah Rukh Khan Rules a Stylish, Overlong Revenge Saga   The father-daughter bond and large-scale action work best; the familiar plot and uneven effects weaken the film.    Update Dec 26:   &#x27;King&#x27; Collects an Estimated Rs 49.25 Crore in India on Opening Day   \n   Shah Rukh Khan, older and weathered, is in commanding form — and Suhana Khan's big-screen debut is the film's seco",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'King Review: Shah Rukh Khan Rules a Stylish, Overlong Revenge Saga   The father-daughter bond and large-scale action work best; the familiar plot and uneven effects weaken the film.    Update Dec 26: '; description: The day on which professional sports leagues begin their regular season"
+  },
+  {
+   "name": "Stanislaus County",
+   "aliases": [
+    "Stanislaus County",
+    "Stanislaus County, California",
+    "Stanislaus County, CA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q108503",
+   "p18_file": "Modesto Arch.JPG",
+   "p18_quality": 3456,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Mani Grewal Picked to Lead California Agriculture Department by Governor-elect Becerra   Governor-elect Xavier Becerra selected Stanislaus County supervisor and almond grower Mani Grewal to lead California agriculture.   \n California Governor-elect Xavier Becerra has selected Mani Grewal, a Stanislaus County supervisor and almond grower, as Secretary of the California Department of Food and Agricu",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Mani Grewal Picked to Lead California Agriculture Department by Governor-elect Becerra   Governor-elect Xavier Becerra selected Stanislaus County supervisor and almond grower Mani Grewal to lead Calif'; description: county in California, United States"
+  },
+  {
+   "name": "Kansas",
+   "aliases": [
+    "Kansas",
+    "Kansas, United States of America",
+    "State of Kansas",
+    "Kans.",
+    "Kan.",
+    "Sunflower State",
+    "US-KS"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1558",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "chryse floods compared with nebraska and kansas (4090711446).jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment Shooting",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment Shooting'; description: state of the United States of America"
+  },
+  {
+   "name": "apartment",
+   "aliases": [
+    "Apartment",
+    "apartment",
+    "dwelling",
+    "flat",
+    "unit",
+    "flats"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q188507",
+   "p18_file": "Suburbs of Bangalore (2025) 02.jpg",
+   "p18_quality": 3264,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment Shooting",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment Shooting'; description: self-contained housing unit occupying part of a building"
+  },
+  {
+   "name": "Overland Park",
+   "aliases": [
+    "Overland Park",
+    "Overland Park, Kansas",
+    "Overland Park, KS"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q500481",
+   "p18_file": "OPK beltway2.JPG",
+   "p18_quality": 2827,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "opk beltway2.jpg",
+    "hy-vee grocery interior, overland park, kansas.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment Shooting   <div class=\"key-takeaways\"><ul>\n<li>Neha Thakur, 21, has been charged with first-degree murder, attempted first-degree murder and aggravated battery after a shooting inside her family's Overland Park, Kansas apartment on Tuesday, December 22, according to the Johnson County District Attorney's Office.</li>\n<l",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment Shooting   <div class=\"key-takeaways\"><ul>\\n<li>Neha Thakur, 21, has been charged with first-degree murder, attempted firs'; description: city in Johnson County, Kansas, United States"
+  },
+  {
+   "name": "Neha Thakur",
+   "aliases": [
+    "Neha Thakur"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q122830512",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment Shooting   <div class=\"key-takeaways\"><ul>\n<li>Neha Thakur, 21, has been charged with first-degree murder, attempted first-degree murder and aggravated battery after a shooting inside her family's Overland Park, Kansas apartment on Tuesday, December 22, according to the Johnson County District Attorney's Office.</li>\n<l",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Kansas Woman, 21, Charged With Murder After Brother Killed in Family Apartment Shooting   <div class=\"key-takeaways\"><ul>\\n<li>Neha Thakur, 21, has been charged with first-degree murder, attempted firs'; description: Indian sailor"
+  },
+  {
+   "name": "Jodhpur",
+   "aliases": [
+    "Jodhpur",
+    "Blue City",
+    "Sun City",
+    "Jodhana"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q200019",
+   "p18_file": "Jodhpur's bird eye view.JPG",
+   "p18_quality": 1600,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing'; description: city in Rajasthan, India"
+  },
+  {
+   "name": "tiger",
+   "aliases": [
+    "Tiger",
+    "tiger",
+    "Panthera tigris",
+    "tigress",
+    "tigers",
+    "P. tigris"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q19939",
+   "p18_file": "Adult male Royal Bengal tiger.jpg",
+   "p18_quality": 4608,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing'; description: species of big cat"
+  },
+  {
+   "name": "Jackie Shroff",
+   "aliases": [
+    "Jackie Shroff"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q560178",
+   "p18_file": "Jackie.Shroff.jpg",
+   "p18_quality": 585,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "bengal tiger (panthera tigris tigris) female 3 crop.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing'; description: Indian film actor"
   }
  ]
 }

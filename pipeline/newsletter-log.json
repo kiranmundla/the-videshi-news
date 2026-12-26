@@ -2174,5 +2174,16 @@
     "top_story_slug": "kangana-ranaut-praises-shraddha-kapoor-eetha-crosses-100-crore",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-26T14:58:09.335982+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 26, 2026",
+    "subscribers": 11,
+    "sent": 10,
+    "errors": 1,
+    "top_story_slug": "infosys-tcs-h1b-approvals-fy26-registrations-plunge",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]
