@@ -70,9 +70,37 @@ FILM_TEMPLATE = [
     ("day1_boxoffice", "Day 1 box office", ("release_date", 1)),
     ("first_weekend_boxoffice", "First-weekend box office",
      ("release_date", 4)),
+    ("post_release_developments", "Post-release developments",
+     ("release_date", 2)),
     ("milestone", "Box-office milestone (₹100/200 Cr)", None),
     ("ott_release", "OTT / streaming release", None),
 ]
+
+# Beats with an ACTIVE WINDOW: an open beat of a windowed type surfaces
+# as due only from its due_date through due_date + window days; after
+# that it is 'expired' — neither due nor overdue. The developments beat
+# (2026-12-26) exists because King's post-release re-cut (a sequence
+# dropped after legal notices, a revised cut in theatres within days)
+# was nobody's assignment: it is due release+2d, when trade press
+# reports the first fallout, and its window is 10 days — after that a
+# re-edit/legal/OTT item is either covered or stale news.
+BEAT_WINDOWS = {"post_release_developments": 10}
+
+# Extra research guidance the selector appends to a follow-up
+# candidate's description for beats whose shape is not obvious from
+# the label alone.
+BEAT_HINTS = {
+    "post_release_developments": (
+        "Check the trade press (Bollywood Hungama, Pinkvilla, Variety, "
+        "Sacnilk, 123telugu/Behindwoods for regional releases) for "
+        "post-release developments since release day: re-edits or "
+        "trims, sequences cut, legal notices, bans or protests, and "
+        "OTT release-date or streaming-cut announcements. If a real "
+        "development exists, write it as its own piece at the full "
+        "standard; if nothing has developed, report the beat held "
+        "with that finding — the beat stays open until its window "
+        "closes."),
+}
 
 POLICY_TEMPLATE = [
     ("announcement", "Announcement", ("announcement_date", 0)),
@@ -243,12 +271,20 @@ def mark_beat_done(reg, entity, beat_type, slug=None, headline=None):
 
 def effective_status(beat, today=None):
     """open/done/superseded as stored, with 'due' derived for an open
-    beat whose due_date has arrived (due_date <= today)."""
+    beat whose due_date has arrived (due_date <= today). A beat of a
+    BEAT_WINDOWS type is 'expired' once today passes
+    due_date + window days — it no longer surfaces as due or overdue."""
     status = beat.get("status", "open")
     if status != "open":
         return status
     due = _parse_date(beat.get("due_date"))
-    if due is not None and due <= (today or date.today()):
+    if due is None:
+        return "open"
+    today = today or date.today()
+    window = BEAT_WINDOWS.get(beat.get("type"))
+    if window is not None and today > due + timedelta(days=window):
+        return "expired"
+    if due <= today:
         return "due"
     return "open"
 
@@ -274,6 +310,8 @@ def overdue_beats(reg, now=None, hours=24):
         for beat in entry.get("beats", []):
             if beat.get("status") != "open":
                 continue
+            if effective_status(beat, now.date()) == "expired":
+                continue  # windowed beat past its window — not overdue
             due = _parse_date(beat.get("due_date"))
             if due is None:
                 continue

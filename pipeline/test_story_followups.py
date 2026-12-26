@@ -31,7 +31,8 @@ by_type = {b["type"]: b for b in beats}
 check("film: beat order",
       [b["type"] for b in beats],
       ["advance_bookings", "review", "day1_boxoffice",
-       "first_weekend_boxoffice", "milestone", "ott_release"])
+       "first_weekend_boxoffice", "post_release_developments",
+       "milestone", "ott_release"])
 check("film: advance due = release-3d", by_type["advance_bookings"]["due_date"],
       "2026-12-21")
 check("film: review due = release day", by_type["review"]["due_date"],
@@ -40,6 +41,10 @@ check("film: day1 due = release+1d", by_type["day1_boxoffice"]["due_date"],
       "2026-12-25")
 check("film: weekend due = release+4d",
       by_type["first_weekend_boxoffice"]["due_date"], "2026-12-28")
+check("film: developments due = release+2d",
+      by_type["post_release_developments"]["due_date"], "2026-12-26")
+check("film: developments window is 10d",
+      sf.BEAT_WINDOWS.get("post_release_developments"), 10)
 check("film: milestone has no fixed due", by_type["milestone"]["due_date"],
       None)
 check("film: ott has no fixed due", by_type["ott_release"]["due_date"], None)
@@ -78,8 +83,9 @@ entry = sf.register_chain(reg, "King", "entertainment", "film",
                           current_headline="King Advance Bookings")
 dec26 = date(2026, 12, 26)
 due = {(e["entity"], b["type"]) for e, b in sf.due_beats(reg, dec26)}
-check("due on Dec 26: review + day1 only", due,
-      {("King", "review"), ("King", "day1_boxoffice")})
+check("due on Dec 26: review + day1 + developments", due,
+      {("King", "review"), ("King", "day1_boxoffice"),
+       ("King", "post_release_developments")})
 check("advance beat closed by registration",
       sf.find_entry(reg, "King")["beats"][0]["status"], "done")
 check("weekend beat not due yet on Dec 26",
@@ -101,8 +107,8 @@ beat = sf.mark_beat_done(reg, "King", "review", "king-review",
                          "King Review")
 check("mark-done returns the beat", beat["published_slug"], "king-review")
 due_after = {(e["entity"], b["type"]) for e, b in sf.due_beats(reg, dec26)}
-check("due after review closes: day1 only", due_after,
-      {("King", "day1_boxoffice")})
+check("due after review closes: day1 + developments", due_after,
+      {("King", "day1_boxoffice"), ("King", "post_release_developments")})
 prev2 = sf.previous_stage(entry, "day1_boxoffice")
 check("previous stage of day1 = review",
       prev2["published_slug"] if prev2 else None, "king-review")
@@ -123,9 +129,34 @@ check("re-register: done beats stay done",
 # ── Overdue computation ─────────────────────────────────────────────────────
 ov = sf.overdue_beats(reg, now=datetime(2026, 12, 27, 12, 0,
                                           tzinfo=timezone.utc), hours=24)
-check("overdue >24h on Dec 27: day1 only",
-      [(r["entity"], r["beat"]) for r in ov], [("King", "day1_boxoffice")])
+check("overdue >24h on Dec 27: day1 + developments",
+      [(r["entity"], r["beat"]) for r in ov],
+      [("King", "day1_boxoffice"), ("King", "post_release_developments")])
 check("overdue days value", ov[0]["days_overdue"], 2.5)
+
+# ── Developments beat window: due through due+10d, then expired ───────────
+reg2 = {"version": 1, "entities": []}
+e2 = sf.register_chain(reg2, "Test Film", "entertainment", "film",
+                       {"release_date": "2026-12-24"})
+for bt in ("advance_bookings", "review", "day1_boxoffice",
+           "first_weekend_boxoffice"):
+    sf.mark_beat_done(reg2, "Test Film", bt, f"test-{bt}", "t")
+dev_beat = [b for b in e2["beats"]
+            if b["type"] == "post_release_developments"][0]
+check("developments: due at window edge (due+10d)",
+      sf.effective_status(dev_beat, date(2027, 1, 5)), "due")
+check("developments: expired after window (due+11d)",
+      sf.effective_status(dev_beat, date(2027, 1, 6)), "expired")
+check("developments: not in due_beats after window",
+      {(e["entity"], b["type"]) for e, b in sf.due_beats(reg2, date(2027, 1, 6))},
+      set())
+check("developments: not overdue after window",
+      sf.overdue_beats(reg2, now=datetime(2027, 1, 20, tzinfo=timezone.utc),
+                       hours=24),
+      [])
+check("developments: previous stage = weekend piece",
+      sf.previous_stage(e2, "post_release_developments")["published_slug"],
+      "test-first_weekend_boxoffice")
 
 # ── Update line / back-link idempotency ─────────────────────────────────────
 body = '<div class="key-takeaways"><ul><li>x</li></ul></div>\n<p>Body.</p>'
@@ -164,7 +195,7 @@ check("parse followup_of (absent)", sf.parse_followup_of({}), None)
 check("parse followup_of (missing beat)",
       sf.parse_followup_of({"followup_of": "King"}), None)
 
-total = 40
+total = 47
 print(f"\n{total - len(FAILURES)}/{total} checks passed"
       if not FAILURES else f"\nFAILURES: {FAILURES}")
 sys.exit(1 if FAILURES else 0)

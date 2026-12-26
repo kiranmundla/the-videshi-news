@@ -1048,6 +1048,7 @@ def apply_followup_lane(balanced, now=None):
         prev = sf.previous_stage(entry, beat["type"])
         prev_slug = prev.get("published_slug") if prev else None
         label = sf.beat_label(beat["type"])
+        hint = sf.BEAT_HINTS.get(beat["type"], "")
         balanced.append({
             "topic_id": None,
             "title": f"{entry['entity']} — {label} (story follow-up)",
@@ -1060,7 +1061,8 @@ def apply_followup_lane(balanced, now=None):
                 f"{prev_slug or 'none published yet'}. Write this beat "
                 f"to the full standard and carry followup_of/"
                 f"followup_beat in the article JSON (see "
-                f"V3-WRITER-INSTRUCTIONS.md §3e1)."),
+                f"V3-WRITER-INSTRUCTIONS.md §3e1)."
+                + (f" {hint}" if hint else "")),
             "event_date": beat.get("due_date"),
             "story_mode": "followup",
             "new_development": label,
