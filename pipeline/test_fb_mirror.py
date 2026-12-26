@@ -146,6 +146,15 @@ check("trim keeps the full-story link",
 short = "Short headline\n\nSmall body.\n\nRead the full story: https://x"
 check("short text passes through unchanged", FM.trim_text(short) == short)
 
+# --- held entries (Kiran-held, e.g. rights-unverified image) ------------------
+_held = entry("held-story", 3)
+_held["held"] = True
+sel = FM.select_entries(
+    [_held, entry("free-story", 1)],
+    {"held-story": "news", "free-story": "news"},
+    set(), NOW, [])
+check("held entry is never mirrored", [e["slug"] for e in sel] == ["free-story"])
+
 print(f"\n{TOTAL[0] - len(FAILURES)}/{TOTAL[0]} checks passed")
 if FAILURES:
     print("FAILURES:", FAILURES)

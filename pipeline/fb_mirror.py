@@ -140,6 +140,8 @@ def select_entries(entries, categories, flagged, now, posted_today,
     for e in entries:
         if e.get("kind") != "article_post":
             continue
+        if e.get("held"):
+            continue  # Kiran-held entry (e.g. rights-unverified image) — never mirror
         slug = e.get("slug")
         if not slug or slug in flagged:
             continue
