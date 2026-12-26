@@ -870,12 +870,14 @@ def _build_just_in(articles: list[dict], now: datetime,
     Window: published in the last 24h, by published_at (when it hit the
     site). Was 48h keyed on event_at-or-published_at until 2026-12-20 —
     that let ~2-day-old articles ride a rail named 'Just In' (reader
-    report). Honest-empty applies: fewer items beats stale backfill."""
+    report). Honest-empty applies: fewer items beats stale backfill.
+    No hero-image requirement (Kiran, 2026-12-25): the strip's card
+    renders text-only when an article has no image, and the old filter
+    starved the rail on honest-null data stories."""
     exclude = {i for i in (exclude_ids or set()) if i}
     since_24h = (now - timedelta(hours=24)).isoformat()
     recent = [a for a in articles
               if a["published_at"] >= since_24h
-              and a.get("hero_image_url")
               and a.get("id") not in exclude]
     recent.sort(key=lambda a: a["published_at"], reverse=True)
 
