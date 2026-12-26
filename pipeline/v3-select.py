@@ -1089,6 +1089,225 @@ def apply_followup_lane(balanced, now=None):
     return injected
 
 
+SITE_CATEGORIES = {
+    "news", "immigration", "technology", "entertainment", "sports",
+    "markets-finance", "nri-world", "food", "travel", "lifestyle-health",
+}
+
+AUDIT_MISS_CAP = 2
+AUDIT_MISS_MAX_AGE_HOURS = 48
+AUDIT_MISS_MAX_INJECTIONS = 2
+AUDIT_MISS_PUBLISHED_WINDOW_DAYS = 7
+AUDIT_MISSES_PATH = os.path.join(STATE_DIR, "audit-misses.json")
+AUDIT_INJECT_STATE_PATH = os.path.join(STATE_DIR, "audit-miss-injections.json")
+AUDIT_MATCH_THRESHOLD = 0.35  # same Jaccard bar the audit itself uses
+
+_AUDIT_STOPWORDS = {
+    "the", "a", "an", "of", "for", "to", "in", "on", "and", "as", "by",
+    "at", "from", "with", "or", "is", "are", "be", "it", "its", "this",
+    "that", "after", "before", "over", "under", "about", "into", "new",
+}
+
+
+def _audit_tokens(title):
+    toks = re.findall(r"[a-z0-9]+", (title or "").lower())
+    return {t for t in toks if t not in _AUDIT_STOPWORDS and len(t) > 1}
+
+
+def _audit_jaccard(a, b):
+    if not a or not b:
+        return 0.0
+    return len(a & b) / len(a | b)
+
+
+def _audit_miss_key(item):
+    raw = (f"{item.get('category', '')}|"
+           f"{re.sub(r'[^a-z0-9]+', ' ', (item.get('topic') or '').lower()).strip()}")
+    return hashlib.sha1(raw.encode()).hexdigest()[:16]
+
+
+def apply_audit_miss_lane(balanced, now=None):
+    """Step 6f — audit-miss lane (Kiran, 2026-12-26).
+
+    The daily panel coverage audit (panel-coverage-audit.py) finds
+    stories the panel or the external benchmark carried that we did
+    NOT cover, and writes them to pipeline/.state/audit-misses.json.
+    Until this lane existed those findings died in the audit report —
+    the King re-cut story sat in the audit's Variety feed and never
+    reached the writer. Fresh (<48h) misses are INJECTED here as
+    candidates tagged audit_miss, at most AUDIT_MISS_CAP per run,
+    carrying the originating source URL as one lead — the audit is a
+    pointer, not a source, and the writer's ≥2-source gate and full
+    checklist apply unchanged. An item is injected at most
+    AUDIT_MISS_MAX_INJECTIONS times (tracked in
+    .state/audit-miss-injections.json), then it expires. Items that
+    match an article published in the last 7 days (the audit's own
+    Jaccard ≥ 0.35 title match) or a candidate already in this run are
+    skipped. Additive only: no existing candidate's score, gate, cap
+    or order changes. A missing/unreadable misses file is a no-op.
+    Mutates `balanced`; returns the count injected.
+    """
+    now = now or NOW
+    try:
+        with open(AUDIT_MISSES_PATH) as fh:
+            data = json.load(fh)
+        items = data.get("items", []) if isinstance(data, dict) else data
+    except (OSError, ValueError):
+        return 0
+    if not isinstance(items, list) or not items:
+        return 0
+
+    state = {}
+    try:
+        with open(AUDIT_INJECT_STATE_PATH) as fh:
+            loaded = json.load(fh)
+        if isinstance(loaded, dict):
+            state = loaded
+    except (OSError, ValueError):
+        state = {}
+
+    fresh = []
+    for item in items:
+        if not isinstance(item, dict) or not item.get("topic"):
+            continue
+        if item.get("category") not in SITE_CATEGORIES:
+            # Defensive: a mis-invoked audit run (e.g. its known
+            # --category/--hours arg collision) can write misses under
+            # a bogus category — those must never reach the writer.
+            continue
+        try:
+            detected = datetime.fromisoformat(
+                str(item.get("detected_at", "")).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if detected.tzinfo is None:
+            detected = detected.replace(tzinfo=timezone.utc)
+        age_h = (now - detected).total_seconds() / 3600.0
+        if age_h < 0 or age_h > AUDIT_MISS_MAX_AGE_HOURS:
+            continue
+        key = _audit_miss_key(item)
+        if state.get(key, {}).get("count", 0) >= AUDIT_MISS_MAX_INJECTIONS:
+            continue
+        fresh.append((detected, key, item))
+    if not fresh:
+        return 0
+    fresh.sort(key=lambda t: t[0], reverse=True)
+
+    # Published-headline token sets per category (dedupe target).
+    pub_cache = {}
+
+    def _published_tokens(cat):
+        if cat in pub_cache:
+            return pub_cache[cat]
+        cutoff = (now - timedelta(days=AUDIT_MISS_PUBLISHED_WINDOW_DAYS)
+                  ).isoformat()
+        rows = sb_get("p2_articles", {
+            "select": "headline",
+            "status": "eq.published",
+            "category": f"eq.{cat}",
+            "published_at": f"gte.{cutoff}",
+            "order": "published_at.desc",
+            "limit": "200",
+        })
+        toks = ([_audit_tokens(r.get("headline", "")) for r in rows]
+                if isinstance(rows, list) else [])
+        pub_cache[cat] = toks
+        return toks
+
+    balanced_tokens = [_audit_tokens(c.get("title", "")) for c in balanced]
+
+    # Selection order: freshest first, but at most one item per source
+    # per run in the first pass — a single panel member's firehose
+    # (e.g. Variety's general-entertainment feed) must not crowd out
+    # the other sources' misses; a second pass fills any free slot.
+    ordered, deferred = [], []
+    seen_sources = set()
+    for entry_tuple in fresh:
+        src = (entry_tuple[2].get("source_name") or "").lower()
+        if src and src in seen_sources:
+            deferred.append(entry_tuple)
+        else:
+            seen_sources.add(src)
+            ordered.append(entry_tuple)
+    ordered.extend(deferred)
+
+    injected = 0
+    state_changed = False
+    for detected, key, item in ordered:
+        if injected >= AUDIT_MISS_CAP:
+            break
+        cat = item.get("category") or ""
+        topic = item["topic"]
+        toks = _audit_tokens(topic)
+        if any(_audit_jaccard(toks, pt) >= AUDIT_MATCH_THRESHOLD
+               for pt in _published_tokens(cat)):
+            print(f"  🔍 Audit miss [{cat}] already covered, skipped: "
+                  f"'{topic[:70]}'")
+            continue
+        if any(_audit_jaccard(toks, bt) >= AUDIT_MATCH_THRESHOLD
+               for bt in balanced_tokens):
+            print(f"  🔍 Audit miss [{cat}] already a candidate this "
+                  f"run, skipped: '{topic[:70]}'")
+            continue
+        src_name = item.get("source_name", "")
+        src_url = item.get("source_url", "")
+        balanced.append({
+            "topic_id": None,
+            "title": topic,
+            "category": cat,
+            "llm_score": 5,
+            "coverage": "new",
+            "description": (
+                f"Panel coverage audit found this story via "
+                f"{src_name or 'a panel source'} that we have not "
+                f"covered: {topic}. The audit is a pointer, not a "
+                f"source — research the story fresh; the audit source "
+                f"URL is one lead and the ≥2-source gate applies as "
+                f"usual."),
+            "event_date": detected.date().isoformat(),
+            "story_mode": "new_event",
+            "new_development": "audit miss",
+            "source_urls": [src_url] if src_url else [],
+            "all_signals": ([{"title": topic, "url": src_url,
+                              "source": src_name}] if src_url else []),
+            "signal_count": 1 if src_url else 0,
+            "source_diversity": 1 if src_url else 0,
+            "source_types": ["audit"],
+            "ig_handles": [],
+            "kids_relevant": False,
+            "llm_reason": (f"Panel coverage audit miss via "
+                           f"{src_name or 'panel'} (detected "
+                           f"{detected.date().isoformat()}) — not "
+                           f"LLM-scored."),
+            "audit_miss": True,
+            "audit_miss_source": src_name,
+            "audit_miss_url": src_url,
+            "audit_miss_detected_at": item.get("detected_at"),
+            "audit_miss_key": key,
+        })
+        balanced_tokens.append(toks)
+        entry = state.setdefault(key, {"count": 0})
+        entry["count"] = entry.get("count", 0) + 1
+        entry["topic"] = topic
+        entry["last_injected_at"] = now.isoformat()
+        state_changed = True
+        injected += 1
+        print(f"  🔍 Audit-miss [{cat}]: '{topic[:70]}' "
+              f"(via {src_name or 'panel'}, injection "
+              f"{entry['count']}/{AUDIT_MISS_MAX_INJECTIONS})")
+
+    if state_changed and not DRY_RUN:
+        try:
+            os.makedirs(STATE_DIR, exist_ok=True)
+            tmp = AUDIT_INJECT_STATE_PATH + ".tmp"
+            with open(tmp, "w") as fh:
+                json.dump(state, fh, indent=2)
+            os.replace(tmp, AUDIT_INJECT_STATE_PATH)
+        except OSError as e:
+            print(f"  ⚠ Audit-miss injection state save failed: {e}")
+    return injected
+
+
 # ── Step 1: pending-topic fetch (fail-loud) ───────────────────────────────────
 # 57014 = Postgres statement timeout. The p2_topics pending scan
 # (~10k rows) intermittently dies on it (Dec 20–22 2026: every first
@@ -1933,6 +2152,16 @@ def main():
     _followup_injected = apply_followup_lane(balanced)
     print(f"  Follow-up candidates injected: {_followup_injected}")
 
+    # ── Step 6f: Audit-miss lane (Kiran, 2026-12-26) ────────────────────────
+    # Fresh important misses from the daily panel coverage audit
+    # (.state/audit-misses.json) are injected as audit_miss candidates so
+    # audit findings reach the writer instead of dying in the report.
+    # Additive only — the audit is a pointer, the ≥2-source gate is
+    # unchanged. See apply_audit_miss_lane.
+    print(f"\n── Step 6f: Audit-miss lane ──")
+    _audit_injected = apply_audit_miss_lane(balanced)
+    print(f"  Audit-miss candidates injected: {_audit_injected}")
+
     # ── Write candidates JSON FIRST (before DB updates, so timeout doesn't lose them) ──
     output = {
         "timestamp": NOW_ISO,
@@ -1996,6 +2225,11 @@ def main():
         if c.get("followup_pick"):
             coverage_tag += (f" [FOLLOW-UP: {c.get('followup_entity')} — "
                              f"{c.get('followup_beat')}]")
+        if c.get("audit_miss"):
+            coverage_tag += f" [AUDIT MISS: {c.get('audit_miss_source', '')}]"
+        if c.get("deadline_watch"):
+            coverage_tag += (f" [DEADLINE: {c.get('days_remaining')}d "
+                             f"left]")
         print(f"  {i}. [{c['category']}]{coverage_tag} {c['title'][:70]}")
         print(f"     Score: {stars} ({score}) | Signals: {c['signal_count']} | Sources: {c['source_diversity']}")
         if c.get("llm_reason"):

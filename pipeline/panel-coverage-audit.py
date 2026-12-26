@@ -33,6 +33,9 @@ Two additions (2026-12-24, from the sourcing critiques):
 
 Output: JSON report + printed summary. Writes to
 ~/workspace/goals/immigration-source-panel-pilot/hidden_files/audit-YYYY-MM-DD.json
+Also writes missed items to pipeline/.state/audit-misses.json for the
+selector's Step 6f audit-miss lane (2026-12-26) — findings no longer die
+in the report.
 Exits 0 even when individual feeds fail — failures are logged per source.
 
 Usage: python3 -u panel-coverage-audit.py [--hours 24]
@@ -65,6 +68,8 @@ MATCH_THRESHOLD = 0.35
 PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
 PANELS_PATH = os.path.join(PIPELINE_DIR, "category-panels.json")
 CANDIDATES_PATH = os.path.join(PIPELINE_DIR, ".state", "v3-candidates.json")
+AUDIT_MISSES_PATH = os.path.join(PIPELINE_DIR, ".state", "audit-misses.json")
+AUDIT_MISS_PRUNE_DAYS = 7
 OUT_DIR = os.path.expanduser(
     "~/workspace/goals/immigration-source-panel-pilot/hidden_files")
 
@@ -231,6 +236,74 @@ def parse_listing_items(raw, domain):
 def tokens(title):
     toks = re.findall(r"[a-z0-9]+", title.lower())
     return {t for t in toks if t not in STOPWORDS and len(t) > 1}
+
+
+# ── Audit-miss hand-off to the selector (Step 6f, 2026-12-26) ──────────────
+# Until now this audit's missed items died in the JSON report — the King
+# re-cut story sat in the Variety feed this audit reads and never reached
+# the writer. The audit now ALSO writes its important misses (panel items
+# we did not cover + external-benchmark misses) to
+# pipeline/.state/audit-misses.json; v3-select.py Step 6f injects fresh
+# ones as audit_miss candidates so the writer sees them next run. The
+# audit stays a pointer, never a source: injected candidates carry the
+# originating source URL as one lead and still face the writer's full
+# ≥2-source gate.
+
+def _miss_key(item):
+    topic = re.sub(r"\s+", " ", (item.get("topic") or "").lower()).strip()
+    return f"{item.get('category', '')}|{topic}"
+
+
+def merge_audit_misses(existing, new_items, now):
+    """Merge new miss items into the tracked list. Pure function.
+
+    Dedupe is by (category, normalized topic) — a story the audit keeps
+    flagging across runs is tracked once, with its FIRST detected_at.
+    Entries older than AUDIT_MISS_PRUNE_DAYS are pruned. Returns the
+    merged list (existing order preserved, new items appended).
+    """
+    cutoff = now - timedelta(days=AUDIT_MISS_PRUNE_DAYS)
+    merged, seen = [], set()
+    for item in list(existing or []) + list(new_items or []):
+        key = _miss_key(item)
+        if not key or key in seen:
+            continue
+        try:
+            detected = datetime.fromisoformat(
+                str(item.get("detected_at", "")).replace("Z", "+00:00"))
+        except ValueError:
+            detected = None
+        if detected is not None and detected < cutoff:
+            continue
+        seen.add(key)
+        merged.append(item)
+    return merged
+
+
+def write_audit_misses(new_items, path=AUDIT_MISSES_PATH, now=None):
+    """Merge new_items into the audit-misses state file (atomic write).
+    Returns (new_count, total_count)."""
+    now = now or NOW
+    existing = []
+    try:
+        with open(path) as fh:
+            data = json.load(fh)
+        if isinstance(data, dict):
+            existing = data.get("items", [])
+        elif isinstance(data, list):
+            existing = data
+    except (OSError, ValueError):
+        existing = []
+    before = {_miss_key(i) for i in existing}
+    merged = merge_audit_misses(existing, new_items, now)
+    added = sum(1 for i in merged if _miss_key(i) not in before)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w") as fh:
+        json.dump({"version": 1, "updated_at": now.isoformat(),
+                   "items": merged}, fh, indent=2)
+    os.replace(tmp, path)
+    return added, len(merged)
 
 
 def jaccard(a, b):
@@ -507,6 +580,39 @@ def main():
         "recorded in category-panels.json but NOT audited in this pilot — "
         "coverage here is RSS/listing-based only.")
 
+    # ── Audit-miss hand-off: write misses for the selector's Step 6f ───────
+    # Panel items we did not cover + external-benchmark misses. Without
+    # this, findings die in the report above (King re-cut, 2026-12-26).
+    miss_items = []
+    for e in report["sources"]:
+        for it in e.get("items", []):
+            if not it.get("covered"):
+                miss_items.append({
+                    "topic": it["title"],
+                    "source_name": e.get("name", ""),
+                    "source_url": it.get("link", ""),
+                    "category": CATEGORY,
+                    "detected_at": NOW.isoformat(),
+                    "origin": "panel",
+                })
+    for m in external.get("miss_items", []):
+        miss_items.append({
+            "topic": m["title"],
+            "source_name": "Google News benchmark",
+            "source_url": m.get("link", ""),
+            "category": CATEGORY,
+            "detected_at": NOW.isoformat(),
+            "origin": "external",
+        })
+    try:
+        added, total_tracked = write_audit_misses(miss_items)
+        report["audit_misses_written"] = {
+            "new": added, "total_tracked": total_tracked,
+            "path": AUDIT_MISSES_PATH}
+    except Exception as e:  # noqa: BLE001 — hand-off must never kill audit
+        report["errors"].append(f"audit-misses write failed: {e}")
+        report["audit_misses_written"] = {"new": 0, "total_tracked": 0}
+
     # ── Write report + print summary ────────────────────────────────────────
     os.makedirs(OUT_DIR, exist_ok=True)
     out_path = os.path.join(
@@ -552,6 +658,10 @@ def main():
             print(f"    ✗ EXTERNAL MISS: {m['title'][:100]}")
     else:
         print(f"EXTERNAL: benchmark unavailable ({ext.get('status')})")
+    amw = report.get("audit_misses_written") or {}
+    print(f"AUDIT MISSES: {amw.get('new', 0)} new miss item(s) written for "
+          f"selector Step 6f ({amw.get('total_tracked', 0)} tracked) -> "
+          f"{AUDIT_MISSES_PATH}")
     print(f"Note: {report['social_channels_note']}")
     if report["errors"]:
         print("Errors: " + "; ".join(report["errors"]))
