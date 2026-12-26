@@ -44675,7 +44675,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "maxresdefault.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Canada Warns Travellers That Joining Protests in India Could Bring Deportation   India’s amended immigration rules bar foreign nationals, including OCI cardholders, from joining anti-government protests. \n  \n Canada has updated its travel advisory for India to warn that foreigners, including Overseas Citizen of India (OCI) cardholders, who join demonstrations against the Government of India or its",
@@ -44986,6 +44988,79 @@
    "resolved_confidence": "high",
    "resolved_context": "Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Jackie Shroff Praises Bishnoi Community in Jodhpur After Tiger Firing'; description: Indian film actor"
+  },
+  {
+   "name": "Siliguri",
+   "aliases": [
+    "Siliguri",
+    "Shiliguri"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5087",
+   "p18_file": "Siliguri view.jpg",
+   "p18_quality": 720,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "King Recut After Legal Notice: Durga Puja Fight Deleted, Screenings Halted in Siliguri",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'King Recut After Legal Notice: Durga Puja Fight Deleted, Screenings Halted in Siliguri'; description: City in West Bengal, India"
+  },
+  {
+   "name": "Anand Shah",
+   "aliases": [
+    "Anand Shah"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q104495330",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "King Recut After Legal Notice: Durga Puja Fight Deleted, Screenings Halted in Siliguri cinemaexpress.com cinemaexpress%2F2026 12 26%2Fh507k6xm%2FSiddharth Anand Shah Rukh Khan in King.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'King Recut After Legal Notice: Durga Puja Fight Deleted, Screenings Halted in Siliguri cinemaexpress.com cinemaexpress%2F2026 12 26%2Fh507k6xm%2FSiddharth Anand Shah Rukh Khan in King.jpg'; description: researcher (ORCID 0000-0002-0573-8448)"
+  },
+  {
+   "name": "Doja Cat",
+   "aliases": [
+    "Doja Cat"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q51120673",
+   "p18_file": "DojaCatO2140624 (87 of 105) (53792876988) (cropped).jpg",
+   "p18_quality": 821,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Doja Cat Surprise-Drops 'GIRLJUNK MIXTAPE' of Leaks and Unreleased Tracks",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Doja Cat Surprise-Drops 'GIRLJUNK MIXTAPE' of Leaks and Unreleased Tracks\"; description: American singer and rapper (born 1995)"
+  },
+  {
+   "name": "Planet Her",
+   "aliases": [
+    "Planet Her"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q106474259",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Doja Cat Surprise-Drops 'GIRLJUNK MIXTAPE' of Leaks and Unreleased Tracks   <div class=\"key-takeaways\"><ul><li>Doja Cat surprise-released <em>GIRLJUNK MIXTAPE</em> on December 26, 2026, a 20-track collection she described on Instagram as &quot;all leaks.&quot;</li><li>The tape gathers previously unreleased and leaked material from sessions for <em>Planet Her</em>, <em>Scarlet</em> and <em>Vie</em>",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Doja Cat Surprise-Drops \\'GIRLJUNK MIXTAPE\\' of Leaks and Unreleased Tracks   <div class=\"key-takeaways\"><ul><li>Doja Cat surprise-released <em>GIRLJUNK MIXTAPE</em> on December 26, 2026, a 20-track col'; description: 2021 studio album by Doja Cat"
   }
  ]
 }
