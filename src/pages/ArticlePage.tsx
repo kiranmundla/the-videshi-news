@@ -5,6 +5,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import SocialEmbed, { detectSocialUrl, MinimalTweetEmbed } from "@/components/SocialEmbed";
+import { isolateBareSocialUrls, createEmbedDeduper } from "@/lib/htmlEmbeds";
 import XOfficialEmbed from "@/components/XOfficialEmbed";
 import SocialPhotoStrip, { parseSocialPhotos } from "@/components/SocialPhotoStrip";
 import HeroImage from "@/components/HeroImage";
@@ -257,6 +258,9 @@ function MarkdownWithEmbeds({
   let socialPhotosBuf: string[] | null = null;
   let photoStripBuf: string[] | null = null;
 
+  // The same embed URL must never render twice in one article.
+  const isFirstMdEmbed = createEmbedDeduper();
+
   for (const line of lines) {
     // Accumulate <!-- photo-strip ... --> blocks (generic
     // in-article scroll strip: product galleries, photo features)
@@ -314,9 +318,12 @@ function MarkdownWithEmbeds({
     if (xOfficialMatch) {
       flush();
       chunks.push({ kind: "x-official", url: xOfficialMatch[2].trim(), video: xOfficialMatch[1] === "video" });
-    } else if (embed) {
+    } else if (embed && isFirstMdEmbed(embed.url)) {
       flush();
       chunks.push({ kind: "embed", ...embed });
+    } else if (embed) {
+      // Duplicate embed line — drop it entirely.
+      continue;
     } else {
       mdBuf.push(line);
     }
@@ -853,10 +860,11 @@ export default function ArticlePage() {
 
               // Pre-process: ensure bare social-embed URLs are isolated between
               // double-newlines so the paragraph splitter treats them as separate chunks.
-              processedHtml = processedHtml.replace(
-                /(\n?)(\s*)(https?:\/\/(?:(?:www\.)?(?:twitter|x)\.com\/\w+\/status\/\d+|(?:www\.)?instagram\.com\/(?:p|reel)\/[\w-]+)\/?)\s*(\n?)/g,
-                '\n\n$3\n\n'
-              );
+              // Tag-aware (2026-12-25): URLs inside HTML tags/attributes or
+              // inside an <a> element must never be isolated — the old raw
+              // regex ripped a reel URL out of an anchor's href, rendering
+              // the embed twice and leaking the tag's attributes as text.
+              processedHtml = isolateBareSocialUrls(processedHtml);
 
               // Wrap plain-text blocks in <p> tags so spacing renders correctly.
               // Split by double-newlines, leave HTML block elements alone, wrap the rest.
@@ -903,11 +911,16 @@ export default function ArticlePage() {
                   htmlBuf = [];
                 }
               };
+              // The same embed URL must never render twice in one article.
+              const isFirstEmbed = createEmbedDeduper();
               for (const line of htmlLines) {
                 const embed = detectSocialUrl(line);
-                if (embed) {
+                if (embed && isFirstEmbed(embed.url)) {
                   flushHtml();
                   htmlChunks.push({ kind: "embed", ...embed });
+                } else if (embed) {
+                  // Duplicate embed line — drop it entirely.
+                  continue;
                 } else {
                   htmlBuf.push(line);
                 }

@@ -675,6 +675,8 @@ Every article should end with the reader able to DO something they couldn't do b
 
 3. **Social embeds are not optional for social-native stories.** If the story IS a post (an X announcement, an Instagram reel tour, a founder's post), the embed is the article's primary source — find it at write time. Do NOT rely on the 4-hour enricher window; if the post is older than that, the enricher will miss it.
 
+3a. **Embed URL format — one form only (2026-12-25).** An embed URL goes in the body as a BARE URL on its own line, and ONLY in that form. Never also wrap the same URL in an `<a href="…">` inside prose: pick one — either the bare-URL embed, or a prose link on descriptive text pointing at a different page (the outlet's article, the account profile). The same URL in both forms renders the embed twice and can split the anchor on render (King LED-trucks defect, Dec 25).
+
 4. **Quantify the thesis.** Articles asserting a trend need one data section that adjudicates the claim — a comparison table, a count, a timeline. Don't just quote someone saying "X is rising" — show the numbers.
 
 5. **Name the mechanism.** Policy stories must unpack the mechanism in one paragraph. Never name-drop an acronym (SHANTI, SIR, D/S) the reader can't act on — explain what it does and who it affects.
