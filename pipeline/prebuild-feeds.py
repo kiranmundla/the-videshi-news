@@ -1692,6 +1692,17 @@ def main():
         ensure_ascii=False, separators=(",", ":")))
     print(f"  ✓ trailers.json ({len(trailers)} trailers)")
 
+    # 12. Build diaspora-briefs.json (homepage Diaspora Briefs rail —
+    # deadline registry + last-48h articles; replaces Visual Stories).
+    # A briefs failure must never break the feed build.
+    print("  Building diaspora-briefs.json...")
+    try:
+        import build_briefs
+        build_briefs.main()
+    except Exception as e:  # noqa: BLE001
+        print(f"  ⚠ diaspora-briefs build failed (continuing): "
+              f"{type(e).__name__}: {e}")
+
     print("=== Done ===")
 
 

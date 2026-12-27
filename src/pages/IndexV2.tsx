@@ -25,7 +25,7 @@ import ThePulse from "@/components/homepage/ThePulse";
 import FridayLaughs from "@/components/homepage/FridayLaughs";
 import ExploreHub from "@/components/homepage/ExploreHub";
 import DevelopingStories from "@/components/homepage/DevelopingStories";
-import ArticleCardDeck from "@/components/homepage/ArticleCardDeck";
+import DiasporaBriefs from "@/components/homepage/DiasporaBriefs";
 import InterviewSpotlight from "@/components/homepage/InterviewSpotlight";
 import JustInStrip from "@/components/homepage/JustInStrip";
 import HubStrip from "@/components/homepage/HubStrip";
@@ -733,9 +733,9 @@ export default function IndexV2() {
         <WhosXSpotlight />
         </LazyMount>
 
-        {/* Visual Stories */}
+        {/* Diaspora Briefs (replaced Visual Stories, 2026-12-27) */}
 <LazyMount>
-        <ArticleCardDeck />
+        <DiasporaBriefs />
         </LazyMount>
 
         {/* 7. Immigration Strip */}

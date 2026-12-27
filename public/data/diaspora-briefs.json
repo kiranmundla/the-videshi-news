@@ -1,0 +1,177 @@
+{
+  "generated_at": "2026-12-27T15:27:42.616862+00:00",
+  "briefs": [
+    {
+      "kind": "deadline",
+      "kicker": "DEADLINE · MARKETS-FINANCE",
+      "title": "India belated income-tax return (ITR) filing deadline",
+      "brief": "Belated and revised returns for the assessment year close Dec 31 (the miss class from the Dec 26, 2026 feed check: NRIs with Indian income had 5 days left and we had nothing).",
+      "rows": [
+        [
+          "Deadline",
+          "Dec 31, 2026"
+        ],
+        [
+          "Days left",
+          "4"
+        ]
+      ],
+      "url": "https://www.thevideshi.com/articles/india-belated-itr-deadline-december-31-2026",
+      "days_left": 4,
+      "category": "markets-finance",
+      "image_url": null
+    },
+    {
+      "kind": "deadline",
+      "kicker": "DEADLINE",
+      "title": "OCI passport-update late-fee waiver ends",
+      "brief": "OCI cardholders who missed the free three-month window after a new passport could update details online without the US$25 late fee through Dec 31, 2026 (online only, OCI…",
+      "rows": [
+        [
+          "Deadline",
+          "Dec 31, 2026"
+        ],
+        [
+          "Days left",
+          "4"
+        ]
+      ],
+      "url": "https://ociservices.gov.in/",
+      "days_left": 4,
+      "category": "immigration",
+      "image_url": null
+    },
+    {
+      "kind": "deadline",
+      "kicker": "DEADLINE",
+      "title": "Indian consulate brings passport and OCI services to Fresno",
+      "brief": "Consular camp and open house in Fresno on Jan 10, 2027 — surfaced by the Muse Feed on Dec 25, 2026; The Videshi had no coverage.",
+      "rows": [
+        [
+          "Deadline",
+          "Jan 10, 2027"
+        ],
+        [
+          "Days left",
+          "14"
+        ]
+      ],
+      "url": "https://www.cgisf.gov.in/",
+      "days_left": 14,
+      "category": "nri-world",
+      "image_url": null
+    },
+    {
+      "kind": "article",
+      "kicker": "IMMIGRATION",
+      "title": "EB-5 Minimum Rises to $1.25 Million on January 1; New Citizenship Form Follows January 19",
+      "brief": "EB-5 minimums rise January 1, 2027, to $1.25 million standard and $937,500 for targeted employment area or infrastructure projects.",
+      "rows": [
+        [
+          "Standard investment",
+          "$1,250,000"
+        ],
+        [
+          "Targeted employment area or infrastructure project",
+          "$937,500"
+        ]
+      ],
+      "url": "https://www.thevideshi.com/articles/eb5-minimum-january-1-new-uscis-form-editions-january-2027",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": null
+    },
+    {
+      "kind": "article",
+      "kicker": "IMMIGRATION",
+      "title": "OCI Holders: Update New Passport Details by December 31 or Pay $25",
+      "brief": "OCI holders must update passport details online whenever they receive a new passport, regardless of age.",
+      "rows": [],
+      "url": "https://www.thevideshi.com/articles/oci-passport-update-late-fee-waiver-ends-december-31-2026",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": null
+    },
+    {
+      "kind": "article",
+      "kicker": "ENTERTAINMENT",
+      "title": "Alias Rukmini – Nithiin Trailer Out",
+      "brief": "Official trailer for Alias Rukmini – Nithiin — premieres Dec 31, 2026.",
+      "rows": [],
+      "url": "https://www.thevideshi.com/articles/alias-rukmini-nithiin-trailer-out",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/alias-rukmini-nithiin-trailer-out.jpg"
+    },
+    {
+      "kind": "article",
+      "kicker": "ENTERTAINMENT",
+      "title": "SVC63 Teaser: Salman Khan's Fierce New Avatar Arrives on His 61st Birthday",
+      "brief": "SVC63’s title glimpse is scheduled for December 27 at 1:35 p.m. IST, Salman Khan’s 61st birthday.",
+      "rows": [],
+      "url": "https://www.thevideshi.com/articles/salman-khan-svc63-teaser-birthday-title-glimpse",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": null
+    },
+    {
+      "kind": "article",
+      "kicker": "SPORTS",
+      "title": "Shreyanka Patil Smashes 31 Runs in One Over, a Women's List A World Record",
+      "brief": "Shreyanka Patil set a women's List A record with 31 runs in one over against Tripura.",
+      "rows": [],
+      "url": "https://www.thevideshi.com/articles/shreyanka-patil-31-runs-over-world-record-list-a",
+      "days_left": null,
+      "category": "sports",
+      "image_url": null
+    },
+    {
+      "kind": "article",
+      "kicker": "SPORTS",
+      "title": "Anahat Singh, 18, Headlines a Year of Firsts for Indian Squash",
+      "brief": "Anahat Singh became the first Indian to win the World Junior squash title.",
+      "rows": [
+        [
+          "World ranking at year-end 2026",
+          "No. 16"
+        ],
+        [
+          "Career-high ranking",
+          "No. 15"
+        ],
+        [
+          "Career titles",
+          "15"
+        ]
+      ],
+      "url": "https://www.thevideshi.com/articles/anahat-singh-indian-squash-year-of-firsts-2026",
+      "days_left": null,
+      "category": "sports",
+      "image_url": null
+    },
+    {
+      "kind": "article",
+      "kicker": "NEWS",
+      "title": "India's Renewable Capacity Reaches 309.70 GW, Third-Highest in the World",
+      "brief": "India’s renewable capacity reached 309.70 GW by November 30, 2026, up about 22% year on year.",
+      "rows": [
+        [
+          "Solar power",
+          "180.54 GW"
+        ],
+        [
+          "Wind power",
+          "59.77 GW"
+        ],
+        [
+          "Bioenergy",
+          "11.89 GW"
+        ]
+      ],
+      "url": "https://www.thevideshi.com/articles/india-renewable-capacity-309-gw-third-largest-mnre-2026",
+      "days_left": null,
+      "category": "news",
+      "image_url": null
+    }
+  ]
+}
