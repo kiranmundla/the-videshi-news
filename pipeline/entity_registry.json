@@ -71,7 +71,8 @@
     }
    ],
    "blocked_files": [
-    "September 14 2001.jpg"
+    "September 14 2001.jpg",
+    "nyc downtown manhattan skyline seen from paulus hook 2019-12-20 img 7347 frd (cropped).jpg"
    ],
    "notes": "primary topic by sitelinks (325 vs 1)"
   },
@@ -6044,7 +6045,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "maxresdefault.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Film Workers' Body Asks PM Modi for Foolproof Bollywood Security After Bachchan Shield   <div class=\"key-takeaways\"><ul>\n<li>The All Indian Cine Workers Association (AICWA) has urged Prime Minister Narendra Modi to provide \"foolproof security\" for Bollywood celebrities.</li>\n<li>The appeal followed Amitabh Bachchan's Sunday appearance at his Mumbai home Jalsa, where he greeted fans from behind a t",
@@ -7818,7 +7821,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "dr edmond fernandes addressing ministry of home affairs, govt of india meeting.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "No Aadhaar? NRI Students Can Apply for JEE Main 2027 With Passport   <div class=\"key-takeaways\"><ul><li>NRI students without Aadhaar, PAN or an Indian driving licence can complete the JEE Main 2027 application using a valid passport, the National Testing Agency (NTA) has clarified.</li><li>Act by November 22, 2026 to file a fresh Session 1 application without a late fee; applications with a late f",
@@ -8988,7 +8993,10 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "queens montage 2012 1.png",
+    "brookfield place new york august 2017 003.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Queens Marked Diwali Early, With 2,000 at the Unisphere and a Wedding at Flushing   <div class=\"key-takeaways\"><ul>\n<li>Diwali falls on Sunday, November 8, 2026, and Diwali has been recognized as a New York City public school holiday since 2023.</li>\n<li>More than 2,000 people attended the Arts4All Foundation's free Diwali and Navaratri festival at the Unisphere in Queens on October 10, according ",
@@ -43429,7 +43437,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "adoration of the shepherds, murillo (prado museum).jpg"
+    "adoration of the shepherds, murillo (prado museum).jpg",
+    "nativitychristmaslights2.jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
@@ -45061,6 +45070,501 @@
    "resolved_confidence": "medium",
    "resolved_context": "Doja Cat Surprise-Drops 'GIRLJUNK MIXTAPE' of Leaks and Unreleased Tracks   <div class=\"key-takeaways\"><ul><li>Doja Cat surprise-released <em>GIRLJUNK MIXTAPE</em> on December 26, 2026, a 20-track collection she described on Instagram as &quot;all leaks.&quot;</li><li>The tape gathers previously unreleased and leaked material from sessions for <em>Planet Her</em>, <em>Scarlet</em> and <em>Vie</em>",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Doja Cat Surprise-Drops \\'GIRLJUNK MIXTAPE\\' of Leaks and Unreleased Tracks   <div class=\"key-takeaways\"><ul><li>Doja Cat surprise-released <em>GIRLJUNK MIXTAPE</em> on December 26, 2026, a 20-track col'; description: 2021 studio album by Doja Cat"
+  },
+  {
+   "name": "prime minister",
+   "aliases": [
+    "Prime Minister",
+    "prime minister",
+    "first minister",
+    "P.M.",
+    "PM"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q14212",
+   "p18_file": "CommonwealthPrimeMinisters1944.jpg",
+   "p18_quality": 640,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate'; description: most senior minister of cabinet in the executive branch of government in a parliamentary system"
+  },
+  {
+   "name": "Akhilesh Yadav",
+   "aliases": [
+    "Akhilesh Yadav",
+    "Shree Akhilesh Yadav"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q417657",
+   "p18_file": "UP CM Akhilesh Yadav.PNG",
+   "p18_quality": 552,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "the prime ministers of the nordic council in october 2014 - 09.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate'; description: 20th Chief Minister of Uttar Pradesh, India"
+  },
+  {
+   "name": "Erna Solberg",
+   "aliases": [
+    "Erna Solberg"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q291644",
+   "p18_file": "Erna Solberg, EPP Congress 2025 Valencia Day 1 (54484743746, cropped).jpg",
+   "p18_quality": 765,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate Press conference with the Nordic and Baltic prime ministers before the Nordic Council Session in Stockholm 2014. From left: Erna Solberg, Norway Algirdas Butkevičius, Lithuania Laimdota Straujuma, Latvia Sigmundur Davíð Gunnlaugsson, Iceland Alexander Stubb, Finland Anne Sulling, Estonia (Minister for Foreign Trade and ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate Press conference with the Nordic and Baltic prime ministers before the Nordic Council Session in Stockholm 2014. From lef'; description: Prime Minister of Norway from 2013 to 2021"
+  },
+  {
+   "name": "international trade",
+   "aliases": [
+    "Foreign Trade",
+    "international trade",
+    "foreign trade",
+    "global trade"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q178803",
+   "p18_file": "Silkroutes.jpg",
+   "p18_quality": 750,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate Press conference with the Nordic and Baltic prime ministers before the Nordic Council Session in Stockholm 2014. From left: Erna Solberg, Norway Algirdas Butkevičius, Lithuania Laimdota Straujuma, Latvia Sigmundur Davíð Gunnlaugsson, Iceland Alexander Stubb, Finland Anne Sulling, Estonia (Minister for Foreign Trade and ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate Press conference with the Nordic and Baltic prime ministers before the Nordic Council Session in Stockholm 2014. From lef'; description: exchange of capital, goods, and services across international borders or territories"
+  },
+  {
+   "name": "Soulless",
+   "aliases": [
+    "Soulless"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4171248",
+   "p18_file": "Soulless film poster.jpg",
+   "p18_quality": 700,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian American Teen Tells WSJ ChatGPT Is Making Student Essays 'Soulless'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Indian American Teen Tells WSJ ChatGPT Is Making Student Essays 'Soulless'\"; description: 2012 Russian film directed by Roman Prygunov"
+  },
+  {
+   "name": "Ruhan Gupta",
+   "aliases": [
+    "Ruhan Gupta"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q140426444",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian American Teen Tells WSJ ChatGPT Is Making Student Essays 'Soulless'   <div class=\"key-takeaways\"><ul><li>Ruhan Gupta, a 17-year-old Indian American senior at Westwood High School in Austin, Texas, argues in a Wall Street Journal opinion essay, \"I Miss Freshman English, Before ChatGPT,\" that AI tools are making student essays polished but impersonal.</li><li>His central claim: the bigger pro",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian American Teen Tells WSJ ChatGPT Is Making Student Essays \\'Soulless\\'   <div class=\"key-takeaways\"><ul><li>Ruhan Gupta, a 17-year-old Indian American senior at Westwood High School in Austin, Tex'; description: American student researcher and writer"
+  },
+  {
+   "name": "Mangani Lal Mandal",
+   "aliases": [
+    "Mangani Lal Mandal"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q6748790",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate   <div class=\"key-takeaways\"><ul><li>RJD Bihar president Mangani Lal Mandal said on December 25, 2026 that Samajwadi Party chief Akhilesh Yadav possesses the experience and qualities required to lead the country as Prime Minister.</li><li>The remark departs from RJD leader Tejashwi Yadav's earlier position: during the 2",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate   <div class=\"key-takeaways\"><ul><li>RJD Bihar president Mangani Lal Mandal said on December 25, 2026 that Samajwadi Part'; description: Indian politician"
+  },
+  {
+   "name": "Chillai Kalan",
+   "aliases": [
+    "Chillai Kalan",
+    "Chilla-i-kalan",
+    "Chilleh Kalan",
+    "Chillai Kalaan",
+    "Chillai Buzurg"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q105038882",
+   "p18_file": "Beautiful Kashmir, near Srinagar Airport 4.jpg",
+   "p18_quality": 2431,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Avalanches and a Falling Boulder Kill Nine in Jammu, Kashmir and Ladakh Snow   <div class=\"key-takeaways\"><ul><li>At least nine people were killed on Saturday, December 26, 2026, across Jammu and Kashmir and Ladakh: three in an avalanche in Gurez, four Odisha tourists crushed by a boulder near Banihal, and two in an avalanche near Minamarg in Ladakh.</li><li>All flights at Srinagar International A",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Avalanches and a Falling Boulder Kill Nine in Jammu, Kashmir and Ladakh Snow   <div class=\"key-takeaways\"><ul><li>At least nine people were killed on Saturday, December 26, 2026, across Jammu and Kash'; description: forty days of intense cold in Kashmir, from 21 December to 29 January"
+  },
+  {
+   "name": "Tejashwi Yadav",
+   "aliases": [
+    "Tejashwi Yadav",
+    "Tejashwi Prasad Yadav"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q14317045",
+   "p18_file": "Tejaswi Yadav 2023.jpg",
+   "p18_quality": 151,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate   Tejashwi Yadav had previously backed Rahul Gandhi as the opposition’s prime ministerial face.    RJD Bihar president Mangani Lal Mandal said on December 25, 2026 that Samajwadi Party chief Akhilesh Yadav possesses the experience and qualities required to lead the country as Prime Minister.  The remark departs from RJD",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate   Tejashwi Yadav had previously backed Rahul Gandhi as the opposition’s prime ministerial face.    RJD Bihar president Ma'; description: 5th Deputy Chief Minister of Bihar, India"
+  },
+  {
+   "name": "Adhure Hum Adhure Tum",
+   "aliases": [
+    "Adhure Hum Adhure Tum"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q142997607",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Adhure Hum Adhure Tum – Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada Trailer Out   New movie premiering Dec 24, 2026 on Netflix India .    The trailer for  Adhure Hum Adhure Tum – Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada  dropped December 18, 2026.  New movie premiering Dec 24, 2026 on  Netflix India .  Sab kuch to nahi mil sakta. But their romance is coming soon    The makers ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Adhure Hum Adhure Tum – Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada Trailer Out   New movie premiering Dec 24, 2026 on Netflix India .    The trailer for  Adhure Hum Adhure Tum – Imran Khan, '; description: 2026 Indian film by Danish Aslam"
+  },
+  {
+   "name": "Imran Khan",
+   "aliases": [
+    "Imran Khan"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q312781",
+   "p18_file": "Imran Khan Matru Ki Bijlee Ka Mandola.jpg",
+   "p18_quality": 330,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Adhure Hum Adhure Tum – Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada Trailer Out   New movie premiering Dec 24, 2026 on Netflix India .    The trailer for  Adhure Hum Adhure Tum – Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada  dropped December 18, 2026.  New movie premiering Dec 24, 2026 on  Netflix India .  Sab kuch to nahi mil sakta. But their romance is coming soon    The makers ",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Adhure Hum Adhure Tum – Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada Trailer Out   New movie premiering Dec 24, 2026 on Netflix India .    The trailer for  Adhure Hum Adhure Tum – Imran Khan, '; description: Indian actor"
+  },
+  {
+   "name": "suicide",
+   "aliases": [
+    "Suicide",
+    "suicide",
+    "self-murder",
+    "killed by self",
+    "self-killing",
+    "killing oneself",
+    "self-inflicted death"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q10737",
+   "p18_file": "Edouard Manet - Le Suicidé.jpg",
+   "p18_quality": 2024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Watchdog Finds Queens Teacher Had Inappropriate Relationship With Teen Who Died by Suicide",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Watchdog Finds Queens Teacher Had Inappropriate Relationship With Teen Who Died by Suicide'; description: intentional act of causing one's own death"
+  },
+  {
+   "name": "Japanese",
+   "aliases": [
+    "Japanese",
+    "Japanese language",
+    "Japanesic"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5287",
+   "p18_file": "Nihongo.svg",
+   "p18_quality": 512,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ramayana Opens in Japan on January 29, 2027, in Hindi With Japanese Subtitles",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ramayana Opens in Japan on January 29, 2027, in Hindi With Japanese Subtitles'; description: language spoken in East Asia"
+  },
+  {
+   "name": "Release Date",
+   "aliases": [
+    "Release Date"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7310918",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Ramayana Opens in Japan on January 29, 2027, in Hindi With Japanese Subtitles bollywoodhungama.com Ramayana Japan Release Date.jpeg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Ramayana Opens in Japan on January 29, 2027, in Hindi With Japanese Subtitles bollywoodhungama.com Ramayana Japan Release Date.jpeg'; description: album by Waltari"
+  },
+  {
+   "name": "Richmond Hill High School",
+   "aliases": [
+    "Richmond Hill High School",
+    "Richmond High School"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7330877",
+   "p18_file": "Richmond Hill High School.jpg",
+   "p18_quality": 3532,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "richmond hill high school.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Watchdog Finds Queens Teacher Had Inappropriate Relationship With Teen Who Died by Suicide   <div class=\"key-takeaways\"><ul><li>New York City's Special Commissioner of Investigation (SCI) substantiated that Richmond Hill High School teacher Natalie Zedzian, 27, engaged in an inappropriate relationship and inappropriate phone and text communications with her 17-year-old student Kumar Naraine, accor",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Watchdog Finds Queens Teacher Had Inappropriate Relationship With Teen Who Died by Suicide   <div class=\"key-takeaways\"><ul><li>New York City\\'s Special Commissioner of Investigation (SCI) substantiate'; description: secondary school in Richmond Hill, Ontario, Canada"
+  },
+  {
+   "name": "Caixin Media",
+   "aliases": [
+    "Caixin",
+    "Caixin Media",
+    "Caixin Media Company Ltd.",
+    "caixin.com"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5017958",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "AI-Driven Hackers Breached More Than 50 Chinese Payment Firms, Caixin Reports",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'AI-Driven Hackers Breached More Than 50 Chinese Payment Firms, Caixin Reports'; description: Beijing-based media group"
+  },
+  {
+   "name": "Salman bin Abdulaziz Al Saud",
+   "aliases": [
+    "Salman",
+    "Salman bin Abdulaziz Al Saud",
+    "Salman Al Saud",
+    "King Salman",
+    "Salman bin Abdulaziz bin Abdul Rahman bin Faisal bin Turki bin Abdullah bin Mohammed bin Saud",
+    "Salman bin Abdul-Aziz al-Saud, King of Saudi Arabia",
+    "Salman of Saudi Arabia"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q367825",
+   "p18_file": "Salman of Saudi Arabia - 2020 (49563590728) (cropped).jpg",
+   "p18_quality": 486,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "SVC63 Teaser: Salman Khan's Fierce New Avatar Arrives on His 61st Birthday",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"SVC63 Teaser: Salman Khan's Fierce New Avatar Arrives on His 61st Birthday\"; description: King of Saudi Arabia since 2015"
+  },
+  {
+   "name": "citizenship",
+   "aliases": [
+    "Citizenship",
+    "citizenship",
+    "nationality"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q42138",
+   "p18_file": "Peter Dutton at Australian Citizenship Ceremony, 2017.jpg",
+   "p18_quality": 797,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "EB-5 Minimum Rises to $1.25 Million on January 1; New Citizenship Form Follows January 19",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'EB-5 Minimum Rises to $1.25 Million on January 1; New Citizenship Form Follows January 19'; description: enjoyment by a citizen of civil and political rights of a polity, as well as incurring of duties"
+  },
+  {
+   "name": "Dil Raju",
+   "aliases": [
+    "Dil Raju",
+    "V. Venkata Ramana Reddy"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q5276640",
+   "p18_file": "Dil Raju (cropped).jpg",
+   "p18_quality": 365,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "SVC63 Teaser: Salman Khan's Fierce New Avatar Arrives on His 61st Birthday   <div class=\"key-takeaways\"><ul><li>Salman Khan's next film, the Hindi action entertainer being shot under the working title SVC63, unveils its title glimpse today, December 27 — the actor's 61st birthday — at 1:35 p.m. IST.</li><li>Bollywood Hungama, which previewed the teaser on December 26, says it runs 2 minutes and 16",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'SVC63 Teaser: Salman Khan\\'s Fierce New Avatar Arrives on His 61st Birthday   <div class=\"key-takeaways\"><ul><li>Salman Khan\\'s next film, the Hindi action entertainer being shot under the working title'; description: Indian film producer and distributor"
+  },
+  {
+   "name": "Sri Venkateswara Creations",
+   "aliases": [
+    "Sri Venkateswara Creations"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q7586324",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "SVC63 Teaser: Salman Khan's Fierce New Avatar Arrives on His 61st Birthday   <div class=\"key-takeaways\"><ul><li>Salman Khan's next film, the Hindi action entertainer being shot under the working title SVC63, unveils its title glimpse today, December 27 — the actor's 61st birthday — at 1:35 p.m. IST.</li><li>Bollywood Hungama, which previewed the teaser on December 26, says it runs 2 minutes and 16",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'SVC63 Teaser: Salman Khan\\'s Fierce New Avatar Arrives on His 61st Birthday   <div class=\"key-takeaways\"><ul><li>Salman Khan\\'s next film, the Hindi action entertainer being shot under the working title'; description: Indian film production company"
+  },
+  {
+   "name": "GitHub Copilot",
+   "aliases": [
+    "GitHub Copilot",
+    "Copilot"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q107435063",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "AI Agents Wrote Most of the New Windows 11 Photos Gallery, Microsoft Says   <div class=\"key-takeaways\"><ul><li>The front end of the new Gallery in Microsoft Photos on Windows 11 was written primarily by AI agents, Microsoft's Photos team has disclosed in a December 22 engineering post.</li><li>The team started the rebuild in Anthropic's Claude Code and began moving to GitHub Copilot in May, using ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'AI Agents Wrote Most of the New Windows 11 Photos Gallery, Microsoft Says   <div class=\"key-takeaways\"><ul><li>The front end of the new Gallery in Microsoft Photos on Windows 11 was written primarily '; description: artificial intelligence tool for code autocompletion"
+  },
+  {
+   "name": "Microsoft Photos",
+   "aliases": [
+    "Microsoft Photos",
+    "Windows Photos",
+    "Photos"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q26328552",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "AI Agents Wrote Most of the New Windows 11 Photos Gallery, Microsoft Says   <div class=\"key-takeaways\"><ul><li>The front end of the new Gallery in Microsoft Photos on Windows 11 was written primarily by AI agents, Microsoft's Photos team has disclosed in a December 22 engineering post.</li><li>The team started the rebuild in Anthropic's Claude Code and began moving to GitHub Copilot in May, using ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'AI Agents Wrote Most of the New Windows 11 Photos Gallery, Microsoft Says   <div class=\"key-takeaways\"><ul><li>The front end of the new Gallery in Microsoft Photos on Windows 11 was written primarily '; description: photo browser included with Windows"
+  },
+  {
+   "name": "lemonade",
+   "aliases": [
+    "Squash",
+    "lemonade",
+    "squash"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q893",
+   "p18_file": "Лимонад.jpg",
+   "p18_quality": 2650,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Anahat Singh, 18, Headlines a Year of Firsts for Indian Squash",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Anahat Singh, 18, Headlines a Year of Firsts for Indian Squash'; description: lemon-flavored beverage"
+  },
+  {
+   "name": "Mann Ki Baat",
+   "aliases": [
+    "Mann Ki Baat"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q12445223",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Modi: India's Economy Grew Nearly 8 Per Cent in 2026   <div class=\"key-takeaways\"><ul><li>Prime Minister Narendra Modi, in the 141st episode of Mann Ki Baat on Sunday, December 27, 2026, said India's economy grew at nearly 8 per cent in 2026 despite global challenges.</li><li>Modi said agriculture has averaged 4.5 per cent growth this decade — the highest for any decade since Independence — with f",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Modi: India\\'s Economy Grew Nearly 8 Per Cent in 2026   <div class=\"key-takeaways\"><ul><li>Prime Minister Narendra Modi, in the 141st episode of Mann Ki Baat on Sunday, December 27, 2026, said India\\'s '; description: Indian Radio Programme"
+  },
+  {
+   "name": "World Bank Group",
+   "aliases": [
+    "World Bank",
+    "World Bank Group",
+    "WBG"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q320863",
+   "p18_file": "World Bank building at Washington.jpg",
+   "p18_quality": 2583,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Modi: India's Economy Grew Nearly 8 Per Cent in 2026   <div class=\"key-takeaways\"><ul><li>Prime Minister Narendra Modi, in the 141st episode of Mann Ki Baat on Sunday, December 27, 2026, said India's economy grew at nearly 8 per cent in 2026 despite global challenges.</li><li>Modi said agriculture has averaged 4.5 per cent growth this decade — the highest for any decade since Independence — with f",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Modi: India\\'s Economy Grew Nearly 8 Per Cent in 2026   <div class=\"key-takeaways\"><ul><li>Prime Minister Narendra Modi, in the 141st episode of Mann Ki Baat on Sunday, December 27, 2026, said India\\'s '; description: group of five international organizations that make leveraged loans to developing countries"
   }
  ]
 }
