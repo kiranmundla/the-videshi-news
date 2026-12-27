@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T12:35:18.655038+00:00",
+  "last_updated": "2026-12-27T00:35:04.949784+00:00",
   "indices": [
     {
       "symbol": "GOLD",
@@ -22,16 +22,16 @@
       "name": "USD/INR",
       "flag": "\ud83d\udcb1",
       "value": 92.95,
-      "change": 0.04,
-      "change_pct": 0.04
+      "change": -0.01,
+      "change_pct": -0.01
     },
     {
       "symbol": "SENSEX",
       "name": "Sensex",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "value": 82141.19,
-      "change": -1513.21,
-      "change_pct": -1.81
+      "value": 82179.2,
+      "change": -1475.2,
+      "change_pct": -1.76
     },
     {
       "symbol": "NIFTY",
