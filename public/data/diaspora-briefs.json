@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-27T21:17:53.142492+00:00",
+  "generated_at": "2026-12-27T22:48:02.903760+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Fifteen straight",
+      "title": "King tops $10 million overseas and Rs 250 crore worldwide",
+      "brief": "Trade estimates put the United States gross at $2.575 million across King's first three days. It is Shah Rukh Khan's fifteenth consecutive film to pass that overseas mark, a streak running since My…",
+      "body_text": [
+        "Trade estimates put the United States gross at $2.575 million across King's first three days. It is Shah Rukh Khan's fifteenth consecutive film to pass that overseas mark, a streak running since My Name is Khan in 2010."
+      ],
+      "rows": [
+        [
+          "Canada gross",
+          "$800,000"
+        ],
+        [
+          "UAE-GCC gross",
+          "$3.25 million"
+        ]
+      ],
+      "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-collections-shah-rukh-khan-starrer-tops-usd-10-million-overseas-and-rs-250-cr-worldwide-1407162",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/388a3c8b-554b-4202-af12-405217f6cc0d-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/388a3c8b-554b-4202-af12-405217f6cc0d-1.jpg",
+        "/data/briefs-media/388a3c8b-554b-4202-af12-405217f6cc0d-2.jpg",
+        "/data/briefs-media/388a3c8b-554b-4202-af12-405217f6cc0d-3.jpg"
+      ],
+      "image_dims": [
+        [
+          1000,
+          1000
+        ],
+        [
+          1000,
+          1000
+        ],
+        [
+          620,
+          450
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Newark goes daily",
@@ -283,29 +325,6 @@
         [
           600,
           338
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Boston, January 7",
-      "title": "H-1B $100,000 fee is in court, a second fee is planned",
-      "brief": "A Boston appeal court will hear the government's case on January 7, 2027 over the blocked $100,000 payment for new H-1B workers from abroad. Behind it sits a planned $103,265 fee that would apply to…",
-      "body_text": [
-        "A Boston appeal court will hear the government's case on January 7, 2027 over the blocked $100,000 payment for new H-1B workers from abroad. Behind it sits a planned $103,265 fee that would apply to every petition under the yearly limit, wherever the worker lives."
-      ],
-      "rows": [],
-      "url": "https://treatyherald.com/news/h-1b-visa-one-fee-is-in-court-a-second-is-on-the-way.html",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": "/data/briefs-media/9a455e8f-aee8-4a7e-9744-7fa8b8cd6fef-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/9a455e8f-aee8-4a7e-9744-7fa8b8cd6fef-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          675
         ]
       ]
     }
