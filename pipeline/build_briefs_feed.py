@@ -38,6 +38,13 @@ Rules:
     frame that fails validation is skipped, keeping the rest; if
     every frame fails the card is text-only — never reference an
     image that was not copied and validated.
+  - image_dims: [width, height] per copied frame, aligned with
+    image_urls, so the card renders each image at its natural
+    aspect ratio (no cropping).
+  - body_text: the unit's FULL body as plain-text paragraphs
+    (markdown links become their text, heading/emphasis markers
+    stripped, paragraph breaks preserved) for the expanded
+    in-place view; brief stays the ~200-char collapsed teaser.
   - Feed order (newest first) is preserved; cap 10 cards.
 
 Output: public/data/diaspora-briefs.json — the same schema as
@@ -136,6 +143,36 @@ def extract_brief(body_md, limit=BRIEF_LIMIT):
     return trim_text(strip_markdown(first_paragraph(body_md)), limit)
 
 
+def _plain_block(block):
+    """One markdown block -> plain text: heading/quote markers
+    dropped line-wise, links become their text, images their alt,
+    tags and emphasis markers removed, whitespace collapsed."""
+    lines = []
+    for line in block.splitlines():
+        line = re.sub(r"^\s{0,3}#{1,6}\s+", "", line)
+        line = re.sub(r"^\s{0,3}>\s?", "", line)
+        lines.append(line)
+    text = " ".join(lines)
+    text = IMAGE_RE.sub(r"\1", text)
+    text = LINK_RE.sub(r"\1", text)
+    text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"\*\*|__", "", text)
+    text = re.sub(r"[*_`]", "", text)
+    return " ".join(text.split())
+
+
+def extract_body_text(body_md):
+    """The FULL body as a list of plain-text paragraphs (comments
+    removed, paragraph breaks preserved) for the expanded view."""
+    text = COMMENT_RE.sub("", body_md or "")
+    paras = []
+    for block in re.split(r"\n\s*\n", text):
+        para = _plain_block(block)
+        if para:
+            paras.append(para)
+    return paras
+
+
 def extract_rows(stats):
     """stats ([label, value] pairs, or {label, value} dicts) -> the
     first MAX_ROWS as [label, value] string pairs; else []."""
@@ -168,12 +205,13 @@ def resolve_media_path(media_path):
     return p if os.path.isfile(p) else None
 
 
-def copy_image(media_path, unit_id, frame=1):
+def copy_image_dims(media_path, unit_id, frame=1):
     """Validate one of the unit's images with PIL and copy it
     (normalized to JPEG) into
-    public/data/briefs-media/<unit_id>-<frame>.jpg. Returns the
-    site-relative URL, or None — a card never references an image
-    that was not copied and validated."""
+    public/data/briefs-media/<unit_id>-<frame>.jpg. Returns
+    (site-relative URL, [width, height]) of the copied frame, or
+    None — a card never references an image that was not copied
+    and validated."""
     src = resolve_media_path(media_path)
     if not src:
         return None
@@ -183,12 +221,19 @@ def copy_image(media_path, unit_id, frame=1):
             im.verify()
         with Image.open(src) as im:
             rgb = im.convert("RGB")
+            dims = [rgb.width, rgb.height]
             os.makedirs(MEDIA_DIR, exist_ok=True)
             rgb.save(os.path.join(MEDIA_DIR, f"{unit_id}-{frame}.jpg"),
                      "JPEG", quality=85)
     except Exception:  # noqa: BLE001 — a failed frame is skipped
         return None
-    return f"/data/briefs-media/{unit_id}-{frame}.jpg"
+    return f"/data/briefs-media/{unit_id}-{frame}.jpg", dims
+
+
+def copy_image(media_path, unit_id, frame=1):
+    """copy_image_dims, URL only (see its docstring)."""
+    got = copy_image_dims(media_path, unit_id, frame)
+    return got[0] if got else None
 
 
 def unit_media_paths(unit):
@@ -213,6 +258,21 @@ def copy_images(unit):
     return urls
 
 
+def copy_images_full(unit):
+    """Copy every frame of a unit; returns
+    {"urls": [...], "dims": [[width, height], ...]} with dims
+    aligned to urls by index. Frames that fail validation are
+    skipped from both lists; empty lists mean text-only."""
+    uid = unit.get("unit_id", "")
+    urls, dims = [], []
+    for n, path in enumerate(unit_media_paths(unit), start=1):
+        got = copy_image_dims(path, uid, frame=n)
+        if got:
+            urls.append(got[0])
+            dims.append(got[1])
+    return {"urls": urls, "dims": dims}
+
+
 # ── Conversion ──────────────────────────────────────────────────────────────
 
 def convert_units(units, headlines, image_resolver=None):
@@ -221,10 +281,13 @@ def convert_units(units, headlines, image_resolver=None):
     dropped entries: {"unit_id", "title", "reason", "matched"} with
     reason in {"category", "no-link", "article", "duplicate"}; for
     "article"/"duplicate", "matched" names what it collided with.
-    image_resolver(unit) -> the card's image URLs in order (defaults
-    to no images, so tests stay offline; main() passes copy_images).
-    The card's image_url is the first URL, or None when the list is
-    empty (backward compatibility with single-image readers)."""
+    image_resolver(unit) -> the card's image URLs in order, either
+    as a plain list or as {"urls": [...], "dims": [[w, h], ...]}
+    (defaults to no images, so tests stay offline; main() passes
+    copy_images_full). The card's image_url is the first URL, or
+    None when the list is empty (backward compatibility with
+    single-image readers); image_dims mirrors the resolver's dims
+    ([] when it returned a plain list)."""
     headline_tokens = [(h, normalize_tokens(h)) for h in headlines]
     kept_tokens = []
     cards = []
@@ -257,18 +320,26 @@ def convert_units(units, headlines, image_resolver=None):
             dropped.append({"unit_id": uid, "title": title,
                             "reason": hit[0], "matched": hit[1]})
             continue
-        image_urls = list(image_resolver(unit)) if image_resolver else []
+        resolved = image_resolver(unit) if image_resolver else []
+        if isinstance(resolved, dict):
+            image_urls = list(resolved.get("urls") or [])
+            image_dims = [list(d) for d in (resolved.get("dims") or [])]
+        else:
+            image_urls = list(resolved or [])
+            image_dims = []
         cards.append({
             "kind": "feed",
             "kicker": unit.get("kicker", ""),
             "title": title,
             "brief": extract_brief(unit.get("body_md")),
+            "body_text": extract_body_text(unit.get("body_md")),
             "rows": extract_rows(unit.get("stats")),
             "url": url,
             "days_left": None,
             "category": category,
             "image_url": image_urls[0] if image_urls else None,
             "image_urls": image_urls,
+            "image_dims": image_dims,
         })
         kept_tokens.append((title, tokens))
         if len(cards) >= TOTAL_CAP:
@@ -319,7 +390,7 @@ def main(argv=None):
     headlines = fetch_recent_headlines()
 
     cards, dropped = convert_units(units, headlines,
-                                   image_resolver=copy_images)
+                                   image_resolver=copy_images_full)
     payload = {"generated_at": datetime.now(timezone.utc).isoformat(),
                "briefs": cards}
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)

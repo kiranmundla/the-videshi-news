@@ -94,6 +94,41 @@ check("brief trimmed at word boundary", brief[:-1].endswith("word"), True)
 check("brief short text untouched", BF.extract_brief("Short and sweet."),
       "Short and sweet.")
 
+# ── body text: full body as plain paragraphs ────────────────────────────────
+BODY = ("## The headline bit\n\n"
+        "First para with **bold** and a "
+        "[source link](https://example.com/x) inside.\n\n"
+        "Second para says the fee takes effect in March, "
+        "per the filing.")
+bt = BF.extract_body_text(BODY)
+check("body_text paragraph count", len(bt), 3)
+check("body_text heading cleaned", bt[0], "The headline bit")
+check("body_text first paragraph", bt[1],
+      "First para with bold and a source link inside.")
+check("body_text later paragraph present", bt[2],
+      "Second para says the fee takes effect in March, per the filing.")
+check("body_text no url leak", "example.com" in " ".join(bt), False)
+check("body_text no bold markers", "**" in " ".join(bt), False)
+check("body_text no heading markers", "##" in " ".join(bt), False)
+check("body_text comment dropped",
+      BF.extract_body_text("Real text.\n\n<!-- More: no. -->"),
+      ["Real text."])
+check("body_text empty body", BF.extract_body_text(""), [])
+check("body_text emphasis stripped",
+      BF.extract_body_text("A *quiet* and _calm_ note."),
+      ["A quiet and calm note."])
+
+cards, _ = BF.convert_units(
+    [unit("u13", "Consulates pause routine services once more",
+          body="Opening [line](https://example.com/story) here.\n\n"
+               "Later detail: offices reopen on January 2, "
+               "officials said.")], [])
+check("card body_text paragraphs", cards[0]["body_text"],
+      ["Opening line here.",
+       "Later detail: offices reopen on January 2, officials said."])
+check("card body_text keeps brief short", cards[0]["brief"],
+      "Opening line here.")
+
 # ── dedup: token-set Jaccard ────────────────────────────────────────────────
 check("jaccard identical",
       BF.jaccard(BF.normalize_tokens("Same Title Here"),
@@ -192,6 +227,10 @@ with tempfile.TemporaryDirectory() as td:
             fh.write("not an image")
         check("image invalid file", BF.copy_image(bad, "u9"), None)
         check("image null path", BF.copy_image(None, "u10"), None)
+        check("image dims returned", BF.copy_image_dims(rel, "unit-dim"),
+              ("/data/briefs-media/unit-dim-1.jpg", [64, 48]))
+        check("image dims bad file", BF.copy_image_dims(bad, "u-dim-bad"),
+              None)
 
         # ── multi-image: media_paths resolution ──
         check("paths: media_paths wins",
@@ -246,6 +285,47 @@ with tempfile.TemporaryDirectory() as td:
                                    media_path=rel))
         check("multi: hero fallback one frame", urls,
               ["/data/briefs-media/solo-1-1.jpg"])
+
+        # ── dims: copy_images_full keeps urls/dims aligned ──
+        wide = os.path.join(td, "wide.png")
+        Image.new("RGB", (100, 50), (9, 9, 9)).save(wide, "PNG")
+        full = BF.copy_images_full(multi)
+        check("dims: urls from full copy", full["urls"],
+              ["/data/briefs-media/multi-1-1.jpg",
+               "/data/briefs-media/multi-1-2.jpg",
+               "/data/briefs-media/multi-1-3.jpg"])
+        check("dims: aligned with urls", full["dims"],
+              [[64, 48], [64, 48], [64, 48]])
+        mixed_full = BF.copy_images_full(unit(
+            "multi-4", "Mixed sizes unit", media_path=frames[0],
+            media_paths=[frames[0], os.path.relpath(bad, td),
+                         os.path.relpath(wide, td)]))
+        check("dims: bad frame skipped in both", mixed_full,
+              {"urls": ["/data/briefs-media/multi-4-1.jpg",
+                        "/data/briefs-media/multi-4-3.jpg"],
+               "dims": [[64, 48], [100, 50]]})
+
+        # ── convert_units: dict resolver -> image_dims on card ──
+        def dict_resolver(u):
+            return {"urls": ["/data/briefs-media/y-1.jpg",
+                             "/data/briefs-media/y-2.jpg"],
+                    "dims": [[1600, 900], [900, 1200]]}
+
+        cards, _ = BF.convert_units(
+            [unit("u14", "Consulates pause routine services yet again")],
+            HEADLINES, image_resolver=dict_resolver)
+        check("card image_dims passthrough", cards[0]["image_dims"],
+              [[1600, 900], [900, 1200]])
+        check("card image_urls from dict resolver",
+              cards[0]["image_urls"],
+              ["/data/briefs-media/y-1.jpg",
+               "/data/briefs-media/y-2.jpg"])
+        cards, _ = BF.convert_units(
+            [unit("u15", "Consulates pause routine services yet again")],
+            HEADLINES,
+            image_resolver=lambda u: ["/data/briefs-media/z-1.jpg"])
+        check("card list resolver: dims empty", cards[0]["image_dims"],
+              [])
 
         # ── convert_units: image_urls + image_url back-compat ──
         def fake_resolver(u):

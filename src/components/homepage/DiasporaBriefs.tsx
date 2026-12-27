@@ -5,12 +5,14 @@ interface BriefCard {
   kicker: string;
   title: string;
   brief: string;
+  body_text?: string[];
   rows: [string, string][];
   url: string;
   days_left: number | null;
   category: string;
   image_url: string | null;
   image_urls?: string[];
+  image_dims?: [number, number][];
 }
 
 interface BriefsFeed {
@@ -43,6 +45,36 @@ function chipFor(card: BriefCard): { text: string; className: string } {
   return { text: card.kicker, className: "db-chip db-chip-article" };
 }
 
+function cardImages(card: BriefCard): {
+  urls: string[];
+  dims: [number, number][];
+} {
+  const urls =
+    card.image_urls && card.image_urls.length > 0
+      ? card.image_urls
+      : card.image_url
+        ? [card.image_url]
+        : [];
+  return { urls, dims: card.image_dims ?? [] };
+}
+
+const RATIO_MIN = 3 / 4; // portrait clamp
+const RATIO_MAX = 16 / 9; // landscape clamp
+
+/** Aspect for the card image frame, from the first frame's pixel
+ *  dims, clamped to [3:4, 16:9]. A frame more extreme than the
+ *  clamp is letterboxed (contain over navy) instead of cropped. */
+function frameFit(dims?: [number, number]): {
+  ratio: number;
+  contain: boolean;
+} {
+  if (!dims || !dims[0] || !dims[1]) return { ratio: RATIO_MAX, contain: false };
+  const r = dims[0] / dims[1];
+  if (r > RATIO_MAX) return { ratio: RATIO_MAX, contain: true };
+  if (r < RATIO_MIN) return { ratio: RATIO_MIN, contain: true };
+  return { ratio: r, contain: false };
+}
+
 const CYCLE_MS = 3500;
 
 /** Multi-image card visual: crossfades through all of the card's
@@ -50,13 +82,16 @@ const CYCLE_MS = 3500;
  *  pill. All cycling state lives inside this component so the rail
  *  itself never re-renders. Pauses while off-screen
  *  (IntersectionObserver) and stays on the first frame when the
- *  reader prefers reduced motion. */
+ *  reader prefers reduced motion. The frame keeps the first image's
+ *  natural aspect ratio — no cropping. */
 function CyclingImage({
   urls,
+  dims,
   alt,
   eager,
 }: {
   urls: string[];
+  dims: [number, number][];
   alt: string;
   eager: boolean;
 }) {
@@ -64,6 +99,7 @@ function CyclingImage({
   const [idx, setIdx] = useState(0);
   const [inView, setInView] = useState(false);
   const [reduced, setReduced] = useState(false);
+  const fit = frameFit(dims[0]);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -94,14 +130,18 @@ function CyclingImage({
   }, [inView, reduced, urls.length]);
 
   return (
-    <div className="db-img-stack" ref={ref}>
+    <div
+      className="db-img-stack"
+      ref={ref}
+      style={{ aspectRatio: String(fit.ratio) }}
+    >
       {urls.map((u, j) => (
         <img
           key={u}
           src={u}
           alt={j === 0 ? alt : ""}
           aria-hidden={j !== idx}
-          className={`db-card-img db-img-frame${j === idx ? " db-img-on" : ""}`}
+          className={`db-card-img db-img-frame${j === idx ? " db-img-on" : ""}${fit.contain ? " db-fit-contain" : ""}`}
           loading={eager ? "eager" : "lazy"}
           decoding="async"
           draggable={false}
@@ -114,9 +154,33 @@ function CyclingImage({
   );
 }
 
+/** The card's image area at the first frame's natural aspect. */
+function CardVisual({ card, eager }: { card: BriefCard; eager: boolean }) {
+  const { urls, dims } = cardImages(card);
+  if (urls.length === 0) return null;
+  if (urls.length > 1) {
+    return (
+      <CyclingImage urls={urls} dims={dims} alt={card.title} eager={eager} />
+    );
+  }
+  const fit = frameFit(dims[0]);
+  return (
+    <div className="db-img-wrap" style={{ aspectRatio: String(fit.ratio) }}>
+      <img
+        src={urls[0]}
+        alt={card.title}
+        className={`db-card-img${fit.contain ? " db-fit-contain" : ""}`}
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+        draggable={false}
+      />
+    </div>
+  );
+}
+
 function linkTextFor(card: BriefCard): string {
   if (card.kind === "feed") {
-    return "Read at the source →";
+    return "Tap to expand →";
   }
   if (card.url.includes("thevideshi.com/articles/")) {
     return card.kind === "article" ? "Read the brief →" : "Read →";
@@ -124,8 +188,240 @@ function linkTextFor(card: BriefCard): string {
   return "The primary source →";
 }
 
+function CardBody({ card, eager }: { card: BriefCard; eager: boolean }) {
+  const chip = chipFor(card);
+  return (
+    <>
+      <CardVisual card={card} eager={eager} />
+      <span className={chip.className}>{chip.text}</span>
+      <h3 className="db-card-title">{card.title}</h3>
+      {card.brief && <p className="db-card-brief">{card.brief}</p>}
+      {card.rows.length > 0 && (
+        <div className="db-rows">
+          {card.rows.map((row, j) => (
+            <div className="db-row" key={j}>
+              <span className="db-row-label">{row[0]}</span>
+              <span className="db-row-value">{row[1]}</span>
+            </div>
+          ))}
+        </div>
+      )}
+      <span className="db-card-link">{linkTextFor(card)}</span>
+    </>
+  );
+}
+
+/** Manual image strip inside the expanded sheet: shared height,
+ *  natural widths, the next image peeking in from the right edge,
+ *  scroll-snap per image, counter pill. No auto-cycling here —
+ *  tapping an image opens the lightbox. */
+function SheetStrip({
+  card,
+  onImage,
+}: {
+  card: BriefCard;
+  onImage: (idx: number) => void;
+}) {
+  const { urls, dims } = cardImages(card);
+  const stripRef = useRef<HTMLDivElement>(null);
+  const counterRef = useRef<HTMLSpanElement>(null);
+
+  const handleScroll = useCallback(() => {
+    const el = stripRef.current;
+    if (!el) return;
+    let idx = 0;
+    for (let j = 0; j < el.children.length; j++) {
+      const child = el.children[j] as HTMLElement;
+      if (child.offsetLeft <= el.scrollLeft + 8) idx = j;
+    }
+    if (counterRef.current) {
+      counterRef.current.textContent = `${idx + 1} / ${el.children.length}`;
+    }
+  }, []);
+
+  if (urls.length === 0) return null;
+  return (
+    <div className="db-sheet-stripwrap">
+      <div className="db-sheet-strip" ref={stripRef} onScroll={handleScroll}>
+        {urls.map((u, j) => (
+          <button
+            key={u}
+            type="button"
+            className="db-sheet-imgbtn"
+            onClick={() => onImage(j)}
+            aria-label={`View image ${j + 1} of ${urls.length}`}
+          >
+            <img
+              src={u}
+              alt={j === 0 ? card.title : ""}
+              width={dims[j]?.[0]}
+              height={dims[j]?.[1]}
+              loading="lazy"
+              decoding="async"
+              draggable={false}
+            />
+          </button>
+        ))}
+      </div>
+      {urls.length > 1 && (
+        <span className="db-sheet-counter" ref={counterRef}>
+          1 / {urls.length}
+        </span>
+      )}
+    </div>
+  );
+}
+
+/** Expanded in-place view of one brief (Feed-style sheet). */
+function BriefSheet({
+  card,
+  onClose,
+  onImage,
+}: {
+  card: BriefCard;
+  onClose: () => void;
+  onImage: (idx: number) => void;
+}) {
+  const chip = chipFor(card);
+  const external = !card.url.includes("thevideshi.com");
+  const paragraphs =
+    card.body_text && card.body_text.length > 0
+      ? card.body_text
+      : card.brief
+        ? [card.brief]
+        : [];
+  return (
+    <div className="db-sheet-backdrop" onClick={onClose}>
+      <div
+        className="db-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-label={card.title}
+        onClick={(e) => e.stopPropagation()}
+      >
+        <button
+          type="button"
+          className="db-sheet-close"
+          onClick={onClose}
+          aria-label="Close"
+        >
+          ✕
+        </button>
+        <span className={chip.className}>{chip.text}</span>
+        <h3 className="db-sheet-title">{card.title}</h3>
+        <SheetStrip card={card} onImage={onImage} />
+        <div className="db-sheet-body">
+          {paragraphs.map((p, j) => (
+            <p key={j}>{p}</p>
+          ))}
+        </div>
+        {card.rows.length > 0 && (
+          <div className="db-rows">
+            {card.rows.map((row, j) => (
+              <div className="db-row" key={j}>
+                <span className="db-row-label">{row[0]}</span>
+                <span className="db-row-value">{row[1]}</span>
+              </div>
+            ))}
+          </div>
+        )}
+        <a
+          className="db-sheet-source"
+          href={card.url}
+          {...(external
+            ? { target: "_blank", rel: "noopener noreferrer" }
+            : {})}
+        >
+          Read at the source →
+        </a>
+      </div>
+    </div>
+  );
+}
+
+/** Fullscreen lightbox: image whole and centered on black, ✕
+ *  top-left, arrows / swipe / keyboard to move between images. */
+function Lightbox({
+  urls,
+  idx,
+  alt,
+  onClose,
+  onNav,
+}: {
+  urls: string[];
+  idx: number;
+  alt: string;
+  onClose: () => void;
+  onNav: (delta: number) => void;
+}) {
+  const touchX = useRef<number | null>(null);
+  return (
+    <div
+      className="db-lightbox"
+      onClick={onClose}
+      onTouchStart={(e) => {
+        touchX.current = e.touches[0]?.clientX ?? null;
+      }}
+      onTouchEnd={(e) => {
+        if (touchX.current === null) return;
+        const dx = (e.changedTouches[0]?.clientX ?? touchX.current) - touchX.current;
+        touchX.current = null;
+        if (Math.abs(dx) > 40) onNav(dx < 0 ? 1 : -1);
+      }}
+    >
+      <button
+        type="button"
+        className="db-lightbox-close"
+        onClick={onClose}
+        aria-label="Close"
+      >
+        ✕
+      </button>
+      <img
+        key={urls[idx]}
+        src={urls[idx]}
+        alt={alt}
+        className="db-lightbox-img"
+        onClick={(e) => e.stopPropagation()}
+        draggable={false}
+      />
+      {urls.length > 1 && (
+        <>
+          <button
+            type="button"
+            className="db-lightbox-nav db-lightbox-prev"
+            onClick={(e) => {
+              e.stopPropagation();
+              onNav(-1);
+            }}
+            aria-label="Previous image"
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            className="db-lightbox-nav db-lightbox-next"
+            onClick={(e) => {
+              e.stopPropagation();
+              onNav(1);
+            }}
+            aria-label="Next image"
+          >
+            ›
+          </button>
+          <span className="db-lightbox-counter">
+            {idx + 1} / {urls.length}
+          </span>
+        </>
+      )}
+    </div>
+  );
+}
+
 export default function DiasporaBriefs() {
   const [feed, setFeed] = useState<BriefsFeed | null>(null);
+  const [openCard, setOpenCard] = useState<BriefCard | null>(null);
+  const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const counterRef = useRef<HTMLSpanElement>(null);
   const countRef = useRef(0);
@@ -137,6 +433,49 @@ export default function DiasporaBriefs() {
       .then((data: BriefsFeed) => setFeed(data))
       .catch(() => {});
   }, []);
+
+  // Lock body scroll while the sheet (or lightbox over it) is open.
+  useEffect(() => {
+    if (!openCard) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [openCard]);
+
+  const closeAll = useCallback(() => {
+    setLightboxIdx(null);
+    setOpenCard(null);
+  }, []);
+
+  const navLightbox = useCallback(
+    (delta: number) => {
+      if (!openCard) return;
+      const n = cardImages(openCard).urls.length;
+      if (n < 2) return;
+      setLightboxIdx((i) => (i === null ? null : (i + delta + n) % n));
+    },
+    [openCard],
+  );
+
+  // Escape closes the lightbox first, then the sheet; arrow keys
+  // move within the lightbox.
+  useEffect(() => {
+    if (!openCard) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        if (lightboxIdx !== null) setLightboxIdx(null);
+        else closeAll();
+      } else if (lightboxIdx !== null && e.key === "ArrowRight") {
+        navLightbox(1);
+      } else if (lightboxIdx !== null && e.key === "ArrowLeft") {
+        navLightbox(-1);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [openCard, lightboxIdx, closeAll, navLightbox]);
 
   // Update the counter pill by writing to the DOM directly — a React
   // state update here would re-render the whole rail mid-gesture and
@@ -182,54 +521,65 @@ export default function DiasporaBriefs() {
       <div className="container">
         <div className="db-strip" ref={scrollRef} onScroll={handleScroll}>
           {feed.briefs.map((card, i) => {
-            const chip = chipFor(card);
             const external = !card.url.includes("thevideshi.com");
+            const className = `db-card${card.kind === "deadline" ? " db-card-deadline" : ""}`;
+            if (card.kind === "feed") {
+              // Feed cards expand in place (sheet + lightbox); the
+              // source link lives at the bottom of the sheet.
+              return (
+                <article
+                  key={`${card.url}-${i}`}
+                  className={className}
+                  role="button"
+                  tabIndex={0}
+                  aria-haspopup="dialog"
+                  onClick={() => {
+                    setLightboxIdx(null);
+                    setOpenCard(card);
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      e.preventDefault();
+                      setLightboxIdx(null);
+                      setOpenCard(card);
+                    }
+                  }}
+                >
+                  <CardBody card={card} eager={i < 3} />
+                </article>
+              );
+            }
             return (
               <a
                 key={`${card.url}-${i}`}
-                className={`db-card${card.kind === "deadline" ? " db-card-deadline" : ""}`}
+                className={className}
                 href={card.url}
                 {...(external
                   ? { target: "_blank", rel: "noopener noreferrer" }
                   : {})}
               >
-                {card.image_urls && card.image_urls.length > 1 ? (
-                  <CyclingImage
-                    urls={card.image_urls}
-                    alt={card.title}
-                    eager={i < 3}
-                  />
-                ) : (
-                  card.image_url && (
-                    <img
-                      src={card.image_url}
-                      alt={card.title}
-                      className="db-card-img"
-                      loading={i < 3 ? "eager" : "lazy"}
-                      decoding="async"
-                      draggable={false}
-                    />
-                  )
-                )}
-                <span className={chip.className}>{chip.text}</span>
-                <h3 className="db-card-title">{card.title}</h3>
-                {card.brief && <p className="db-card-brief">{card.brief}</p>}
-                {card.rows.length > 0 && (
-                  <div className="db-rows">
-                    {card.rows.map((row, j) => (
-                      <div className="db-row" key={j}>
-                        <span className="db-row-label">{row[0]}</span>
-                        <span className="db-row-value">{row[1]}</span>
-                      </div>
-                    ))}
-                  </div>
-                )}
-                <span className="db-card-link">{linkTextFor(card)}</span>
+                <CardBody card={card} eager={i < 3} />
               </a>
             );
           })}
         </div>
       </div>
+      {openCard && (
+        <BriefSheet
+          card={openCard}
+          onClose={closeAll}
+          onImage={(j) => setLightboxIdx(j)}
+        />
+      )}
+      {openCard && lightboxIdx !== null && (
+        <Lightbox
+          urls={cardImages(openCard).urls}
+          idx={lightboxIdx}
+          alt={openCard.title}
+          onClose={() => setLightboxIdx(null)}
+          onNav={navLightbox}
+        />
+      )}
     </section>
   );
 }

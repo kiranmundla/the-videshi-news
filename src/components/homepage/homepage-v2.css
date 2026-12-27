@@ -779,15 +779,30 @@
   border-radius: 10px; padding: 12px 13px; box-sizing: border-box;
 }
 .db-card-deadline { border-top-color: #D4A843; }
+.db-card[role="button"] { cursor: pointer; }
 .db-card-img {
-  width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
-  border-radius: 6px; display: block; margin-bottom: 10px;
+  width: 100%; object-fit: cover;
+  border-radius: 6px; display: block;
 }
-.db-img-stack {
-  position: relative; width: 100%; aspect-ratio: 16 / 9;
+/* Single-image frame: wrapper carries the image's natural aspect
+   (inline style), so cover inside it crops nothing. */
+.db-img-wrap {
+  position: relative; width: 100%;
   border-radius: 6px; overflow: hidden; margin-bottom: 10px;
   background: #0B1D3A;
 }
+.db-img-wrap .db-card-img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  border-radius: 0;
+}
+.db-img-stack {
+  position: relative; width: 100%;
+  border-radius: 6px; overflow: hidden; margin-bottom: 10px;
+  background: #0B1D3A;
+}
+/* Frames more extreme than the 3:4–16:9 clamp letterbox instead
+   of cropping. */
+.db-fit-contain { object-fit: contain; }
 .db-img-stack .db-card-img {
   position: absolute; inset: 0; width: 100%; height: 100%;
   margin-bottom: 0; border-radius: 0;
@@ -836,6 +851,100 @@
 .db-card-link {
   font-family: "Inter", sans-serif; font-size: 12px; font-weight: 700;
   color: #A32D2F; margin-top: auto; padding-top: 10px;
+}
+
+/* ── Diaspora Briefs expanded sheet + lightbox (2026-12-27) ── */
+.db-sheet-backdrop {
+  position: fixed; inset: 0; z-index: 1000;
+  background: rgba(4, 10, 22, 0.66);
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.db-sheet {
+  position: relative; width: 100%; max-width: 640px;
+  max-height: 92vh; overflow-y: auto; box-sizing: border-box;
+  background: hsl(var(--card)); color: hsl(var(--foreground));
+  border-radius: 14px 14px 0 0; padding: 18px 18px 22px;
+  -webkit-overflow-scrolling: touch;
+}
+@media (min-width: 768px) {
+  .db-sheet-backdrop { align-items: center; padding: 24px; }
+  .db-sheet { border-radius: 14px; }
+}
+.db-sheet-close {
+  position: absolute; top: 10px; right: 10px; z-index: 3;
+  width: 34px; height: 34px; border-radius: 50%; border: 0;
+  background: #0B1D3A; color: #fff; font-size: 14px; line-height: 1;
+  cursor: pointer;
+}
+.db-sheet-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px; font-weight: 700; line-height: 1.25;
+  margin: 10px 0 12px 0; padding-right: 36px;
+  color: hsl(var(--foreground));
+}
+.db-sheet-stripwrap { position: relative; margin-bottom: 14px; }
+.db-sheet-strip {
+  display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden;
+  height: min(60vw, 300px);
+  scroll-snap-type: x mandatory; scrollbar-width: none;
+  -ms-overflow-style: none; -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+.db-sheet-strip::-webkit-scrollbar { display: none; }
+.db-sheet-imgbtn {
+  flex: 0 0 auto; height: 100%; max-width: 86%;
+  padding: 0; border: 0; border-radius: 8px; overflow: hidden;
+  background: #0B1D3A; scroll-snap-align: start; cursor: zoom-in;
+}
+.db-sheet-imgbtn img {
+  height: 100%; width: auto; max-width: 100%;
+  object-fit: contain; display: block;
+}
+.db-sheet-counter {
+  position: absolute; right: 6px; bottom: 6px; z-index: 2;
+  font-family: "Inter", sans-serif; font-size: 10px; font-weight: 700;
+  letter-spacing: 0.05em; color: #fff;
+  background: rgba(11, 29, 58, 0.78); padding: 2px 7px; border-radius: 20px;
+  pointer-events: none;
+}
+.db-sheet-body p {
+  font-family: "Inter", sans-serif; font-size: 14.5px; line-height: 1.6;
+  color: hsl(var(--foreground)); margin: 0 0 12px 0;
+}
+.db-sheet-source {
+  display: inline-block; margin-top: 16px;
+  font-family: "Inter", sans-serif; font-size: 13.5px; font-weight: 700;
+  color: #A32D2F; text-decoration: none;
+}
+.db-lightbox {
+  position: fixed; inset: 0; z-index: 1100;
+  background: rgba(0, 0, 0, 0.96);
+  display: flex; align-items: center; justify-content: center;
+}
+.db-lightbox-img {
+  max-width: 100%; max-height: 100%; object-fit: contain;
+  display: block;
+}
+.db-lightbox-close {
+  position: absolute; top: 12px; left: 12px; z-index: 2;
+  width: 40px; height: 40px; border: 0; background: transparent;
+  color: #fff; font-size: 22px; line-height: 1; cursor: pointer;
+}
+.db-lightbox-nav {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
+  width: 40px; height: 56px; border: 0; border-radius: 8px;
+  background: rgba(255, 255, 255, 0.12); color: #fff;
+  font-size: 26px; line-height: 1; cursor: pointer;
+}
+.db-lightbox-prev { left: 10px; }
+.db-lightbox-next { right: 10px; }
+.db-lightbox-counter {
+  position: absolute; bottom: 16px; left: 50%;
+  transform: translateX(-50%); z-index: 2;
+  font-family: "Inter", sans-serif; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.05em; color: #fff;
+  background: rgba(11, 29, 58, 0.78); padding: 2px 8px; border-radius: 20px;
+  pointer-events: none;
 }
 
 /* ── Top Picks ── */
