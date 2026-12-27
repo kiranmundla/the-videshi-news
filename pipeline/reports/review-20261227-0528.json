@@ -1,0 +1,61 @@
+[
+  {
+    "id": "25d5a933-c02a-4813-beb3-1dfd6dfaf1f5",
+    "headline": "Ramayana Opens in Japan on January 29, 2027, in Hindi With Japanese Subtitles",
+    "slug": "ramayana-japan-release-january-29-2027-sony-pictures",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph and the next section repeat the release date, title, and format. Keep one concise lead, then move into the Japan-specific details.",
+        "Attribute the key release details directly to Sony Pictures Japan and link its December 24 announcement. The article currently routes important facts through secondary reports, including the runtime, interval, and subtitle format.",
+        "Clarify the box-office figures with the exact Day 50 date and currency formatting, and label the measures explicitly as overseas gross and India net. The two figures use different accounting bases and could be misread as directly comparable.",
+        "Specify whether January 29 is a nationwide opening or a release in selected Japanese theatres; \u201cacross Japan\u201d in the closing paragraph implies wider availability than the article substantiates."
+      ],
+      "embed_opportunities": [
+        "Embed Sony Pictures Japan\u2019s official Japanese promotional video or announcement post, which would let readers verify the rollout details and see the promo described in the article."
+      ]
+    }
+  },
+  {
+    "id": "03213270-3e30-4271-b4b0-304e0b2a9f2d",
+    "headline": "Watchdog Finds Queens Teacher Had Inappropriate Relationship With Teen Who Died ",
+    "slug": "queens-teacher-inappropriate-relationship-kumar-naraine-sci-report",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Verify the claim that Naraine died by suicide before stating it as fact in the headline and opening. The body gives the dates he went missing and was found, but does not identify a medical examiner\u2019s determination or another source for the cause of death; attribute the claim to a named source or use neutral wording.",
+        "Link to the September 2026 SCI report, if publicly available, and cite it directly for the findings. The article currently routes several key details through the New York Post and Jagran, making it difficult to distinguish the report\u2019s wording from the outlets\u2019 summaries.",
+        "Remove the duplicated lead: the opening paragraph repeats the next paragraph\u2019s central finding and chronology. Use one concise lead, then move into the documented evidence and timeline.",
+        "Clarify the employment status and limits of the recommended \u201cproblem code\u201d: say whether the NYC Department of Education adopted it, and attribute the claim about her current Long Island job and the code\u2019s reach to the Post. This distinction matters because the text currently moves from a recommendation to consequences as if they were settled. "
+      ],
+      "embed_opportunities": [
+        "If the SCI report or a direct SCI statement is publicly posted, embed or link to that primary document; it would let readers check the findings and the limits of the report for themselves."
+      ]
+    }
+  },
+  {
+    "id": "87a42c37-a10b-4a31-9674-8c49be0febb5",
+    "headline": "Avengers: Doomsday Leads Near-Record Christmas Weekend With Estimated $122 Milli",
+    "slug": "avengers-doomsday-122-million-second-weekend-jumanji-christmas-record",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated setup: the first paragraph and the next paragraph both say Doomsday leads with TheWrap\u2019s $122 million estimate and The Numbers\u2019 $124.7 million projection. Use the space to explain the estimate gap or add useful reporting instead.",
+        "Clarify the timing and basis of the numbers. The story says these are Saturday estimates, but also gives totals \u201cthrough Sunday\u201d; specify which figures are projected through Sunday and which are already reported, and keep the estimates clearly distinguished from actual grosses.",
+        "Tighten the Christmas Day record claim: the $25.8 million includes Christmas Eve previews, so explain that the record is for an opening day inclusive of previews, rather than implying $25.8 million was earned on Christmas Day alone.",
+        "Attribute and qualify the $900 million domestic finish and $2 billion global total prominently as projections, and identify whose forecast they are; these are consequential claims but currently appear as a broad TheWrap projection without its assumptions."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

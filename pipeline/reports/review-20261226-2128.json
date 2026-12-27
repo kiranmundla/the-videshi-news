@@ -1,0 +1,79 @@
+[
+  {
+    "id": "421a5b3f-5365-4e84-a355-5c90c64fc295",
+    "headline": "Doja Cat Surprise-Drops 'GIRLJUNK MIXTAPE' of Leaks and Unreleased Tracks",
+    "slug": "doja-cat-girljunk-mixtape-leaks-unreleased-tracks",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Verify availability directly on Doja Cat\u2019s official artist pages and name the platforms where the mixtape can be streamed; \u201cdigital streaming platforms\u201d is vague, and the article itself flags that the upload detail comes from only one outlet.",
+        "Tighten attribution around the track eras and leak history: identify which outlet supports each specific track-to-album-session claim, and avoid presenting those claims as settled fact unless independently confirmed.",
+        "Remove the repeated opening summary and the two unrelated photo captions, which interrupt the tracklist and listening sections. The article also repeats the \u201cvault\u201d and \u201cofficial home\u201d interpretation several times; one concise explanation would make the breaking-news facts easier to find."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "e2b0864b-3c80-41f3-bdfa-fa43545c2857",
+    "headline": "OCI Holders: Update New Passport Details by December 31 or Pay $25",
+    "slug": "oci-passport-update-late-fee-waiver-ends-december-31-2026",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the stray line \u201cDr Edmond Fernandes addressing Ministry of Home Affairs, Govt of India meeting.\u201d It appears unrelated to the OCI update and interrupts the article without explaining who he is or why the meeting matters.",
+        "Fix the closing sentence: \u201cIf they differ passport is more than three months old\u201d is missing punctuation or a word, and \u201ckeep the US$25\u201d appears to tell readers to retain the fee rather than proof of filing. State precisely what to keep, such as the portal submission confirmation.",
+        "Clarify whether the waiver deadline is based on the application being submitted or received by December 31. The article cites notices saying \u201creceived,\u201d but later says to file by the deadline; use one consistent, explicit instruction so readers know what qualifies.",
+        "Trim the repeated waiver explanation in the opening and the \u201cWhat changed\u201d section. Use the opening for the rule, amount and deadline, then reserve the later section for the eligibility dates and the no-refund detail."
+      ],
+      "embed_opportunities": [
+        "Embed the Embassy of India in Washington\u2019s official notice announcing the waiver, so readers can verify the December 31 deadline and which applications qualify."
+      ]
+    }
+  },
+  {
+    "id": "abaff653-c522-44df-8c72-4524b63e62e6",
+    "headline": "India Belated ITR Filing Deadline Is December 31, 2026: Fees Explained",
+    "slug": "india-belated-itr-deadline-december-31-2026",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct the final sentence: a revised return filed after December 31 does not, by itself, attract the Section 234F late-filing fee. Explain what fee or other consequence you mean, with an official source, or remove the claim.",
+        "Clarify the original due dates by taxpayer type. \u201cJuly 31, 2026, or August 31, 2026 for non-audit cases\u201d is ambiguous and may mislead readers about which date applied to them; identify the relevant categories and cite the department\u2019s notification for each date.",
+        "Because the article says the Income Tax Act, 2025 has come into force while explaining filing under the 1961 Act, link to the official transitional guidance and specify which law and provisions govern AY 2026-27 belated and updated returns. This is central context for readers deciding what to file after December 31.",
+        "Remove the repeated deadline explanation in the opening and the later \u201cexact deadline\u201d section, and use the space to distinguish clearly between the last date to submit a belated return and the need to verify it."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "98b46f77-58f8-4c61-916e-a769a3956f9e",
+    "headline": "King Recut After Legal Notice: Durga Puja Fight Deleted, Screenings Halted in Si",
+    "slug": "king-post-release-developments-revised-cut-durga-puja-scene-deleted-siliguri-screenings-halted",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated paragraph beginning \u201cThe makers have voluntarily removed\u2026\u201d; it duplicates the opening summary and interrupts the transition into the revised-cut details.",
+        "The article says eight portions were deleted but describes only six items or categories. List all eight separately from the CBFC endorsement, or say explicitly which items are grouped together, so readers can verify what changed.",
+        "Clarify the scope and sourcing of the Siliguri halt: distinguish the protesters\u2019 demand that the film not be screened from the reported suspension of screenings, and identify how many theatres or shows were affected if the IANS report specifies it.",
+        "Tighten the headline to make the voluntary recut and local nature of the screening halt explicit\u2014for example: \u201cKing\u2019s Makers Cut Durga Puja Fight; Siliguri Screenings Halted After Protest.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed Siddharth Anand\u2019s December 26 social-media post announcing the sequence\u2019s removal; it gives readers the filmmaker\u2019s direct statement alongside the reported account."
+      ]
+    }
+  }
+]

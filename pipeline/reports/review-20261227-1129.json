@@ -1,0 +1,101 @@
+[
+  {
+    "id": "6a06ab81-be2e-4195-901f-077a7499ffb8",
+    "headline": "Who Is Mahzarin Banaji? The Secunderabad-Born Harvard Psychologist Who Gave the ",
+    "slug": "who-is-mahzarin-banaji-secunderabad-harvard-implicit-bias-grawemeyer-award",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Strengthen the NRI relevance beyond Banaji\u2019s birthplace and education: add a short section on what her work means for Indian-origin readers, such as how implicit bias can affect hiring or promotion, and what readers can do when evaluating or challenging those decisions.",
+        "Add context on the Implicit Association Test\u2019s limits: explain that an individual score is not a diagnosis or a reliable standalone predictor of that person\u2019s behaviour, and briefly note the scientific debate around interpreting IAT results.",
+        "Revise \u201cGave the World the Term \u2018Implicit Bias\u2019\u201d to a more precise claim such as \u201cHelped Bring Implicit Bias Into the Mainstream.\u201d The article describes the 1995 paper as introducing \u201cimplicit social cognition,\u201d so the headline currently overstates what it establishes about the term\u2019s origin.",
+        "Make the award details immediately useful to readers by stating the exact April 2027 talk date and whether it is open to the public or livestreamed, once confirmed; the current article gives only the month and city."
+      ],
+      "embed_opportunities": [
+        "Embed the University of Louisville\u2019s official Grawemeyer announcement or a clip of Banaji discussing the award and her research, so readers can hear the announcement\u2019s AI connection directly."
+      ]
+    }
+  },
+  {
+    "id": "c1b1846b-e8fd-42f6-a6b4-27aca55b7e22",
+    "headline": "Anahat Singh, 18, Headlines a Year of Firsts for Indian Squash",
+    "slug": "anahat-singh-indian-squash-year-of-firsts-2026",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The 18-year-old won the World Junior title in 2026 and became the first Indian w\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Anahat Singh won the World Junior squash title on the Canadian side of Niagara F\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add the score and opponent for Anahat\u2019s World Junior final, and the score of her Asian Games final against Sivasangari Subramaniam. These details would make the two headline achievements more complete and verifiable.",
+        "Tighten the opening: the first paragraph and the next paragraph repeat the same \u201cyear of firsts\u201d summary. Use the opening for the key results, then move directly into the chronology.",
+        "Separate the Niagara Falls caption from the article text and label it as a photo caption; as written, it interrupts the section and reads like an unexplained sentence.",
+        "Make the headline more specific by naming at least one breakthrough, such as her World Junior title, rather than the broad phrase \u201ca Year of Firsts.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the official PSA player profile or ranking page showing Anahat\u2019s No. 16 ranking and upcoming event entries."
+      ]
+    }
+  },
+  {
+    "id": "2c8c49f3-8cca-4d9d-a245-0c889fe356ca",
+    "headline": "Air India Plans Five Weekly Mumbai-Tel Aviv Flights From April 2027",
+    "slug": "air-india-mumbai-tel-aviv-five-weekly-april-2027",
+    "category": "travel",
+    "structural_issues": [
+      "Inline caption names venue 'Vancouver International Airport' not supported by the image file name (Air_India_777.jpg\u2026) \u2014 verify the venue or reword",
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Air India plans five weekly Mumbai-Tel Aviv flights from April 2027, restoring d\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated \u201cAnnounced, not yet operating\u201d paragraphs and combine the booking caveat with \u201cBefore planning your trip\u201d; the same information currently appears several times.",
+        "Keep the route\u2019s status consistent: the headline says Air India \u201cplans\u201d the flights, but the body also says it \u201cwill launch\u201d them. Use \u201cplans\u201d or \u201chas announced plans\u201d throughout and clearly attribute the April 2027 target to the airline.",
+        "Strengthen the sourcing trail for the central announcement. The article relies on ANI and Live From A Lounge\u2019s account of the announcement; link to Air India\u2019s own announcement or release, and distinguish airline-confirmed details from the trade outlet\u2019s reporting.",
+        "Clarify the scope of the \u201c14 new international destinations\u201d claim by stating whether Tel Aviv is included and, if the announced list is available, naming the destinations relevant to this first phase."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "31aea4fc-48a7-4b65-8c1c-d25e1bbe5028",
+    "headline": "Modi: India's Economy Grew Nearly 8 Per Cent in 2026",
+    "slug": "modi-mann-ki-baat-141-economy-nearly-8-percent-2026",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Clarify what \u201cnearly 8 per cent in 2026\u201d measures and whether it is an estimate or a finalized annual figure; attribute the number to its underlying official data or forecast, not only to Modi\u2019s remarks and secondary reports.",
+        "Resolve the agriculture-period ambiguity: \u201cthis decade\u201d is incomplete in December 2026, while \u201cthe first decade since Independence\u201d suggests a different period. Give the exact years and identify the source and measure behind the 4.5 per cent figure.",
+        "Name and link the World Bank report behind the claim that nearly 50 crore people emerged from poverty, including its publication date, poverty definition and period measured. The article currently gives readers no way to assess what that figure represents.",
+        "Remove the repeated opening: the first paragraph and the next paragraph both summarize the address. Use one concise lead, then move directly to the claims and their sourcing; also fix the broken spacing around the YourStory and Economic Times references."
+      ],
+      "embed_opportunities": [
+        "Embed the official video or transcript of the 141st Mann Ki Baat episode, so readers can check the quoted remarks and hear the claims in their original context."
+      ]
+    }
+  },
+  {
+    "id": "e48353c6-d986-4346-85c0-e19bb79f7f88",
+    "headline": "Alias Rukmini \u2013 Nithiin Trailer Out",
+    "slug": "alias-rukmini-nithiin-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated trailer-release details and the promotional line \u201cHe didn\u2019t just write stories, he rewrote his fate.\u201d",
+        "Verify the film title and cast details against Netflix India\u2019s official listing; the supplied copy has inconsistent-looking names and initials."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

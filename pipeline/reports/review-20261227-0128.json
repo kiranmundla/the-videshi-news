@@ -1,0 +1,63 @@
+[
+  {
+    "id": "7727a27f-ce3d-4a6f-89cb-0a2951fa3c51",
+    "headline": "Indian American Teen Tells WSJ ChatGPT Is Making Student Essays 'Soulless'",
+    "slug": "ruhan-gupta-wsj-chatgpt-soulless-student-essays",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph and the next paragraph both summarize Gupta\u2019s age, background and central argument. Keep one concise lede, then move directly into the classroom example.",
+        "Make the research claims easier to verify. Give the dates and links or full study titles for the Pew, MIT Media Lab and Georgetown research, and clarify what each measured\u2014especially that the 83%/11% finding concerns participants\u2019 ability to recall their writing, not proof that AI makes all student essays less personal.",
+        "Separate Gupta\u2019s personal observations from independently established facts. The school AI ban and the shift in classmates\u2019 writing are based on his account; attribute them explicitly to him and, if available, seek confirmation from Westwood or the district before presenting them as broader school conditions.",
+        "Tighten the headline to identify this as an opinion essay rather than an interview: for example, \u201cWestwood High Senior Argues ChatGPT Is Making Student Essays \u2018Soulless\u2019.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed or link to the original Wall Street Journal essay, \u201cI Miss Freshman English, Before ChatGPT,\u201d so readers can check Gupta\u2019s argument and quotations in context."
+      ]
+    }
+  },
+  {
+    "id": "c07a653e-7926-485a-99c4-cc3793d8b463",
+    "headline": "RJD Leader Backs Akhilesh Yadav for Prime Minister, Stirring INDIA Bloc Debate",
+    "slug": "rjd-backs-akhilesh-yadav-prime-minister-india-bloc",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'RJD Bihar president Mangani Lal Mandal said on December 25, 2026 that Yadav has \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening material: the account of Mandal\u2019s remarks and Tejashwi Yadav\u2019s earlier position appears more than once, obscuring the timeline.",
+        "Correct \u201cAkhilesh Yadav, youngest Chief Minister of Lucknow.\u201d Lucknow is a city, not a state; if the intended claim is that he was Uttar Pradesh\u2019s youngest chief minister, verify and rewrite it or remove the stray line.",
+        "Identify the delimitation-related legislation, when the vote occurred, and which opposition MPs supported it. The current reference is too vague for readers to assess the dispute that supposedly prompted Mandal\u2019s remarks.",
+        "Tighten the attribution for the central claims. The article cites Daily Kiran and The Times of India generally, but does not show which report supports the quoted statement or the claims about Tejashwi\u2019s 2025 remarks and the bloc\u2019s lack of a formal decision. Link or attribute each claim to its specific source. "
+      ],
+      "embed_opportunities": [
+        "If available, embed the original video or social post in which Mangani Lal Mandal made the December 25 remarks; it would let readers verify the wording and context directly."
+      ]
+    }
+  },
+  {
+    "id": "a90b77aa-829f-4a2d-9844-47f46935281e",
+    "headline": "Avalanches and a Falling Boulder Kill Nine in Jammu, Kashmir and Ladakh Snow",
+    "slug": "avalanches-boulder-kill-nine-jammu-kashmir-ladakh-snow",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Revise the headline for clarity: \u201cAvalanches and Boulder Strike Kill Nine Across Jammu and Kashmir, Ladakh\u201d avoids the confusing phrase \u201cin Jammu, Kashmir and Ladakh Snow.\u201d",
+        "Add a clear publication/update time and distinguish Saturday\u2019s confirmed disruptions from Sunday\u2019s plans. The airport\u2019s Sunday-morning review and the special trains are time-sensitive, so readers need to know when those details were last checked.",
+        "Make the source trail more precise. The closing list names outlets but not links or which report supports key claims; link the reports and attribute the flight cancellations, train schedules and casualty figures to the relevant officials or agencies in the text.",
+        "Clarify the casualty accounting: state explicitly that the nine confirmed deaths comprise three in Gurez, four near Banihal and two near Minamarg, and keep the missing girl separate from the confirmed toll."
+      ],
+      "embed_opportunities": [
+        "Embed Northern Railway\u2019s official announcement of the two Sunday Srinagar\u2013Katra special trains, so readers can verify departure times and check for schedule changes."
+      ]
+    }
+  }
+]

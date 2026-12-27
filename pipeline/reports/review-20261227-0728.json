@@ -1,0 +1,83 @@
+[
+  {
+    "id": "28f4c5ea-9215-425a-8c43-433ecf9a254f",
+    "headline": "EB-5 Minimum Rises to $1.25 Million on January 1; New Citizenship Form Follows J",
+    "slug": "eb5-minimum-january-1-new-uscis-form-editions-january-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Recheck the targeted-employment-area/infrastructure figure. The article says the adjustment is 19.5242% and rounded down to the nearest $50,000, but $800,000 increased by 19.5242% is about $956,194, which would round down to $950,000\u2014not $937,500. Cite the Federal Register notice and explain the calculation or correct the amount.",
+        "Link the key claims directly to the forthcoming Federal Register notice and the relevant USCIS form-update pages. The notice is described as scheduled for publication on December 28, while the article is dated before that publication; distinguish what has been announced from what is not yet formally published.",
+        "Clarify the filing-deadline mechanics for readers deciding between the old and new EB-5 minimums. Specify what USCIS treats as the filing date and whether a petition must be received and accepted by December 31, rather than merely sent by then.",
+        "Make the headline identify the main audience and the form change more precisely\u2014for example, distinguish the EB-5 investment increase from the N-400 social-media-handle requirement instead of calling it only a \u201cNew Citizenship Form.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the official USCIS announcement or Federal Register notice for the EB-5 adjustment, once published, alongside the investment figures."
+      ]
+    }
+  },
+  {
+    "id": "a7ee2c6d-c641-4834-bf89-1b4b428ea4a9",
+    "headline": "SVC63 Teaser: Salman Khan's Fierce New Avatar Arrives on His 61st Birthday",
+    "slug": "salman-khan-svc63-teaser-birthday-title-glimpse",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct the UK time: 1:35 p.m. IST is 8:05 a.m. GMT, not 8:35 a.m. The North American conversions given are correct for EST and PST.",
+        "Remove the duplicated opening: the first paragraph and the next paragraph repeat the birthday, teaser time and expected release-date announcement.",
+        "Clarify whether the 1:35 p.m. reveal is scheduled or has already happened, and update the story accordingly. The headline says the teaser \u201carrives,\u201d while the body is written before its release.",
+        "Make the headline more precise by identifying SVC63 as a working title and distinguishing the \u201ctitle glimpse\u201d from a confirmed film title; the body says the title remains unconfirmed."
+      ],
+      "embed_opportunities": [
+        "Add the makers\u2019 official teaser/title-glimpse post or video once it is published, rather than embedding a third-party report."
+      ]
+    }
+  },
+  {
+    "id": "5588094b-ea2e-491f-a0f3-a5a1d57d8d65",
+    "headline": "AI-Driven Hackers Breached More Than 50 Chinese Payment Firms, Caixin Reports",
+    "slug": "ai-hackers-breach-50-chinese-payment-firms-caixin",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the later paragraph beginning \u201cHackers using artificial intelligence\u2026\u201d restate the same claim, and the latter also has a stray space before its period.",
+        "Clarify the timeline with the year and publication date. The story gives Thursday, December 24, and a Friday warning but does not state the year; it also says another attack was expected over the weekend without updating whether one occurred.",
+        "Keep the AI characterization tightly attributed. The article describes the attackers as AI-driven, but the account of how they breached systems does not explain what evidence links AI to these specific attacks; distinguish that claim from the reported use of AI in the wider trend.",
+        "Identify the regulator that issued Friday\u2019s warning and link to the notice, if it is publicly available. If the warning is only described by a Caixin source, say so explicitly and clarify whether authorities have named any affected firms."
+      ],
+      "embed_opportunities": [
+        "Embed the relevant Chinese financial regulator\u2019s warning or official cybersecurity notice, if publicly available; it would let readers verify the timing and guidance directly."
+      ]
+    }
+  },
+  {
+    "id": "37e82198-d727-454d-baf5-1149fd41849a",
+    "headline": "AI Agents Wrote Most of the New Windows 11 Photos Gallery, Microsoft Says",
+    "slug": "microsoft-ai-agents-built-windows-11-photos-gallery",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Narrow the headline to match the reporting: Microsoft says AI agents wrote most of the Gallery\u2019s *front end*, while the existing data platform remained. As written, \u201cMost of the New Windows 11 Photos Gallery\u201d can imply the whole app was agent-written.",
+        "Specify the year and, if available, the Windows 11 release or app version associated with the November 16 rollout. \u201cAlready the Photos app on updated PCs\u201d is useful, but readers cannot tell whether the feature has reached their device or how to check.",
+        "Cut or substantially compress the opening repetition: the first paragraph and the next section restate the December 22 disclosure, the Gallery\u2019s sources and the November 16 rollout. Use the saved space to distinguish what Microsoft directly disclosed from what the article infers about availability."
+      ],
+      "embed_opportunities": [
+        "Embed Jeff Teper\u2019s December 23 X post mentioned in the article, so readers can see the separate claim about adoption of the same development model across OneDrive and SharePoint."
+      ]
+    }
+  }
+]
