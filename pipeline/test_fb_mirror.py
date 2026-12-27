@@ -165,6 +165,48 @@ sel = FM.select_entries(
 check("duplicate staged entries collapse to one post",
       [e["slug"] for e in sel] == ["dup-story", "other-story"])
 
+# --- shared-queue source (fb-autopost moved to social-publish-queue.json;
+# the mirror must consume its facebook entries too — added 2026-12-27) ---
+def qentry(slug, hours_ago, channel="facebook"):
+    e = entry(slug, hours_ago)
+    e["channel"] = channel
+    return e
+
+
+merged = FM.merge_sources(
+    [entry("parked-one", 1)],
+    [qentry("queue-fb", 1), qentry("queue-threads", 1, channel="threads"),
+     qentry("queue-ig", 1, channel="instagram")])
+check("merge keeps parked entries, tagged parked",
+      [(e["slug"], e["_origin"]) for e in merged if e["slug"] == "parked-one"]
+      == [("parked-one", "parked")])
+check("merge keeps queue facebook entries, tagged queue",
+      [(e["slug"], e["_origin"]) for e in merged if e["slug"] == "queue-fb"]
+      == [("queue-fb", "queue")])
+check("merge drops non-facebook queue entries",
+      {e["slug"] for e in merged} == {"parked-one", "queue-fb"})
+
+sel = FM.select_entries(
+    FM.merge_sources([entry("both-files", 5)], [qentry("both-files", 1)]),
+    {"both-files": "news"}, set(), NOW)
+check("slug staged in both sources collapses to one post",
+      len(sel) == 1 and sel[0]["slug"] == "both-files")
+
+sel = FM.select_entries(
+    FM.merge_sources([], [qentry("queue-only", 2)]),
+    {"queue-only": "sports"}, set(), NOW)
+check("queue-sourced entry is selected and keeps its origin tag",
+      len(sel) == 1 and sel[0].get("_origin") == "queue")
+
+# --- without_slug (post-verification removal from both sources) -------------
+pool = [qentry("gone", 1), qentry("gone", 2, channel="threads"),
+        qentry("stays", 1)]
+check("without_slug with channel removes only that channel's entries",
+      [e["slug"] for e in FM.without_slug(pool, "gone", channel="facebook")]
+      == ["gone", "stays"])
+check("without_slug without channel removes the slug everywhere",
+      [e["slug"] for e in FM.without_slug(pool, "gone")] == ["stays"])
+
 print(f"\n{TOTAL[0] - len(FAILURES)}/{TOTAL[0]} checks passed")
 if FAILURES:
     print("FAILURES:", FAILURES)

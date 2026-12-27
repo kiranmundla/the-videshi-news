@@ -6,11 +6,17 @@ channels — Facebook, Threads, Instagram).
 
 The Facebook Page's 403 gate lifted on 2026-12-26 and Page posting via
 facebook-cli works again. This job mirrors FRESH staged Facebook posts
-(the fb-autopost staging file) to the Page — ALL eligible entries,
-no daily or per-category cap:
+to the Page — ALL eligible entries, no daily or per-category cap:
 
-  source   pipeline/.state/social-fb-posts-staged-1107.json
-           (dict with an "entries" list — the parked staging file)
+  sources  pipeline/.state/social-publish-queue.json — the shared
+           queue fb-autopost.py stages into today (channel="facebook"
+           entries only), AND
+           pipeline/.state/social-fb-posts-staged-1107.json
+           (dict with an "entries" list — the parked staging file).
+           The two pools merge into one candidate set (fixed
+           2026-12-27: fb-autopost had moved to the shared queue and
+           the mirror never saw its picks). A verified post removes
+           the slug from BOTH files so it can never mirror twice.
   scope    entries staged within the last 48 hours ONLY. The older
            backlog (~380 stale Nov/Dec posts) stays parked, untouched:
            its news value has expired and flooding the Page with it
@@ -52,6 +58,7 @@ from datetime import datetime, timedelta, timezone
 PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATE_DIR = os.path.join(PIPELINE_DIR, ".state")
 PARKED_FILE = os.path.join(STATE_DIR, "social-fb-posts-staged-1107.json")
+QUEUE_FILE = os.path.join(STATE_DIR, "social-publish-queue.json")
 LOG_FILE = os.path.join(STATE_DIR, "fb-mirror-log.json")
 SKIP_LIST_FILE = os.path.join(STATE_DIR, "social-skip-list.json")
 ENV_FILE = os.path.expanduser("~/workspace/.env.supabase")
@@ -124,6 +131,38 @@ def trim_text(text, limit=MAX_TEXT):
     return out[:limit]
 
 
+def merge_sources(parked_entries, queue_entries):
+    """Combine the two staging sources into one candidate pool.
+
+    Parked-file entries are facebook by construction (the file
+    predates the shared queue) and are tagged _origin="parked".
+    Shared-queue entries are kept only when channel == "facebook"
+    and tagged _origin="queue". Selection (select_entries) dedupes
+    by slug across the merged pool, so an article staged into both
+    files still yields exactly one post.
+    """
+    merged = []
+    for e in parked_entries:
+        e = dict(e)
+        e["_origin"] = "parked"
+        merged.append(e)
+    for e in queue_entries:
+        if e.get("channel") != "facebook":
+            continue
+        e = dict(e)
+        e["_origin"] = "queue"
+        merged.append(e)
+    return merged
+
+
+def without_slug(entries, slug, channel=None):
+    """Entries minus every entry for slug (optionally one channel)."""
+    return [e for e in entries
+            if not (e.get("slug") == slug
+                    and (channel is None
+                         or e.get("channel") == channel))]
+
+
 def load_skip_slugs(path=SKIP_LIST_FILE):
     """Permanent social skip-list slugs (same file threads_auto reads)."""
     data = load_json(path, {})
@@ -189,6 +228,26 @@ def save_json(path, data):
     with open(tmp, "w") as f:
         json.dump(data, f, indent=1)
     os.replace(tmp, path)
+
+
+def remove_from_queue(slug):
+    """Remove this run's facebook entries for slug from the shared
+    queue, under the queue's own flock with a fresh read-modify-write
+    (entries other producers appended mid-run are never clobbered).
+    Falls back to a plain file rewrite if social_queue is
+    unavailable."""
+    try:
+        import social_queue
+        with social_queue.locked_queue() as entries:
+            entries[:] = without_slug(entries, slug,
+                                      channel="facebook")
+        return
+    except Exception:
+        pass
+    queue = load_json(QUEUE_FILE, {"entries": []})
+    queue["entries"] = without_slug(queue.get("entries", []), slug,
+                                    channel="facebook")
+    save_json(QUEUE_FILE, queue)
 
 
 def load_supabase_env():
@@ -282,7 +341,9 @@ def main(argv=None):
 
     now = datetime.now(timezone.utc)
     parked = load_json(PARKED_FILE, {"entries": []})
-    entries = parked.get("entries", [])
+    queue = load_json(QUEUE_FILE, {"entries": []})
+    entries = merge_sources(parked.get("entries", []),
+                            queue.get("entries", []))
 
     try:
         from flag_quarantine import flagged_slugs
@@ -317,6 +378,7 @@ def main(argv=None):
         print(f"DRY RUN: {len(selected)} selected")
         for e in selected:
             print(f"  {e['slug']} [{e.get('_category')}] "
+                  f"({e.get('_origin', '?')}) "
                   f"text={len(trim_text(e.get('text', '')))} chars "
                   f"image={'yes' if e.get('image_url') else 'no'}")
         return 0
@@ -382,12 +444,15 @@ def main(argv=None):
                   f"on the Page; entry left parked")
             return 1
 
-        # Verified — only now does the entry leave the parked file.
-        parked["entries"] = [e for e in parked["entries"]
-                             if e.get("slug") != slug]
+        # Verified — only now does the entry leave the staging
+        # files. The slug is dropped from BOTH sources (it may sit
+        # in both) so it can never be mirrored twice.
+        parked["entries"] = without_slug(parked["entries"], slug)
         save_json(PARKED_FILE, parked)
+        remove_from_queue(slug)
         append_log({"ts": now.isoformat(), "slug": slug,
                     "category": entry.get("_category"),
+                    "source": entry.get("_origin"),
                     "status": "posted", "post_id": post_id,
                     "post_url": post_url})
         print(f"POSTED {slug} {post_url}")
