@@ -708,6 +708,12 @@ export default function IndexV2() {
           userCity={userLocation?.city}
         />
 
+        {/* Diaspora Briefs (replaced Visual Stories, 2026-12-27;
+            moved above Daily Wisdom at Kiran's request, 2026-12-27) */}
+<LazyMount>
+        <DiasporaBriefs />
+        </LazyMount>
+
         {/* Daily Wisdom — picture-framed spiritual quote */}
 <LazyMount>
         <DailyWisdomCard />
@@ -731,11 +737,6 @@ export default function IndexV2() {
         {/* Who's X — weekly spotlight */}
 <LazyMount>
         <WhosXSpotlight />
-        </LazyMount>
-
-        {/* Diaspora Briefs (replaced Visual Stories, 2026-12-27) */}
-<LazyMount>
-        <DiasporaBriefs />
         </LazyMount>
 
         {/* 7. Immigration Strip */}
