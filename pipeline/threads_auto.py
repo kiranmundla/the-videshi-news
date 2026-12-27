@@ -33,15 +33,27 @@ flush (social-publish-flush.py), under these rules:
 
 Mechanics: the queue is partitioned under the queue lock, the flush
 runs against ONLY the eligible Threads set, then the set-aside
-entries are merged back. If the flush stops on a failure, that entry
-and everything after it stay queued for the next run, and the stop
-is logged. The queue file is never edited while a flush process is
-running (checked up front — a running flush aborts this run).
+entries are merged back. The queue file is never edited while a
+flush process is running (checked up front — a running flush
+aborts this run).
+
+Flush stops: a threads-cli publish can fail its confirmation step
+AFTER the post has actually landed (2026-12-27: the Ruhan Gupta
+post went live while the flush reported failure and halted). A
+flush stop therefore means "attempted, outcome unconfirmed", not
+"failed, retry later". When the flush halts at an entry, this
+script parks that entry as unverified (never re-posted blind) and
+RESUMES the flush with the remaining eligible entries, so one
+unconfirmed publish no longer blocks the whole run. Every flush
+invocation's exit status and raw stdout/stderr are written to the
+run log, so a stop always records the actual error text. Only a
+stop whose entry cannot be identified halts the run for real.
 
 Run log: pipeline/.state/threads-auto-log.json (JSON list).
 Stdout prints one "POSTED <slug> <permalink-or-post-id>" line per
-published post (plus a "STOPPED <slug>" line on a halted flush) so
-the cron worker can report links; a quiet run prints only a summary.
+published post and one "PARKED <slug> ..." line per entry parked
+mid-run, so the cron worker can report links; a quiet run prints
+only a summary.
 
 CLI:
   python3 -u threads_auto.py [--dry-run]
@@ -164,6 +176,63 @@ def parse_flush_output(stdout, eligible):
             headline = line.split("[threads/article_post]", 1)[1].strip()
             stopped = by_headline.get(headline)
     return posted, stopped
+
+
+def flush_attempt_record(returncode, stdout, stderr, batch):
+    """Log record for one flush invocation: exit status plus the
+    RAW stdout/stderr. The flush's own output is the only evidence
+    when a publish's outcome is unclear, so it is captured in full
+    — a stop must always leave the actual error text in the log."""
+    return {"action": "flush_run",
+            "returncode": returncode,
+            "batch_slugs": [e.get("slug") for e in batch],
+            "stdout": stdout,
+            "stderr": stderr}
+
+
+def error_excerpt(stdout, stderr, limit=2000):
+    """Tail of a flush run's combined output — where the publish
+    error behind a stop lives."""
+    text = (stdout or "") + (stderr or "")
+    return text[-limit:] if len(text) > limit else text
+
+
+def after_stop(batch, posted_slugs, stopped_slug):
+    """Split a halted flush batch into (park_entry, remaining).
+
+    The stopped entry was attempted and its outcome is unconfirmed:
+    it is parked as unverified, never re-posted blind. Entries the
+    flush already posted are done; the rest were never attempted
+    and stay eligible for a resumed flush. When the stopped entry
+    cannot be identified, park_entry is None and remaining is
+    empty — the caller must halt rather than guess which entry
+    was attempted.
+    """
+    park_entry, remaining = None, []
+    for e in batch:
+        if e.get("slug") in posted_slugs:
+            continue
+        if stopped_slug is not None and e.get("slug") == stopped_slug:
+            park_entry = e
+            continue
+        remaining.append(e)
+    if park_entry is None:
+        remaining = []
+    return park_entry, remaining
+
+
+def build_summary(posted, parked_unverified, skipped, dropped,
+                  verified_done):
+    """End-of-run accounting: what went out, what was parked
+    unverified, and what was skipped (with reasons)."""
+    return {
+        "posted": [slug for slug, _rid in posted],
+        "parked_unverified": [e.get("slug") for e in parked_unverified],
+        "skipped": [{"slug": e.get("slug"), "reason": reason}
+                    for e, reason in skipped],
+        "dropped_skip_list": [e.get("slug") for e in dropped],
+        "verified_done": [e.get("slug") for e in verified_done],
+    }
 
 
 # ------------------------------------------------------------------- helpers
@@ -378,27 +447,78 @@ def main(argv=None):
                       if e.get("id") not in snapshot_ids]
         entries[:] = list(parts["eligible"])
 
-    posted, stopped_slug = [], None
-    if parts["eligible"]:
-        r = subprocess.run(
-            [sys.executable, "-u", "social-publish-flush.py"],
-            cwd=PIPELINE_DIR, env=load_env(),
-            capture_output=True, text=True, timeout=1800)
-        posted, stopped_slug = parse_flush_output(r.stdout,
-                                                  parts["eligible"])
-        if r.returncode != 0 and stopped_slug is None:
-            print("threads-auto: flush exited "
-                  f"{r.returncode} without a STOPPED line; "
-                  "tail of its output follows")
-            print("\n".join((r.stdout + r.stderr).splitlines()[-10:]))
-        for slug, rid in posted:
+    # Flush loop. A halt at an identifiable entry parks that entry
+    # as attempted-but-unverified (it may already be live — never
+    # re-post blind) and the flush RESUMES with the entries after
+    # it. Only an unidentifiable stop halts the run.
+    posted, parked_mid_run, halted = [], [], None
+    remaining = list(parts["eligible"])
+    while remaining:
+        if parked_mid_run:
+            # Re-partition to the unattempted remainder; sweep any
+            # entries staged mid-run into the set-aside.
+            with social_queue.locked_queue() as entries:
+                set_aside += [e for e in entries
+                              if e.get("id") not in snapshot_ids]
+                entries[:] = list(remaining)
+        batch = list(remaining)
+        try:
+            r = subprocess.run(
+                [sys.executable, "-u", "social-publish-flush.py"],
+                cwd=PIPELINE_DIR, env=load_env(),
+                capture_output=True, text=True, timeout=1800)
+            rc, out, err = r.returncode, r.stdout, r.stderr
+        except subprocess.TimeoutExpired as exc:
+            rc = None
+            out = (exc.stdout or b"").decode("utf-8", "replace") \
+                if isinstance(exc.stdout, bytes) else (exc.stdout or "")
+            err = (exc.stderr or b"").decode("utf-8", "replace") \
+                if isinstance(exc.stderr, bytes) else (exc.stderr or "")
+            err += "\nthreads-auto: flush timed out after 1800s"
+        append_log({"ts": now_iso(),
+                    **flush_attempt_record(rc, out, err, batch)})
+        batch_posted, stopped_slug = parse_flush_output(out, batch)
+        posted.extend(batch_posted)
+        for slug, rid in batch_posted:
             append_log({"ts": now_iso(), "action": "posted",
                         "slug": slug, "result": rid})
-        if stopped_slug:
-            append_log({"ts": now_iso(), "action": "flush_stopped",
-                        "slug": stopped_slug,
-                        "detail": "entry and everything after it stay "
-                                  "queued for the next run"})
+        if stopped_slug is None:
+            if rc != 0:
+                rc_label = rc if rc is not None else "(timeout)"
+                halted = (f"flush exited {rc_label} without a "
+                          "STOPPED line; full output is in the "
+                          "flush_run log record")
+                print(f"threads-auto: {halted}; tail of its "
+                      "output follows")
+                print("\n".join((out + err).splitlines()[-10:]))
+            remaining = []
+            break
+        park_entry, rest = after_stop(
+            batch, {slug for slug, _rid in batch_posted}, stopped_slug)
+        if park_entry is None:
+            halted = (f"flush stopped at an entry that could not "
+                      f"be identified ({stopped_slug!r}); full "
+                      "output is in the flush_run log record")
+            remaining = []
+            break
+        excerpt = error_excerpt(out, err)
+        append_log({"ts": now_iso(), "action": "flush_stopped",
+                    "slug": stopped_slug,
+                    "detail": "publish attempted, outcome "
+                              "unconfirmed; entry parked as "
+                              "unverified and the flush resumed "
+                              "with the remaining entries",
+                    "error": excerpt})
+        rec = dict(park_entry)
+        rec["unverified"] = True
+        rec["unverified_note"] = (
+            "Publish attempted by the threads_auto flush; no "
+            "confirmation returned, so the post may already be "
+            "live. Parked — never re-post blind. Flush output "
+            f"tail: {error_excerpt(out, err, 800)}")
+        park_entries([rec], "publish_unconfirmed")
+        parked_mid_run.append(park_entry)
+        remaining = rest
 
     # Merge the set-aside entries back (flush leftovers + anything
     # staged during the flush are already in the file — never
@@ -411,14 +531,27 @@ def main(argv=None):
                 present.add(social_queue.entry_key(e))
         entries.sort(key=created_ts)
 
+    skipped = [(e, skip_reason(e, flagged)) for e in parts["keep"]
+               if e.get("channel") == "threads"]
+    parked_all = list(to_park) + parked_mid_run
+    summary = build_summary(posted, parked_all, skipped,
+                            parts["dropped"], verified_done)
+    append_log({"ts": now_iso(), "action": "run_summary", **summary})
+
     for slug, rid in posted:
         link = resolve_permalink(rid) or rid
         print(f"POSTED {slug} {link}")
-    if stopped_slug:
-        print(f"STOPPED {stopped_slug}")
-    print(f"threads-auto: done ({len(posted)} posted, "
-          f"{len(parts['dropped'])} dropped, {len(to_park)} parked, "
-          f"{len(verified_done)} verified-done)")
+    for e in parked_mid_run:
+        print(f"PARKED {e.get('slug')} (publish attempted, outcome "
+              "unconfirmed — parked as unverified, NOT re-posted; "
+              "the run continued)")
+    if halted:
+        print(f"HALTED {halted}")
+    print(f"threads-auto: done — posted {len(posted)}, "
+          f"parked-unverified {len(parked_all)}, "
+          f"skipped {len(skipped)}, "
+          f"dropped {len(parts['dropped'])}, "
+          f"verified-done {len(verified_done)}")
     return 0
 
 

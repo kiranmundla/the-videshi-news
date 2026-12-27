@@ -128,6 +128,56 @@ posted, stopped = TA.parse_flush_output(
 check("already-published line counts as done",
       posted == [("clean-3", "already-published")] and stopped is None)
 
+# --- continue-on-unverified: splitting a halted batch -------------------------
+batch = [entry("first"), entry("stuck"), entry("later-1"),
+         entry("later-2")]
+park, rest = TA.after_stop(batch, {"first"}, "stuck")
+check("halted entry is the one parked",
+      park is not None and park["slug"] == "stuck")
+check("entries after the halt stay eligible for a resumed flush",
+      [e["slug"] for e in rest] == ["later-1", "later-2"])
+park, rest = TA.after_stop(batch, {"first", "stuck"}, "later-2")
+check("halt at a later entry parks it, earlier unattempted remain",
+      park is not None and park["slug"] == "later-2"
+      and [e["slug"] for e in rest] == ["later-1"])
+park, rest = TA.after_stop(batch, set(), None)
+check("unidentifiable stop parks nothing and resumes nothing",
+      park is None and rest == [])
+park, rest = TA.after_stop(batch, set(), "not-in-batch")
+check("stop slug outside the batch is unidentifiable",
+      park is None and rest == [])
+
+# --- flush attempt capture ------------------------------------------------------
+rec = TA.flush_attempt_record(1, "flush stdout", "flush stderr", batch)
+check("flush attempt record keeps exit status and raw output",
+      rec["action"] == "flush_run" and rec["returncode"] == 1
+      and rec["stdout"] == "flush stdout"
+      and rec["stderr"] == "flush stderr"
+      and rec["batch_slugs"] == ["first", "stuck", "later-1",
+                                 "later-2"])
+check("error excerpt keeps the tail where the error lives",
+      TA.error_excerpt("x" * 3000 + "REAL ERROR", "", limit=100)
+      .endswith("REAL ERROR"))
+check("short output is excerpted whole",
+      TA.error_excerpt("out", "err") == "outerr")
+
+# --- run summary ------------------------------------------------------------------
+summary = TA.build_summary(
+    [("first", "1812")],
+    [entry("stuck")],
+    [(entry("held-one", held=True), "held"),
+     (entry("flagged-one"), "flag_quarantined")],
+    [entry("skip-me")],
+    [entry("unver-one")])
+check("summary separates posted / parked / skipped / dropped / done",
+      summary["posted"] == ["first"]
+      and summary["parked_unverified"] == ["stuck"]
+      and summary["skipped"] == [
+          {"slug": "held-one", "reason": "held"},
+          {"slug": "flagged-one", "reason": "flag_quarantined"}]
+      and summary["dropped_skip_list"] == ["skip-me"]
+      and summary["verified_done"] == ["unver-one"])
+
 print(f"\n{TOTAL[0] - len(FAILURES)}/{TOTAL[0]} checks passed")
 if FAILURES:
     print("FAILURES:", FAILURES)
