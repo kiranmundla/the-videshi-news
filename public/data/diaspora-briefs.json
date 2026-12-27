@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-27T17:53:41.113633+00:00",
+  "generated_at": "2026-12-27T18:48:27.723310+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Smoke and gold",
+      "title": "Bhansali's Love & War trailer lands Jan. 21, 2027",
+      "brief": "Bhansali Productions marked Christmas Day with first-look stills of Ranbir Kapoor and Alia Bhatt lighting each other's cigarettes. Vicky Kaushal completes the headline cast of Sanjay Leela Bhansali's…",
+      "rows": [],
+      "url": "https://www.instagram.com/p/DhXJGuUCMs-/",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531.jpg"
+    },
+    {
+      "kind": "feed",
+      "kicker": "Sweep, but sweating",
+      "title": "Sooryavanshi and Iyer star as India complete 3-0 sweep",
+      "brief": "Vaibhav Sooryavanshi set the tone in Pune on Sunday with 66 off 25 balls. Sri Lanka still chased hard before being bowled out for 242, 17 runs short.",
+      "rows": [
+        [
+          "Shreyas Iyer",
+          "51 off 26"
+        ],
+        [
+          "Tilak Varma",
+          "54 off 31"
+        ]
+      ],
+      "url": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep",
+      "days_left": null,
+      "category": "sports",
+      "image_url": "/data/briefs-media/95fa3e1c-060f-4a2c-bb79-6f5d6c6449ce.jpg"
+    },
+    {
+      "kind": "feed",
+      "kicker": "Everything unsaid",
+      "title": "Father trailer lands with Darling Krishna and Prakash Raj",
+      "brief": "The official Kannada trailer arrived Sunday, five days before Father opens in cinemas on January 1, 2027. Hindi, Telugu and Malayalam versions landed alongside it, a family drama clearly aiming past…",
+      "rows": [],
+      "url": "https://popculturepit.com/father-trailer-darling-krishna-prakash-raj-january-1/",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec.jpg"
+    },
     {
       "kind": "feed",
       "kicker": "Three quiet days",
@@ -108,39 +150,6 @@
       "days_left": null,
       "category": "entertainment",
       "image_url": "/data/briefs-media/0c957ec4-06a5-4c8f-8cf6-887efea0672e.jpg"
-    },
-    {
-      "kind": "feed",
-      "kicker": "A year in four figures",
-      "title": "Shafali Verma first woman past 1,000 T20I runs in a year",
-      "brief": "Verma finished unbeaten on 61 off 45 balls against South Africa in Benoni on Saturday. That took her 2026 tally to 1,052 runs, well clear of the next-highest total of 829.",
-      "rows": [],
-      "url": "https://www.icc-cricket.com/news/india-batter-creates-history-with-outstanding-2026-t20i-haul",
-      "days_left": null,
-      "category": "sports",
-      "image_url": "/data/briefs-media/541af0e1-9f60-455e-8e09-86053748971c.jpg"
-    },
-    {
-      "kind": "feed",
-      "kicker": "Kites over Redmond",
-      "title": "First 400 guests free at Redmond Makar Sankranti on Jan. 16",
-      "brief": "Beats of Washington brings its harvest-season celebration to Redmond Middle School on Saturday, January 16, 2027, from 5:00 to 8:30 p.m. The first 400 guests get in free with registration and a…",
-      "rows": [],
-      "url": "https://www.zeffy.com/en-US/ticketing/makar-sankrant--2027",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/bc0f08ac-701c-4dd1-afb8-aa8902ca20a8.jpg"
-    },
-    {
-      "kind": "feed",
-      "kicker": "Birthday rage",
-      "title": "Salman Khan's SVC63 gets title and release date December 27",
-      "brief": "The first poster carries the tagline \"It's Time to Unchain His Rage\" and keeps the official title under wraps. The title glimpse lands Sunday at 1:35 PM IST, 3:05 AM ET, on Khan's 61st birthday.",
-      "rows": [],
-      "url": "https://www.bollywoodhungama.com/amp/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/3c5245d2-b7b8-4ecb-844a-cecbcfcac98d.jpg"
     }
   ]
 }
