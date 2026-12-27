@@ -127,7 +127,7 @@ def extract_takeaways(article):
 
 # ── gates + card plan (pure) ────────────────────────────────────────
 
-def evaluate(article, flagged, image_sizes):
+def evaluate(article, flagged, image_sizes, skip_slugs=frozenset()):
     """Apply the qualification gates.
 
     image_sizes: {url: (width, height) or None} for every URL from
@@ -140,6 +140,8 @@ def evaluate(article, flagged, image_sizes):
             f"{slug}: status is {article.get('status')!r}, not 'published'")
     if slug in flagged:
         raise GateFailure(f"{slug}: in flag quarantine (review score <5)")
+    if slug in skip_slugs:
+        raise GateFailure(f"{slug}: on permanent social skip-list")
 
     urls = extract_image_urls(article)
     if not urls:
@@ -533,12 +535,19 @@ def build(slug=None, article_id=None, outdir=None):
     slug = article["slug"]
     import flag_quarantine
     flagged = flag_quarantine.flagged_slugs()
+    try:
+        with open(os.path.join(PIPELINE_DIR, ".state", "social-skip-list.json")) as f:
+            _skip = json.load(f)
+        skip_slugs = set(_skip if isinstance(_skip, list)
+                         else _skip.get("slugs", []))
+    except (OSError, ValueError):
+        skip_slugs = set()
 
     outdir = outdir or os.path.join(STATE_DIR, slug)
     os.makedirs(outdir, exist_ok=True)
     urls = extract_image_urls(article)
     sizes, local = download_images(urls, outdir)
-    usable = evaluate(article, flagged, sizes)
+    usable = evaluate(article, flagged, sizes, skip_slugs=skip_slugs)
     plan = plan_cards(article, usable)
     cards = render_cards(article, plan, local, outdir)
 

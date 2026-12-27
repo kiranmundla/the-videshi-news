@@ -205,7 +205,18 @@ with open(posted_path) as f:
 check("posted: entry shape", sorted(saved["sample-story"].keys()),
       ["media_fbid", "permalink", "posted_at"])
 
-total = 29
+# skip-list gate (2026-12-27: skip-list was Threads-only; FB mirror
+# dry-run selected the skip-listed slug, IG builder had no gate either)
+try:
+    CB.evaluate(article(), set(), BIG, skip_slugs={"sample-story"})
+    _skip_reason = None
+except CB.GateFailure as e:
+    _skip_reason = str(e)
+check_true("gate: skip-listed slug refused",
+           _skip_reason is not None and "skip-list" in _skip_reason,
+           str(_skip_reason))
+
+total = 30
 print(f"\n{total - len(FAILURES)}/{total} checks passed"
       if not FAILURES else f"\nFAILURES: {FAILURES}")
 sys.exit(1 if FAILURES else 0)

@@ -147,6 +147,24 @@ sel = FM.select_entries(
     set(), NOW)
 check("held entry is never mirrored", [e["slug"] for e in sel] == ["free-story"])
 
+# --- skip-list + duplicate staged entries (found 2026-12-27 pre-flight:
+# first automated run would have posted the skip-listed Anusha Salhan
+# entry and Mani Grewal x3 / Mansfield x2 from re-staged duplicates) ---
+sel = FM.select_entries(
+    [entry("skip-listed", 1), entry("clean-one", 1)],
+    {"skip-listed": "nri-world", "clean-one": "news"},
+    set(), NOW, skip_slugs={"skip-listed"})
+check("skip-listed slug is never mirrored",
+      [e["slug"] for e in sel] == ["clean-one"])
+
+sel = FM.select_entries(
+    [entry("dup-story", 5), entry("dup-story", 2), entry("dup-story", 1),
+     entry("other-story", 1)],
+    {"dup-story": "nri-world", "other-story": "nri-world"},
+    set(), NOW)
+check("duplicate staged entries collapse to one post",
+      [e["slug"] for e in sel] == ["dup-story", "other-story"])
+
 print(f"\n{TOTAL[0] - len(FAILURES)}/{TOTAL[0]} checks passed")
 if FAILURES:
     print("FAILURES:", FAILURES)

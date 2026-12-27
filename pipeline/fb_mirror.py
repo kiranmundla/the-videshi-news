@@ -16,7 +16,10 @@ no daily or per-category cap:
            its news value has expired and flooding the Page with it
            would hurt more than help.
   gates    flag quarantine (flag_quarantine.flagged_slugs()) skipped;
-           article_post kind only; category looked up from Supabase.
+           permanent social skip-list (.state/social-skip-list.json)
+           skipped; duplicate staged entries for one slug collapse to
+           a single post; article_post kind only; category looked up
+           from Supabase.
   order    category priority: immigration, entertainment, sports,
            news, technology, nri-world, markets-finance, travel,
            food, lifestyle-health (then oldest first within a tier).
@@ -50,6 +53,7 @@ PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATE_DIR = os.path.join(PIPELINE_DIR, ".state")
 PARKED_FILE = os.path.join(STATE_DIR, "social-fb-posts-staged-1107.json")
 LOG_FILE = os.path.join(STATE_DIR, "fb-mirror-log.json")
+SKIP_LIST_FILE = os.path.join(STATE_DIR, "social-skip-list.json")
 ENV_FILE = os.path.expanduser("~/workspace/.env.supabase")
 
 PAGE_ID = "1243823795489375"
@@ -120,14 +124,23 @@ def trim_text(text, limit=MAX_TEXT):
     return out[:limit]
 
 
+def load_skip_slugs(path=SKIP_LIST_FILE):
+    """Permanent social skip-list slugs (same file threads_auto reads)."""
+    data = load_json(path, {})
+    if isinstance(data, list):
+        return set(data)
+    return set(data.get("slugs", []))
+
+
 def select_entries(entries, categories, flagged, now,
-                   window_hours=WINDOW_HOURS):
+                   window_hours=WINDOW_HOURS, skip_slugs=frozenset()):
     """Pick the mirror posts from staged entries — ALL eligible ones,
     in category-priority order (caps lifted 2026-12-27).
 
     entries:       staged dicts from the parked file
     categories:    {slug: category} lookup (Supabase)
     flagged:       set of quarantined slugs
+    skip_slugs:    set of permanently skip-listed slugs (never mirror)
     now:           aware datetime
     Returns an ordered list of entry dicts (each with "_category").
     """
@@ -139,7 +152,7 @@ def select_entries(entries, categories, flagged, now,
         if e.get("held"):
             continue  # Kiran-held entry (e.g. rights-unverified image) — never mirror
         slug = e.get("slug")
-        if not slug or slug in flagged:
+        if not slug or slug in flagged or slug in skip_slugs:
             continue
         ts = parse_ts(e.get("created_at"))
         if ts is None or ts < cutoff or ts > now:
@@ -150,7 +163,11 @@ def select_entries(entries, categories, flagged, now,
         candidates.append((rank, ts, e, cat))
     candidates.sort(key=lambda t: (t[0], t[1]))
     selected = []
+    seen_slugs = set()
     for _rank, _ts, e, cat in candidates:
+        if e.get("slug") in seen_slugs:
+            continue  # re-staged duplicate — one slug, one post
+        seen_slugs.add(e.get("slug"))
         e = dict(e)
         e["_category"] = cat
         selected.append(e)
@@ -276,11 +293,13 @@ def main(argv=None):
 
     # Category lookup only for entries that can actually be selected
     # (kind + window + quarantine pre-filter) — keeps the query small.
+    skip_slugs = load_skip_slugs()
     cutoff = now - timedelta(hours=WINDOW_HOURS)
     fresh_slugs = []
     for e in entries:
         slug = e.get("slug")
-        if e.get("kind") != "article_post" or not slug or slug in flagged:
+        if (e.get("kind") != "article_post" or not slug
+                or slug in flagged or slug in skip_slugs):
             continue
         ts = parse_ts(e.get("created_at"))
         if ts is not None and cutoff <= ts <= now:
@@ -291,7 +310,8 @@ def main(argv=None):
         print(f"ERROR: category lookup failed ({exc}); not posting")
         return 2
 
-    selected = select_entries(entries, categories, flagged, now)
+    selected = select_entries(entries, categories, flagged, now,
+                              skip_slugs=skip_slugs)
 
     if args.dry_run:
         print(f"DRY RUN: {len(selected)} selected")
