@@ -48,8 +48,10 @@ function linkTextFor(card: BriefCard): string {
 
 export default function DiasporaBriefs() {
   const [feed, setFeed] = useState<BriefsFeed | null>(null);
-  const [current, setCurrent] = useState(0);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const counterRef = useRef<HTMLSpanElement>(null);
+  const countRef = useRef(0);
+  countRef.current = feed?.briefs.length ?? 0;
 
   useEffect(() => {
     fetch("/data/diaspora-briefs.json")
@@ -58,12 +60,18 @@ export default function DiasporaBriefs() {
       .catch(() => {});
   }, []);
 
+  // Update the counter pill by writing to the DOM directly — a React
+  // state update here would re-render the whole rail mid-gesture and
+  // make the scroll stutter.
   const handleScroll = useCallback(() => {
     const el = scrollRef.current;
-    if (!el || !feed) return;
-    const idx = Math.round(el.scrollLeft / CARD_PITCH);
-    if (idx >= 0 && idx < feed.briefs.length) setCurrent(idx);
-  }, [feed]);
+    const count = countRef.current;
+    if (!el || count === 0) return;
+    const idx = Math.min(count - 1, Math.max(0, Math.round(el.scrollLeft / CARD_PITCH)));
+    if (counterRef.current) {
+      counterRef.current.textContent = `${idx + 1} / ${count}`;
+    }
+  }, []);
 
   if (!feed || feed.briefs.length === 0) return null;
 
@@ -82,8 +90,8 @@ export default function DiasporaBriefs() {
           <div className="db-band-top">
             <span className="db-label">Diaspora Briefs</span>
             <span className="db-band-right">
-              <span className="db-counter">
-                {current + 1} / {feed.briefs.length}
+              <span className="db-counter" ref={counterRef}>
+                1 / {feed.briefs.length}
               </span>
               <span className="db-mark">V.</span>
             </span>
@@ -113,6 +121,7 @@ export default function DiasporaBriefs() {
                     alt={card.title}
                     className="db-card-img"
                     loading={i < 3 ? "eager" : "lazy"}
+                    decoding="async"
                     draggable={false}
                   />
                 )}
