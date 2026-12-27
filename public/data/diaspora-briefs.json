@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:50:19.950520+00:00",
+  "generated_at": "2026-12-27T18:58:33.056339+00:00",
   "briefs": [
     {
       "kind": "feed",
@@ -10,7 +10,13 @@
       "url": "https://www.instagram.com/p/DhXJGuUCMs-/",
       "days_left": null,
       "category": "entertainment",
-      "image_url": "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531.jpg"
+      "image_url": "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-1.jpg",
+        "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-2.jpg",
+        "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-3.jpg",
+        "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-4.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -30,7 +36,10 @@
       "url": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep",
       "days_left": null,
       "category": "sports",
-      "image_url": "/data/briefs-media/95fa3e1c-060f-4a2c-bb79-6f5d6c6449ce.jpg"
+      "image_url": "/data/briefs-media/95fa3e1c-060f-4a2c-bb79-6f5d6c6449ce-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/95fa3e1c-060f-4a2c-bb79-6f5d6c6449ce-1.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -41,7 +50,15 @@
       "url": "https://popculturepit.com/father-trailer-darling-krishna-prakash-raj-january-1/",
       "days_left": null,
       "category": "entertainment",
-      "image_url": "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec.jpg"
+      "image_url": "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec-1.jpg",
+        "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec-2.jpg",
+        "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec-3.jpg",
+        "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec-4.jpg",
+        "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec-5.jpg",
+        "/data/briefs-media/1c995b8a-1d8c-44f0-b1e9-c8e5494f11ec-6.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -52,7 +69,10 @@
       "url": "https://in.usembassy.gov/routine-message-u-s-embassy-and-consulates-in-india-holiday-hours/",
       "days_left": null,
       "category": "immigration",
-      "image_url": "/data/briefs-media/b7e92d87-d49a-4f6c-b0f7-f1ad0956be59.jpg"
+      "image_url": "/data/briefs-media/b7e92d87-d49a-4f6c-b0f7-f1ad0956be59-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/b7e92d87-d49a-4f6c-b0f7-f1ad0956be59-1.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -63,7 +83,11 @@
       "url": "https://www.zoomtventertainment.com/south/nithiin-alias-rukmini-netflix-ott-release-date-article-156729742",
       "days_left": null,
       "category": "entertainment",
-      "image_url": "/data/briefs-media/2a63012d-c647-4849-bc53-3e3f88ebbceb.jpg"
+      "image_url": "/data/briefs-media/2a63012d-c647-4849-bc53-3e3f88ebbceb-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/2a63012d-c647-4849-bc53-3e3f88ebbceb-1.jpg",
+        "/data/briefs-media/2a63012d-c647-4849-bc53-3e3f88ebbceb-2.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -74,7 +98,10 @@
       "url": "https://treatyherald.com/news/h-1b-visa-one-fee-is-in-court-a-second-is-on-the-way.html",
       "days_left": null,
       "category": "immigration",
-      "image_url": "/data/briefs-media/9a455e8f-aee8-4a7e-9744-7fa8b8cd6fef.jpg"
+      "image_url": "/data/briefs-media/9a455e8f-aee8-4a7e-9744-7fa8b8cd6fef-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/9a455e8f-aee8-4a7e-9744-7fa8b8cd6fef-1.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -98,7 +125,12 @@
       "url": "https://jay-ho.com/us-tours/jubin-nautiyal-usa-tour-2027/",
       "days_left": null,
       "category": "nri-world",
-      "image_url": "/data/briefs-media/e073bfa9-3963-4d5f-83d2-dca1c622165a.jpg"
+      "image_url": "/data/briefs-media/e073bfa9-3963-4d5f-83d2-dca1c622165a-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/e073bfa9-3963-4d5f-83d2-dca1c622165a-1.jpg",
+        "/data/briefs-media/e073bfa9-3963-4d5f-83d2-dca1c622165a-2.jpg",
+        "/data/briefs-media/e073bfa9-3963-4d5f-83d2-dca1c622165a-3.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -118,7 +150,11 @@
       "url": "https://www.zoomtventertainment.com/bollywood/salman-khan-monster-movie-release-date-first-look-article-156729730",
       "days_left": null,
       "category": "entertainment",
-      "image_url": "/data/briefs-media/bc19bb95-5465-46fa-9012-748e77318d13.jpg"
+      "image_url": "/data/briefs-media/bc19bb95-5465-46fa-9012-748e77318d13-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/bc19bb95-5465-46fa-9012-748e77318d13-1.jpg",
+        "/data/briefs-media/bc19bb95-5465-46fa-9012-748e77318d13-2.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -129,7 +165,10 @@
       "url": "https://www.eventbrite.com/e/chicago-starotsavam-2026-tickets-2005716302453",
       "days_left": null,
       "category": "nri-world",
-      "image_url": "/data/briefs-media/30cd9f89-3caa-4409-abfa-53658181a16f.jpg"
+      "image_url": "/data/briefs-media/30cd9f89-3caa-4409-abfa-53658181a16f-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/30cd9f89-3caa-4409-abfa-53658181a16f-1.jpg"
+      ]
     },
     {
       "kind": "feed",
@@ -149,7 +188,10 @@
       "url": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-box-office-collection-day-2-vishnu-vishal-mamitha-baiju-film-records-106-percent-jump-542407.html",
       "days_left": null,
       "category": "entertainment",
-      "image_url": "/data/briefs-media/0c957ec4-06a5-4c8f-8cf6-887efea0672e.jpg"
+      "image_url": "/data/briefs-media/0c957ec4-06a5-4c8f-8cf6-887efea0672e-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/0c957ec4-06a5-4c8f-8cf6-887efea0672e-1.jpg"
+      ]
     }
   ]
 }

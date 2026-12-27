@@ -5,7 +5,9 @@ Covers the pure core only — category mapping (incl. the unmapped
 💡 Ideas skip), dedup against published headlines and against
 already-kept units, brief extraction (links -> text, markdown
 stripped, ~200-char word-boundary trim), URL extraction, no-link
-skip, stats rows, and image copy/validation. No network.
+skip, stats rows, image copy/validation, and multi-image copying
+(media_paths ordering, per-frame failure skipping, image_url
+back-compat). No network.
 
 Run: python3 -u test_build_briefs_feed.py
 """
@@ -39,12 +41,13 @@ def check(name, got, want):
 
 
 def unit(uid, title, category="Immigration", body=None, stats=None,
-         kicker="Kicker", media_path=None):
+         kicker="Kicker", media_path=None, media_paths=None):
     return {"unit_id": uid, "kicker": kicker, "title": title,
             "category": category,
             "body_md": body if body is not None
             else "Body text with [a link](https://example.com/story).",
-            "media_path": media_path, "stats": stats}
+            "media_path": media_path, "media_paths": media_paths,
+            "stats": stats}
 
 
 # ── category mapping ────────────────────────────────────────────────────────
@@ -118,6 +121,8 @@ check("dedup keeps dissimilar", len(cards), 1)
 check("dedup keeps: kind feed", cards[0]["kind"], "feed")
 check("dedup keeps: category", cards[0]["category"], "immigration")
 check("dedup keeps: days_left null", cards[0]["days_left"], None)
+check("no resolver: image_url null", cards[0]["image_url"], None)
+check("no resolver: image_urls empty", cards[0]["image_urls"], [])
 
 cards, dropped = BF.convert_units(
     [unit("u3", "King box office crosses another milestone",
@@ -175,8 +180,8 @@ with tempfile.TemporaryDirectory() as td:
     try:
         rel = os.path.relpath(src, td)
         got = BF.copy_image(rel, "unit-xyz")
-        check("image copied url", got, "/data/briefs-media/unit-xyz.jpg")
-        dest = os.path.join(td, "out", "unit-xyz.jpg")
+        check("image copied url", got, "/data/briefs-media/unit-xyz-1.jpg")
+        dest = os.path.join(td, "out", "unit-xyz-1.jpg")
         check("image file exists", os.path.isfile(dest), True)
         with Image.open(dest) as im:
             check("image is jpeg", im.format, "JPEG")
@@ -187,6 +192,82 @@ with tempfile.TemporaryDirectory() as td:
             fh.write("not an image")
         check("image invalid file", BF.copy_image(bad, "u9"), None)
         check("image null path", BF.copy_image(None, "u10"), None)
+
+        # ── multi-image: media_paths resolution ──
+        check("paths: media_paths wins",
+              BF.unit_media_paths({"media_path": "a.jpg",
+                                   "media_paths": ["a.jpg", "b.jpg"]}),
+              ["a.jpg", "b.jpg"])
+        check("paths: fallback to media_path",
+              BF.unit_media_paths({"media_path": "a.jpg",
+                                   "media_paths": None}), ["a.jpg"])
+        check("paths: empty list falls back",
+              BF.unit_media_paths({"media_path": "a.jpg",
+                                   "media_paths": []}), ["a.jpg"])
+        check("paths: neither present",
+              BF.unit_media_paths({"media_path": None,
+                                   "media_paths": None}), [])
+
+        # ── multi-image: copy all frames, in order ──
+        frames = []
+        for i, color in enumerate([(200, 30, 30), (30, 200, 30),
+                                   (30, 30, 200)], start=1):
+            fp = os.path.join(td, f"frame{i}.png")
+            Image.new("RGB", (64, 48), color).save(fp, "PNG")
+            frames.append(os.path.relpath(fp, td))
+        multi = unit("multi-1", "A carousel unit", media_path=frames[0],
+                     media_paths=frames)
+        urls = BF.copy_images(multi)
+        check("multi: all frames copied", urls,
+              ["/data/briefs-media/multi-1-1.jpg",
+               "/data/briefs-media/multi-1-2.jpg",
+               "/data/briefs-media/multi-1-3.jpg"])
+        check("multi: frame files exist",
+              [os.path.isfile(os.path.join(td, "out", f"multi-1-{n}.jpg"))
+               for n in (1, 2, 3)], [True, True, True])
+
+        # ── multi-image: one bad frame is skipped, order kept ──
+        mixed = [frames[0], os.path.relpath(bad, td), frames[2]]
+        urls = BF.copy_images(unit("multi-2", "Mixed frames unit",
+                                   media_path=mixed[0],
+                                   media_paths=mixed))
+        check("multi: bad frame skipped", urls,
+              ["/data/briefs-media/multi-2-1.jpg",
+               "/data/briefs-media/multi-2-3.jpg"])
+
+        # ── multi-image: every frame bad -> no images ──
+        urls = BF.copy_images(unit("multi-3", "All bad frames unit",
+                                   media_path=os.path.relpath(bad, td),
+                                   media_paths=[os.path.relpath(bad, td)]))
+        check("multi: all bad -> empty", urls, [])
+
+        # ── multi-image: hero-only unit still copies one frame ──
+        urls = BF.copy_images(unit("solo-1", "Hero only unit",
+                                   media_path=rel))
+        check("multi: hero fallback one frame", urls,
+              ["/data/briefs-media/solo-1-1.jpg"])
+
+        # ── convert_units: image_urls + image_url back-compat ──
+        def fake_resolver(u):
+            return ["/data/briefs-media/x-1.jpg",
+                    "/data/briefs-media/x-2.jpg"]
+
+        cards, _ = BF.convert_units(
+            [unit("u11", "Consulates pause routine services again")],
+            HEADLINES, image_resolver=fake_resolver)
+        check("card image_urls passthrough", cards[0]["image_urls"],
+              ["/data/briefs-media/x-1.jpg",
+               "/data/briefs-media/x-2.jpg"])
+        check("card image_url is first", cards[0]["image_url"],
+              "/data/briefs-media/x-1.jpg")
+
+        cards, _ = BF.convert_units(
+            [unit("u12", "Consulates pause routine services again")],
+            HEADLINES, image_resolver=lambda u: [])
+        check("card no images: image_url null", cards[0]["image_url"],
+              None)
+        check("card no images: image_urls empty",
+              cards[0]["image_urls"], [])
     finally:
         BF.MEDIA_DIR, BF.HOME_DIR = old_media_dir, old_home
 

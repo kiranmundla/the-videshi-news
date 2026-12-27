@@ -10,6 +10,7 @@ interface BriefCard {
   days_left: number | null;
   category: string;
   image_url: string | null;
+  image_urls?: string[];
 }
 
 interface BriefsFeed {
@@ -40,6 +41,77 @@ function chipFor(card: BriefCard): { text: string; className: string } {
     return { text: card.kicker, className: "db-chip db-chip-article" };
   }
   return { text: card.kicker, className: "db-chip db-chip-article" };
+}
+
+const CYCLE_MS = 3500;
+
+/** Multi-image card visual: crossfades through all of the card's
+ *  images (Feed carousel frames) every ~3.5s, with a "1 / 4" counter
+ *  pill. All cycling state lives inside this component so the rail
+ *  itself never re-renders. Pauses while off-screen
+ *  (IntersectionObserver) and stays on the first frame when the
+ *  reader prefers reduced motion. */
+function CyclingImage({
+  urls,
+  alt,
+  eager,
+}: {
+  urls: string[];
+  alt: string;
+  eager: boolean;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [idx, setIdx] = useState(0);
+  const [inView, setInView] = useState(false);
+  const [reduced, setReduced] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setReduced(mq.matches);
+    const onChange = (e: MediaQueryListEvent) => setReduced(e.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      (entries) => setInView(entries[0]?.isIntersecting ?? false),
+      { threshold: 0.25 },
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!inView || reduced || urls.length < 2) return;
+    const t = setInterval(
+      () => setIdx((i) => (i + 1) % urls.length),
+      CYCLE_MS,
+    );
+    return () => clearInterval(t);
+  }, [inView, reduced, urls.length]);
+
+  return (
+    <div className="db-img-stack" ref={ref}>
+      {urls.map((u, j) => (
+        <img
+          key={u}
+          src={u}
+          alt={j === 0 ? alt : ""}
+          aria-hidden={j !== idx}
+          className={`db-card-img db-img-frame${j === idx ? " db-img-on" : ""}`}
+          loading={eager ? "eager" : "lazy"}
+          decoding="async"
+          draggable={false}
+        />
+      ))}
+      <span className="db-img-counter">
+        {idx + 1} / {urls.length}
+      </span>
+    </div>
+  );
 }
 
 function linkTextFor(card: BriefCard): string {
@@ -121,15 +193,23 @@ export default function DiasporaBriefs() {
                   ? { target: "_blank", rel: "noopener noreferrer" }
                   : {})}
               >
-                {card.image_url && (
-                  <img
-                    src={card.image_url}
+                {card.image_urls && card.image_urls.length > 1 ? (
+                  <CyclingImage
+                    urls={card.image_urls}
                     alt={card.title}
-                    className="db-card-img"
-                    loading={i < 3 ? "eager" : "lazy"}
-                    decoding="async"
-                    draggable={false}
+                    eager={i < 3}
                   />
+                ) : (
+                  card.image_url && (
+                    <img
+                      src={card.image_url}
+                      alt={card.title}
+                      className="db-card-img"
+                      loading={i < 3 ? "eager" : "lazy"}
+                      decoding="async"
+                      draggable={false}
+                    />
+                  )
                 )}
                 <span className={chip.className}>{chip.text}</span>
                 <h3 className="db-card-title">{card.title}</h3>

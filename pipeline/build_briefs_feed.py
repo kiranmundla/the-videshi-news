@@ -7,9 +7,12 @@ articles. build_briefs.py (the own-articles builder) stays in the
 repo untouched as the revert path.
 
 Input: pipeline/.state/feed-units.json — a list of unit records
-{unit_id, kicker, title, category, body_md, media_path, stats}
-synced from the Feed (feed.unit_list / feed.unit_get). If the cache
-is missing, this builder leaves the existing diaspora-briefs.json
+{unit_id, kicker, title, category, body_md, media_path, media_paths,
+stats} synced from the Feed (feed.unit_list / feed.unit_get).
+media_paths lists ALL of the unit's stored images in order (a
+one-element list for hero units, null for widget/no-attachment
+units); media_path remains the first frame. If the cache is
+missing, this builder leaves the existing diaspora-briefs.json
 untouched (prebuild-feeds.py also guards on the cache's existence).
 
 Rules:
@@ -27,11 +30,14 @@ Rules:
   - url = the first markdown link URL in body_md. A unit with no
     link is skipped (the card must lead somewhere).
   - rows = the unit's stats, first 3, else [].
-  - image: media_path is resolved against ~/, validated with PIL,
-    converted and copied to public/data/briefs-media/<unit_id>.jpg;
-    image_url points at the copy. Anything unresolvable or invalid
-    yields a text-only card — never reference an image that was not
-    copied and validated.
+  - images: every path in media_paths (falling back to [media_path])
+    is resolved against ~/, validated with PIL, converted and copied
+    to public/data/briefs-media/<unit_id>-<n>.jpg (n from 1, order
+    preserved). The card's image_urls lists all copied URLs in
+    order; image_url stays equal to the first (older readers). A
+    frame that fails validation is skipped, keeping the rest; if
+    every frame fails the card is text-only — never reference an
+    image that was not copied and validated.
   - Feed order (newest first) is preserved; cap 10 cards.
 
 Output: public/data/diaspora-briefs.json — the same schema as
@@ -162,11 +168,12 @@ def resolve_media_path(media_path):
     return p if os.path.isfile(p) else None
 
 
-def copy_image(media_path, unit_id):
-    """Validate the unit's image with PIL and copy it (normalized to
-    JPEG) into public/data/briefs-media/<unit_id>.jpg. Returns the
-    site-relative image_url, or None — a card never references an
-    image that was not copied and validated."""
+def copy_image(media_path, unit_id, frame=1):
+    """Validate one of the unit's images with PIL and copy it
+    (normalized to JPEG) into
+    public/data/briefs-media/<unit_id>-<frame>.jpg. Returns the
+    site-relative URL, or None — a card never references an image
+    that was not copied and validated."""
     src = resolve_media_path(media_path)
     if not src:
         return None
@@ -177,11 +184,33 @@ def copy_image(media_path, unit_id):
         with Image.open(src) as im:
             rgb = im.convert("RGB")
             os.makedirs(MEDIA_DIR, exist_ok=True)
-            rgb.save(os.path.join(MEDIA_DIR, f"{unit_id}.jpg"),
+            rgb.save(os.path.join(MEDIA_DIR, f"{unit_id}-{frame}.jpg"),
                      "JPEG", quality=85)
-    except Exception:  # noqa: BLE001 — any failure means text-only card
+    except Exception:  # noqa: BLE001 — a failed frame is skipped
         return None
-    return f"/data/briefs-media/{unit_id}.jpg"
+    return f"/data/briefs-media/{unit_id}-{frame}.jpg"
+
+
+def unit_media_paths(unit):
+    """All stored image paths for a unit, in display order:
+    media_paths when present, else [media_path], else []."""
+    paths = unit.get("media_paths")
+    if isinstance(paths, list) and paths:
+        return [p for p in paths if p]
+    first = unit.get("media_path")
+    return [first] if first else []
+
+
+def copy_images(unit):
+    """Copy every frame of a unit; returns the copied URLs in order.
+    Frames that fail validation are skipped; [] means text-only."""
+    uid = unit.get("unit_id", "")
+    urls = []
+    for n, path in enumerate(unit_media_paths(unit), start=1):
+        url = copy_image(path, uid, frame=n)
+        if url:
+            urls.append(url)
+    return urls
 
 
 # ── Conversion ──────────────────────────────────────────────────────────────
@@ -192,8 +221,10 @@ def convert_units(units, headlines, image_resolver=None):
     dropped entries: {"unit_id", "title", "reason", "matched"} with
     reason in {"category", "no-link", "article", "duplicate"}; for
     "article"/"duplicate", "matched" names what it collided with.
-    image_resolver(unit) -> image_url or None (defaults to no image,
-    so tests stay offline; main() passes copy_image)."""
+    image_resolver(unit) -> the card's image URLs in order (defaults
+    to no images, so tests stay offline; main() passes copy_images).
+    The card's image_url is the first URL, or None when the list is
+    empty (backward compatibility with single-image readers)."""
     headline_tokens = [(h, normalize_tokens(h)) for h in headlines]
     kept_tokens = []
     cards = []
@@ -226,7 +257,7 @@ def convert_units(units, headlines, image_resolver=None):
             dropped.append({"unit_id": uid, "title": title,
                             "reason": hit[0], "matched": hit[1]})
             continue
-        image_url = image_resolver(unit) if image_resolver else None
+        image_urls = list(image_resolver(unit)) if image_resolver else []
         cards.append({
             "kind": "feed",
             "kicker": unit.get("kicker", ""),
@@ -236,7 +267,8 @@ def convert_units(units, headlines, image_resolver=None):
             "url": url,
             "days_left": None,
             "category": category,
-            "image_url": image_url,
+            "image_url": image_urls[0] if image_urls else None,
+            "image_urls": image_urls,
         })
         kept_tokens.append((title, tokens))
         if len(cards) >= TOTAL_CAP:
@@ -286,11 +318,8 @@ def main(argv=None):
     units = load_cache()
     headlines = fetch_recent_headlines()
 
-    def resolver(unit):
-        return copy_image(unit.get("media_path"), unit.get("unit_id", ""))
-
     cards, dropped = convert_units(units, headlines,
-                                   image_resolver=resolver)
+                                   image_resolver=copy_images)
     payload = {"generated_at": datetime.now(timezone.utc).isoformat(),
                "briefs": cards}
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
@@ -299,7 +328,9 @@ def main(argv=None):
         json.dump(payload, fh, indent=2, ensure_ascii=False)
     os.replace(tmp, OUT_PATH)
     for c in cards:
-        print(f"  🗞 {c['kicker']}: {c['title'][:80]}")
+        n_img = len(c.get("image_urls") or [])
+        img_note = f" [{n_img} img]" if n_img else ""
+        print(f"  🗞 {c['kicker']}: {c['title'][:80]}{img_note}")
     for d in dropped:
         extra = f" (matched: {d['matched']})" if d["matched"] else ""
         print(f"  ⤵ dropped [{d['reason']}] {d['title'][:80]}{extra}")
