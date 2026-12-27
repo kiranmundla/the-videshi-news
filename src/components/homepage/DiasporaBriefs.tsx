@@ -5,6 +5,7 @@ import {
   useState,
   useCallback,
 } from "react";
+import { createPortal } from "react-dom";
 
 interface BriefCard {
   kind: "deadline" | "article" | "feed";
@@ -354,14 +355,21 @@ function BriefSheet({
  *  swapping state. The counter updates from the scroll position
  *  via a ref + direct DOM write (rAF-throttled), so scrolling
  *  never re-renders React. Tapping the black around an image, ✕,
- *  or Escape closes. */
+ *  or Escape closes. Fluidity details (iOS): images carry their
+ *  pixel dims + decoding="async" so no frame decodes synchronously
+ *  on the scroll path, the img CSS suppresses iOS's native image
+ *  drag/callout so touches stay with the strip, and the lightbox
+ *  is portaled to <body> so no page ancestor can interfere with
+ *  its fixed positioning or scroll layer. */
 function Lightbox({
   urls,
+  dims,
   initialIdx,
   alt,
   onClose,
 }: {
   urls: string[];
+  dims: [number, number][];
   initialIdx: number;
   alt: string;
   onClose: () => void;
@@ -434,6 +442,9 @@ function Lightbox({
               src={u}
               alt={j === initialIdx ? alt : ""}
               className="db-lightbox-img"
+              width={dims[j]?.[0]}
+              height={dims[j]?.[1]}
+              decoding="async"
               onClick={(e) => e.stopPropagation()}
               draggable={false}
             />
@@ -615,14 +626,18 @@ export default function DiasporaBriefs() {
           onImage={(j) => setLightboxIdx(j)}
         />
       )}
-      {openCard && lightboxIdx !== null && (
-        <Lightbox
-          urls={cardImages(openCard).urls}
-          initialIdx={lightboxIdx}
-          alt={openCard.title}
-          onClose={() => setLightboxIdx(null)}
-        />
-      )}
+      {openCard &&
+        lightboxIdx !== null &&
+        createPortal(
+          <Lightbox
+            urls={cardImages(openCard).urls}
+            dims={cardImages(openCard).dims}
+            initialIdx={lightboxIdx}
+            alt={openCard.title}
+            onClose={() => setLightboxIdx(null)}
+          />,
+          document.body,
+        )}
     </section>
   );
 }
