@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Carousel mirror — post The Videshi's Instagram carousels to Threads
-and Facebook too (Kiran's directive 2026-12-27: "post what you are
+Carousel mirror — post The Videshi's Instagram carousels to Threads,
+Facebook and X too (Kiran's directive 2026-12-27: "post what you are
 doing with scroll posts in insta … also on all other surfaces").
 
 For every carousel recorded in pipeline/.state/carousels/posted.json
@@ -23,11 +23,28 @@ caption (carousel_post.build_caption) to:
             card (Page 1243823795489375, up to 80 files). Page text
             is capped at 1,024 chars; fit_caption() applies the same
             way (rarely needed).
+  x         the pipeline's own X API path (x_lib clients/upload,
+            the same code x-autopost.py runs). X caps a post at 4
+            images, so the set is trimmed to the cover + next 3.
+            The caption is DE-LINKED (delink_caption): X bills any
+            post containing a URL at the $0.20 with-link rate vs
+            $0.015 link-free, so the mirror post carries NO link at
+            all (Kiran approved 2026-12-27; ~$2.25/mo at ~5/day).
+            Each posted mirror is metered via x_spend.add(writes=1)
+            — the meter's link-free write rate; writes_link is never
+            used here, and the daily link budget (x_link_budget) is
+            never touched: that slot belongs to x-autopost's top
+            pick. The write API returns the tweet id synchronously;
+            it is the primary record (same convention as
+            tweet-log.json) and the permalink is
+            https://x.com/thevideshi/status/<id>.
 
 State: pipeline/.state/carousels/mirrored.json —
   {slug: {"threads":  {"status": "posted"|"posted_unverified"|
                         "unverified", ...},
-          "facebook": {"status": "posted"|"unverified", ...}}}
+          "facebook": {"status": "posted"|"unverified", ...},
+          "x":        {"status": "posted"|"unverified",
+                        "tweet_id": ..., "permalink": ...}}}
 plus {"status": "no_build"} for a posted.json slug whose build
 directory is gone (nothing to mirror from; recorded once so it is
 not re-logged every run — delete the entry by hand if the build
@@ -47,16 +64,30 @@ Hard rules (same discipline as carousel_post.py / fb_mirror.py):
     the run CONTINUES with the remaining carousels instead of
     stopping the surface. Only a Threads publish with no post_id
     at all stays "unverified" + stop, as before.
+  * X PRE-PUBLISH EXCEPTIONS: an X attempt that provably created
+    nothing records NOTHING, so the slug stays pending for the
+    next run. A media-upload failure (outcome "pending") skips
+    just that slug and the run continues — upload stalls through
+    the proxy are routine and per-item in x-autopost too. An
+    account-level block (outcome "blocked": the spend guard
+    tripped, or create_tweet was rejected with a 402
+    credits-depleted error) stops the X surface, since every
+    later attempt would fail identically. A create_tweet failure
+    of any other kind is ambiguous (the tweet may exist) and is
+    recorded "unverified" as usual.
   * Stop on the first hard error PER SURFACE (that surface's
     remaining slugs stay pending for the next run); the other
-    surface keeps going.
+    surfaces keep going.
   * Publish calls are never retried.
 
 Run log: pipeline/.state/carousel-mirror-log.json (JSON list).
 Stdout prints one "MIRRORED <surface> <slug> <permalink>" line per
 verified post, one "POSTED-UNVERIFIED threads <slug> post_id=<id>"
-line per Threads post recorded on its post_id alone, and one
-"UNVERIFIED <surface> <slug>" line per unverified attempt, so the
+line per Threads post recorded on its post_id alone, one
+"UNVERIFIED <surface> <slug>" line per unverified attempt, one
+"PENDING <surface> <slug>" line per slug skipped after a
+provably-unposted upload failure, and one "BLOCKED <surface>
+<slug>" line when an account-level block stops a surface, so the
 cron worker can report links.
 
 CLI:
@@ -89,12 +120,29 @@ THREADS_TEXT_LIMIT = 500
 FB_CLI = "/opt/hatch/bin/facebook-cli"
 FB_PAGE_ID = "1243823795489375"
 FB_TEXT_LIMIT = 1024
+X_HANDLE = "thevideshi"
+X_MAX_IMAGES = 4  # X's per-post image cap
 
-SURFACES = ("threads", "facebook")
+SURFACES = ("threads", "facebook", "x")
 DONE_STATUSES = ("posted", "posted_unverified", "unverified")
 
 sys.path.insert(0, PIPELINE_DIR)
 import carousel_post  # noqa: E402  (build_caption / _sentences)
+import x_lib  # noqa: E402  (X clients / upload / canonical delink)
+try:
+    import x_spend  # noqa: E402  (X spend meter + budget guard)
+except Exception:  # pragma: no cover - meter is best-effort, as in
+    x_spend = None  # x-autopost.py; the guard just doesn't fire
+try:
+    from x_errors import is_credits_depleted_error  # noqa: E402
+except Exception:  # pragma: no cover - inline fallback, x-autopost style
+    def is_credits_depleted_error(exc):
+        for obj in (exc, getattr(exc, "response", None)):
+            if getattr(obj, "status_code", None) == 402:
+                return True
+        text = str(exc).lower()
+        return ("payment required" in text
+                or ("credit" in text and "deplet" in text))
 
 
 # ---------------------------------------------------------------- pure logic
@@ -155,6 +203,30 @@ def fit_caption(caption, limit):
     if len(out) > limit:  # pathological: link alone nearly fills it
         out = out[:limit].rsplit(" ", 1)[0].rstrip()
     return out, True
+
+
+def delink_caption(caption):
+    """Strip EVERY link from a carousel caption for X.
+
+    X bills a post containing any URL at the with-link rate
+    ($0.20 vs $0.015 link-free), so the X mirror carries no link at
+    all (Kiran approved 2026-12-27). The "Full story: <url>" pointer
+    is dropped wholesale — a bare "Full story:" with nothing after
+    it is meaningless — whether it sits in its own block or inline;
+    every other URL (scheme URLs anywhere in the text, plus bare
+    www./thevideshi.com tokens X would still wrap as links) is
+    removed via the pipeline's canonical de-linker (x_lib.delink,
+    the same one x-autopost.py runs). Headline/summary text and
+    hashtags are kept.
+    """
+    text = caption or ""
+    text = re.sub(r"Full story:\s*(?:https?://|www\.)\S+", "", text)
+    text = x_lib.delink(text)
+    text = re.sub(r"\bwww\.\S+", "", text)
+    text = re.sub(r"\bthevideshi\.com\S*", "", text)
+    text = re.sub(r"[ \t]{2,}", " ", text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
 
 
 def surface_done(mirrored, slug, surface):
@@ -389,30 +461,160 @@ PUBLISHERS = {"threads": threads_publish, "facebook": fb_publish}
 TEXT_LIMITS = {"threads": THREADS_TEXT_LIMIT, "facebook": FB_TEXT_LIMIT}
 
 
+# ------------------------------------------------------------------ X calls
+# The X surface posts through the pipeline's own API credentials via
+# x_lib (the exact helpers x-autopost.py uses) — no connector CLI.
+
+_X_CLIENTS = None
+
+
+def _x_clients():
+    global _X_CLIENTS
+    if _X_CLIENTS is None:
+        _X_CLIENTS = x_lib.make_clients()
+    return _X_CLIENTS
+
+
+def _x_upload_attempt(path):
+    """One compress + upload attempt via x-autopost's media path.
+    Returns the media_id. The compressed temp copy is removed
+    afterwards (never the rendered card itself)."""
+    _client, api_v1 = _x_clients()
+    up_path = x_lib.compress_for_upload(path)
+    try:
+        return x_lib.upload_image_file(api_v1, up_path)
+    finally:
+        if up_path and up_path != path:
+            try:
+                os.unlink(up_path)
+            except OSError:
+                pass
+
+
+def _upload_with_retry(attempt, path, tries=2):
+    """Run one media upload with a single retry on failure.
+
+    Uploads are NOT publishes: a stalled attempt creates no post
+    and is unmetered, and an orphaned media_id is never attached
+    to anything — retrying one cannot duplicate a post (unlike
+    create_tweet, which is never retried). upload.twitter.com
+    stalls through this proxy often enough (4 of the first 5 X
+    mirror slugs lost their first upload to a 60s read timeout,
+    2026-12-27) that a single retry is the difference between the
+    surface working and not.
+    """
+    last = None
+    for _ in range(tries):
+        try:
+            return attempt(path)
+        except Exception as e:  # noqa: BLE001 - re-raised after retry
+            last = e
+    raise last
+
+
+def _x_upload(path):
+    return _upload_with_retry(_x_upload_attempt, path)
+
+
+def _x_post(text, media_ids):
+    """Create the tweet; returns the tweet id as a string."""
+    client, _api_v1 = _x_clients()
+    resp = client.create_tweet(text=text, media_ids=media_ids)
+    return str(resp.data["id"])
+
+
+def x_publish(card_paths, text, poster=None, uploader=None,
+              spend=None):
+    """Publish the carousel to X, de-linked. Returns
+    (outcome, detail):
+      ("posted", tweet_id)  — the write API returned the id
+        synchronously; it is the primary record. The spend meter
+        is booked one link-free write ($0.015).
+      ("unverified", note)  — create_tweet failed ambiguously;
+        the tweet may exist. Recorded, never retried blind.
+      ("pending", note)     — a media upload failed before any
+        tweet was attempted: provably nothing was posted, record
+        NOTHING; the slug stays pending and the run CONTINUES
+        (upload stalls are per-item transient).
+      ("blocked", note)     — account-level block (spend guard
+        tripped, or a 402 credits-depleted reject): record
+        NOTHING; the slug stays pending and the X surface STOPS.
+
+    poster/uploader/spend are injectable for tests; the defaults
+    are the real x_lib paths and the real x_spend meter. The daily
+    link budget (x_link_budget) is deliberately never consulted —
+    mirror posts carry no link, so they must not consume the slot
+    reserved for x-autopost's top pick.
+    """
+    if spend is None:
+        spend = x_spend
+    if spend is not None and spend.over_budget():
+        return "blocked", \
+            f"X budget ceiling reached ({spend.status_line()})"
+    if uploader is None:
+        uploader = _x_upload
+    media_ids = []
+    for path in card_paths[:X_MAX_IMAGES]:
+        try:
+            media_ids.append(uploader(path))
+        except Exception as e:
+            return "pending", \
+                f"media upload failed before posting: {e}"
+    if poster is None:
+        poster = _x_post
+    try:
+        tweet_id = poster(text, media_ids)
+    except Exception as e:
+        if is_credits_depleted_error(e):
+            return "blocked", \
+                f"credits depleted (402) — post rejected: {e}"
+        return "unverified", f"create_tweet failed: {e}"
+    if spend is not None:
+        # Book the rate X actually charges: writes=1 is the meter's
+        # link-free write ($0.015). The caption was de-linked by
+        # delink_caption, so writes_link ($0.20) never applies.
+        spend.add(writes=1)
+    return "posted", str(tweet_id)
+
+
 # ---------------------------------------------------------------------- main
 
 def mirror_slug_surface(slug, surface, manifest, card_paths, dry_run):
     """Attempt one slug on one surface. Returns an outcome string:
-    "posted" | "posted_unverified" | "unverified" | "dry".
-    Records state + log unless dry.
+    "posted" | "posted_unverified" | "unverified" | "pending" |
+    "blocked" | "dry". Records state + log unless dry ("pending"
+    and "blocked" log only — they record no state, so the slug
+    stays retryable).
     """
     caption = carousel_post.build_caption(manifest)
-    text, shortened = fit_caption(caption, TEXT_LIMITS[surface])
+    if surface == "x":
+        # X takes the cover + next 3 cards (4-image cap) and a
+        # fully de-linked caption (any URL would bill the post at
+        # the $0.20 with-link rate instead of $0.015).
+        text = delink_caption(caption)
+        shortened = False
+        use_paths = card_paths[:X_MAX_IMAGES]
+    else:
+        text, shortened = fit_caption(caption, TEXT_LIMITS[surface])
+        use_paths = card_paths
     if dry_run:
-        print(f"  WOULD MIRROR {surface} {slug}: {len(card_paths)} "
+        print(f"  WOULD MIRROR {surface} {slug}: {len(use_paths)} "
               f"cards, caption {len(caption)}"
               f"->{len(text)} chars"
-              f"{' (shortened)' if shortened else ''}")
+              f"{' (shortened)' if shortened else ''}"
+              f"{' (de-linked)' if surface == 'x' else ''}")
         return "dry"
     if surface == "threads":
         outcome, detail = threads_publish(
-            card_paths, alt_texts(manifest), text)
+            use_paths, alt_texts(manifest), text)
+    elif surface == "facebook":
+        outcome, detail = fb_publish(use_paths, text)
     else:
-        outcome, detail = fb_publish(card_paths, text)
+        outcome, detail = x_publish(use_paths, text)
     ts = now_iso()
     if outcome == "posted":
         entry = {"status": "posted", "mirrored_at": ts,
-                 "cards": len(card_paths), "caption_chars": len(text),
+                 "cards": len(use_paths), "caption_chars": len(text),
                  "shortened": shortened}
         if surface == "threads":
             # No working read exposes a Threads permalink; the
@@ -420,12 +622,22 @@ def mirror_slug_surface(slug, surface, manifest, card_paths, dry_run):
             # is the durable handle.
             entry["post_id"] = detail
             entry["permalink"] = None
+            handle = detail
+        elif surface == "x":
+            # The tweet id returned by the write API is the primary
+            # record (tweet-log.json convention); the permalink is
+            # derived from it.
+            entry["tweet_id"] = detail
+            entry["permalink"] = \
+                f"https://x.com/{X_HANDLE}/status/{detail}"
+            handle = entry["permalink"]
         else:
             entry["permalink"] = detail
+            handle = detail
         record_mirror(slug, surface, entry)
         append_log({"ts": ts, "slug": slug, "surface": surface,
-                    "status": "posted", "permalink": detail})
-        print(f"MIRRORED {surface} {slug} {detail}")
+                    "status": "posted", "permalink": handle})
+        print(f"MIRRORED {surface} {slug} {handle}")
     elif outcome == "posted_unverified":
         # Threads only: publish returned a post_id but the read-back
         # probe could not confirm it (Threads reads are dark). The
@@ -445,13 +657,28 @@ def mirror_slug_surface(slug, surface, manifest, card_paths, dry_run):
                     "post_id": detail})
         print(f"POSTED-UNVERIFIED {surface} {slug} "
               f"post_id={detail}")
-    else:
+    elif outcome == "unverified":
         record_mirror(slug, surface, {
             "status": "unverified", "mirrored_at": ts,
-            "detail": detail, "cards": len(card_paths)})
+            "detail": detail, "cards": len(use_paths)})
         append_log({"ts": ts, "slug": slug, "surface": surface,
                     "status": "unverified", "detail": detail})
         print(f"UNVERIFIED {surface} {slug} — {detail}")
+    elif outcome == "pending":
+        # X only: a media upload failed before any tweet was
+        # attempted — provably nothing was posted, so NO state is
+        # recorded; the slug stays pending and the run CONTINUES
+        # with the next slug.
+        append_log({"ts": ts, "slug": slug, "surface": surface,
+                    "status": "pending", "detail": detail})
+        print(f"PENDING {surface} {slug} — {detail}")
+    else:
+        # "blocked" (X only): account-level block (spend guard /
+        # 402 reject) — again NO state recorded, but the caller
+        # stops the surface: later attempts would fail identically.
+        append_log({"ts": ts, "slug": slug, "surface": surface,
+                    "status": "blocked", "detail": detail})
+        print(f"BLOCKED {surface} {slug} — {detail}")
     return outcome
 
 
@@ -490,7 +717,8 @@ def main(argv=None):
         return 0
 
     stopped = set()
-    counts = {"posted": 0, "posted_unverified": 0, "unverified": 0}
+    counts = {"posted": 0, "posted_unverified": 0, "unverified": 0,
+              "pending": 0, "blocked": 0}
     for slug, surfaces in work:
         if all(s in stopped for s in surfaces):
             continue
@@ -536,10 +764,23 @@ def main(argv=None):
             elif outcome == "unverified":
                 counts["unverified"] += 1
                 stopped.add(surface)
+            elif outcome == "pending":
+                # Nothing recorded and the surface does NOT stop —
+                # a transient per-slug failure (X media upload);
+                # the slug retries on the next run.
+                counts["pending"] += 1
+            elif outcome == "blocked":
+                # Nothing recorded, but the surface stops — an
+                # account-level block (X spend guard / 402) would
+                # fail every remaining slug identically.
+                counts["blocked"] += 1
+                stopped.add(surface)
 
     print(f"carousel-mirror: done ({counts['posted']} posted, "
           f"{counts['posted_unverified']} posted-unverified, "
           f"{counts['unverified']} unverified, "
+          f"{counts['pending']} pending-skipped, "
+          f"{counts['blocked']} blocked, "
           f"surfaces stopped: {sorted(stopped) or 'none'})")
     return 1 if stopped else 0
 
