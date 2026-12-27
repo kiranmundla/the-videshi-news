@@ -19,6 +19,20 @@ except Exception:  # pragma: no cover - inline fallback if helper missing
         text = str(exc).lower()
         return ("payment required" in text
                 or ("credit" in text and "deplet" in text))
+try:
+    import x_link_budget
+except Exception:  # pragma: no cover - inline fallback if helper missing
+    # Fallback preserves pre-throttle policy v3 (top pick always linked).
+    class _NoThrottle:
+        @staticmethod
+        def link_allowed():
+            return True
+
+        @staticmethod
+        def record_link_post():
+            return 0
+
+    x_link_budget = _NoThrottle()
 from datetime import datetime, timezone
 
 
@@ -155,7 +169,8 @@ all_articles = kept
 # Post ALL articles (Kiran 2026-11-21): plain posts cost $0.015, so
 # full coverage of the day's ~20-24 articles costs ~$10/mo. Only the
 # run's top pick carries a link ($0.20) — a few important ones a day;
-# the rest go out link-free to keep the cost low. No image required:
+# the rest go out link-free to keep the cost low. THROTTLE through
+# 2026-12-31: at most 1 link post/day (see x_link_budget.py). No image required:
 # card-set/media attachment already falls back to a text-only post.
 articles = all_articles
 print(f"Selected {len(articles)} articles to post")
@@ -329,7 +344,14 @@ for i, article in enumerate(articles):
 
     # The run's top pick is the important story: it alone carries the
     # article link ($0.20); every other post stays link-free ($0.015).
-    with_link = (i == 0)
+    # TEMPORARY THROTTLE (Kiran 2026-12-27): through 2026-12-31 at most
+    # ONE link post per day — x_link_budget.link_allowed() is False once
+    # today's link is used, so later runs post everything plain. Lifts
+    # automatically 2027-01-01; see x_link_budget.py (THROTTLE_UNTIL).
+    with_link = (i == 0) and x_link_budget.link_allowed()
+    if i == 0 and not with_link:
+        print("  Link throttle: today's 1 link post already used — "
+              "posting plain (throttle lifts 2027-01-01)")
     post_text = compose_post(article, with_link=with_link)
     print(f"  Post length: {len(post_text)} chars (link: {with_link})")
 
@@ -430,6 +452,10 @@ for i, article in enumerate(articles):
 
         tweet_resp = client.create_tweet(**kwargs)
         tweet_id = str(tweet_resp.data['id'])
+        if with_link:
+            # Burn the day's one throttled link only on a post that
+            # actually went out — a failed top pick keeps the budget.
+            x_link_budget.record_link_post()
         if x_spend:
             # Book the spend X actually charges: a post carrying a URL
             # bills at the ContentCreateWithUrl rate ($0.20), not the
