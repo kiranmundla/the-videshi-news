@@ -107,22 +107,14 @@ function daysUntil(dateStr: string): number {
   return Math.round((b - a) / 86400000);
 }
 
-/** Friday–Sunday of the *upcoming* weekend (rest of it if already in it). */
-function weekendRange(): [string, string] {
+/** The next 7 days, today included — the Hub events rail window.
+ *  (Kiran, 2026-12-27: "this week" instead of the old Fri–Sun weekend
+ *  window, whose 3 days left most metros staring at an empty rail.) */
+function weekRange(): [string, string] {
   const now = new Date();
-  const day = now.getDay(); // 0=Sun … 5=Fri, 6=Sat
-  const fri = new Date(now);
-  if (day >= 1 && day <= 4) {
-    // Mon–Thu: jump forward to the upcoming Friday
-    fri.setDate(now.getDate() + (5 - day));
-  } else {
-    // Fri/Sat/Sun: Friday of the weekend we're in
-    const daysSinceFri = (day + 7 - 5) % 7;
-    fri.setDate(now.getDate() - daysSinceFri);
-  }
-  const sun = new Date(fri);
-  sun.setDate(fri.getDate() + 2);
-  return [toStr(fri), toStr(sun)];
+  const end = new Date(now);
+  end.setDate(now.getDate() + 6);
+  return [toStr(now), toStr(end)];
 }
 
 function SectionHead({ title, sub }: { title: string; sub?: string }) {
@@ -460,7 +452,7 @@ function LocationSetup({
         Where are you?
       </h2>
       <p className="text-[13px] text-muted-foreground mt-1 mb-4">
-        Set your location once — Your Hub then ranks the weekend, festivals and
+        Set your location once — Your Hub then ranks the week, festivals and
         everything else by what's near you. Stored only in this browser.
       </p>
       <button
@@ -726,11 +718,11 @@ export default function YourHubPage() {
   }, []);
 
   const today = todayStr();
-  const [friStr, sunStr] = weekendRange();
+  const [weekStartStr, weekEndStr] = weekRange();
 
-  /* This weekend's events */
-  const weekendEvents = useMemo(() => {
-    let list = events.filter((e) => e.date >= friStr && e.date <= sunStr && e.date >= today);
+  /* This week's events */
+  const weekEvents = useMemo(() => {
+    let list = events.filter((e) => e.date >= weekStartStr && e.date <= weekEndStr && e.date >= today);
     if (location) list = list.filter((e) => isNear(e, location));
     if (catSel) list = list.filter((e) => e.category === catSel);
     if (location) {
@@ -751,16 +743,16 @@ export default function YourHubPage() {
       list = [...list].sort((a, b) => a.date.localeCompare(b.date));
     }
     return list;
-  }, [events, friStr, sunStr, today, catSel, location]);
+  }, [events, weekStartStr, weekEndStr, today, catSel, location]);
 
-  const weekendCats = useMemo(() => {
+  const weekCats = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const e of events.filter((e) => e.date >= friStr && e.date <= sunStr && e.date >= today && isNear(e, location))) {
+    for (const e of events.filter((e) => e.date >= weekStartStr && e.date <= weekEndStr && e.date >= today && isNear(e, location))) {
       const c = e.category || "Other";
       if (CATEGORY_LABELS[c]) counts.set(c, (counts.get(c) ?? 0) + 1);
     }
     return [...counts.entries()].sort((a, b) => b[1] - a[1]);
-  }, [events, friStr, sunStr, today, location]);
+  }, [events, weekStartStr, weekEndStr, today, location]);
 
   /* Deadlines — static list + Learn competition deadlines, merged */
   const upcomingDeadlines = useMemo(
@@ -781,7 +773,7 @@ export default function YourHubPage() {
     [location, localNews, clusters],
   );
 
-  const weekendLabel = `${fmtDate(friStr).replace(", 2026", "")} – ${fmtDate(sunStr)}`;
+  const weekLabel = `${fmtDate(weekStartStr).replace(/, \d{4}/, "")} – ${fmtDate(weekEndStr)}`;
 
   return (
     <>
@@ -789,7 +781,7 @@ export default function YourHubPage() {
         <title>Your Hub — The Videshi</title>
         <meta
           name="description"
-          content="Your personalized diaspora dashboard: this weekend near you, deadlines that matter, the morning brief, money moves, and festival season — all ranked by your location."
+          content="Your personalized diaspora dashboard: this week near you, deadlines that matter, the morning brief, money moves, and festival season — all ranked by your location."
         />
         <link rel="canonical" href="https://www.thevideshi.com/your-hub" />
       </Helmet>
@@ -809,7 +801,7 @@ export default function YourHubPage() {
               Your Hub
             </h1>
             <p className="text-muted-foreground text-sm mt-2">
-              Your weekend, your deadlines, your money, your festivals — personalized for you.
+              Your week, your deadlines, your money, your festivals — personalized for you.
             </p>
           </div>
           {isSet && location && (
@@ -838,11 +830,11 @@ export default function YourHubPage() {
           />
         )}
 
-        {/* ── This Weekend ── */}
+        {/* ── This Week ── */}
         <section className="mb-10">
           <SectionHead
-            title={location ? `This Weekend Near ${location.label}` : "This Weekend Near You"}
-            sub={weekendLabel}
+            title={location ? `This Week Near ${location.label}` : "This Week Near You"}
+            sub={weekLabel}
           />
           {!isSet && (
             <p className="text-[12px] text-muted-foreground mb-3">
@@ -850,11 +842,11 @@ export default function YourHubPage() {
             </p>
           )}
           {!loaded ? (
-            <p className="text-sm text-muted-foreground">Loading the weekend…</p>
-          ) : weekendEvents.length === 0 ? (
+            <p className="text-sm text-muted-foreground">Loading this week…</p>
+          ) : weekEvents.length === 0 ? (
             <div className="bg-card border border-border rounded-lg p-5 text-center">
               <p className="text-sm text-muted-foreground">
-                Nothing with tickets found for this weekend{location ? ` near ${location.label}` : ""} yet.
+                Nothing with tickets found for this week{location ? ` near ${location.label}` : ""} yet.
               </p>
               <Link
                 to="/events"
@@ -866,7 +858,7 @@ export default function YourHubPage() {
             </div>
           ) : (
             <>
-              {weekendCats.length > 1 && (
+              {weekCats.length > 1 && (
                 <div className="flex gap-2 mb-4 overflow-x-auto scrollbar-hide" aria-label="Filter by category">
                   <button
                     onClick={() => setCatSel(null)}
@@ -878,7 +870,7 @@ export default function YourHubPage() {
                   >
                     All
                   </button>
-                  {weekendCats.map(([c, n]) => (
+                  {weekCats.map(([c, n]) => (
                     <button
                       key={c}
                       onClick={() => setCatSel(catSel === c ? null : c)}
@@ -897,7 +889,7 @@ export default function YourHubPage() {
                 className="flex gap-3 overflow-x-auto pb-2 -mx-4 px-4 md:mx-0 md:px-0"
                 style={{ scrollbarWidth: "none", WebkitOverflowScrolling: "touch" }}
               >
-                {weekendEvents.slice(0, 8).map((e) => (
+                {weekEvents.slice(0, 8).map((e) => (
                   <div key={e.id} className="flex-shrink-0 w-[300px]">
                     <EventCard
                       event={e}
@@ -906,13 +898,13 @@ export default function YourHubPage() {
                   </div>
                 ))}
               </div>
-              {weekendEvents.length > 8 && (
+              {weekEvents.length > 8 && (
                 <Link
                   to="/events"
                   className="inline-block mt-3 text-[13px] font-semibold hover:underline"
                   style={{ color: "#A32D2F" }}
                 >
-                  See all {weekendEvents.length} weekend events →
+                  See all {weekEvents.length} events this week →
                 </Link>
               )}
             </>
