@@ -16,8 +16,11 @@ verified, so it cannot silently age:
     priority, max 2 per category. Brief text is the article's own
     first key takeaway (or subheadline); data rows come from the
     article's first data_card (price_compare / checklist only).
-  - Images are only carried when hosted on our own domains
-    (supabase.co / thevideshi.com) — rights-safe by construction.
+  - Images: a card carries its article's own published hero image
+    when the article has one. That image already passed the image
+    pipeline's verification for the article itself, and quarantined
+    articles are excluded before this point; articles with an honest
+    null hero produce text-only cards.
 
 Output: public/data/diaspora-briefs.json
   {"generated_at": ISO, "briefs": [card, ...]}
@@ -54,7 +57,6 @@ PER_CATEGORY_CAP = 2
 ARTICLE_WINDOW_HOURS = 48
 COVER_WINDOW_DAYS = 14
 MAX_ROWS = 4
-IMAGE_HOST_MARKERS = ("supabase.co", "thevideshi.com")
 
 
 # ── Pure helpers ────────────────────────────────────────────────────────────
@@ -119,11 +121,15 @@ def extract_rows(data_cards):
     return []
 
 
-def image_allowed(url):
-    """Only own-hosted (rights-safe) images ride the rail."""
-    if not url:
+def hero_image(url):
+    """The article's own published hero, or None.
+
+    The hero already passed the image pipeline's verification for
+    that article; the rail never invents or substitutes an image.
+    """
+    if not url or not str(url).startswith("https://"):
         return None
-    return url if any(h in url for h in IMAGE_HOST_MARKERS) else None
+    return url
 
 
 def _keyword_hit(headline, keywords):
@@ -218,7 +224,7 @@ def build_article_cards(articles, flagged_slugs, used_slugs):
             "url": ARTICLE_BASE + a["slug"],
             "days_left": None,
             "category": cat,
-            "image_url": image_allowed(a.get("image_url")),
+            "image_url": hero_image(a.get("image_url")),
             "_slug": a["slug"],
         })
     return out

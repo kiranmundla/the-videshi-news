@@ -4,7 +4,7 @@
 Covers the pure core only — deadline card ordering + lead window,
 covering-article linking, quarantine exclusion, deadline/article slug
 dedupe, per-category cap, category priority order, price_compare and
-checklist row extraction, image host allowlist, brief trimming, and
+checklist row extraction, hero image passthrough, brief trimming, and
 the total cap. No network.
 
 Run: python3 -u test_build_briefs.py
@@ -161,16 +161,16 @@ check("rows: JSON-string data_cards parsed",
       BB.extract_rows('[{"type": "checklist", "items": '
                       '[{"text": "A", "note": "1"}]}]'), [["A", "1"]])
 
-# ── image allowlist ─────────────────────────────────────────────────────────
-check("image: supabase.co kept",
-      BB.image_allowed("https://lbo.supabase.co/storage/x.jpg"),
+# ── hero image ──────────────────────────────────────────────────────────────
+check("image: article hero kept (own host)",
+      BB.hero_image("https://lbo.supabase.co/storage/x.jpg"),
       "https://lbo.supabase.co/storage/x.jpg")
-check("image: thevideshi.com kept",
-      BB.image_allowed("https://www.thevideshi.com/img/x.jpg"),
-      "https://www.thevideshi.com/img/x.jpg")
-check("image: third-party host dropped",
-      BB.image_allowed("https://img.etimg.com/thumb/x.jpg"), None)
-check("image: missing url dropped", BB.image_allowed(None), None)
+check("image: article hero kept (third-party host)",
+      BB.hero_image("https://img.etimg.com/thumb/x.jpg"),
+      "https://img.etimg.com/thumb/x.jpg")
+check("image: non-https dropped",
+      BB.hero_image("http://img.etimg.com/thumb/x.jpg"), None)
+check("image: missing url dropped", BB.hero_image(None), None)
 
 # ── assembly cap ────────────────────────────────────────────────────────────
 many_articles = BB.build_article_cards(
