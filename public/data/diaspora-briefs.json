@@ -1,177 +1,146 @@
 {
-  "generated_at": "2026-12-27T17:17:48.100950+00:00",
+  "generated_at": "2026-12-27T17:53:41.113633+00:00",
   "briefs": [
     {
-      "kind": "deadline",
-      "kicker": "DEADLINE · MARKETS-FINANCE",
-      "title": "India belated income-tax return (ITR) filing deadline",
-      "brief": "Belated and revised returns for the assessment year close Dec 31 (the miss class from the Dec 26, 2026 feed check: NRIs with Indian income had 5 days left and we had nothing).",
-      "rows": [
-        [
-          "Deadline",
-          "Dec 31, 2026"
-        ],
-        [
-          "Days left",
-          "4"
-        ]
-      ],
-      "url": "https://www.thevideshi.com/articles/india-belated-itr-deadline-december-31-2026",
-      "days_left": 4,
-      "category": "markets-finance",
-      "image_url": null
-    },
-    {
-      "kind": "deadline",
-      "kicker": "DEADLINE",
-      "title": "OCI passport-update late-fee waiver ends",
-      "brief": "OCI cardholders who missed the free three-month window after a new passport could update details online without the US$25 late fee through Dec 31, 2026 (online only, OCI…",
-      "rows": [
-        [
-          "Deadline",
-          "Dec 31, 2026"
-        ],
-        [
-          "Days left",
-          "4"
-        ]
-      ],
-      "url": "https://ociservices.gov.in/",
-      "days_left": 4,
+      "kind": "feed",
+      "kicker": "Three quiet days",
+      "title": "US consulates in India pause routine services Dec. 30–Jan. 1",
+      "brief": "The embassy in New Delhi and the consulates in Chennai, Hyderabad, Kolkata and Mumbai will offer no routine consular services from December 30 through January 1, 2027. Anyone holding a routine…",
+      "rows": [],
+      "url": "https://in.usembassy.gov/routine-message-u-s-embassy-and-consulates-in-india-holiday-hours/",
+      "days_left": null,
       "category": "immigration",
-      "image_url": null
+      "image_url": "/data/briefs-media/b7e92d87-d49a-4f6c-b0f7-f1ad0956be59.jpg"
     },
     {
-      "kind": "deadline",
-      "kicker": "DEADLINE",
-      "title": "Indian consulate brings passport and OCI services to Fresno",
-      "brief": "Consular camp and open house in Fresno on Jan 10, 2027 — surfaced by the Muse Feed on Dec 25, 2026; The Videshi had no coverage.",
+      "kind": "feed",
+      "kicker": "The secret novelist",
+      "title": "Nithiin's Alias Rukmini streams on Netflix December 31",
+      "brief": "Nithiin plays a Hyderabad stenographer who secretly writes provocative romantic novels under the female pen name Rukmini. The Netflix release arrives in Telugu, Tamil, Kannada, Malayalam and Hindi.",
+      "rows": [],
+      "url": "https://www.zoomtventertainment.com/south/nithiin-alias-rukmini-netflix-ott-release-date-article-156729742",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/2a63012d-c647-4849-bc53-3e3f88ebbceb.jpg"
+    },
+    {
+      "kind": "feed",
+      "kicker": "Boston, January 7",
+      "title": "H-1B $100,000 fee is in court, a second fee is planned",
+      "brief": "A Boston appeal court will hear the government's case on January 7, 2027 over the blocked $100,000 payment for new H-1B workers from abroad. Behind it sits a planned $103,265 fee that would apply to…",
+      "rows": [],
+      "url": "https://treatyherald.com/news/h-1b-visa-one-fee-is-in-court-a-second-is-on-the-way.html",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": "/data/briefs-media/9a455e8f-aee8-4a7e-9744-7fa8b8cd6fef.jpg"
+    },
+    {
+      "kind": "feed",
+      "kicker": "Four cities, one voice",
+      "title": "Jubin Nautiyal plays four US cities in January and February",
+      "brief": "The run opens on January 30 at San Jose Civic and closes on February 7 at Boston's MGM Music Hall at Fenway. Tickets are sold through the organizer's official booking page.",
       "rows": [
         [
-          "Deadline",
-          "Jan 10, 2027"
+          "San Jose",
+          "Jan. 30, 2027 · San Jose Civic"
         ],
         [
-          "Days left",
-          "14"
+          "Naperville",
+          "Feb. 5, 2027 · Aura Club and Conventions"
+        ],
+        [
+          "Atlantic City",
+          "Feb. 6, 2027 · Hard Rock Live at Etess Arena"
         ]
       ],
-      "url": "https://www.cgisf.gov.in/",
-      "days_left": 14,
+      "url": "https://jay-ho.com/us-tours/jubin-nautiyal-usa-tour-2027/",
+      "days_left": null,
       "category": "nri-world",
-      "image_url": null
+      "image_url": "/data/briefs-media/e073bfa9-3963-4d5f-83d2-dca1c622165a.jpg"
     },
     {
-      "kind": "article",
-      "kicker": "IMMIGRATION",
-      "title": "EB-5 Minimum Rises to $1.25 Million on January 1; New Citizenship Form Follows January 19",
-      "brief": "EB-5 minimums rise January 1, 2027, to $1.25 million standard and $937,500 for targeted employment area or infrastructure projects.",
+      "kind": "feed",
+      "kicker": "Birthday monster unleashed",
+      "title": "Salman Khan's SVC63 is Monster, out May 27, 2027",
+      "brief": "The title glimpse introduces a blood-soaked Salman Khan as the man Ronit Roy's police officer prays never to meet. Production resumes in early January 2027 after the latest Mumbai schedule wrapped on…",
       "rows": [
         [
-          "Standard investment",
-          "$1,250,000"
+          "Director",
+          "Vamshi Paidipally"
         ],
         [
-          "Targeted employment area or infrastructure project",
-          "$937,500"
+          "Co-star",
+          "Nayanthara"
         ]
       ],
-      "url": "https://www.thevideshi.com/articles/eb5-minimum-january-1-new-uscis-form-editions-january-2027",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/DHS_Senior_Official_Kristie_Canegallo%2C_attends_a_USCIS_All-Employee_Town_Hall_at_USCIS_Headquarters_in_Camp_Springs%2C_Maryland_on_June_20%2C_2024_-_12.jpg/1920px-DHS_Senior_Official_Kristie_Canegallo%2C_attends_a_USCIS_All-Employee_Town_Hall_at_USCIS_Headquarters_in_Camp_Springs%2C_Maryland_on_June_20%2C_2024_-_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "kind": "article",
-      "kicker": "IMMIGRATION",
-      "title": "OCI Holders: Update New Passport Details by December 31 or Pay $25",
-      "brief": "OCI holders must update passport details online whenever they receive a new passport, regardless of age.",
-      "rows": [],
-      "url": "https://www.thevideshi.com/articles/oci-passport-update-late-fee-waiver-ends-december-31-2026",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": null
-    },
-    {
-      "kind": "article",
-      "kicker": "ENTERTAINMENT",
-      "title": "Alias Rukmini – Nithiin Trailer Out",
-      "brief": "Official trailer for Alias Rukmini – Nithiin — premieres Dec 31, 2026.",
-      "rows": [],
-      "url": "https://www.thevideshi.com/articles/alias-rukmini-nithiin-trailer-out",
+      "url": "https://www.zoomtventertainment.com/bollywood/salman-khan-monster-movie-release-date-first-look-article-156729730",
       "days_left": null,
       "category": "entertainment",
-      "image_url": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/alias-rukmini-nithiin-trailer-out.jpg"
+      "image_url": "/data/briefs-media/bc19bb95-5465-46fa-9012-748e77318d13.jpg"
     },
     {
-      "kind": "article",
-      "kicker": "ENTERTAINMENT",
-      "title": "SVC63 Teaser: Salman Khan's Fierce New Avatar Arrives on His 61st Birthday",
-      "brief": "SVC63’s title glimpse is scheduled for December 27 at 1:35 p.m. IST, Salman Khan’s 61st birthday.",
+      "kind": "feed",
+      "kicker": "Telugu stars, Chicago style",
+      "title": "Chicago Starotsavam runs tonight in Willowbrook",
+      "brief": "Chicago Starotsavam brings the January 12 Vidudala pre-release celebration to Compass Arena tonight from 5 to 11:30 PM CST. Free off-site parking comes with shuttle service to and from the venue.",
       "rows": [],
-      "url": "https://www.thevideshi.com/articles/salman-khan-svc63-teaser-birthday-title-glimpse",
+      "url": "https://www.eventbrite.com/e/chicago-starotsavam-2026-tickets-2005716302453",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/30cd9f89-3caa-4409-abfa-53658181a16f.jpg"
+    },
+    {
+      "kind": "feed",
+      "kicker": "Christmas romance, doubling",
+      "title": "Irandu Vaanam box office jumps 106% on day two",
+      "brief": "Sacnilk estimates the Tamil romantic drama took ₹6.30 crore net in India on Saturday. The Tamil version drove the surge, filling 75.1% of its seats that day.",
+      "rows": [
+        [
+          "Opening day India net",
+          "₹3.05 crore"
+        ],
+        [
+          "Two-day India net",
+          "₹9.35 crore"
+        ]
+      ],
+      "url": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-box-office-collection-day-2-vishnu-vishal-mamitha-baiju-film-records-106-percent-jump-542407.html",
       "days_left": null,
       "category": "entertainment",
-      "image_url": null
+      "image_url": "/data/briefs-media/0c957ec4-06a5-4c8f-8cf6-887efea0672e.jpg"
     },
     {
-      "kind": "article",
-      "kicker": "SPORTS",
-      "title": "Shreyanka Patil Smashes 31 Runs in One Over, a Women's List A World Record",
-      "brief": "Shreyanka Patil set a women's List A record with 31 runs in one over against Tripura.",
+      "kind": "feed",
+      "kicker": "A year in four figures",
+      "title": "Shafali Verma first woman past 1,000 T20I runs in a year",
+      "brief": "Verma finished unbeaten on 61 off 45 balls against South Africa in Benoni on Saturday. That took her 2026 tally to 1,052 runs, well clear of the next-highest total of 829.",
       "rows": [],
-      "url": "https://www.thevideshi.com/articles/shreyanka-patil-31-runs-over-world-record-list-a",
+      "url": "https://www.icc-cricket.com/news/india-batter-creates-history-with-outstanding-2026-t20i-haul",
       "days_left": null,
       "category": "sports",
-      "image_url": null
+      "image_url": "/data/briefs-media/541af0e1-9f60-455e-8e09-86053748971c.jpg"
     },
     {
-      "kind": "article",
-      "kicker": "SPORTS",
-      "title": "Anahat Singh, 18, Headlines a Year of Firsts for Indian Squash",
-      "brief": "Anahat Singh became the first Indian to win the World Junior squash title.",
-      "rows": [
-        [
-          "World ranking at year-end 2026",
-          "No. 16"
-        ],
-        [
-          "Career-high ranking",
-          "No. 15"
-        ],
-        [
-          "Career titles",
-          "15"
-        ]
-      ],
-      "url": "https://www.thevideshi.com/articles/anahat-singh-indian-squash-year-of-firsts-2026",
+      "kind": "feed",
+      "kicker": "Kites over Redmond",
+      "title": "First 400 guests free at Redmond Makar Sankranti on Jan. 16",
+      "brief": "Beats of Washington brings its harvest-season celebration to Redmond Middle School on Saturday, January 16, 2027, from 5:00 to 8:30 p.m. The first 400 guests get in free with registration and a…",
+      "rows": [],
+      "url": "https://www.zeffy.com/en-US/ticketing/makar-sankrant--2027",
       "days_left": null,
-      "category": "sports",
-      "image_url": "https://beta.psasquashtour.com/share-cards/player/anahat-singh-486963079c9b.jpg"
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/bc0f08ac-701c-4dd1-afb8-aa8902ca20a8.jpg"
     },
     {
-      "kind": "article",
-      "kicker": "NEWS",
-      "title": "India's Renewable Capacity Reaches 309.70 GW, Third-Highest in the World",
-      "brief": "India’s renewable capacity reached 309.70 GW by November 30, 2026, up about 22% year on year.",
-      "rows": [
-        [
-          "Solar power",
-          "180.54 GW"
-        ],
-        [
-          "Wind power",
-          "59.77 GW"
-        ],
-        [
-          "Bioenergy",
-          "11.89 GW"
-        ]
-      ],
-      "url": "https://www.thevideshi.com/articles/india-renewable-capacity-309-gw-third-largest-mnre-2026",
+      "kind": "feed",
+      "kicker": "Birthday rage",
+      "title": "Salman Khan's SVC63 gets title and release date December 27",
+      "brief": "The first poster carries the tagline \"It's Time to Unchain His Rage\" and keeps the official title under wraps. The title glimpse lands Sunday at 1:35 PM IST, 3:05 AM ET, on Khan's 61st birthday.",
+      "rows": [],
+      "url": "https://www.bollywoodhungama.com/amp/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
       "days_left": null,
-      "category": "news",
-      "image_url": "https://img-cdn.publive.online/fit-in/1200x675/saur-energy/media/media_files/2026/10/01/renewable-energy-2026-10-01-12-01-28.jpg"
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/3c5245d2-b7b8-4ecb-844a-cecbcfcac98d.jpg"
     }
   ]
 }

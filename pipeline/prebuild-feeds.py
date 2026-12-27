@@ -1692,16 +1692,26 @@ def main():
         ensure_ascii=False, separators=(",", ":")))
     print(f"  ✓ trailers.json ({len(trailers)} trailers)")
 
-    # 12. Build diaspora-briefs.json (homepage Diaspora Briefs rail —
-    # deadline registry + last-48h articles; replaces Visual Stories).
-    # A briefs failure must never break the feed build.
+    # 12. Build diaspora-briefs.json (homepage Diaspora Briefs rail).
+    # Muse Feed trial (2026-12-27): cards are converted from the Muse
+    # Feed cache (pipeline/.state/feed-units.json), deduped against our
+    # published articles. build_briefs.py (deadline registry + own
+    # articles) stays in the repo as the revert path. The converter
+    # runs ONLY when the feed cache exists — a missing cache leaves
+    # the existing diaspora-briefs.json untouched. A briefs failure
+    # must never break the feed build.
     print("  Building diaspora-briefs.json...")
-    try:
-        import build_briefs
-        build_briefs.main()
-    except Exception as e:  # noqa: BLE001
-        print(f"  ⚠ diaspora-briefs build failed (continuing): "
-              f"{type(e).__name__}: {e}")
+    feed_cache = Path(__file__).resolve().parent / ".state" / "feed-units.json"
+    if not feed_cache.exists():
+        print("  ⚠ feed-units cache missing — "
+              "diaspora-briefs.json left untouched")
+    else:
+        try:
+            import build_briefs_feed
+            build_briefs_feed.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"  ⚠ diaspora-briefs build failed (continuing): "
+                  f"{type(e).__name__}: {e}")
 
     print("=== Done ===")
 

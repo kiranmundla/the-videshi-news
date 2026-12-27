@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, useCallback } from "react";
 
 interface BriefCard {
-  kind: "deadline" | "article";
+  kind: "deadline" | "article" | "feed";
   kicker: string;
   title: string;
   brief: string;
@@ -36,10 +36,16 @@ function chipFor(card: BriefCard): { text: string; className: string } {
         days !== null && days <= 7 ? "db-chip db-chip-urgent" : "db-chip db-chip-deadline",
     };
   }
+  if (card.kind === "feed") {
+    return { text: card.kicker, className: "db-chip db-chip-article" };
+  }
   return { text: card.kicker, className: "db-chip db-chip-article" };
 }
 
 function linkTextFor(card: BriefCard): string {
+  if (card.kind === "feed") {
+    return "Read at the source →";
+  }
   if (card.url.includes("thevideshi.com/articles/")) {
     return card.kind === "article" ? "Read the brief →" : "Read →";
   }
@@ -97,7 +103,7 @@ export default function DiasporaBriefs() {
             </span>
           </div>
           <p className="db-band-sub">
-            {dateLine} · From today&rsquo;s verified Videshi coverage
+            {dateLine} · From the Muse Feed · The diaspora day, in brief
           </p>
         </div>
       </div>
