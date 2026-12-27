@@ -147,6 +147,21 @@ function distanceFor(e: EventItem, loc: HubLocation | null): number | null {
   return haversineMiles(loc.lat, loc.lon, e.latitude, e.longitude);
 }
 
+/** "Near" means within 100 miles — the same cutoff the Events page's
+ *  Near-Me mode applies (src/lib/events.ts sortEventsByDistance).
+ *  2026-12-27 reader report: the Hub weekend rail had NO distance
+ *  filter, so with zero Raleigh-area events one weekend it showed a
+ *  Cleveland, OH event 419 mi away under "This Weekend Near
+ *  Raleigh, NC". A "near <city>" rail must never backfill with
+ *  far-away events — the honest empty state beats a false claim. */
+const NEAR_MILES = 100;
+
+function isNear(e: EventItem, loc: HubLocation | null): boolean {
+  if (!loc) return true;
+  const d = distanceFor(e, loc);
+  return d !== null && d <= NEAR_MILES;
+}
+
 /* ── Plan a Trip ──
    The India Metros rail leads (Kiran, 2026-10-15): one card per major
    Indian metro with a real fare from the reader's own airport — daily
@@ -716,6 +731,7 @@ export default function YourHubPage() {
   /* This weekend's events */
   const weekendEvents = useMemo(() => {
     let list = events.filter((e) => e.date >= friStr && e.date <= sunStr && e.date >= today);
+    if (location) list = list.filter((e) => isNear(e, location));
     if (catSel) list = list.filter((e) => e.category === catSel);
     if (location) {
       // Soonest first (2026-12-20, reader report) — same ordering as the
@@ -739,12 +755,12 @@ export default function YourHubPage() {
 
   const weekendCats = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const e of events.filter((e) => e.date >= friStr && e.date <= sunStr && e.date >= today)) {
+    for (const e of events.filter((e) => e.date >= friStr && e.date <= sunStr && e.date >= today && isNear(e, location))) {
       const c = e.category || "Other";
       if (CATEGORY_LABELS[c]) counts.set(c, (counts.get(c) ?? 0) + 1);
     }
     return [...counts.entries()].sort((a, b) => b[1] - a[1]);
-  }, [events, friStr, sunStr, today]);
+  }, [events, friStr, sunStr, today, location]);
 
   /* Deadlines — static list + Learn competition deadlines, merged */
   const upcomingDeadlines = useMemo(

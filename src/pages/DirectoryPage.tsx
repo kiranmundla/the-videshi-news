@@ -23,6 +23,8 @@ import { useUserLocation } from "@/hooks/useUserLocation";
 import {
   useHubLocation,
   getFreshGeolocationFix,
+  getGrantedGeolocationFix,
+  fetchIpGeoFix,
   setStoredHubLocation,
   resolvePlaceLabel,
   resolveEffectivePlaceName,
@@ -32,6 +34,12 @@ import LocationSuggestionChip from "@/components/LocationSuggestionChip";
 
 const DEFAULT_CITY = "Bay Area";
 const PAGE_SIZE = 30;
+/** Near-me radius for the Directory: listings within this distance
+ *  count as "near <city>" in the summary; anything farther renders
+ *  under an explicitly national divider, never inside the near
+ *  count (2026-12-27, Kiran's report: the header claimed listings
+ *  "near Raleigh, NC" while the list ran on to Fremont, CA). */
+const NEARBY_THRESHOLD = 50;
 
 /* ------------------------------------------------------------------ */
 /* Category Badge                                                     */
@@ -324,7 +332,6 @@ function SubcategoryTabBar({
 /* Near Me List with distance grouping                                */
 /* ------------------------------------------------------------------ */
 function NearMeList({ listings }: { listings: ListingWithDistance[] }) {
-  const NEARBY_THRESHOLD = 50;
   const nearby = listings.filter((l) => (l.distanceMiles ?? 9999) <= NEARBY_THRESHOLD);
   const farther = listings.filter((l) => (l.distanceMiles ?? 9999) > NEARBY_THRESHOLD);
 
@@ -342,7 +349,7 @@ function NearMeList({ listings }: { listings: ListingWithDistance[] }) {
           <div className="mt-6 mb-3 flex items-center gap-3">
             <div className="h-px flex-1 bg-border" />
             <span className="text-sm text-muted-foreground font-medium whitespace-nowrap">
-              More Listings
+              More listings across the US
             </span>
             <div className="h-px flex-1 bg-border" />
           </div>
@@ -377,6 +384,11 @@ export default function DirectoryPage() {
 
   /* --- Geolocation / zip code state --- */
   const [nearMeActive, setNearMeActive] = useState(false);
+  /** Whether first-run auto-location has finished (landed near-me,
+      seeded from the record, or exhausted every source). Until it
+      settles — and no explicit city was chosen — the page shows a
+      locating state instead of the default city's listings. */
+  const [autoLocSettled, setAutoLocSettled] = useState(false);
   const [userCoords, setUserCoords] = useState<{ lat: number; lng: number } | null>(null);
   /** Resolved place when results are driven by an entered zip code
       (null in near-me mode) — same pattern as EventsPage, so summary
@@ -390,7 +402,11 @@ export default function DirectoryPage() {
       only until resolution lands, or when the coords resolve to no
       nameable place in any dataset. */
   const [nearMePlace, setNearMePlace] = useState<{ city: string; state: string } | null>(null);
-  const { location: ipLocation } = useUserLocation();
+  /* Mounted for its side effects (keeps the shared geo cache warm
+     and syncs precise fixes into the canonical record); this page's
+     own auto-location chain below calls fetchIpGeoFix directly
+     instead of reading the hook's state. */
+  useUserLocation();
   /* The canonical location record — the same one Your Hub and
      Events read (useHubLocation self-refreshes it when the device
      moves and live-syncs writes from any surface). Directory seeds
@@ -417,6 +433,7 @@ export default function DirectoryPage() {
 
   const setCityFilter = useCallback((city: string | null) => {
     locationTouchedRef.current = true;
+    setAutoLocSettled(true);
     setNearMeActive(false);
     setUserCoords(null);
     setZipPlace(null);
@@ -435,6 +452,7 @@ export default function DirectoryPage() {
   /* --- Location handler (from ZipCodeSearch) --- */
   const handleLocation = useCallback((result: LocationResult | null) => {
     locationTouchedRef.current = true;
+    setAutoLocSettled(true);
     if (!result) {
       setNearMeActive(false);
       setUserCoords(null);
@@ -546,56 +564,103 @@ export default function DirectoryPage() {
     }, { replace: true });
   }, [hubLocation, rawCity, setSearchParams]);
 
-  /* --- First-run detection: only when the site has NO canonical
-     record yet. Fresh fix or nothing — a stale cached position is
-     never latched (getFreshGeolocationFix). A precise fix is
-     written to the canonical record so every surface agrees; the
-     IP fallback stays transient and never creates the record. */
+  /* --- First-run auto-location: only when the site has NO canonical
+     record yet and the reader hasn't chosen anything on this page.
+     Resolution order (prompt LAST, mirroring Your Hub's land
+     effect):
+       1. an already-granted browser fix (never prompts),
+       2. IP geo via fetchIpGeoFix (never prompts),
+       3. a fresh browser fix (may prompt — first run only).
+     Every terminal branch settles `autoLocSettled`, and until it
+     settles the page shows a locating state instead of the
+     DEFAULT_CITY listings (2026-12-27, Kiran: "when I visit
+     directory, unless I toggle the location it doesn't show the
+     nearby" — the old chain read the useUserLocation hook's
+     ipLocation from the effect closure and stranded on Bay Area
+     whenever that state hadn't landed; it also presented Bay Area
+     as the reader's place while detection was still running).
+     A precise fix is written to the canonical record so every
+     surface agrees; the IP fallback stays transient and never
+     creates the record. A stale cached position is never latched:
+     the fresh-fix step keeps maximumAge 0 via
+     getFreshGeolocationFix (the 2026-10-16 Fremont/Dublin bug). */
+  const autoLocStartedRef = useRef(false);
   useEffect(() => {
-    if (rawCity || hubLocation || nearMeActive || userCoords) return;
+    if (rawCity || locationTouchedRef.current) {
+      setAutoLocSettled(true);
+      return;
+    }
+    if (hubLocation || nearMeActive || userCoords) {
+      setAutoLocSettled(true);
+      return;
+    }
+    if (autoLocStartedRef.current) return;
+    autoLocStartedRef.current = true;
     let cancelled = false;
-    void getFreshGeolocationFix().then(async (fix) => {
-      if (cancelled) return;
-      if (fix) {
-        setUserCoords({ lat: fix.lat, lng: fix.lon });
-        setNearMeActive(true);
-        setSearchParams((prev) => {
-          const next = new URLSearchParams(prev);
-          next.delete("city");
-          next.set("nearme", "1");
-          return next;
-        }, { replace: true });
-        const place = await resolvePlaceLabel(fix.lat, fix.lon, null).catch(
-          () => null,
-        );
-        if (place && !cancelled) {
-          setStoredHubLocation({
-            city: place.city || "",
-            state: place.state || "",
-            lat: fix.lat,
-            lon: fix.lon,
-            label: place.label,
-            source: "geolocation",
-          });
-        }
-      } else if (ipLocation) {
-        // Denied / no fix → fall back to Vercel IP geo (transient)
-        const coords = { lat: ipLocation.latitude, lng: ipLocation.longitude };
-        setUserCoords(coords);
-        setNearMeActive(true);
-        setSearchParams((prev) => {
-          const next = new URLSearchParams(prev);
-          next.delete("city");
-          next.set("nearme", "1");
-          return next;
-        }, { replace: true });
+    const activate = (lat: number, lng: number) => {
+      if (cancelled || locationTouchedRef.current) return;
+      setUserCoords({ lat, lng });
+      setNearMeActive(true);
+      setSearchParams((prev) => {
+        const next = new URLSearchParams(prev);
+        next.delete("city");
+        next.set("nearme", "1");
+        return next;
+      }, { replace: true });
+      setAutoLocSettled(true);
+    };
+    const writeRecord = async (lat: number, lon: number) => {
+      const place = await resolvePlaceLabel(lat, lon, null).catch(() => null);
+      if (place && !cancelled && !locationTouchedRef.current) {
+        setStoredHubLocation({
+          city: place.city || "",
+          state: place.state || "",
+          lat,
+          lon,
+          label: place.label,
+          source: "geolocation",
+        });
       }
-    });
+    };
+    void (async () => {
+      const granted = await getGrantedGeolocationFix().catch(() => null);
+      if (cancelled) return;
+      if (granted) {
+        activate(granted.lat, granted.lon);
+        await writeRecord(granted.lat, granted.lon);
+        return;
+      }
+      const ip = await Promise.race([
+        fetchIpGeoFix(),
+        new Promise<null>((res) => setTimeout(() => res(null), 5000)),
+      ]).catch(() => null);
+      if (cancelled) return;
+      if (ip) {
+        // IP geo is transient — near-me for this visit, no record.
+        activate(ip.lat, ip.lon);
+        return;
+      }
+      const fresh = await getFreshGeolocationFix().catch(() => null);
+      if (cancelled) return;
+      if (fresh) {
+        activate(fresh.lat, fresh.lon);
+        await writeRecord(fresh.lat, fresh.lon);
+        return;
+      }
+      if (!cancelled) setAutoLocSettled(true);
+    })();
     return () => {
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ipLocation, hubLocation]);
+  }, [hubLocation, rawCity]);
+
+  /* True while the landing view is still resolving the reader's
+     location: no explicit city in the URL, near-me not yet active,
+     auto-location not settled. The listings area shows a locating
+     state (and the fetch waits) instead of presenting the default
+     city as the reader's place. */
+  const locating = !rawCity && !nearMeActive && !autoLocSettled;
 
   /* --- Name the near-me center ---
      Whenever near-me is active without a zip, resolve the effective
@@ -629,6 +694,10 @@ export default function DirectoryPage() {
 
   /* --- Fetch listings --- */
   useEffect(() => {
+    // While the landing location is still resolving, don't fetch the
+    // default city's listings at all — they would flash (or worse,
+    // stick) as if they were the reader's own area.
+    if (locating) return;
     setLoading(true);
     setHasMore(true);
 
@@ -664,7 +733,7 @@ export default function DirectoryPage() {
         setLoading(false);
       });
     }
-  }, [cityFilter, categoryFilter, subcategoryFilter, nearMeActive, userCoords, searchQuery]);
+  }, [cityFilter, categoryFilter, subcategoryFilter, nearMeActive, userCoords, searchQuery, locating]);
 
   const loadMore = async () => {
     if (loadingMore || !hasMore || nearMeActive) return;
@@ -730,6 +799,17 @@ export default function DirectoryPage() {
       {subcategoryFilter ? ` · ${subcategoryFilter}` : ""}
     </>
   );
+
+  /* In near-me mode the headline count is the NEARBY count only —
+     the fetched list runs on nationwide (rendered under the
+     "More listings across the US" divider), and counting it here
+     claimed hundreds of far-away listings were "near" the reader
+     (2026-12-27, Kiran's report). */
+  const nearbyCount = nearMeActive
+    ? (listings as ListingWithDistance[]).filter(
+        (l) => (l.distanceMiles ?? 9999) <= NEARBY_THRESHOLD,
+      ).length
+    : listings.length;
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-hidden">
@@ -819,10 +899,10 @@ export default function DirectoryPage() {
 
             <div className="relative flex-shrink-0">
               <select
-                value={nearMeActive ? "" : (cityFilter || "")}
+                value={nearMeActive || locating ? "" : (cityFilter || "")}
                 onChange={(e) => setCityFilter(e.target.value || null)}
                 className={`px-4 py-2.5 pr-9 rounded-lg border text-sm font-medium appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary/40 transition-colors ${
-                  nearMeActive
+                  nearMeActive || locating
                     ? "bg-muted/20 border-border/50 text-muted-foreground/50"
                     : "bg-background border-border text-foreground"
                 }`}
@@ -864,7 +944,18 @@ export default function DirectoryPage() {
         )}
 
         {/* Listings */}
-        {loading ? (
+        {locating ? (
+          <div>
+            <p className="text-sm text-muted-foreground mb-4">
+              Finding businesses near you…
+            </p>
+            <div className="grid gap-4">
+              {[...Array(6)].map((_, i) => (
+                <div key={i} className="h-40 rounded-lg bg-muted/20 animate-pulse" />
+              ))}
+            </div>
+          </div>
+        ) : loading ? (
           <div className="grid gap-4">
             {[...Array(6)].map((_, i) => (
               <div key={i} className="h-40 rounded-lg bg-muted/20 animate-pulse" />
@@ -883,7 +974,8 @@ export default function DirectoryPage() {
         ) : (
           <>
             <p className="text-sm text-muted-foreground mb-4">
-              {listings.length}{hasMore ? "+" : ""} listings{summaryNode}
+              {nearMeActive ? nearbyCount : listings.length}
+              {!nearMeActive && hasMore ? "+" : ""} listings{summaryNode}
             </p>
 
             {nearMeActive ? (
