@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Tests for the Facebook daily mirror selection logic (trial,
-2026-12-26). Pure fixtures — no network, no posting.
+2026-12-26; caps lifted 2026-12-27). Pure fixtures — no network,
+no posting.
 
 Covers: the 48h freshness window (in/out/unparseable), the flag
 quarantine skip, the article_post kind filter, category-priority
-ordering, the 2/day total cap, the 1/category/day cap, the caps as
-reduced by posts already made today, and text trimming that never
-loses the headline or the "Read the full story:" link.
+ordering, that ALL eligible entries are selected (no daily cap,
+no per-category cap), and text trimming that never loses the
+headline or the "Read the full story:" link.
 
 Run: python3 -u test_fb_mirror.py
 """
@@ -58,7 +59,7 @@ sel = FM.select_entries(
      entry("stale-100h", 100)],
     {"fresh-1h": "news", "fresh-47h": "sports",
      "stale-49h": "news", "stale-100h": "news"},
-    set(), NOW, [])
+    set(), NOW)
 slugs = [e["slug"] for e in sel]
 check("window keeps 1h-old entry", "fresh-1h" in slugs)
 check("window keeps 47h-old entry", "fresh-47h" in slugs)
@@ -67,11 +68,11 @@ check("window drops 100h-old entry", "stale-100h" not in slugs)
 
 bad = entry("bad-ts", 1)
 bad["created_at"] = "not-a-date"
-sel = FM.select_entries([bad], {"bad-ts": "news"}, set(), NOW, [])
+sel = FM.select_entries([bad], {"bad-ts": "news"}, set(), NOW)
 check("unparseable created_at is skipped", sel == [])
 
 future = entry("future", -2)
-sel = FM.select_entries([future], {"future": "news"}, set(), NOW, [])
+sel = FM.select_entries([future], {"future": "news"}, set(), NOW)
 check("future-dated entry is skipped", sel == [])
 
 # --- quarantine + kind ------------------------------------------------------
@@ -79,7 +80,7 @@ sel = FM.select_entries(
     [entry("flagged-one", 1), entry("clean-one", 1),
      entry("reel-kind", 1, kind="reel")],
     {"flagged-one": "news", "clean-one": "sports", "reel-kind": "news"},
-    {"flagged-one"}, NOW, [])
+    {"flagged-one"}, NOW)
 slugs = [e["slug"] for e in sel]
 check("quarantined slug is skipped", "flagged-one" not in slugs)
 check("clean slug survives quarantine filter", "clean-one" in slugs)
@@ -89,46 +90,37 @@ check("non-article_post kind is skipped", "reel-kind" not in slugs)
 sel = FM.select_entries(
     [entry("ent-newer", 1), entry("imm-older", 5)],
     {"ent-newer": "entertainment", "imm-older": "immigration"},
-    set(), NOW, [])
+    set(), NOW)
 check("immigration outranks newer entertainment",
       [e["slug"] for e in sel] == ["imm-older", "ent-newer"])
 
-# --- caps -------------------------------------------------------------------
+# --- no caps (lifted 2026-12-27): ALL eligible entries are selected ---------
 sel = FM.select_entries(
     [entry("imm-a", 1), entry("imm-b", 2), entry("imm-c", 3)],
     {"imm-a": "immigration", "imm-b": "immigration",
      "imm-c": "immigration"},
-    set(), NOW, [])
-check("1-per-category cap holds within a run", len(sel) == 1)
+    set(), NOW)
+check("no per-category cap: all 3 same-category entries selected",
+      len(sel) == 3)
 
 sel = FM.select_entries(
     [entry("a", 1), entry("b", 2), entry("c", 3), entry("d", 4)],
     {"a": "immigration", "b": "entertainment", "c": "sports",
      "d": "news"},
-    set(), NOW, [])
-check("2-per-day total cap holds", len(sel) == 2)
+    set(), NOW)
+check("no daily cap: all 4 eligible entries selected", len(sel) == 4)
 
 sel = FM.select_entries(
-    [entry("a", 1), entry("b", 2)],
-    {"a": "immigration", "b": "entertainment"},
-    set(), NOW,
-    [{"slug": "x", "category": "sports", "status": "posted"},
-     {"slug": "y", "category": "news", "status": "posted"}])
-check("cap already used up today -> nothing selected", sel == [])
-
-sel = FM.select_entries(
-    [entry("imm-new", 1), entry("ent-new", 1)],
-    {"imm-new": "immigration", "ent-new": "entertainment"},
-    set(), NOW,
-    [{"slug": "x", "category": "immigration", "status": "posted"}])
-check("today's immigration post blocks immigration, leaves 1 slot",
-      [e["slug"] for e in sel] == ["ent-new"])
+    [entry(f"s{i}", i + 1) for i in range(6)],
+    {f"s{i}": "news" for i in range(6)},
+    set(), NOW)
+check("no daily cap: 6 eligible entries all selected", len(sel) == 6)
 
 # --- unknown category sorts last, still eligible ----------------------------
 sel = FM.select_entries(
     [entry("unknown-cat", 1), entry("known-cat", 3)],
     {"known-cat": "travel"},
-    set(), NOW, [])
+    set(), NOW)
 check("unknown category sorts after known priority categories",
       [e["slug"] for e in sel] == ["known-cat", "unknown-cat"])
 
@@ -152,7 +144,7 @@ _held["held"] = True
 sel = FM.select_entries(
     [_held, entry("free-story", 1)],
     {"held-story": "news", "free-story": "news"},
-    set(), NOW, [])
+    set(), NOW)
 check("held entry is never mirrored", [e["slug"] for e in sel] == ["free-story"])
 
 print(f"\n{TOTAL[0] - len(FAILURES)}/{TOTAL[0]} checks passed")

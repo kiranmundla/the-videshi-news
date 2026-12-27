@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """
-Facebook daily mirror — The Videshi (trial, Kiran approved 2026-12-26:
-"Facebook on the same trial terms as the Instagram carousel").
+Facebook daily mirror — The Videshi (automated model, Kiran approved
+2026-12-26; caps lifted 2026-12-27: "post liberally" on the free
+channels — Facebook, Threads, Instagram).
 
 The Facebook Page's 403 gate lifted on 2026-12-26 and Page posting via
 facebook-cli works again. This job mirrors FRESH staged Facebook posts
-(the fb-autopost staging file) to the Page on a small daily cap:
+(the fb-autopost staging file) to the Page — ALL eligible entries,
+no daily or per-category cap:
 
   source   pipeline/.state/social-fb-posts-staged-1107.json
            (dict with an "entries" list — the parked staging file)
@@ -18,8 +20,8 @@ facebook-cli works again. This job mirrors FRESH staged Facebook posts
   order    category priority: immigration, entertainment, sports,
            news, technology, nri-world, markets-finance, travel,
            food, lifestyle-health (then oldest first within a tier).
-  caps     2 posts/day total, 1 per category/day — counted against
-           today's records in the mirror log, so reruns can't exceed.
+  caps     none (lifted 2026-12-27) — every eligible fresh entry is
+           posted, in priority order.
   posting  facebook-cli pages posts create (Page 1243823795489375).
            Verify-then-remove discipline: an entry leaves the parked
            file ONLY after its post_id is confirmed in the Page's own
@@ -53,7 +55,6 @@ ENV_FILE = os.path.expanduser("~/workspace/.env.supabase")
 PAGE_ID = "1243823795489375"
 FB_CLI = "/opt/hatch/bin/facebook-cli"
 WINDOW_HOURS = 48
-DAILY_CAP = 2
 MAX_TEXT = 1024
 
 CATEGORY_PRIORITY = [
@@ -119,22 +120,17 @@ def trim_text(text, limit=MAX_TEXT):
     return out[:limit]
 
 
-def select_entries(entries, categories, flagged, now, posted_today,
-                   window_hours=WINDOW_HOURS, daily_cap=DAILY_CAP):
-    """Pick today's mirror posts from staged entries.
+def select_entries(entries, categories, flagged, now,
+                   window_hours=WINDOW_HOURS):
+    """Pick the mirror posts from staged entries — ALL eligible ones,
+    in category-priority order (caps lifted 2026-12-27).
 
     entries:       staged dicts from the parked file
     categories:    {slug: category} lookup (Supabase)
     flagged:       set of quarantined slugs
     now:           aware datetime
-    posted_today:  log records already posted today [{slug, category}]
     Returns an ordered list of entry dicts (each with "_category").
     """
-    posted_count = len(posted_today)
-    used_categories = {r.get("category") for r in posted_today}
-    allowance = max(0, daily_cap - posted_count)
-    if allowance == 0:
-        return []
     cutoff = now - timedelta(hours=window_hours)
     candidates = []
     for e in entries:
@@ -155,12 +151,6 @@ def select_entries(entries, categories, flagged, now, posted_today,
     candidates.sort(key=lambda t: (t[0], t[1]))
     selected = []
     for _rank, _ts, e, cat in candidates:
-        if len(selected) >= allowance:
-            break
-        bucket = cat if cat else f"unknown:{e['slug']}"
-        if bucket in used_categories:
-            continue
-        used_categories.add(bucket)
         e = dict(e)
         e["_category"] = cat
         selected.append(e)
@@ -265,19 +255,6 @@ def append_log(record):
     save_json(LOG_FILE, log)
 
 
-def posted_today_records(now):
-    log = load_json(LOG_FILE, [])
-    today = now.date()
-    out = []
-    for rec in log:
-        if rec.get("status") != "posted":
-            continue
-        ts = parse_ts(rec.get("ts"))
-        if ts and ts.astimezone(now.tzinfo).date() == today:
-            out.append(rec)
-    return out
-
-
 # ---------------------------------------------------------------------- main
 
 def main(argv=None):
@@ -314,12 +291,10 @@ def main(argv=None):
         print(f"ERROR: category lookup failed ({exc}); not posting")
         return 2
 
-    already = posted_today_records(now)
-    selected = select_entries(entries, categories, flagged, now, already)
+    selected = select_entries(entries, categories, flagged, now)
 
     if args.dry_run:
-        print(f"DRY RUN: {len(selected)} selected "
-              f"({len(already)} already posted today)")
+        print(f"DRY RUN: {len(selected)} selected")
         for e in selected:
             print(f"  {e['slug']} [{e.get('_category')}] "
                   f"text={len(trim_text(e.get('text', '')))} chars "
