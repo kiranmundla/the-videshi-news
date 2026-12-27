@@ -886,7 +886,7 @@
 .db-sheet-strip {
   display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden;
   height: min(60vw, 300px);
-  scroll-snap-type: x mandatory; scrollbar-width: none;
+  scroll-snap-type: x proximity; scrollbar-width: none;
   -ms-overflow-style: none; -webkit-overflow-scrolling: touch;
   overscroll-behavior-x: contain;
 }
@@ -919,6 +919,21 @@
 .db-lightbox {
   position: fixed; inset: 0; z-index: 1100;
   background: rgba(0, 0, 0, 0.96);
+}
+/* Lightbox filmstrip: native horizontal scroll — the finger drags
+   it continuously with momentum, proximity snap settles it
+   (start-aligned, per the standing scroll rule). */
+.db-lightbox-strip {
+  position: absolute; inset: 0;
+  display: flex; overflow-x: auto; overflow-y: hidden;
+  scroll-snap-type: x proximity; scrollbar-width: none;
+  -ms-overflow-style: none; -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.db-lightbox-strip::-webkit-scrollbar { display: none; }
+.db-lightbox-frame {
+  flex: 0 0 100%; width: 100%; height: 100%;
+  scroll-snap-align: start;
   display: flex; align-items: center; justify-content: center;
 }
 .db-lightbox-img {

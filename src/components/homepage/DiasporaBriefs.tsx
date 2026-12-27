@@ -1,4 +1,10 @@
-import { useEffect, useRef, useState, useCallback } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  useCallback,
+} from "react";
 
 interface BriefCard {
   kind: "deadline" | "article" | "feed";
@@ -339,36 +345,101 @@ function BriefSheet({
   );
 }
 
-/** Fullscreen lightbox: image whole and centered on black, ✕
- *  top-left, arrows / swipe / keyboard to move between images. */
+/** Fullscreen lightbox: a native horizontal filmstrip on a black
+ *  backdrop. The strip follows the finger continuously with
+ *  momentum and settles with a proximity snap (start-aligned,
+ *  never mandatory + center — standing site rule); each frame
+ *  shows its image whole (contain). The ‹ › arrows and the
+ *  keyboard smooth-scroll to the adjacent frame instead of
+ *  swapping state. The counter updates from the scroll position
+ *  via a ref + direct DOM write (rAF-throttled), so scrolling
+ *  never re-renders React. Tapping the black around an image, ✕,
+ *  or Escape closes. */
 function Lightbox({
   urls,
-  idx,
+  initialIdx,
   alt,
   onClose,
-  onNav,
 }: {
   urls: string[];
-  idx: number;
+  initialIdx: number;
   alt: string;
   onClose: () => void;
-  onNav: (delta: number) => void;
 }) {
-  const touchX = useRef<number | null>(null);
+  const stripRef = useRef<HTMLDivElement>(null);
+  const counterRef = useRef<HTMLSpanElement>(null);
+  const currentRef = useRef(initialIdx);
+  const rafRef = useRef(0);
+
+  // Open positioned on the tapped image, set instantly (before
+  // paint, no animation).
+  useLayoutEffect(() => {
+    const el = stripRef.current;
+    if (el) el.scrollLeft = initialIdx * el.clientWidth;
+    currentRef.current = initialIdx;
+  }, [initialIdx]);
+
+  const handleScroll = useCallback(() => {
+    if (rafRef.current) return;
+    rafRef.current = requestAnimationFrame(() => {
+      rafRef.current = 0;
+      const el = stripRef.current;
+      if (!el || el.clientWidth === 0) return;
+      const idx = Math.min(
+        urls.length - 1,
+        Math.max(0, Math.round(el.scrollLeft / el.clientWidth)),
+      );
+      if (idx !== currentRef.current) {
+        currentRef.current = idx;
+        if (counterRef.current) {
+          counterRef.current.textContent = `${idx + 1} / ${urls.length}`;
+        }
+      }
+    });
+  }, [urls.length]);
+
+  useEffect(() => () => cancelAnimationFrame(rafRef.current), []);
+
+  const scrollToIndex = useCallback(
+    (idx: number) => {
+      const el = stripRef.current;
+      if (!el) return;
+      const target = Math.min(urls.length - 1, Math.max(0, idx));
+      el.scrollTo({ left: target * el.clientWidth, behavior: "smooth" });
+    },
+    [urls.length],
+  );
+
+  // Arrow keys smooth-scroll the filmstrip (Escape is handled by
+  // the parent, which closes the lightbox before the sheet).
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "ArrowRight") scrollToIndex(currentRef.current + 1);
+      else if (e.key === "ArrowLeft") scrollToIndex(currentRef.current - 1);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [scrollToIndex]);
+
   return (
-    <div
-      className="db-lightbox"
-      onClick={onClose}
-      onTouchStart={(e) => {
-        touchX.current = e.touches[0]?.clientX ?? null;
-      }}
-      onTouchEnd={(e) => {
-        if (touchX.current === null) return;
-        const dx = (e.changedTouches[0]?.clientX ?? touchX.current) - touchX.current;
-        touchX.current = null;
-        if (Math.abs(dx) > 40) onNav(dx < 0 ? 1 : -1);
-      }}
-    >
+    <div className="db-lightbox">
+      <div
+        className="db-lightbox-strip"
+        ref={stripRef}
+        onScroll={handleScroll}
+      >
+        {urls.map((u, j) => (
+          <div key={u} className="db-lightbox-frame" onClick={onClose}>
+            <img
+              src={u}
+              alt={j === initialIdx ? alt : ""}
+              className="db-lightbox-img"
+              onClick={(e) => e.stopPropagation()}
+              draggable={false}
+            />
+          </div>
+        ))}
+      </div>
       <button
         type="button"
         className="db-lightbox-close"
@@ -377,23 +448,12 @@ function Lightbox({
       >
         ✕
       </button>
-      <img
-        key={urls[idx]}
-        src={urls[idx]}
-        alt={alt}
-        className="db-lightbox-img"
-        onClick={(e) => e.stopPropagation()}
-        draggable={false}
-      />
       {urls.length > 1 && (
         <>
           <button
             type="button"
             className="db-lightbox-nav db-lightbox-prev"
-            onClick={(e) => {
-              e.stopPropagation();
-              onNav(-1);
-            }}
+            onClick={() => scrollToIndex(currentRef.current - 1)}
             aria-label="Previous image"
           >
             ‹
@@ -401,16 +461,13 @@ function Lightbox({
           <button
             type="button"
             className="db-lightbox-nav db-lightbox-next"
-            onClick={(e) => {
-              e.stopPropagation();
-              onNav(1);
-            }}
+            onClick={() => scrollToIndex(currentRef.current + 1)}
             aria-label="Next image"
           >
             ›
           </button>
-          <span className="db-lightbox-counter">
-            {idx + 1} / {urls.length}
+          <span className="db-lightbox-counter" ref={counterRef}>
+            {initialIdx + 1} / {urls.length}
           </span>
         </>
       )}
@@ -449,33 +506,20 @@ export default function DiasporaBriefs() {
     setOpenCard(null);
   }, []);
 
-  const navLightbox = useCallback(
-    (delta: number) => {
-      if (!openCard) return;
-      const n = cardImages(openCard).urls.length;
-      if (n < 2) return;
-      setLightboxIdx((i) => (i === null ? null : (i + delta + n) % n));
-    },
-    [openCard],
-  );
-
-  // Escape closes the lightbox first, then the sheet; arrow keys
-  // move within the lightbox.
+  // Escape closes the lightbox first, then the sheet. (Arrow keys
+  // are handled inside the lightbox, which smooth-scrolls its
+  // filmstrip.)
   useEffect(() => {
     if (!openCard) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         if (lightboxIdx !== null) setLightboxIdx(null);
         else closeAll();
-      } else if (lightboxIdx !== null && e.key === "ArrowRight") {
-        navLightbox(1);
-      } else if (lightboxIdx !== null && e.key === "ArrowLeft") {
-        navLightbox(-1);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [openCard, lightboxIdx, closeAll, navLightbox]);
+  }, [openCard, lightboxIdx, closeAll]);
 
   // Update the counter pill by writing to the DOM directly — a React
   // state update here would re-render the whole rail mid-gesture and
@@ -574,10 +618,9 @@ export default function DiasporaBriefs() {
       {openCard && lightboxIdx !== null && (
         <Lightbox
           urls={cardImages(openCard).urls}
-          idx={lightboxIdx}
+          initialIdx={lightboxIdx}
           alt={openCard.title}
           onClose={() => setLightboxIdx(null)}
-          onNav={navLightbox}
         />
       )}
     </section>
