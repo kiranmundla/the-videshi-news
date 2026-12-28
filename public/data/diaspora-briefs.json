@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:48:09.935135+00:00",
+  "generated_at": "2026-12-28T07:01:55.059767+00:00",
   "briefs": [
     {
       "kind": "feed",
@@ -294,34 +294,29 @@
     },
     {
       "kind": "feed",
-      "kicker": "Newark goes daily",
-      "title": "Air India to launch 14 new Mumbai routes by April 2027",
-      "brief": "The expansion lifts Mumbai–Newark from three flights a week to seven. Air India is adding 129 weekly departures from Mumbai as it develops the city as its second base.",
+      "kicker": "Whose money, really",
+      "title": "Money in a parent's India account can still be the sender's",
+      "brief": "A December 21 guide says money sent to a parent in India remains the sender's for US tax when the sender still controls it or expects it back. A genuine gift made by December 31 can use the 2026…",
       "body_text": [
-        "The expansion lifts Mumbai–Newark from three flights a week to seven. Air India is adding 129 weekly departures from Mumbai as it develops the city as its second base."
+        "A December 21 guide says money sent to a parent in India remains the sender's for US tax when the sender still controls it or expects it back. A genuine gift made by December 31 can use the 2026 exclusion of $19,000 per parent with no gift-tax form."
       ],
-      "rows": [],
-      "url": "https://www.newspointapp.com/english/education/air-india-to-launch-14-new-international-routes-from-mumbai-by-april-2027-including-melbourne-and-hong-kong-et/articleshow/14504820e2e9634e0429834c1526f61522a7f265",
+      "rows": [
+        [
+          "2027 exclusion, per parent",
+          "$20,000 from Jan. 1"
+        ]
+      ],
+      "url": "https://lesser.tax/blog/invest-through-parents-account-india-us-tax",
       "days_left": null,
-      "category": "travel",
-      "image_url": "/data/briefs-media/f030f7d9-f2ad-467c-a320-a4fdaa02f046-1.jpg",
+      "category": "markets-finance",
+      "image_url": "/data/briefs-media/153e1735-084f-45c9-bea6-1c16598236f7-1.jpg",
       "image_urls": [
-        "/data/briefs-media/f030f7d9-f2ad-467c-a320-a4fdaa02f046-1.jpg",
-        "/data/briefs-media/f030f7d9-f2ad-467c-a320-a4fdaa02f046-2.jpg",
-        "/data/briefs-media/f030f7d9-f2ad-467c-a320-a4fdaa02f046-3.jpg"
+        "/data/briefs-media/153e1735-084f-45c9-bea6-1c16598236f7-1.jpg"
       ],
       "image_dims": [
         [
-          640,
-          480
-        ],
-        [
-          1280,
-          720
-        ],
-        [
-          2000,
-          1331
+          1200,
+          630
         ]
       ]
     }
