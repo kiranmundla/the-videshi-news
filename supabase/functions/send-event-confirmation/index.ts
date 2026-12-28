@@ -3,7 +3,7 @@ const corsHeaders = {
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
 };
 
-const RESEND_API_KEY = "re_DJnhWN9J_DW8qVvNAGMocfhj3AB3pb6rU";
+const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY");
 
 function jsonResp(body: Record<string, unknown>, status = 200) {
   return new Response(JSON.stringify(body), {
@@ -17,6 +17,7 @@ Deno.serve(async (req) => {
   if (req.method !== "POST") return jsonResp({ error: "method not allowed" }, 405);
 
   if (!RESEND_API_KEY) {
+    console.error("RESEND_API_KEY secret is not set; cannot send email");
     return jsonResp({ error: "RESEND_API_KEY not configured" }, 500);
   }
 
