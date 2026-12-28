@@ -209,11 +209,29 @@ def next_category():
     return CATEGORIES[idx]
 
 
+def strip_characters(script):
+    """Every character the image prompt must describe: the union of
+    the script's declared `characters` list and EVERY character who
+    speaks in any panel's dialogue, in bible order.
+
+    Derived from the dialogue, not the declared list alone: GPT can
+    under-report `characters` (2026-12-25, 'Grocery Shock': Priya had
+    dialogue but was missing from the declared list, so the image
+    prompt never described her — the generated art omitted her while
+    her speech bubbles were composited on top). A speaking character
+    missing from the prompt is missing from the artwork."""
+    named = {str(c).lower() for c in script.get("characters", [])}
+    for p in script.get("panels", []):
+        for who in (p.get("dialogue") or {}):
+            named.add(str(who).lower())
+    return [c for c in CHARACTERS if c in named]
+
+
 def build_image_prompt(script, category):
     """Detailed prompt for the media pipeline. NO text in the artwork —
     all text (dialogue, banners, headers) is composited with PIL later,
     because AI text rendering is unreliable."""
-    chars = [CHARACTERS[c] for c in script["characters"] if c in CHARACTERS]
+    chars = [CHARACTERS[c] for c in strip_characters(script)]
     char_block = "\n".join(f"- {c}" for c in chars)
     scenes = "\n".join(
         f"Panel {p['panel']}: {p['scene']}" for p in script["panels"]
