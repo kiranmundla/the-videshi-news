@@ -20,6 +20,17 @@ except Exception:  # pragma: no cover - inline fallback if helper missing
         return ("payment required" in text
                 or ("credit" in text and "deplet" in text))
 try:
+    import x_pacing
+except Exception:  # pragma: no cover - inline fallback if helper missing
+    # Fallback preserves the pre-budget behaviour (no self-limit);
+    # the wrapper's timeout then remains the only bound.
+    class _NoBudget:
+        @staticmethod
+        def should_stop_for_budget(elapsed_s):
+            return False
+
+    x_pacing = _NoBudget()
+try:
     import x_link_budget
 except Exception:  # pragma: no cover - inline fallback if helper missing
     # Fallback preserves pre-throttle policy v3 (top pick always linked).
@@ -258,6 +269,8 @@ if x_spend and x_spend.over_budget():
     print(f"X-BUDGET ceiling reached ({x_spend.status_line()}); skipping autopost run.")
     sys.exit(0)
 
+RUN_STARTED = time.monotonic()
+
 for i, article in enumerate(articles):
     print(f"\n--- Article {i+1}/{len(articles)} ---")
     print(f"  Headline: {article['headline'][:80]}...")
@@ -433,8 +446,24 @@ for i, article in enumerate(articles):
         print(f"  ❌ Failed: {e}")
         results.append({"slug": article['slug'], "error": str(e), "status": "failed"})
 
-    # Wait 30s between posts (not after last)
+    # Wait 30s between posts (not after last) — but never START a
+    # sleep the run cannot finish. The cron wrapper runs this
+    # script under `timeout 1500`; a run whose posts + sleeps
+    # overran it was killed MID-SLEEP (2026-12-07 run log:
+    # "Waiting 30s..." -> EXIT 124), truncating the sleep and
+    # stranding the rest of the queue with no summary. The run
+    # keeps its own budget inside the wrapper's (x_pacing.py):
+    # when the next post plus its pacing sleep no longer fits, it
+    # stops cleanly BEFORE the sleep — every sleep that starts
+    # runs its full 30s, and unposted articles stay untweeted
+    # for the next run.
     if i < len(articles) - 1:
+        elapsed = time.monotonic() - RUN_STARTED
+        if x_pacing.should_stop_for_budget(elapsed):
+            print(f"  ⏱ Run time budget reached ({elapsed:.0f}s "
+                  f"elapsed) — {len(articles) - i - 1} article(s) "
+                  f"left untweeted for the next run")
+            break
         print("  Waiting 30s...")
         time.sleep(30)
 
