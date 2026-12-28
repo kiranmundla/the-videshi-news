@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-28T11:34:28.330128+00:00",
+  "generated_at": "2026-12-28T12:47:48.536660+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Before you fly",
+      "title": "Emergency H-1B stamping in India has narrow rules",
+      "brief": "India's emergency appointment rules describe a medical emergency as travel to the US for urgent treatment, without naming a parent in hospital in India. A regular interview must be booked before an…",
+      "body_text": [
+        "India's emergency appointment rules describe a medical emergency as travel to the US for urgent treatment, without naming a parent in hospital in India. A regular interview must be booked before an emergency request can be made."
+      ],
+      "rows": [],
+      "url": "https://legalyti.ai/blog/h1b-h4-stamping-india-no-slots-emergency-appointment-december-2026",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": "/data/briefs-media/6c1fe302-6241-43d8-a67f-ed2bf46356fb-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/6c1fe302-6241-43d8-a67f-ed2bf46356fb-1.jpg",
+        "/data/briefs-media/6c1fe302-6241-43d8-a67f-ed2bf46356fb-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          630
+        ],
+        [
+          1080,
+          1080
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Fourth on Earth",
@@ -280,48 +308,6 @@
         [
           480,
           480
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Fifteen straight",
-      "title": "King tops $10 million overseas and Rs 250 crore worldwide",
-      "brief": "Trade estimates put the United States gross at $2.575 million across King's first three days. It is Shah Rukh Khan's fifteenth consecutive film to pass that overseas mark, a streak running since My…",
-      "body_text": [
-        "Trade estimates put the United States gross at $2.575 million across King's first three days. It is Shah Rukh Khan's fifteenth consecutive film to pass that overseas mark, a streak running since My Name is Khan in 2010."
-      ],
-      "rows": [
-        [
-          "Canada gross",
-          "$800,000"
-        ],
-        [
-          "UAE-GCC gross",
-          "$3.25 million"
-        ]
-      ],
-      "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-collections-shah-rukh-khan-starrer-tops-usd-10-million-overseas-and-rs-250-cr-worldwide-1407162",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/388a3c8b-554b-4202-af12-405217f6cc0d-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/388a3c8b-554b-4202-af12-405217f6cc0d-1.jpg",
-        "/data/briefs-media/388a3c8b-554b-4202-af12-405217f6cc0d-2.jpg",
-        "/data/briefs-media/388a3c8b-554b-4202-af12-405217f6cc0d-3.jpg"
-      ],
-      "image_dims": [
-        [
-          1000,
-          1000
-        ],
-        [
-          1000,
-          1000
-        ],
-        [
-          620,
-          450
         ]
       ]
     }
