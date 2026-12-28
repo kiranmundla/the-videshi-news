@@ -176,7 +176,8 @@
     "mumbai bandra-worli sea link.jpg",
     "maxresdefault.jpg",
     "boeing 777-337er - air india (vt-alk).jpg",
-    "air-india-mumbai.webp"
+    "air-india-mumbai.webp",
+    "pexels-photo-7414934.jpeg"
    ],
    "notes": ""
   },
@@ -46383,6 +46384,44 @@
    "resolved_confidence": "high",
    "resolved_context": "Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It\"; description: American filmmaker (born 1983)"
+  },
+  {
+   "name": "Monster",
+   "aliases": [
+    "Monster"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q459057",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Salman Khan's SVC63 Is Now 'Monster', Confirmed for May 27, 2027",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Salman Khan's SVC63 Is Now 'Monster', Confirmed for May 27, 2027\"; description: 2003 film directed by Patty Jenkins"
+  },
+  {
+   "name": "salary",
+   "aliases": [
+    "Salary",
+    "salary",
+    "base salary"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q194489",
+   "p18_file": "Daily salary IMG 0077.jpg",
+   "p18_quality": 2000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Infosys May Give 4-6% Average Hikes, Arrears With January Salary: Report",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Infosys May Give 4-6% Average Hikes, Arrears With January Salary: Report'; description: remuneration paid by an employer to an employee periodically, rather than based on actual time worked"
   }
  ]
 }
