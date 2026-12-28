@@ -12,6 +12,7 @@ _MEDIA_PATTERNS = [
     r'<twitter>',
     r'<instagram>',
     r'instagram\.com/p/',
+    r'threads\.(?:com|net)/@[\w.]+/post/',
     r'x\.com/\w+/status/',
     r'twitter\.com/\w+/status/',
     r'<figure[\s>]',

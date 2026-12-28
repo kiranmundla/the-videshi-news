@@ -222,13 +222,14 @@ def load_cache():
                 except:
                     pass
             print(f"  Cache loaded ({age}): {sum(len(v.get('posts',[])) for v in cache.get('x',{}).values())} X posts, "
-                  f"{sum(len(v.get('posts',[])) for v in cache.get('ig',{}).values())} IG posts")
+                  f"{sum(len(v.get('posts',[])) for v in cache.get('ig',{}).values())} IG posts, "
+                  f"{sum(len(v.get('posts',[])) for v in cache.get('threads',{}).values())} Threads posts")
             return cache
         except (json.JSONDecodeError, IOError) as e:
             print(f"  ⚠ Cache load failed: {e}")
     else:
         print("  ⚠ No cache file found — handle-based enrichment will be skipped")
-    return {"x": {}, "ig": {}, "refreshed_at": None}
+    return {"x": {}, "ig": {}, "threads": {}, "refreshed_at": None}
 
 
 def save_cache(cache):
@@ -1236,6 +1237,123 @@ def enrich_ig_from_cache(article, cache, registry, live_ig=None):
     return None, None
 
 
+# ─── Threads enrichment (2026-12-28) ──────────────────────────────────────
+# Threads discovery mirrors the IG cache path: registry handles matched
+# headline-first with the body-scan fallback (match_handles_for_article),
+# posts served from the embed cache (refresh-embed-cache.py's Threads
+# lane, fed by threads-cli profile reads), and the same topical gate —
+# a handle's unrelated latest post is never used as a fallback. The one
+# gate Threads states explicitly that the IG cache path leaves to cache
+# recency is freshness: a Threads post must sit inside the shared embed
+# rules window (embed_max_age_days — 7 days news / 30 days features),
+# the same window the X path enforces via tweet_is_fresh. Undatable
+# posts fail closed.
+
+def _threads_post_fresh(post, category=None, now=None):
+    """True only if the Threads post's age is provably within the
+    embed rules window. Threads media IDs are FBIDs, not snowflakes,
+    so there is no ID-derived fallback date — an unparseable
+    created_at means not fresh."""
+    created_raw = str((post or {}).get("created_at") or "").strip()
+    if not created_raw:
+        return False
+    try:
+        created = datetime.fromisoformat(created_raw.replace("Z", "+00:00"))
+        if created.tzinfo is None:
+            created = created.replace(tzinfo=timezone.utc)
+    except (ValueError, TypeError):
+        return False
+    now = now or datetime.now(timezone.utc)
+    return (now - created) <= timedelta(days=embed_max_age_days(category))
+
+
+def enrich_threads_from_cache(article, cache, registry):
+    """Try handle-based Threads enrichment from the embed cache.
+
+    Returns (embed_url, evidence) or (None, None) — the same contract
+    as enrich_ig_from_cache. The winning post's canonical threads.com
+    URL is inserted as a bare URL line in the body, where the frontend
+    renderer turns it into a real Threads embed."""
+    headline = article["headline"]
+    th_matches, match_source = match_handles_for_article(
+        article, registry, "threads")
+    if not th_matches:
+        return None, None
+    if match_source == "body":
+        print(f"     Threads: handles matched via body-scan fallback "
+              f"({', '.join('@' + m['handle'] for m in th_matches[:3])})")
+
+    threads_cache = cache.get("threads", {})
+    stopwords = _IG_TOPIC_STOPWORDS
+
+    for m in th_matches[:3]:
+        handle = m["handle"].lower().lstrip("@")
+        cached = threads_cache.get(handle)
+        if not cached or not cached.get("posts"):
+            continue
+
+        name_words = {w.lower().strip(".,!?:;-'\"") for w in m["name"].split()}
+        exclude = stopwords | name_words
+        topic_kw = [
+            w for w in headline.split()
+            if len(w) > 2 and w.lower().strip(".,!?:;-'\"") not in exclude
+        ]
+
+        posts = cached["posts"]
+
+        keywords = []
+        seen_kw = set()
+        for w in topic_kw:
+            kw = w.lower().strip(".,!?:;-\"'“”‘’")
+            if (len(kw) > 2 and kw not in seen_kw
+                    and any(c.isalpha() for c in kw)):
+                seen_kw.add(kw)
+                keywords.append(kw)
+
+        scored = []
+        for post in posts:
+            owner = (post.get("ownerUsername") or "").lower().lstrip("@")
+            if owner and owner != handle:
+                continue
+            if not _threads_post_fresh(post, article.get("category")):
+                continue
+            caption = (post.get("text", "") or "").lower()
+            if not caption:
+                continue
+            matched = [kw for kw in keywords
+                       if re.search(r"\b" + re.escape(kw) + r"\b", caption)]
+            hits = len(matched)
+            if hits >= 2 or (hits >= 1 and len(keywords) <= 2):
+                foreign = _ig_caption_foreign_subjects(
+                    post.get("text", ""), article)
+                if foreign:
+                    print(f"     Threads cache: @{handle} post vetoed — "
+                          f"caption subject not in article: "
+                          f"{', '.join(foreign)}")
+                    continue
+                url = post.get("url") or ""
+                if not url:
+                    continue
+                scored.append((hits, post.get("created_at", ""), url,
+                               post, matched))
+
+        if scored:
+            scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+            hits, _ts, url, post, matched = scored[0]
+            return url, {
+                "handle": handle,
+                "name": m["name"],
+                "match_source": match_source,
+                "score": min(10, 5 + hits),
+                "matched_keywords": matched,
+                "caption": post.get("text", ""),
+                "timestamp": post.get("created_at", ""),
+                "post_id": post.get("id", ""),
+            }
+
+    return None, None
+
+
 # ─── IG handle derivation (2026-11-11) ─────────────────────────────────────
 # When registry-based IG enrichment finds nothing — the Tyra Banks case:
 # the article's subject is not in the social registry, so match_handles
@@ -2118,6 +2236,7 @@ def _count_media_in_text(text):
         r'<youtube>',
         r'https?://(?:x|twitter)\.com/\w+/status/',
         r'https?://(?:www\.)?instagram\.com/(?:p|reel|tv)/',
+        r'https?://(?:www\.)?threads\.(?:com|net)/@[\w.]+/post/',
     ]
     return sum(len(re.findall(p, text, re.IGNORECASE)) for p in MEDIA_PATS)
 
@@ -2138,6 +2257,8 @@ def has_embed(body, platform):
         return bool(re.search(r'(?:twitter|x)\.com/\w+/status/', body or ""))
     elif platform == "instagram":
         return bool(re.search(r'instagram\.com/(?:p|reel|tv)/', body or ""))
+    elif platform == "threads":
+        return bool(re.search(r'threads\.(?:com|net)/@[\w.]+/post/[\w-]+', body or ""))
     elif platform == "youtube":
         return bool(re.search(r'<youtube>.*?</youtube>', body or ""))
     return False
@@ -2548,7 +2669,7 @@ def main():
     live_ig = prefetch_ig_for_articles(
         eligible[:args.max], registry, cache=cache, persist=args.apply)
 
-    report = {"processed": 0, "x_embeds": 0, "ig_embeds": 0, "yt_embeds": 0, "hero_upgrades": 0, "skipped": 0}
+    report = {"processed": 0, "x_embeds": 0, "ig_embeds": 0, "yt_embeds": 0, "threads_embeds": 0, "hero_upgrades": 0, "skipped": 0}
 
     for article in eligible[:args.max]:
         headline = article["headline"]
@@ -2809,6 +2930,32 @@ def main():
         else:
             print("     IG: already has embed")
 
+        # ── Threads enrichment (cache, via threads-cli lane) ──
+        if not has_embed(body, "threads"):
+            th_url, info = enrich_threads_from_cache(
+                article, cache, registry)
+            if th_url:
+                th_score = info.get("score", 5)
+                matched = ",".join(info.get("matched_keywords", []))
+                print(f"     Threads (cache): @{info['handle']} → {th_url} "
+                      f"[score:{th_score}; matched:{matched}]")
+                pending_embeds.append(
+                    (th_score, "threads", th_url, f"TH(@{info['handle']})"))
+                report["threads_embeds"] += 1
+            else:
+                print("     Threads: no verified, topical post found")
+                _th_matches, _th_src = match_handles_for_article(
+                    article, registry, "threads")
+                record_embed_rejection(
+                    article, "threads", "discovery/gates",
+                    "no registry handle match" if not _th_matches else
+                    "no verified, topical post found (cache path)",
+                    {"handles_matched": [m["handle"]
+                                         for m in _th_matches[:3]],
+                     "match_source": _th_src})
+        else:
+            print("     Threads: already has embed")
+
         # Sort by relevance score descending — best match gets highest placement
         pending_embeds.sort(key=lambda x: x[0], reverse=True)
         for _score, platform, embed_url, change_label in pending_embeds:
@@ -2993,7 +3140,7 @@ def main():
     elapsed = time.time() - start
     print(f"\n═══ Done in {elapsed:.1f}s ═══")
     print(f"Processed: {report['processed']}, Skipped: {report['skipped']}, Hero upgrades: {report['hero_upgrades']}")
-    print(f"Embeds: {report['x_embeds']} X + {report['ig_embeds']} IG + {report['yt_embeds']} YT = {report['x_embeds']+report['ig_embeds']+report['yt_embeds']} total")
+    print(f"Embeds: {report['x_embeds']} X + {report['ig_embeds']} IG + {report['yt_embeds']} YT + {report['threads_embeds']} Threads = {report['x_embeds']+report['ig_embeds']+report['yt_embeds']+report['threads_embeds']} total")
     print(f"YouTube API units used: {_YT_QUOTA_USED}")
 
 
