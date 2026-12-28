@@ -1,0 +1,80 @@
+[
+  {
+    "id": "a27f8ee9-091b-48fd-abfb-11aa045d2d86",
+    "headline": "India's Renewable Capacity Reaches 309.70 GW, Third-Highest in the World",
+    "slug": "india-renewable-capacity-309-gw-third-largest-mnre-2026",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph repeats the same November total, year-on-year growth and record-additions claim that the next paragraph restates.",
+        "Clarify the record claim: 51.69 GW covers January\u2013November, so describe it as a record for the first 11 months or say whether December data is included before calling it the highest-ever annual addition.",
+        "Make the ranking basis more precise. The article says India moved ahead of Brazil using IRENA data from December 2025; explain how that older comparison establishes the current ranking, or attribute the third-place claim explicitly to MNRE rather than presenting it as independently verified.",
+        "Link the MNRE year-end review and the cited IRENA statistics, and identify the relevant tables or pages so readers can verify the capacity figures and rankings."
+      ],
+      "embed_opportunities": [
+        "Embed MNRE\u2019s official year-end review announcement or post, with a link to the underlying review."
+      ]
+    }
+  },
+  {
+    "id": "8843a7e9-531e-4deb-8245-c90591ffc171",
+    "headline": "'The Best Dad in the World': Clint Eastwood's Children Pay Tribute After His Dea",
+    "slug": "clint-eastwood-children-tributes-francesca-best-dad-in-the-world",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Verify and specify the year of Maggie Johnson\u2019s death, and check the stated age of 94 against a reliable source; the article currently gives only \u201cOctober,\u201d leaving the timeline unclear.",
+        "Add direct links or clear attribution for the family statement and the Instagram tributes. Several quotations and biographical details are presented without a source, while \u201caccording to Deadline\u201d and \u201creported by People\u201d cover only some claims.",
+        "Remove the repeated death announcement: the opening already gives Eastwood\u2019s death, age, date and location, then the next section repeats those details. Use that space for verified context about the family\u2019s charitable request.",
+        "Fix the unexplained NASA/Space Shuttle image caption at the end. Identify the image and its relevance, or remove it if it is an unrelated caption carried over from another story."
+      ],
+      "embed_opportunities": [
+        "Embed Francesca Eastwood\u2019s Christmas Day Instagram post, the central new development in the article; confirm the post is authentic and publicly viewable before embedding."
+      ]
+    }
+  },
+  {
+    "id": "e8cac92b-8fee-44f0-86a9-b5624e75082d",
+    "headline": "Starship's Breakthrough Year: First Orbit, a Double Recovery, and the Reuse Test",
+    "slug": "starship-2026-first-orbit-double-recovery-reuse-test-ahead",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add direct, clearly attributed confirmation for Flight 16\u2019s launch time, satellite deployment, and both catches. The article relies on Aero-News Network for the booster-catch detail, while several other key flight claims have no visible attribution; link to SpaceX\u2019s mission updates or footage and identify which facts come from which source.",
+        "Clarify what \u201creached orbit\u201d means for Flight 14. State whether Starship entered a sustained orbit or followed an orbital trajectory before its planned splashdown, so readers can distinguish the milestone from completing an orbit.",
+        "Make the 2027 Artemis reference more precise: identify the specific NASA mission or milestone, its stated timing, and how orbital propellant transfer fits into it. \u201cA developmental mission involving lunar lander hardware\u201d is too vague to show readers what is scheduled versus still uncertain.",
+        "Tighten the reusability accounting by specifying which recovered third-generation vehicles have not reflown and separating the preserved Ship 42 from hardware available for reuse. The current wording shifts between \u201cnone ... has flown again\u201d and a specific decision to keep Ship 42 for display."
+      ],
+      "embed_opportunities": [
+        "Embed SpaceX\u2019s official Flight 16 webcast or post-flight video showing the Super Heavy and Ship catches, with a caption noting the launch and return times and that this was the first same-mission recovery of both stages."
+      ]
+    }
+  },
+  {
+    "id": "6697d9c6-7d0b-4a15-a378-f6a215fa6f07",
+    "headline": "Shreyanka Patil Smashes 31 Runs in One Over, a Women's List A World Record",
+    "slug": "shreyanka-patil-31-runs-over-world-record-list-a",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the sourcing: the article attributes the record and season statistics to Wisden, but its Sources line lists only MyKhel. Link or name the underlying Wisden report and cite an official scorecard for the match figures.",
+        "Add the year to the December 25 match date and identify the tournament stage, so readers can place the result in the season\u2019s timeline.",
+        "Remove the repeated description of Patil\u2019s 48th over; the same five sixes and final single are explained twice, interrupting the progression.",
+        "Clarify the previous-record comparison: say explicitly that Sutherland and King jointly scored 29 runs in one over, and identify the match as an ODI so readers understand how it relates to the List A record."
+      ],
+      "embed_opportunities": [
+        "Add the official match scorecard, ideally from the BCCI domestic or tournament site, to let readers verify the innings, over sequence and bowling figures."
+      ]
+    }
+  }
+]

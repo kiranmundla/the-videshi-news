@@ -1,0 +1,82 @@
+[
+  {
+    "id": "32c04d82-08ab-4555-b3df-a78b6a9a45a3",
+    "headline": "Gold Fell About 16% and Silver About 40% in 2026 After a Record January: What Dr",
+    "slug": "gold-silver-2026-correction-16-40-percent-what-drove-it",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Reconcile the timing: the article says gold and silver \u201cended 2026,\u201d but its closing prices are from December 24 and it also says \u201cif the year ended here.\u201d Label the figures as year-to-date/as of December 24, or update them to the actual year-end close.",
+        "Use consistent price benchmarks for the performance comparisons. The article moves between spot records and futures closing prices; identify the benchmark and date for each figure, and calculate the headline declines from matching start- and end-date prices.",
+        "Substantiate the account of the correction with precise citations. Link the specific Fed announcements for the September and December rate decisions, and separate the article\u2019s evidence from its causal interpretation that inflation and Fed hikes drove the sustained decline.",
+        "Replace \u201cone year-end review,\u201d \u201ca TalkMarkets report cited in the same review,\u201d and the bare \u201cCapital 24 \u00b7 AInvest\u201d source line with direct links and named reports or data releases, particularly for the annual performance, bank forecasts, and supply-deficit claim."
+      ],
+      "embed_opportunities": [
+        "Embed the Federal Reserve\u2019s official announcement or statement on the December 9 rate decision to support the article\u2019s account of the policy shift."
+      ]
+    }
+  },
+  {
+    "id": "522c70dd-6fe1-4863-b6a8-b3b826dadac0",
+    "headline": "Srinagar Flights Cancelled for Third Day as Snow Shuts Highway, Halts Vaishno De",
+    "slug": "srinagar-flights-cancelled-third-day-snow-highway-vaishno-devi",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add timestamps and direct attribution for the fast-changing service information: identify which airport statement confirms all Sunday cancellations and the Monday cancellations, and state when that information was last checked. The current wording can quickly become outdated.",
+        "Clarify the train option before calling it the route out: give the special train\u2019s date, departure time, booking or availability details, and whether it actually runs from Srinagar to Katra. The article mentions services but leaves stranded readers unable to tell what they can board.",
+        "Specify the IMD red alert\u2019s validity period and the bulletin or forecast behind the expected Tuesday improvement. This would distinguish an active warning from a general outlook and help readers judge whether to delay travel.",
+        "Replace the vague source line (\u201cRising Globe \u00b7 India News Grid \u00b7 AllIndia.news\u201d) with links and precise attribution for key claims, especially the snowfall records, highway closure and power-restoration order."
+      ],
+      "embed_opportunities": [
+        "Embed the latest official Srinagar Airport advisory or verified airport social post listing Sunday cancellations and the Monday flight status; label it with the post\u2019s timestamp."
+      ]
+    }
+  },
+  {
+    "id": "bd82d52a-e208-407c-a29a-adb85cc5b00e",
+    "headline": "Indian Consulate Brings Passport and OCI Services to Fresno on January 10",
+    "slug": "indian-consulate-consular-camp-fresno-january-10-2027",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add a direct link to the VFS announcement and the appointment-booking page; readers are told to book through VFS but aren\u2019t given the link or booking steps.",
+        "Clarify the prepaid-shipment instruction: explain where applicants enter \u201cFRESNO CAMP\u201d in the tracking details and whether they must bring or submit anything else for return delivery.",
+        "Tighten the article by removing the repeated event details and the duplicated explanation of eligible services. Fix the stray spaces before punctuation in \u201cpage .\u201d and \u201cGlobal ,\u201d as well.",
+        "Make the notification timing precise: explain that email and SMS updates begin January 13 only for applications received by VFS in San Francisco, and clarify what applicants should do if their application has not reached that office by then."
+      ],
+      "embed_opportunities": [
+        "If available, embed the Consulate General of India, San Francisco\u2019s or VFS Global\u2019s official post announcing the January 10 Fresno camp."
+      ]
+    }
+  },
+  {
+    "id": "67bd7337-b6a1-484c-af2a-37523ce6de48",
+    "headline": "Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram",
+    "slug": "frank-ocean-surprise-new-song-instagram-taylor-russell",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next section both announce the surprise release, its length, Instagram-only status and lack of title or album announcement.",
+        "Reconcile the timeline behind \u201cfirst new song in years.\u201d The article says Ocean last shared new music in 2020, then notes a 2021 freestyle; distinguish a formally released song from a freestyle and make the headline\u2019s claim precise.",
+        "Attribute key details more directly and clearly. For example, explain whether Ocean\u2019s Instagram caption itself credits the voice as \u201cTaylor,\u201d and identify which outlet reported Russell\u2019s identity and which representative confirmed it.",
+        "Add the post\u2019s direct link and, if verified, a timestamp or timezone for when it went live; \u201cearly hours of Sunday\u201d is imprecise for a breaking item, and readers need a reliable route to the only place the track is available."
+      ],
+      "embed_opportunities": [
+        "Embed Ocean\u2019s official Instagram post containing the track, after confirming it is the original post and still publicly accessible."
+      ]
+    }
+  }
+]

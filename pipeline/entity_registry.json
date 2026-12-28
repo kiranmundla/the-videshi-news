@@ -17678,7 +17678,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "maxresdefault.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "After South Africa Tour Snub, Shreyanka Patil Earns India A Call for England Series   <div class=\"key-takeaways\"><ul>\n<li>Shreyanka Patil has been picked in India A squads for all three formats of the home series against England A, starting November 30 in Pune and Mumbai.</li>\n<li>Patil last played an international in India's victorious Asian Games campaign, and was overlooked for the home series ",
@@ -45565,6 +45567,380 @@
    "resolved_confidence": "high",
    "resolved_context": "Modi: India's Economy Grew Nearly 8 Per Cent in 2026   <div class=\"key-takeaways\"><ul><li>Prime Minister Narendra Modi, in the 141st episode of Mann Ki Baat on Sunday, December 27, 2026, said India's economy grew at nearly 8 per cent in 2026 despite global challenges.</li><li>Modi said agriculture has averaged 4.5 per cent growth this decade — the highest for any decade since Independence — with f",
    "notes": "auto-resolved via wikidata-context (confidence high); context: 'Modi: India\\'s Economy Grew Nearly 8 Per Cent in 2026   <div class=\"key-takeaways\"><ul><li>Prime Minister Narendra Modi, in the 141st episode of Mann Ki Baat on Sunday, December 27, 2026, said India\\'s '; description: group of five international organizations that make leveraged loans to developing countries"
+  },
+  {
+   "name": "Recovery",
+   "aliases": [
+    "Recovery"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q274533",
+   "p18_file": "RecoveryLogo.png",
+   "p18_quality": 2048,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Starship's Breakthrough Year: First Orbit, a Double Recovery, and the Reuse Test Ahead",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Starship's Breakthrough Year: First Orbit, a Double Recovery, and the Reuse Test Ahead\"; description: 2010 album by Eminem"
+  },
+  {
+   "name": "Clint Eastwood",
+   "aliases": [
+    "Clint Eastwood",
+    "Clinton \"Clint\" Eastwood, Jr.",
+    "Clinton Eastwood, Jr."
+   ],
+   "type": "person",
+   "wikidata_qid": "Q43203",
+   "p18_file": "Clint Eastwood visits MCB Camp Pendleton (1) (cropped).jpg",
+   "p18_quality": 748,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "maxresdefault.jpg",
+    "clint-eastwood-06b.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "'The Best Dad in the World': Clint Eastwood's Children Pay Tribute After His Death at 96",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"'The Best Dad in the World': Clint Eastwood's Children Pay Tribute After His Death at 96\"; description: American actor and filmmaker (1930–2026)"
+  },
+  {
+   "name": "Maggie Johnson",
+   "aliases": [
+    "Maggie Johnson"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q133427981",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "'The Best Dad in the World': Clint Eastwood's Children Pay Tribute After His Death at 96   <div class=\"key-takeaways\"><ul><li>Clint Eastwood died on December 22 at the age of 96 at his ranch in Carmel, California. Funeral arrangements are private, his family said.</li><li>His daughter Francesca, 33, posted a childhood photo on Christmas Day captioned \"The best dad in the world\" — her first public ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: '\\'The Best Dad in the World\\': Clint Eastwood\\'s Children Pay Tribute After His Death at 96   <div class=\"key-takeaways\"><ul><li>Clint Eastwood died on December 22 at the age of 96 at his ranch in Carmel'; description: "
+  },
+  {
+   "name": "Alison Eastwood",
+   "aliases": [
+    "Alison Eastwood"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q446468",
+   "p18_file": "Alison Eastwood 2012.jpg",
+   "p18_quality": 2400,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "'The Best Dad in the World': Clint Eastwood's Children Pay Tribute After His Death at 96   <div class=\"key-takeaways\"><ul><li>Clint Eastwood died on December 22 at the age of 96 at his ranch in Carmel, California. Funeral arrangements are private, his family said.</li><li>His daughter Francesca, 33, posted a childhood photo on Christmas Day captioned \"The best dad in the world\" — her first public ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '\\'The Best Dad in the World\\': Clint Eastwood\\'s Children Pay Tribute After His Death at 96   <div class=\"key-takeaways\"><ul><li>Clint Eastwood died on December 22 at the age of 96 at his ranch in Carmel'; description: American actress"
+  },
+  {
+   "name": "Kennedy Space Center",
+   "aliases": [
+    "Kennedy Space Center",
+    "John F. Kennedy Space Center, KSC",
+    "KSC",
+    "John F. Kennedy Space Center"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q48821",
+   "p18_file": "Aerial View of Launch Complex 39.jpg",
+   "p18_quality": 3000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Starship's Breakthrough Year: First Orbit, a Double Recovery, and the Reuse Test Ahead   <div class=\"key-takeaways\"><ul><li>Flight 16 on December 21–22 recovered both stages of Starship on one mission for the first time: the Super Heavy booster was caught minutes after launch, and Ship 43 was caught after about 22.5 hours in orbit.</li><li>Across 2026, Starship reached orbit for the first time (Fl",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Starship\\'s Breakthrough Year: First Orbit, a Double Recovery, and the Reuse Test Ahead   <div class=\"key-takeaways\"><ul><li>Flight 16 on December 21–22 recovered both stages of Starship on one mission'; description: US space launch site in Florida"
+  },
+  {
+   "name": "Nizam College",
+   "aliases": [
+    "Nizam College"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3764846",
+   "p18_file": "NizamCollegeHyderabad 1890StudentsStaff.jpeg",
+   "p18_quality": 1920,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Who Is Mahzarin Banaji? The Secunderabad-Born Harvard Psychologist Who Gave the World the Term 'Implicit Bias' — and Just Won the $100,000 Grawemeyer Award   Raised in Secunderabad in a Parsi family, trained at Nizam College, Osmania University and Ohio State, Mahzarin R. Banaji spent 15 years at Yale and more than two decades at Harvard defining implicit social cognition, co-creating the Implicit",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Who Is Mahzarin Banaji? The Secunderabad-Born Harvard Psychologist Who Gave the World the Term 'Implicit Bias' — and Just Won the $100,000 Grawemeyer Award   Raised in Secunderabad in a Parsi family, \"; description: constituent college in Hyderabad"
+  },
+  {
+   "name": "Hombale Films",
+   "aliases": [
+    "Hombale Films"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q85767116",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "A Glimpse Into the World of Yeto Ka Naay! Teaser Out   New Marathi movie premiering Feb 5, 2027 on Hombale Films .    The teaser for  A Glimpse Into the World of Yeto Ka Naay!  dropped December 17, 2026.  New Marathi movie premiering Feb 5, 2027 on  Hombale Films .  Presenting the Official Teaser of YETO KA NAAY, a hip-hop musical story directed by Sarang Sanjeev Sathaye and produced by Hombale Fi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'A Glimpse Into the World of Yeto Ka Naay! Teaser Out   New Marathi movie premiering Feb 5, 2027 on Hombale Films .    The teaser for  A Glimpse Into the World of Yeto Ka Naay!  dropped December 17, 20'; description: Indian film studio"
+  },
+  {
+   "name": "Canada and the US",
+   "aliases": [
+    "Canada and the US"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q142784001",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Textile Exporters Seek Policy Certainty as Trade Pacts Open New Markets   Textile exporters seek policy stability for growth amid new trade pacts.    India's textile and apparel exporters are asking for policy stability — on export incentives and raw-material costs — to expand capacity and use the trade pacts concluded or signed with the European Union, the UK, Canada and the US.  Two supports exp",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Textile Exporters Seek Policy Certainty as Trade Pacts Open New Markets   Textile exporters seek policy stability for growth amid new trade pacts.    India's textile and apparel exporters are asking f\"; description: "
+  },
+  {
+   "name": "Instagram",
+   "aliases": [
+    "Instagram",
+    "Insta",
+    "the Gram"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q209330",
+   "p18_file": "Instagram screenshot.png",
+   "p18_quality": 1127,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram'; description: photo and video sharing social network owned by Meta Platforms"
+  },
+  {
+   "name": "Frank Ocean",
+   "aliases": [
+    "Frank Ocean",
+    "Lonny Breaux"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q357645",
+   "p18_file": "Frank Ocean 2022 Blonded.jpg",
+   "p18_quality": 3207,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram'; description: American singer-songwriter and rapper (born 1987)"
+  },
+  {
+   "name": "Fresno",
+   "aliases": [
+    "Fresno",
+    "Fresno, California",
+    "Fresno, CA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q43301",
+   "p18_file": "Downtown Fresno Night.png",
+   "p18_quality": 960,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Consulate Brings Passport and OCI Services to Fresno on January 10",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian Consulate Brings Passport and OCI Services to Fresno on January 10'; description: county seat of Fresno County, California, United States"
+  },
+  {
+   "name": "Durga",
+   "aliases": [
+    "Devi",
+    "Durga",
+    "Shakti",
+    "Bhagwati",
+    "Laxmi",
+    "Devamata",
+    "Narayani",
+    "Parme swari",
+    "Amba",
+    "Durgâ",
+    "Nitya",
+    "Bhaguati"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q382973",
+   "p18_file": "332 Durga-alone.png",
+   "p18_quality": 1200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Srinagar Flights Cancelled for Third Day as Snow Shuts Highway, Halts Vaishno Devi Yatra",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Srinagar Flights Cancelled for Third Day as Snow Shuts Highway, Halts Vaishno Devi Yatra'; description: major goddess in Hinduism"
+  },
+  {
+   "name": "silver",
+   "aliases": [
+    "Silver",
+    "silver",
+    "element 47"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1090",
+   "p18_file": "Silver crystal.jpg",
+   "p18_quality": 4428,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Gold Fell About 16% and Silver About 40% in 2026 After a Record January: What Drove the Correction",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Gold Fell About 16% and Silver About 40% in 2026 After a Record January: What Drove the Correction'; description: chemical element with symbol Ag and atomic number 47"
+  },
+  {
+   "name": "Northern Railway",
+   "aliases": [
+    "Northern Railway"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1946844",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Srinagar Flights Cancelled for Third Day as Snow Shuts Highway, Halts Vaishno Devi Yatra   <div class=\"key-takeaways\"><ul><li>All flights at Srinagar airport were cancelled on Sunday, December 27, 2026, for a third consecutive day, and the airport said several flights scheduled for Monday, December 28 had already been cancelled by airlines.</li><li>The Jammu-Srinagar National Highway (NH-44) staye",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Srinagar Flights Cancelled for Third Day as Snow Shuts Highway, Halts Vaishno Devi Yatra   <div class=\"key-takeaways\"><ul><li>All flights at Srinagar airport were cancelled on Sunday, December 27, 202'; description: one of the Russian railway divisions"
+  },
+  {
+   "name": "Jammu–Srinagar National Highway",
+   "aliases": [
+    "Jammu-Srinagar National Highway",
+    "Jammu–Srinagar National Highway",
+    "Srinagar Jammu National Highway",
+    "Srinagar–Jammu National Highway",
+    "Jammu Srinagar National Highway"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q18392602",
+   "p18_file": "Jammu Srinagar Highway.jpg",
+   "p18_quality": 1920,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Srinagar Flights Cancelled for Third Day as Snow Shuts Highway, Halts Vaishno Devi Yatra   <div class=\"key-takeaways\"><ul><li>All flights at Srinagar airport were cancelled on Sunday, December 27, 2026, for a third consecutive day, and the airport said several flights scheduled for Monday, December 28 had already been cancelled by airlines.</li><li>The Jammu-Srinagar National Highway (NH-44) staye",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Srinagar Flights Cancelled for Third Day as Snow Shuts Highway, Halts Vaishno Devi Yatra   <div class=\"key-takeaways\"><ul><li>All flights at Srinagar airport were cancelled on Sunday, December 27, 202'; description: northernmost segment of NH 44 in India"
+  },
+  {
+   "name": "Certificate of No Criminal Conviction",
+   "aliases": [
+    "Police Clearance Certificate",
+    "Certificate of No Criminal Conviction",
+    "CNCC",
+    "certificate of conduct",
+    "certificate of good conduct",
+    "police clearance certificate",
+    "certificate of criminal record",
+    "certificate of clean criminal record",
+    "disclosure",
+    "enhanced check",
+    "enhanced criminal record certificate",
+    "criminal record certificate",
+    "excerpt from police record",
+    "extract from the judicial record",
+    "extract from the criminal record"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q15930779",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian Consulate Brings Passport and OCI Services to Fresno on January 10   <div class=\"key-takeaways\"><ul><li>The Consulate General of India, San Francisco will hold a one-day consular camp in Fresno on Sunday, January 10, 2027, from 10:00 a.m. to 4:00 p.m., strictly by appointment.</li><li>Completed applications for Passport, OCI, Surrender, Police Clearance Certificate, Visa, GEP and Miscellane",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian Consulate Brings Passport and OCI Services to Fresno on January 10   <div class=\"key-takeaways\"><ul><li>The Consulate General of India, San Francisco will hold a one-day consular camp in Fresno'; description: "
+  },
+  {
+   "name": "Bangladesh National Portal",
+   "aliases": [
+    "Government Portal",
+    "Bangladesh National Portal",
+    "Government portal",
+    "Government website",
+    "bd gov",
+    "gov.bd"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q19741420",
+   "p18_file": "Bangladesh National Portal Main Page in English (2019-12-23).jpg",
+   "p18_quality": 1349,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian Consulate Brings Passport and OCI Services to Fresno on January 10   <div class=\"key-takeaways\"><ul><li>The Consulate General of India, San Francisco will hold a one-day consular camp in Fresno on Sunday, January 10, 2027, from 10:00 a.m. to 4:00 p.m., strictly by appointment.</li><li>Completed applications for Passport, OCI, Surrender, Police Clearance Certificate, Visa, GEP and Miscellane",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian Consulate Brings Passport and OCI Services to Fresno on January 10   <div class=\"key-takeaways\"><ul><li>The Consulate General of India, San Francisco will hold a one-day consular camp in Fresno'; description: national portal of the People's Republic of Bangladesh"
+  },
+  {
+   "name": "The Rolling Stones",
+   "aliases": [
+    "Rolling Stone",
+    "The Rolling Stones"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q11036",
+   "p18_file": "Rolling Stones bow post-show 22 May 2018 in London (41437870275).jpg",
+   "p18_quality": 5591,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram   <div class=\"key-takeaways\"><ul><li>Frank Ocean posted a new song in the early hours of Sunday, December 27, 2026 - a six-minute acoustic track released exclusively on his Instagram account, @blonded, and not available on streaming services.</li><li>The untitled song opens with a spoken message from a voice credited only",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram   <div class=\"key-takeaways\"><ul><li>Frank Ocean posted a new song in the early hours of Sunday, December 27, 2026 - a six-'; description: British rock band"
   }
  ]
 }
