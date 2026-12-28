@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-28T00:35:04.588600+00:00",
+  "last_updated": "2026-12-28T12:35:05.741331+00:00",
   "indices": [
     {
       "symbol": "GOLD",
       "name": "Gold",
       "flag": "\u2728",
-      "value": 3637.1,
-      "change": 1.2,
-      "change_pct": 0.03
+      "value": 3609.3,
+      "change": 2.0,
+      "change_pct": 0.06
     },
     {
       "symbol": "SILVER",
       "name": "Silver",
       "flag": "\ud83e\ude99",
-      "value": 42.78,
-      "change": 0.86,
-      "change_pct": 2.05
+      "value": 41.92,
+      "change": 0.95,
+      "change_pct": 2.31
     },
     {
       "symbol": "USDINR",
@@ -29,17 +29,17 @@
       "symbol": "SENSEX",
       "name": "Sensex",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "value": 82179.2,
-      "change": -1475.2,
-      "change_pct": -1.76
+      "value": 82519.08,
+      "change": -758.74,
+      "change_pct": -0.91
     },
     {
       "symbol": "NIFTY",
       "name": "Nifty 50",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "value": 25280.4,
-      "change": -448.15,
-      "change_pct": -1.74
+      "value": 25390.65,
+      "change": -171.9,
+      "change_pct": -0.67
     },
     {
       "symbol": "SPX",
