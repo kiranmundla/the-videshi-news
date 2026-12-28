@@ -620,6 +620,29 @@ def extract_article_entities(article):
     for e in kept:
         e["quoted_source"] = e["kind"] == "person" and \
             _is_quoted_source(e["name"], body_text)
+    # Fragment guard (2026-12-28 image audit, defect class #1):
+    # a single-token entity whose token belongs to a longer
+    # HEADLINE person entity in the same list is a name fragment,
+    # not an identity ('Anil' inside 'Anil Menon', 'Salman' inside
+    # 'Salman Khan', 'Tiger' inside 'Tiger Shroff'). Suppression
+    # above drops most fragments, but a fragment that survives it
+    # (e.g. a curated image_entities entry, which bypasses the
+    # single-token rule) must still never source on its own — the
+    # full name is the entity. The longer entity must be headline
+    # material, so the BAPS exception above (headline acronym vs
+    # body-only derivative phrase) is untouched.
+    for e in kept:
+        if len(e["name"].split()) != 1:
+            continue
+        tok = e["name"].lower()
+        for o in kept:
+            if o is e or o.get("kind") != "person" \
+                    or len(o["name"].split()) < 2:
+                continue
+            if tok in {t.lower() for t in RES.entity_tokens(o["name"])} \
+                    and _headline_material(o):
+                e["sourceable"] = False
+                break
     return kept[:MAX_ENTITIES]
 
 
@@ -1359,6 +1382,37 @@ def source_entity_images(entity_rec, article, hint, net, min_w,
                        "in a file's evidence is not identity "
                        "proof; never sourced"})
         return cands, ledger
+    # Fragment guard (2026-12-28 image audit, defect class #1):
+    # a single-token entity that is a token of a longer HEADLINE
+    # person entity in the same article is a name fragment, not
+    # an identity — 'Anil' (of 'Anil Menon') sourced a 2012 Anil
+    # Kapoor photo; 'Salman' (of 'Salman Khan') sourced King
+    # Salman. Entity records built outside extract_article_entities
+    # reach this function without its sourceable marking, so the
+    # check lives here too, at the sourcing chokepoint.
+    if len(name.split()) == 1 and all_entities:
+        _tok = name.lower()
+        _hl_lower = (article.get("headline") or "").lower()
+        for _other in all_entities:
+            _oname = (_other or {}).get("name") or ""
+            if _oname.lower() == _tok \
+                    or (_other or {}).get("kind") != "person" \
+                    or len(_oname.split()) < 2:
+                continue
+            if _tok not in {t.lower() for t in
+                            RES.entity_tokens(_oname)}:
+                continue
+            if (_other or {}).get("source") == "headline" \
+                    or _name_in_text(_oname, _hl_lower):
+                ledger.append(
+                    {"candidate": "(entity)", "route": "all",
+                     "entity": name, "verdict": "rejected",
+                     "reason": f"single-token fragment of the "
+                               f"article's longer entity "
+                               f"{_oname!r} — a fragment cannot "
+                               f"source a named-person/event "
+                               f"photo; fail closed"})
+                return cands, ledger
     # Topicality vocabulary for the gates below. Non-persons use
     # it as the topicality gate; persons are exempt from THAT
     # gate but get the namesake gate instead — their Commons

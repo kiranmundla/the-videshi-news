@@ -417,6 +417,21 @@ def record_provenance(article_id=None, slug=None, surface="hero",
         return None
 
 
+def _infer_removal_entity(article_id, slug, file_key):
+    """The entity a removed file was placed for, from this
+    article's own placement records for the same file. None when
+    no placement record names one."""
+    if not file_key:
+        return None
+    for prev in reversed(read_ledger(article_id=article_id,
+                                     slug=slug)):
+        if prev.get("action") == "placed" \
+                and prev.get("file_key") == file_key \
+                and prev.get("entity"):
+            return prev["entity"]
+    return None
+
+
 def _removal_feedback(record, entity=None):
     """Removal feedback (2026-12-17): teach the entity registry
     that a stripped file is wrong for the entity it was placed
@@ -435,16 +450,8 @@ def _removal_feedback(record, entity=None):
         key = record.get("file_key")
         if not key:
             return False
-        ent = entity
-        if not ent:
-            for prev in reversed(read_ledger(
-                    article_id=record.get("article_id"),
-                    slug=record.get("slug"))):
-                if prev.get("action") == "placed" \
-                        and prev.get("file_key") == key \
-                        and prev.get("entity"):
-                    ent = prev["entity"]
-                    break
+        ent = entity or _infer_removal_entity(
+            record.get("article_id"), record.get("slug"), key)
         if not ent:
             return False
         import entity_resolve
@@ -461,14 +468,25 @@ def record_removal(article_id=None, slug=None, surface="hero",
     Also fires removal feedback (see _removal_feedback): the
     removed file's canonical key is written back to the entity
     registry's blocked_files for the entity it was placed for,
-    so no producer re-places it for that entity."""
+    so no producer re-places it for that entity.
+
+    The entity is written INTO the removal record itself (from
+    the caller, or inferred from the article's placement record
+    for the same file when the caller omits it). Until 2026-12-28
+    record_removal accepted --entity but never passed it to
+    record_provenance, so every removal record carried
+    entity=None and the ledger's per-entity feedback view was
+    systematically empty (2026-12-28 audit, §5)."""
     if source_route is None and removed_url:
         source_route = route_for_url(removed_url)
+    if entity is None and removed_url:
+        entity = _infer_removal_entity(article_id, slug,
+                                       file_key_for(removed_url))
     rec = record_provenance(
         article_id=article_id, slug=slug, surface=surface,
         action="removed", producer=producer,
         source_route=source_route, image_url=removed_url,
-        reason=reason)
+        reason=reason, entity=entity)
     if rec is not None:
         _removal_feedback(rec, entity=entity)
     return rec

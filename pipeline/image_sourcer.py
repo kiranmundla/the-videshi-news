@@ -3208,9 +3208,15 @@ def _collect_hero_candidates(article, used_images=None):
                 continue
         return results
 
+    # Name fragments never source (2026-12-28 audit): computed
+    # once for the closures below.
+    _frag_entities = _fragment_entity_names(entities, headline)
+
     def _try_person_cache():
         results = []
         for entity in (entities or [])[:3]:
+            if entity in _frag_entities:
+                continue
             if isinstance(entity, str) and len(entity) > 2:
                 try:
                     cached = fetch_cached_person_image(entity)
@@ -3228,7 +3234,8 @@ def _collect_hero_candidates(article, used_images=None):
     def _try_youtube():
         results = []
         main_entity = next((e for e in (entities or [])[:2]
-                           if isinstance(e, str) and len(e) > 2), None)
+                            if isinstance(e, str) and len(e) > 2
+                            and e not in _frag_entities), None)
         if main_entity:
             try:
                 yt_thumb, yt_title, yt_channel = fetch_youtube_thumbnail(main_entity, headline)
@@ -3277,6 +3284,8 @@ def _collect_hero_candidates(article, used_images=None):
     def _try_wikipedia():
         results = []
         for entity in (entities or [])[:3]:
+            if entity in _frag_entities:
+                continue
             if isinstance(entity, str) and len(entity) > 2:
                 try:
                     wp_img = fetch_wikipedia_image(entity, article_context=headline)
@@ -3643,6 +3652,41 @@ def _hero_is_blocked(ref, blocked_keys, extra_ref=None):
         if key and key in blocked_keys:
             return True
     return False
+
+
+def _fragment_entity_names(entities, headline):
+    """Single-token entity names that are fragments of a longer
+    person name (2026-12-28 image audit, defect class #1): 'Anil'
+    next to 'Anil Menon', 'Marlin' when the headline's person is
+    'Marlin Southerland'. A fragment is not an identity — a
+    Commons/cache search on the bare token returns the WRONG
+    person's (or a generic namesake's) photo. Longer names
+    considered: the multi-token entities in the list plus the
+    headline's detected person name, so a fragment is caught
+    even when image_entities carried only the fragment."""
+    frags = set()
+    longer = [e for e in (entities or [])
+              if isinstance(e, str) and len(e.split()) >= 2]
+    hp = headline_person_name(headline or "")
+    if not hp and headline:
+        # Quoted-nickname form ("Marlin 'Boots' Southerland …")
+        # defeats headline_person_name's two-word match — retry
+        # with quoted segments stripped.
+        cleaned = re.sub(r"['‘’\"“”][^'‘’\"“”]{1,30}['‘’\"“”]", " ", headline)
+        hp = headline_person_name(cleaned)
+    if hp and len(hp.split()) >= 2:
+        longer.append(hp)
+    if not longer:
+        return frags
+    toks = set()
+    for name in longer:
+        toks.update(t.lower() for t in re.findall(r"[A-Za-z0-9]+",
+                                                  str(name)))
+    for e in (entities or []):
+        if isinstance(e, str) and len(e.split()) == 1 \
+                and e.lower() in toks:
+            frags.add(e)
+    return frags
 
 
 def source_hero_image(article, used_images=None):
