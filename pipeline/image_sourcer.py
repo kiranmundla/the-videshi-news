@@ -324,6 +324,43 @@ _AGGREGATOR_GRAPHIC_HOSTS = {
     "i.ytimg.com",
     "img.youtube.com",
 }
+
+# ── Frontend render blocklist mirror (2026-12-28) ──────────────
+# src/components/HeroImage.tsx isValidImage() hard-blocks these
+# URL classes at RENDER time: the hero element never renders at
+# all while the caption still shows. The backend did not share
+# the list — the Dec 28 Koffee With Karan article stored a
+# hindustantimes.com hero the frontend will never display. This
+# is a line-for-line mirror of the frontend rules; a hero the
+# site refuses to render is treated by the backend as no hero
+# (honest null). KEEP IN SYNC with HeroImage.tsx isValidImage().
+_FRONTEND_HOST_RE = re.compile(r"hindustantimes\.com|htmedia", re.I)
+_FRONTEND_FLAG_RE = re.compile(r"Flag_of_|_flag\.|national\.flag", re.I)
+_FRONTEND_TOKEN_RE = re.compile(
+    r"(?:^|[/\-_.])(?:logo|icon|avatar|placeholder|default)"
+    r"(?:[/\-_.\s]|$)|thumbnail.*small", re.I)
+_FRONTEND_WIKIMEDIA_MAP_RE = re.compile(
+    r"upload\.wikimedia.*(?:map|globe|location|locator)", re.I)
+
+
+def frontend_render_blocked(url):
+    """True when HeroImage.isValidImage() would refuse to render
+    this URL (see the mirror note above)."""
+    if not url or not isinstance(url, str):
+        return True
+    if len(url) < 20:
+        return True
+    if _FRONTEND_HOST_RE.search(url):
+        return True
+    if url.lower().endswith(".svg"):
+        return True
+    if _FRONTEND_FLAG_RE.search(url):
+        return True
+    if _FRONTEND_TOKEN_RE.search(url):
+        return True
+    if _FRONTEND_WIKIMEDIA_MAP_RE.search(url):
+        return True
+    return False
 _OG_IMAGE_BLOCKLIST_PATTERNS = [
     "logo", "default", "placeholder", "social-card", "meta-image",
     "site-icon", "favicon", "brand-image", "og-default", "share-image",
@@ -3814,6 +3851,16 @@ def source_hero_image(article, used_images=None):
     # ── Official/brand precedence over low-trust og:image (2026-11-15) ──
     candidates = _apply_official_precedence(candidates)
 
+    # ── Frontend render screen (2026-12-28): drop candidates the
+    # site itself would never render (HeroImage blocklist mirror).
+    _pre_fe = len(candidates)
+    candidates = [c for c in candidates
+                  if not frontend_render_blocked(c.get("img_url"))]
+    if len(candidates) < _pre_fe:
+        print(f"    🚫 Frontend screen: dropped "
+              f"{_pre_fe - len(candidates)} candidate(s) the site "
+              f"would never render (HeroImage blocklist)")
+
     # ── Phase 3: Score, rank, and try winners ─────────────────────────────
     ranked = _score_and_rank_candidates(candidates, headline)
 
@@ -3976,6 +4023,16 @@ def source_hero_image(article, used_images=None):
     if _hero_is_blocked(img_url, blocked_keys):
         print(f"    🚫 Blocked screen: final pick blocked — "
               f"publishing without hero")
+        _run_shadow_eval(article, candidates, ranked, None)
+        return None, None, None, None
+
+    # Frontend final screen (2026-12-28): a hero the site's
+    # HeroImage refuses to render must never be returned either,
+    # whatever route produced img_url (slow sources bypass the
+    # candidate filter above).
+    if frontend_render_blocked(img_url):
+        print(f"    🚫 Frontend screen: final pick is not "
+              f"renderable by HeroImage — publishing without hero")
         _run_shadow_eval(article, candidates, ranked, None)
         return None, None, None, None
 

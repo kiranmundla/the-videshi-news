@@ -297,6 +297,8 @@ It also computes focal points for face-aware cropping and updates the DB directl
 
 **HERO IMAGE QUALITY BAR (2026-10-11):** All hero images must be at least 800px wide. The sourcer enforces this automatically — it downloads and measures every candidate. Never use video frames, screenshots, or blurry stills as hero images unless absolutely no alternative exists. A blurry hero is worse than no hero.
 
+**FRONTEND-RENDER BLOCKLIST (2026-12-28):** The site's HeroImage component refuses to render certain image URLs at all — hindustantimes.com/htmedia URLs, .svg files, national-flag files, logo/icon/avatar/placeholder/default filenames, and Wikimedia map/globe/locator images. The sourcer mirrors that blocklist (`frontend_render_blocked`) and treats such a hero as no hero, so never hand-pick one of those URLs as a hero either: the article would show a caption with no image.
+
 The script outputs `IMAGE_RESULT:{...}` JSON with the result, including an `image_source` field naming which source provided it (`person_cache`, `wikipedia`, `wikipedia_headline_guard`, `commons_search`, `og:image`, `rss_thumbnail`, `youtube_thumbnail`, `pexels`). Check the output to confirm it found an image.
 
 **⚠️ NAMED-PERSON VERIFICATION (mandatory, before publish):**

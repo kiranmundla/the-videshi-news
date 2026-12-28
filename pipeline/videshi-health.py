@@ -509,6 +509,17 @@ def check_image_health():
     expired_cdn = [] # ephemeral CDN URLs (fbcdn, cdninstagram) that will/have expired
     reader_blocked = []  # loads for the health check, 403s for readers
                          # (hotlink protection vs thevideshi.com referer)
+    frontend_blocked = []  # stored hero the site's HeroImage refuses
+                           # to render at all (frontend blocklist —
+                           # hindustantimes/htmedia, .svg, flags,
+                           # logo/icon/avatar filenames, wikimedia
+                           # maps). The image loads fine; readers
+                           # just never see it. (2026-12-28)
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from image_sourcer import frontend_render_blocked as _fe_blocked
+    except Exception:
+        _fe_blocked = None
 
     # Ephemeral CDN domains whose URLs expire after ~24-48h
     EPHEMERAL_DOMAINS = ("fbcdn.net", "cdninstagram.com", "scontent-", "lookaside.fbsbx.com")
@@ -517,6 +528,16 @@ def check_image_health():
         url = a.get("image_url", "")
         if not url or len(url) < 10:
             broken.append({"id": a["id"], "headline": a["headline"][:60], "reason": "empty URL"})
+            continue
+
+        # Frontend render blocklist (2026-12-28): the stored hero
+        # can be perfectly alive yet invisible — HeroImage returns
+        # null for these URL classes. Flag without an HTTP probe.
+        if _fe_blocked is not None and _fe_blocked(url):
+            frontend_blocked.append({
+                "id": a["id"], "headline": a["headline"][:60],
+                "url": url[:80],
+            })
             continue
 
         # Detect ephemeral CDN URLs — these WILL break within days
@@ -651,7 +672,7 @@ def check_image_health():
             except Exception:
                 pass  # network ambiguity never proves reader breakage
 
-    total_issues = len(broken) + len(tiny) + len(not_image) + len(flag_imgs) + len(expired_cdn) + len(reader_blocked)
+    total_issues = len(broken) + len(tiny) + len(not_image) + len(flag_imgs) + len(expired_cdn) + len(reader_blocked) + len(frontend_blocked)
     return {
         "check": "image_health",
         "articles_checked": len(articles),
@@ -663,12 +684,15 @@ def check_image_health():
         "flag_images": flag_imgs[:5],
         "expired_cdn_urls": expired_cdn[:10],
         "reader_blocked_images": reader_blocked[:5],
+        "frontend_blocked_images": frontend_blocked[:10],
+        "frontend_blocked_count": len(frontend_blocked),
         "total_issues": total_issues,
         "alert": total_issues > 0,
         "action_needed": (
             f"{total_issues} image issues: {len(broken)} broken, {len(expired_cdn)} expired CDN, "
             f"{len(tiny)} tiny, {len(not_image)} wrong type, {len(flag_imgs)} generic flags, "
-            f"{len(reader_blocked)} reader-blocked (hotlink protection)"
+            f"{len(reader_blocked)} reader-blocked (hotlink protection), "
+            f"{len(frontend_blocked)} frontend-blocked (HeroImage will not render)"
             if total_issues > 0 else None
         ),
     }
