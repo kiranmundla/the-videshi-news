@@ -257,7 +257,11 @@ def main():
                     status = supabase_patch(
                         "p2_articles",
                         f"id=eq.{a['id']}",
-                        {"image_url": alt_url},
+                        # alt_url is a DIFFERENT photo: the old
+                        # image's caption must not follow it
+                        # (caption-splice invariant — a caption
+                        # only ever describes its own image).
+                        {"image_url": alt_url, "image_caption": ""},
                     )
                     if status in (200, 204):
                         all_used_urls.add(alt_url)

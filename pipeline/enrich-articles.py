@@ -1810,9 +1810,12 @@ def main():
                 if not vision_ok:
                     print(f"     — Kept original hero (candidate failed vision check)")
                 elif apply:
-                    updates = {"image_url": new_url}
-                    if credit:
-                        updates["image_caption"] = credit
+                    # Caption is written WITH the URL, always: a
+                    # swap that keeps the previous image's caption
+                    # splices one image's caption onto another
+                    # (see the hero health-check fix below).
+                    updates = {"image_url": new_url,
+                               "image_caption": credit or ""}
                     if update_article(article["id"], updates):
                         print(f"     ✅ Updated!")
                         enriched += 1
@@ -2258,7 +2261,21 @@ def main():
                         from image_sourcer import source_hero_image
                         new_url, attribution, caption, _src = source_hero_image(article)
                         if new_url and new_url != img_url:
-                            updates = {'image_url': new_url, 'image_attribution': attribution or ''}
+                            # The caption travels WITH the image —
+                            # always. This update used to write only
+                            # image_url/attribution and DROP the
+                            # sourcer's caption, leaving the DEAD
+                            # image's caption attached to the new
+                            # photo (the caption-splice defect: Dec 27
+                            # enricher run, 4/4 re-sourced heroes
+                            # correct images, all captions spliced
+                            # from the previous image). When the
+                            # sourcer returns no caption, clear the
+                            # field — a caption may only ever
+                            # describe the image it was made for.
+                            updates = {'image_url': new_url,
+                                       'image_attribution': attribution or '',
+                                       'image_caption': caption or ''}
                             if update_article(article['id'], updates):
                                 print(f"      ✅ Re-sourced: {new_url[:70]}")
                                 hero_fixed += 1

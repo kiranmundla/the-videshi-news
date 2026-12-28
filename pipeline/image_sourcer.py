@@ -4070,9 +4070,14 @@ if __name__ == "__main__":
         if url:
             print(f"\n  Image found: {url[:80]}")
             if args.apply:
-                patch = {"image_url": url, "image_attribution": attr}
-                if caption:
-                    patch["image_caption"] = caption
+                # The caption travels WITH the image, always —
+                # writing a new image_url while keeping the old
+                # image_caption splices one image's caption onto
+                # another (the Dec 27 caption-splice defect). No
+                # caption from the sourcer -> the field is cleared,
+                # never inherited from the previous image.
+                patch = {"image_url": url, "image_attribution": attr,
+                         "image_caption": caption or ""}
                 if article.get("focal_x") is not None:
                     patch["focal_x"] = article["focal_x"]
                     patch["focal_y"] = article["focal_y"]
@@ -4141,9 +4146,11 @@ if __name__ == "__main__":
             if url:
                 used.add(url)
                 if args.apply:
-                    patch = {"image_url": url, "image_attribution": attr}
-                    if caption:
-                        patch["image_caption"] = caption
+                    # Caption travels with the image (see the
+                    # --slug path above): never inherit the
+                    # previous image's caption on a swap.
+                    patch = {"image_url": url, "image_attribution": attr,
+                             "image_caption": caption or ""}
                     if article.get("focal_x") is not None:
                         patch["focal_x"] = article["focal_x"]
                         patch["focal_y"] = article["focal_y"]
