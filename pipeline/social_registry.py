@@ -29,10 +29,26 @@ _load_env(os.path.expanduser("~/workspace/.env.supabase"))
 
 # ── Raw DB fetch (curl, cached) ──────────────────────────────────────────────
 
+class RegistryFetchError(RuntimeError):
+    """The social_accounts registry could not be loaded.
+
+    Raised instead of the old silent-zero behavior (2026-12-28 embed
+    audit, fix #7): a failed fetch used to cache an empty registry, so
+    every downstream consumer reported "no registry handle match" for
+    every article while the run exited 0 and looked healthy. A dead
+    registry must be unmissable — callers that can degrade should
+    catch this explicitly; everyone else crashes loudly."""
+
+
 _RAW_CACHE = None
 
 def _fetch_all_rows():
-    """Fetch all enabled rows from social_accounts via curl. Cached per-process."""
+    """Fetch all enabled rows from social_accounts via curl. Cached per-process.
+
+    Raises RegistryFetchError on any failure (missing env, curl error,
+    unparseable/non-list response, or an empty table — the registry
+    holds ~590 enabled rows, so empty means broken, not "no data").
+    """
     global _RAW_CACHE
     if _RAW_CACHE is not None:
         return _RAW_CACHE
@@ -40,11 +56,13 @@ def _fetch_all_rows():
     sb_url = os.environ.get("SUPABASE_URL", "")
     sb_key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
     if not sb_url or not sb_key:
-        print("  ⚠ social_registry: SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY not set", file=sys.stderr)
-        _RAW_CACHE = []
-        return _RAW_CACHE
+        print("  ✖✖ social_registry: REGISTRY LOAD FAILED — "
+              "SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY not set",
+              file=sys.stderr)
+        raise RegistryFetchError(
+            "SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY not set")
 
-    url = f"{sb_url}/rest/v1/social_accounts?enabled=eq.true&select=handle,platform,name,category,priority&limit=2000"
+    url = f"{sb_url}/rest/v1/social_accounts?enabled=eq.true&select=handle,platform,name,category,priority,notes&limit=2000"
     try:
         result = subprocess.run(
             ["curl", "-sS", "--max-time", "15", url,
@@ -53,14 +71,22 @@ def _fetch_all_rows():
             capture_output=True, text=True, timeout=20,
         )
         rows = json.loads(result.stdout)
-        if isinstance(rows, list):
-            _RAW_CACHE = rows
-        else:
-            print(f"  ⚠ social_registry: unexpected response: {str(rows)[:200]}", file=sys.stderr)
-            _RAW_CACHE = []
+        if not isinstance(rows, list):
+            raise RegistryFetchError(
+                f"unexpected response: {str(rows)[:200]}")
+        if not rows:
+            raise RegistryFetchError(
+                "social_accounts returned 0 enabled rows — registry "
+                "is never legitimately empty")
+        _RAW_CACHE = rows
+    except RegistryFetchError as e:
+        print(f"  ✖✖ social_registry: REGISTRY LOAD FAILED — {e}",
+              file=sys.stderr)
+        raise
     except Exception as e:
-        print(f"  ⚠ social_registry: fetch failed: {e}", file=sys.stderr)
-        _RAW_CACHE = []
+        print(f"  ✖✖ social_registry: REGISTRY LOAD FAILED — "
+              f"fetch failed: {e}", file=sys.stderr)
+        raise RegistryFetchError(f"fetch failed: {e}") from e
 
     return _RAW_CACHE
 
@@ -69,14 +95,30 @@ def _fetch_all_rows():
 
 _REGISTRY_CACHE = None
 
+def _is_org_row(row):
+    """Organization flag: the entity's rows carry notes='org'.
+
+    The social_accounts table has no kind column (and DDL needs the
+    Management API), so the person/org split recovered from the legacy
+    JSON registry is stored in the notes column: organizations carry
+    notes='org', persons carry NULL. Set on every platform row of the
+    entity, so any row's flag speaks for the whole entity."""
+    return (row.get("notes") or "").strip().lower() == "org"
+
+
 def load_registry():
     """Return data in the same nested-dict format the old JSON had:
 
         {category: {"persons": [{name, x, instagram, threads, covers, ...}],
                      "organizations": [...]}}
 
-    Since the DB doesn't distinguish person vs org, everything goes under
-    "persons" — downstream matching logic doesn't depend on that split.
+    Person vs org comes from the notes='org' flag (see _is_org_row).
+    The split matters: enrich-on-publish.match_handles() applies the
+    person surname rule to "persons" and the stricter all-name-parts
+    rule to "organizations". Until 2026-12-28 every entity loaded
+    under "persons", so orgs matched on surname rules — "FIDE Chess"
+    matched any headline containing the word "chess" (2026-12-28
+    embed audit, fix #3).
     Metadata keys (_description, _updated, _usage) are omitted.
     """
     global _REGISTRY_CACHE
@@ -87,7 +129,7 @@ def load_registry():
 
     # Group by (category, name) → collect platform handles
     # name can be empty for entries that were just handles
-    entities = defaultdict(lambda: {"x": None, "instagram": None, "threads": None, "name": "", "category": ""})
+    entities = defaultdict(lambda: {"x": None, "instagram": None, "threads": None, "name": "", "category": "", "org": False})
 
     for row in rows:
         handle = row.get("handle", "")
@@ -105,6 +147,8 @@ def load_registry():
         elif not ent["name"]:
             ent["name"] = handle
         ent["category"] = category
+        if _is_org_row(row):
+            ent["org"] = True
 
         if platform == "twitter":
             ent["x"] = handle
@@ -118,7 +162,8 @@ def load_registry():
     for (cat, _key), ent in entities.items():
         if cat not in registry:
             registry[cat] = {"persons": [], "organizations": []}
-        registry[cat]["persons"].append(ent)
+        group = "organizations" if ent.pop("org") else "persons"
+        registry[cat][group].append(ent)
 
     _REGISTRY_CACHE = registry
     return registry
@@ -230,6 +275,31 @@ def collect_handles():
         elif row.get("platform") == "instagram":
             ig_handles.add(h)
     return sorted(x_handles), sorted(ig_handles)
+
+
+def load_org_ig_handles():
+    """Return the set of lowercased Instagram handles that belong to
+    organization entities (notes='org' — see _is_org_row).
+
+    Used by refresh-embed-cache.py to refresh governing-body /
+    organization accounts FIRST in every IG rotation cycle
+    (2026-12-28 embed audit, fix #5): same-day posts from these
+    accounts are the highest-value embed candidates and the plain
+    oldest-first rotation was leaving them up to ~32h stale."""
+    rows = _fetch_all_rows()
+    org_keys = set()
+    for row in rows:
+        name = (row.get("name") or "").strip().lower()
+        if name and _is_org_row(row):
+            org_keys.add(((row.get("category") or ""), name))
+    out = set()
+    for row in rows:
+        if row.get("platform") != "instagram":
+            continue
+        name = (row.get("name") or "").strip().lower()
+        if name and ((row.get("category") or ""), name) in org_keys:
+            out.add(row["handle"].lower())
+    return out
 
 
 def load_name_to_handles():
