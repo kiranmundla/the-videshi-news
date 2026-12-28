@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T17:02:24.944719+00:00",
- "week_of": "Dec 21 – Dec 27, 2026",
- "as_of": "2026-12-21",
+ "generated_at": "2026-12-28T17:01:58.903684+00:00",
+ "week_of": "Dec 28 – Jan 03, 2027",
+ "as_of": "2026-12-28",
  "films": [
   {
    "title": "Ramayana: Part 1",
    "language": "Hindi",
    "release_date": "2026-11-05",
-   "india_net_crore": 1100.03,
-   "worldwide_gross_crore": 1953.97,
+   "india_net_crore": 1101.83,
+   "worldwide_gross_crore": 1956.72,
    "budget_crore": null,
    "verdict": null,
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -76,6 +76,26 @@
    ]
   },
   {
+   "title": "King",
+   "language": "Hindi",
+   "release_date": "2026-12-24",
+   "india_net_crore": 184.15,
+   "worldwide_gross_crore": 352.73,
+   "budget_crore": 450,
+   "verdict": null,
+   "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "sources": [
+    {
+     "name": "Sacnilk (day-wise)",
+     "url": "https://www.sacnilk.com/news/King_2026_Box_Office_Collection_Day_Wise_Worldwide"
+    },
+    {
+     "name": "Bollywood Hungama (budget)",
+     "url": "https://www.bollywoodhungama.com/amp/news/bollywood/scoop-king-becomes-shah-rukh-khans-most-expensive-film-siddharth-anand-directorial-cost-shoots-up-to-rs-450-crores/"
+    }
+   ]
+  },
+  {
    "title": "Mirzapur: The Movie",
    "language": "Hindi",
    "release_date": "2026-09-04",
@@ -124,6 +144,22 @@
     {
      "name": "Koimoi (closing collection)",
      "url": "https://www.koimoi.com/box-office/scene-box-office-closing-collection-suriyas-tamil-entertainer-delivers-an-roi-of-63/"
+    }
+   ]
+  },
+  {
+   "title": "Eetha",
+   "language": "Hindi",
+   "release_date": "2026-12-04",
+   "india_net_crore": 139.01,
+   "worldwide_gross_crore": 180.88,
+   "budget_crore": 85,
+   "verdict": "Super Hit",
+   "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "sources": [
+    {
+     "name": "Koimoi (worldwide, Day 24)",
+     "url": "https://www.koimoi.com/box-office/eetha-worldwide-box-office-surpasses-stree-to-become-the-5th-highest-grossing-film-of-shraddha-kapoors-career/"
     }
    ]
   },
@@ -183,8 +219,8 @@
    "title": "Aakasamlo Oka Tara",
    "language": "Telugu",
    "release_date": "2026-11-20",
-   "india_net_crore": 52.65,
-   "worldwide_gross_crore": 83.36,
+   "india_net_crore": 52.83,
+   "worldwide_gross_crore": 83.57,
    "budget_crore": 60,
    "verdict": "Average",
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -200,6 +236,10 @@
     {
      "name": "Koimoi (one-month collection)",
      "url": "https://www.koimoi.com/box-office/aakasamlo-oka-tara-box-office-dulquer-salmaan-starrer-completes-a-month-in-theaters-heres-its-budget-collection-verdict/"
+    },
+    {
+     "name": "Koimoi (closing collection)",
+     "url": "https://www.koimoi.com/box-office/aakasamlo-oka-tara-box-office-closing-collection-wraps-up-as-dulquer-salmaans-3rd-biggest-indian-grosser-but-a-losing-affair/"
     }
    ]
   },
@@ -247,8 +287,8 @@
    "title": "Mayan: Chapter-1",
    "language": "Malayalam",
    "release_date": "2026-12-03",
-   "india_net_crore": 34.53,
-   "worldwide_gross_crore": 69.15,
+   "india_net_crore": 35.87,
+   "worldwide_gross_crore": 71.32,
    "budget_crore": 20,
    "verdict": "Blockbuster",
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Mayan%2C_Chapter_1.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -267,8 +307,8 @@
    "title": "Maatrubhumi: May War Rest in Peace",
    "language": "Hindi",
    "release_date": "2026-12-04",
-   "india_net_crore": 35.47,
-   "worldwide_gross_crore": 54.97,
+   "india_net_crore": 36.33,
+   "worldwide_gross_crore": 56.3,
    "budget_crore": 125,
    "verdict": "Flop",
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Maatrubhumi_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -284,6 +324,10 @@
     {
      "name": "Sacnilk (Day 17, as Battle of Galwan)",
      "url": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_17"
+    },
+    {
+     "name": "CineBlitz (Sacnilk day-wise, Day 24)",
+     "url": "https://cineblitz.in/collection-data/maatrubhumi-box-office-collection-india-and-worldwide-daywise-all-language/"
     }
    ]
   },
@@ -291,8 +335,8 @@
    "title": "Yeh Prem Mol Liya",
    "language": "Hindi",
    "release_date": "2026-11-27",
-   "india_net_crore": 25.1,
-   "worldwide_gross_crore": 43.53,
+   "india_net_crore": 25.17,
+   "worldwide_gross_crore": 43.6,
    "budget_crore": 60,
    "verdict": "Flop",
    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Yeh_Prem_Mol_Liya_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -475,19 +519,19 @@
    "title": "Ganesh: Dust to Stardust",
    "language": "Hindi",
    "release_date": "2026-12-11",
-   "india_net_crore": 0.584,
+   "india_net_crore": 0.89,
    "worldwide_gross_crore": null,
    "budget_crore": 20,
    "verdict": null,
    "poster_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/Ganesh-Dust-To-Stardust.jpg/500px-Ganesh-Dust-To-Stardust.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "sources": [
     {
-     "name": "Bollywood Hungama (opening weekend)",
-     "url": "https://www.bollywoodhungama.com/movie/ganesh-dust-to-stardust/box-office/"
+     "name": "CinemaIP (India, 10 days)",
+     "url": "https://cinemaip.ai/movie/ganesh-dust-to-stardust-640646/box-office"
     },
     {
-     "name": "FastRead (budget + collection)",
-     "url": "https://fastread.in/ganesh-dust-to-stardust-box-office-collection/"
+     "name": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/movie/ganesh-dust-to-stardust/box-office/"
     }
    ]
   }
