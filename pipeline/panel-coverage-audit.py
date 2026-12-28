@@ -38,7 +38,8 @@ selector's Step 6f audit-miss lane (2026-12-26) — findings no longer die
 in the report.
 Exits 0 even when individual feeds fail — failures are logged per source.
 
-Usage: python3 -u panel-coverage-audit.py [--hours 24]
+Usage: python3 -u panel-coverage-audit.py [--category immigration] [--hours 24]
+(the category may also be given positionally; flags work in any order)
 All HTTP goes through curl (urllib/requests fail through this host's proxy).
 """
 
@@ -50,16 +51,27 @@ import sys
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote as urlquote
 
-HOURS = 24
-CATEGORY = "immigration"
-_args = sys.argv[1:]
-for i, arg in enumerate(_args):
-    if arg == "--hours" and i < len(_args) - 1:
-        HOURS = int(_args[i + 1])
-    elif arg == "--category" and i < len(_args) - 1:
-        CATEGORY = _args[i + 1]
-    elif not arg.startswith("--") and (i == 0 or _args[i - 1] != "--category"):
-        CATEGORY = arg
+import argparse
+
+# argparse, not a hand-rolled scan: the old loop treated the value
+# after --hours as a positional category whenever --category came
+# first ("--category immigration --hours 24" audited category "24"),
+# and the bogus category then flowed into audit-misses.json (the
+# selector's Step 6f lane now also defends against it). Flags must
+# work in any order; the positional category form is kept for
+# backwards compatibility, with --category winning when both given.
+_parser = argparse.ArgumentParser(
+    description="Panel coverage audit — what the panel carried "
+                "that we did not.")
+_parser.add_argument("category_positional", nargs="?", default=None,
+                     help="category to audit (positional form)")
+_parser.add_argument("--category", dest="category", default=None,
+                     help="category to audit (flag form)")
+_parser.add_argument("--hours", type=int, default=24,
+                     help="lookback window in hours (default 24)")
+_cli = _parser.parse_args(sys.argv[1:])
+HOURS = _cli.hours
+CATEGORY = _cli.category or _cli.category_positional or "immigration"
 
 NOW = datetime.now(timezone.utc)
 CUTOFF = NOW - timedelta(hours=HOURS)
