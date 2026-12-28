@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-28T16:16:29.801634+00:00",
+  "generated_at": "2026-12-28T16:47:59.401210+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Three days left",
+      "title": "FAST-DS foreign-asset disclosure closes December 31",
+      "brief": "Indians now living abroad can still use FAST-DS if they were resident in India in the year the income arose or the asset was acquired. Only the Form 1 declaration must be filed by December 31, 2026…",
+      "body_text": [
+        "Indians now living abroad can still use FAST-DS if they were resident in India in the year the income arose or the asset was acquired. Only the Form 1 declaration must be filed by December 31, 2026; payment can come later."
+      ],
+      "rows": [
+        [
+          "Already taxed, unreported (to ₹5 crore)",
+          "₹1 lakh flat fee"
+        ],
+        [
+          "Never taxed (to ₹1 crore)",
+          "60% of value"
+        ]
+      ],
+      "url": "https://taxnao.com/blog/fast-ds-2026-foreign-assets-disclosure-scheme-31-december",
+      "days_left": null,
+      "category": "markets-finance",
+      "image_url": null,
+      "image_urls": [],
+      "image_dims": []
+    },
     {
       "kind": "feed",
       "kicker": "Bahu gives orders",
@@ -272,39 +297,6 @@
         [
           1200,
           627
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Texas next",
-      "title": "Vidudala Dallas nights need separate tickets Dec. 30-31",
-      "brief": "Mudra Eventz lists the January 12 Vidudala celebrity meet-and-greet at 7 PM CT on December 30 at Prism at Las Colinas in Irving. Euphora 2027 follows at 7 PM CT on December 31 at Frisco Flyers in…",
-      "body_text": [
-        "Mudra Eventz lists the January 12 Vidudala celebrity meet-and-greet at 7 PM CT on December 30 at Prism at Las Colinas in Irving. Euphora 2027 follows at 7 PM CT on December 31 at Frisco Flyers in Frisco."
-      ],
-      "rows": [],
-      "url": "https://www.mudraeventz.com/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/57845a15-c7b5-4930-ac6f-79817988baff-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/57845a15-c7b5-4930-ac6f-79817988baff-1.jpg",
-        "/data/briefs-media/57845a15-c7b5-4930-ac6f-79817988baff-2.jpg",
-        "/data/briefs-media/57845a15-c7b5-4930-ac6f-79817988baff-3.jpg"
-      ],
-      "image_dims": [
-        [
-          1245,
-          1536
-        ],
-        [
-          1231,
-          1536
-        ],
-        [
-          1229,
-          1536
         ]
       ]
     }
