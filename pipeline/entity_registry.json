@@ -1189,7 +1189,9 @@
    "p18_quality": 552,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "2015 cwc i v uae 02-28 kohli (06).jpg"
+   ],
    "notes": "primary topic by sitelinks (69 vs 0)"
   },
   {
@@ -23535,7 +23537,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "smbc acquires stake in yes bank 1798383405991 bcqi 1798383409711 pze4 ae7c86d6-8981-441b-9769-1087b245b80f sezl.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Yes Bank and RBI Ask Supreme Court to Review Verdict Restoring Rs 8,415 Crore of AT1 Bonds   <div class=\"key-takeaways\"><ul>\n<li>Yes Bank and the Reserve Bank of India have filed review petitions asking the Supreme Court to reconsider its October 15 judgment that quashed the write-down of Rs 8,415 crore of Yes Bank AT1 bonds.</li>\n<li>The court had upheld the Bombay High Court's 2023 ruling that t",
@@ -45941,6 +45945,444 @@
    "resolved_confidence": "medium",
    "resolved_context": "Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram   <div class=\"key-takeaways\"><ul><li>Frank Ocean posted a new song in the early hours of Sunday, December 27, 2026 - a six-minute acoustic track released exclusively on his Instagram account, @blonded, and not available on streaming services.</li><li>The untitled song opens with a spoken message from a voice credited only",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Frank Ocean Surprise-Drops First New Song in Years, Exclusively on Instagram   <div class=\"key-takeaways\"><ul><li>Frank Ocean posted a new song in the early hours of Sunday, December 27, 2026 - a six-'; description: British rock band"
+  },
+  {
+   "name": "1000000",
+   "aliases": [
+    "Million",
+    "1000000",
+    "1 million",
+    "million",
+    "a million",
+    "mil",
+    "mln",
+    "one million",
+    "thousand thousand",
+    "one thousand thousand",
+    "a thousand thousand"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q38526",
+   "p18_file": "One million.png",
+   "p18_quality": 1112,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "EB-5 Rule Text Published: $1.25 Million Minimum Takes Effect January 1, 2027",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'EB-5 Rule Text Published: $1.25 Million Minimum Takes Effect January 1, 2027'; description: natural number"
+  },
+  {
+   "name": "Details",
+   "aliases": [
+    "Details"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2626407",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "OCI Holders: Three Days Left to Update Passport Details Without the $25 Late Fee",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'OCI Holders: Three Days Left to Update Passport Details Without the $25 Late Fee'; description: American monthly men's magazine"
+  },
+  {
+   "name": "crore",
+   "aliases": [
+    "Crore",
+    "crore",
+    "koti",
+    "cr",
+    "karor"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1137675",
+   "p18_file": "The Union Steel Minister, Shri Beni Prasad Verma handing over a cheque of Rs. 50 crore for Orissa Flood Relief, in New Delhi on December 19, 2013.jpg",
+   "p18_quality": 2200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "'King' First Weekend: India Net Between ₹162 and ₹168 Crore in Four Days",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"'King' First Weekend: India Net Between ₹162 and ₹168 Crore in Four Days\"; description: unit in the Indian numbering system equal to 10,000,000 (written as 1,00,00,000 in the Indian digit grouping convention)"
+  },
+  {
+   "name": "day",
+   "aliases": [
+    "Days",
+    "day",
+    "days",
+    "Earth day"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q573",
+   "p18_file": "GreenwUhrWelt.jpg",
+   "p18_quality": 900,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "'King' First Weekend: India Net Between ₹162 and ₹168 Crore in Four Days",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"'King' First Weekend: India Net Between ₹162 and ₹168 Crore in Four Days\"; description: unit of time lasting 24 hours, derived from the period of Earth's rotation about its axis"
+  },
+  {
+   "name": "Toy Story",
+   "aliases": [
+    "Toy Story"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2316015",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Disney Becomes First Studio to Cross $6 Billion at 2026 Global Box Office   \n<div class=\"key-takeaways\"><ul>\n<li>Disney has become the first studio to cross $6 billion at the global box office in 2026, according to Deadline &mdash; the sixth year it has reached the mark, after 2016, 2017, 2018, 2019 and 2025.</li>\n<li>'Avengers: Doomsday' pushed the studio past the threshold over the Christmas wee",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Disney Becomes First Studio to Cross $6 Billion at 2026 Global Box Office   \\n<div class=\"key-takeaways\"><ul>\\n<li>Disney has become the first studio to cross $6 billion at the global box office in 2026'; description: Disney/Pixar media franchise about toys that come to life"
+  },
+  {
+   "name": "The Devil Wears Prada",
+   "aliases": [
+    "Devil Wears Prada",
+    "The Devil Wears Prada"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q223316",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Disney Becomes First Studio to Cross $6 Billion at 2026 Global Box Office   \n<div class=\"key-takeaways\"><ul>\n<li>Disney has become the first studio to cross $6 billion at the global box office in 2026, according to Deadline &mdash; the sixth year it has reached the mark, after 2016, 2017, 2018, 2019 and 2025.</li>\n<li>'Avengers: Doomsday' pushed the studio past the threshold over the Christmas wee",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Disney Becomes First Studio to Cross $6 Billion at 2026 Global Box Office   \\n<div class=\"key-takeaways\"><ul>\\n<li>Disney has become the first studio to cross $6 billion at the global box office in 2026'; description: 2006 film directed by David Frankel"
+  },
+  {
+   "name": "Entertainment Weekly",
+   "aliases": [
+    "Entertainment Weekly"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q275033",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Disney Becomes First Studio to Cross $6 Billion at 2026 Global Box Office   \n<div class=\"key-takeaways\"><ul>\n<li>Disney has become the first studio to cross $6 billion at the global box office in 2026, according to Deadline &mdash; the sixth year it has reached the mark, after 2016, 2017, 2018, 2019 and 2025.</li>\n<li>'Avengers: Doomsday' pushed the studio past the threshold over the Christmas wee",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Disney Becomes First Studio to Cross $6 Billion at 2026 Global Box Office   \\n<div class=\"key-takeaways\"><ul>\\n<li>Disney has become the first studio to cross $6 billion at the global box office in 2026'; description: American entertainment magazine published by People Inc."
+  },
+  {
+   "name": "late fee",
+   "aliases": [
+    "Late Fee",
+    "late fee"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1248158",
+   "p18_file": "A Library Primer illustration fine slip.jpg",
+   "p18_quality": 262,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "OCI Holders: Three Days Left to Update Passport Details Without the $25 Late Fee   The waiver covers applications pending as of October 31, 2026, and fresh applications received November 1–December 31, 2026. \n  \n OCI cardholders who got a new passport and have not yet updated their OCI record can do so without the US$25 delayed-update penalty only until December 31, 2026. \n The one-time waiver cov",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'OCI Holders: Three Days Left to Update Passport Details Without the $25 Late Fee   The waiver covers applications pending as of October 31, 2026, and fresh applications received November 1–December 31'; description: subclass of fee"
+  },
+  {
+   "name": "Apple Watch",
+   "aliases": [
+    "Apple Watch",
+    "iWatch",
+    "AppleWatch",
+    " Watch"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q18010946",
+   "p18_file": "AppleWatchAppleStore.jpg",
+   "p18_quality": 4928,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Apple Delays Watch AI Features That Summarise Nearby Conversations   Apple delays Siri Recap and Live Rewind features for Apple Watch.   \n Apple has delayed the public release of Siri Recap and Live Rewind, two Apple Watch features that listen to conversations and summarise them, with no new launch date. \n Both features were due in watchOS 27.3, released December 14, and remain available only in d",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Apple Delays Watch AI Features That Summarise Nearby Conversations   Apple delays Siri Recap and Live Rewind features for Apple Watch.   \\n Apple has delayed the public release of Siri Recap and Live R'; description: line of smartwatches created by Apple Inc."
+  },
+  {
+   "name": "Ganesh Acharya",
+   "aliases": [
+    "Ganesh Acharya"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q5520821",
+   "p18_file": "Ganesh acharya at the 'abcd' press meet.jpg",
+   "p18_quality": 585,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ganesh: Dust to Stardust Review — A Dance of Nostalgia That Stumbles in Execution   Visually stunning dance showcase struggles with narrative cohesion.    A visually stunning dance showcase that struggles with narrative cohesion.  Shivanshu Soni delivers a heartfelt performance as young Ganesh Acharya.  The film's pacing falters in the second half, losing emotional depth.  Choreography is the high",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ganesh: Dust to Stardust Review — A Dance of Nostalgia That Stumbles in Execution   Visually stunning dance showcase struggles with narrative cohesion.    A visually stunning dance showcase that strug'; description: Indian choreographer and occasional film actor active in Bollywood"
+  },
+  {
+   "name": "Anil Kapoor",
+   "aliases": [
+    "Anil",
+    "Anil Kapoor",
+    "anil"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q313956",
+   "p18_file": "Anil Kapoor snapped at Race 3 interviews at Sun N Sand hotel in Juhu.jpg",
+   "p18_quality": 585,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "anil kapoor (eleanor roosevelt dedication ceremony) 2012.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Anil Menon Installs Spare Space Station Cooling Pump in Six-Hour Spacewalk",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Anil Menon Installs Spare Space Station Cooling Pump in Six-Hour Spacewalk'; description: Indian actor"
+  },
+  {
+   "name": "Kabini River",
+   "aliases": [
+    "Kabini",
+    "Kabini River"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3536422",
+   "p18_file": "Kabani River.jpg",
+   "p18_quality": 1800,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Kohli Says Fans Mobbing His Car in Kabini 'Crosses a Line'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Kohli Says Fans Mobbing His Car in Kabini 'Crosses a Line'\"; description: river in India"
+  },
+  {
+   "name": "Anushka Sharma",
+   "aliases": [
+    "Anushka Sharma"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q465815",
+   "p18_file": "Anushka Sharma promoting Zero.jpg",
+   "p18_quality": 381,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Kohli Says Fans Mobbing His Car in Kabini 'Crosses a Line' hollywoodreporterindia.com hollywoodreporterindia%2F2026 12 28%2Femg9dfvq%2FVirat Kohli and Anushka Sharma",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Kohli Says Fans Mobbing His Car in Kabini 'Crosses a Line' hollywoodreporterindia.com hollywoodreporterindia%2F2026 12 28%2Femg9dfvq%2FVirat Kohli and Anushka Sharma\"; description: Indian actress"
+  },
+  {
+   "name": "Chief Minister of Karnataka",
+   "aliases": [
+    "Karnataka Chief Minister",
+    "Chief Minister of Karnataka"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q53761260",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Kohli Says Fans Mobbing His Car in Kabini 'Crosses a Line'   <div class=\"key-takeaways\"><ul>\n<li>Virat Kohli said fans stopped his car, hung on to it and banged on its windows during a family trip to Kabini, Karnataka, leaving his children scared and confused.</li>\n<li>In a post on X on December 27, 2026, Kohli said the same thing happened on the highway both on the way from the airport and on the",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Kohli Says Fans Mobbing His Car in Kabini \\'Crosses a Line\\'   <div class=\"key-takeaways\"><ul>\\n<li>Virat Kohli said fans stopped his car, hung on to it and banged on its windows during a family trip to '; description: head of government of the Indian state of Karnataka"
+  },
+  {
+   "name": "Joe Root",
+   "aliases": [
+    "Joe Root",
+    "Joseph Edward Root"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3180174",
+   "p18_file": "Joe Root on Yorkshire debut.jpg",
+   "p18_quality": 426,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "1 37 root out.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Joe Root Becomes First Batter to Reach 7,000 World Test Championship Runs",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Joe Root Becomes First Batter to Reach 7,000 World Test Championship Runs'; description: England cricketer"
+  },
+  {
+   "name": "Sumitomo Mitsui Financial Group",
+   "aliases": [
+    "SMFG",
+    "Sumitomo Mitsui Financial Group"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2094989",
+   "p18_file": "SMBC Head Office Building.JPG",
+   "p18_quality": 2024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Japan's SMFG Plans to Raise Yes Bank Stake to a Majority 51%, Reuters Reports",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Japan's SMFG Plans to Raise Yes Bank Stake to a Majority 51%, Reuters Reports\"; description: Japanese bank"
+  },
+  {
+   "name": "Harry Potter",
+   "aliases": [
+    "Harry Potter",
+    "Harry Potter series"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q8337",
+   "p18_file": "Harry Potter 7 boxes.JPG",
+   "p18_quality": 3488,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "maxresdefault.jpg",
+    "20 church street, lacock.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Critics Split on HBO's 'Harry Potter': A Reboot Worth Embracing, or an Empty Retread?",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Critics Split on HBO's 'Harry Potter': A Reboot Worth Embracing, or an Empty Retread?\"; description: 1997–2007 fantasy book series by J. K. Rowling"
+  },
+  {
+   "name": "reboot",
+   "aliases": [
+    "Reboot",
+    "reboot",
+    "Reimagination"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1343020",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Critics Split on HBO's 'Harry Potter': A Reboot Worth Embracing, or an Empty Retread?",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Critics Split on HBO's 'Harry Potter': A Reboot Worth Embracing, or an Empty Retread?\"; description: new start to an established fictional universe, work, or series"
+  },
+  {
+   "name": "Shelved",
+   "aliases": [
+    "Shelved"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q117190894",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It\"; description: 2023 Canadian workplace comedy television series"
+  },
+  {
+   "name": "A Christmas Carol",
+   "aliases": [
+    "Christmas Carol",
+    "A Christmas Carol",
+    "Disney's A Christmas Carol"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q86791",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It\"; description: 2009 film by Robert Zemeckis"
+  },
+  {
+   "name": "Willem Dafoe",
+   "aliases": [
+    "Willem Dafoe"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q188772",
+   "p18_file": "Willem Dafoe Cannes 2019.jpg",
+   "p18_quality": 680,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It\"; description: Italian-American actor (born 1955)"
+  },
+  {
+   "name": "Robert Eggers",
+   "aliases": [
+    "Robert Eggers",
+    "Robert Houston Eggers",
+    "Robert Neil Eggers"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q20826736",
+   "p18_file": "Robert Eggers - The Witch,Fantastic Fest 2015-1667 (28894993650) (cropped).jpg",
+   "p18_quality": 1046,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a Rival Version Beat It\"; description: American filmmaker (born 1983)"
   }
  ]
 }
