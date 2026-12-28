@@ -342,6 +342,41 @@ def match_handles(headline, registry, platform):
     return matches
 
 
+def _article_lead_text(article, limit=2500):
+    """Plain text of the article's takeaways + lede: the first `limit`
+    chars of the body with HTML stripped. The body's opening carries
+    the key-takeaways block and the lede paragraph, which name the
+    governing bodies / organizations the headline often omits."""
+    body = article.get("body") or ""
+    text = re.sub(r"<[^>]+>", " ", body[:limit])
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def match_handles_for_article(article, registry, platform):
+    """Headline-first registry handle matching with a body-scan
+    fallback (2026-12-28 embed audit, fix #2).
+
+    Returns (matches, source) with source in {"headline", "body",
+    "none"}. The fallback fires ONLY when headline matching returns
+    zero matches — articles whose headline already matches behave
+    exactly as before. It retries match_handles() against headline +
+    takeaways/lead text, which catches governing-body stories whose
+    headlines name only people: the Pranav chess headline never says
+    "FIDE" or "chess", so FIDE's accounts were never checked (53% of
+    all embed rejections in the audit were "no registry handle
+    match"). All downstream topical gates are unchanged."""
+    headline = article.get("headline") or ""
+    matches = match_handles(headline, registry, platform)
+    if matches:
+        return matches, "headline"
+    lead = _article_lead_text(article)
+    if lead:
+        matches = match_handles(headline + "\n" + lead, registry, platform)
+        if matches:
+            return matches, "body"
+    return [], "none"
+
+
 # ─── Embed rejection ledger (2026-12-16) ──────────────────────────────────────
 # Structured per-article rejection reasons, appended as JSONL. Until now
 # every gate's verdict existed only as stdout lines in run logs, so
@@ -646,11 +681,17 @@ def enrich_x_from_cache(article, cache, registry, diag=None):
     headline = article["headline"]
     body_500 = (article.get("body") or "")[:500]
 
-    x_matches = match_handles(headline, registry, "x")
+    x_matches, match_source = match_handles_for_article(
+        article, registry, "x")
+    if diag is not None:
+        diag["match_source"] = match_source
     if not x_matches:
         if diag is not None:
             diag["cache"] = "no registry handle match"
         return None, None
+    if match_source == "body":
+        print(f"     X cache: handles matched via body-scan fallback "
+              f"({', '.join('@' + m['handle'] for m in x_matches[:3])})")
 
     x_cache = cache.get("x", {})
     saw_posts = False
@@ -1026,21 +1067,29 @@ def prefetch_ig_for_articles(articles, registry, cache=None, persist=False):
     entries remain available to enrich_ig_from_cache() either way.
     """
     ordered_handles = []
+    fallback_handles = []
     seen = set()
     for article in articles:
         headline = article.get("headline", "")
         body = article.get("body", "")
         if has_embed(body, "instagram"):
             continue  # already has an IG embed
-        matches = match_handles(headline, registry, "instagram")
+        matches, match_source = match_handles_for_article(
+            article, registry, "instagram")
         for m in matches[:3]:
             handle = m["handle"].lower().lstrip("@")
             if handle not in seen:
                 seen.add(handle)
                 ordered_handles.append(handle)
+                if match_source == "body":
+                    fallback_handles.append(handle)
 
     if not ordered_handles:
         return {}
+    if fallback_handles:
+        print(f"  IG pre-fetch: {len(fallback_handles)} handle(s) matched "
+              f"via body-scan fallback "
+              f"({', '.join(fallback_handles[:5])})")
 
     cache_ig = (cache or {}).get("ig", {}) if isinstance(cache, dict) else {}
     stale_handles = [h for h in ordered_handles
@@ -1094,9 +1143,13 @@ def enrich_ig_from_cache(article, cache, registry, live_ig=None):
     decoration.
     """
     headline = article["headline"]
-    ig_matches = match_handles(headline, registry, "instagram")
+    ig_matches, match_source = match_handles_for_article(
+        article, registry, "instagram")
     if not ig_matches:
         return None, None
+    if match_source == "body":
+        print(f"     IG: handles matched via body-scan fallback "
+              f"({', '.join('@' + m['handle'] for m in ig_matches[:3])})")
 
     # Merge cache and live data — live takes precedence
     ig_cache = cache.get("ig", {})
@@ -1172,6 +1225,7 @@ def enrich_ig_from_cache(article, cache, registry, live_ig=None):
             return url, {
                 "handle": handle,
                 "name": m["name"],
+                "match_source": match_source,
                 "score": min(10, 5 + hits),
                 "matched_keywords": matched,
                 "caption": post.get("caption", ""),
@@ -2462,7 +2516,19 @@ def main():
 
     # Load resources
     cache = load_cache()
-    registry = load_registry()
+    try:
+        registry = load_registry()
+    except Exception as e:
+        # Fail loud (2026-12-28 embed audit, fix #7): a dead registry
+        # must abort enrichment with a clear line — never let articles
+        # be "enriched" against an empty registry and recorded as
+        # misleading 'no registry handle match' rejections.
+        import social_registry
+        if isinstance(e, social_registry.RegistryFetchError):
+            print(f"\n  ✖✖ REGISTRY LOAD FAILED — embed enrichment "
+                  f"aborted, no articles processed: {e}")
+            return
+        raise
 
     # Fetch articles
     article_ids = args.article_ids.split(",") if args.article_ids else None
@@ -2700,7 +2766,8 @@ def main():
                     or "no X embed produced",
                     {"candidates": x_diag.get("candidates", 0),
                      "stale": x_diag.get("stale", 0),
-                     "low_topic": x_diag.get("low_topic", 0)})
+                     "low_topic": x_diag.get("low_topic", 0),
+                     "match_source": x_diag.get("match_source")})
         else:
             print(f"     X: already has embed")
 
@@ -2728,7 +2795,8 @@ def main():
                 report["ig_embeds"] += 1
             else:
                 print("     IG: no verified, topical post found")
-                _ig_matches = match_handles(headline, registry, "instagram")
+                _ig_matches, _ig_src = match_handles_for_article(
+                    article, registry, "instagram")
                 record_embed_rejection(
                     article, "instagram", "discovery/gates",
                     "no registry handle match (derived path also found "
@@ -2736,7 +2804,8 @@ def main():
                     "no verified, topical post found (registry + "
                     "derived paths)",
                     {"handles_matched": [m["handle"]
-                                         for m in _ig_matches[:3]]})
+                                         for m in _ig_matches[:3]],
+                     "match_source": _ig_src})
         else:
             print("     IG: already has embed")
 
