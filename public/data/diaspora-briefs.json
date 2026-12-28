@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-28T17:18:57.781807+00:00",
+  "generated_at": "2026-12-28T18:48:02.280075+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Kashmir, investigated",
+      "title": "Operation Tral trailer puts Jayasurya on convoy ambush case",
+      "brief": "The Operation Tral trailer casts Jayasurya as NIA officer Harshavardhan IPS investigating a fatal convoy ambush in Tral, Jammu and Kashmir. The investigative action thriller reaches theatres…",
+      "body_text": [
+        "The Operation Tral trailer casts Jayasurya as NIA officer Harshavardhan IPS investigating a fatal convoy ambush in Tral, Jammu and Kashmir. The investigative action thriller reaches theatres worldwide on January 22, 2027, in Malayalam, Tamil, Telugu, Kannada and Hindi."
+      ],
+      "rows": [],
+      "url": "https://www.bollywoodhungama.com/news/south-cinema/operation-tral-trailer-out-jayasurya-investigates-deadly-convoy-ambush-in-ratheesh-vegas-directorial-debut/",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/104bc451-47e5-47c5-8411-576cb625588e-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/104bc451-47e5-47c5-8411-576cb625588e-1.jpg",
+        "/data/briefs-media/104bc451-47e5-47c5-8411-576cb625588e-2.jpg",
+        "/data/briefs-media/104bc451-47e5-47c5-8411-576cb625588e-3.jpg"
+      ],
+      "image_dims": [
+        [
+          620,
+          450
+        ],
+        [
+          1200,
+          674
+        ],
+        [
+          1200,
+          675
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Three days left",
@@ -269,34 +302,6 @@
         [
           615,
           871
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Refund, contested",
-      "title": "Two lawsuits seek to block IRS rule on immigrant tax refunds",
-      "brief": "A person solely in H-1B status could still use four federal credits to bring tax owed to zero, but would lose the refunded portion above that. The Treasury Department and IRS estimate 200,000 to…",
-      "body_text": [
-        "A person solely in H-1B status could still use four federal credits to bring tax owed to zero, but would lose the refunded portion above that. The Treasury Department and IRS estimate 200,000 to 700,000 taxpayers would likely be ineligible for those refunds on 2026 returns."
-      ],
-      "rows": [],
-      "url": "https://immigration.esq/news/2026/12/27/lawsuits-challenge-irs-rules-restricting-tax-credits-for-h-1b-workers/",
-      "days_left": null,
-      "category": "markets-finance",
-      "image_url": "/data/briefs-media/2afeb93b-4497-499e-b55c-5473ba52514c-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/2afeb93b-4497-499e-b55c-5473ba52514c-1.jpg",
-        "/data/briefs-media/2afeb93b-4497-499e-b55c-5473ba52514c-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1600,
-          900
-        ],
-        [
-          1200,
-          627
         ]
       ]
     }
