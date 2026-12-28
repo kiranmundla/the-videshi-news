@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "current_month": 12,
   "current_year": 2026,
   "destination_count": 50,
@@ -2914,7 +2914,7 @@
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
         "weeks": null,
-        "as_of": "2026-12-27",
+        "as_of": "2026-12-28",
         "cadence": "daily"
       },
       "fares_by_origin": {
@@ -2926,7 +2926,7 @@
           "date_range": "Feb 23 \u2192 Mar 15",
           "duration_days": 20,
           "weeks": null,
-          "as_of": "2026-12-27",
+          "as_of": "2026-12-28",
           "cadence": "daily"
         }
       },
@@ -5643,11 +5643,21 @@
       "dest_metro": "Hyderabad",
       "date_range": "Feb 23 \u2192 Mar 17",
       "duration_days": 22,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-27",
       "cadence": "weekly",
       "indicative": true
     },
     "fares_by_origin": {
+      "JFK": {
+        "price_min": 846,
+        "route": "JFK-BOM",
+        "origin_metro": "New York",
+        "dest_metro": "Mumbai",
+        "date_range": "Jan 26 \u2192 Feb 15",
+        "duration_days": 20,
+        "as_of": "2026-12-28",
+        "cadence": "daily"
+      },
       "SFO": {
         "price_min": 1005,
         "route": "SFO-HYD",
@@ -5655,19 +5665,9 @@
         "dest_metro": "Hyderabad",
         "date_range": "Feb 23 \u2192 Mar 17",
         "duration_days": 22,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
-      },
-      "JFK": {
-        "price_min": 846,
-        "route": "JFK-DEL",
-        "origin_metro": "New York",
-        "dest_metro": "Delhi",
-        "date_range": "Feb 23 \u2192 Mar 17",
-        "duration_days": 22,
-        "as_of": "2026-12-27",
-        "cadence": "daily"
       },
       "DFW": {
         "price_min": 974,
@@ -5676,7 +5676,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5687,7 +5687,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Feb 23 \u2192 Mar 17",
         "duration_days": 22,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5698,7 +5698,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Feb 23 \u2192 Mar 15",
         "duration_days": 20,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5709,7 +5709,7 @@
         "dest_metro": "Hyderabad",
         "date_range": "Jan 26 \u2192 Feb 17",
         "duration_days": 22,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5720,7 +5720,7 @@
         "dest_metro": "Bengaluru",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5731,7 +5731,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5742,7 +5742,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Feb 9 \u2192 Mar 1",
         "duration_days": 20,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
       },
@@ -5753,7 +5753,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Jan 26 \u2192 Feb 15",
         "duration_days": 20,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "cadence": "weekly",
         "indicative": true
       }
@@ -5769,7 +5769,7 @@
     "trending": {
       "month": 12,
       "year": 2026,
-      "score": 74,
+      "score": 71,
       "max_score": 100,
       "components": [
         {
@@ -5786,9 +5786,9 @@
         },
         {
           "id": "fare_drop",
-          "points": 16,
+          "points": 13,
           "max": 30,
-          "reason": "Fares down 10.4% on SEA-BOM ($1489 \u2192 $1334) vs 2026-12-05"
+          "reason": "Fares down 8.9% on SEA-HYD ($1376 \u2192 $1253) vs 2026-12-07"
         }
       ]
     },
