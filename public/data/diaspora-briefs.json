@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-28T18:48:02.280075+00:00",
+  "generated_at": "2026-12-28T20:47:57.656246+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Stateside opener",
+      "title": "Jamaica bids late to host India and England in 2027",
+      "brief": "Jamaica Cricket Association president Donovan Bennett said on December 23 that the first two India T20s will be played in the US, likely in New York or Fort Lauderdale. Cricket West Indies is…",
+      "body_text": [
+        "Jamaica Cricket Association president Donovan Bennett said on December 23 that the first two India T20s will be played in the US, likely in New York or Fort Lauderdale. Cricket West Indies is expected to announce its host decisions by February 2027."
+      ],
+      "rows": [],
+      "url": "https://CaribbeanCricket.com/news/2026/12/23/12172",
+      "days_left": null,
+      "category": "sports",
+      "image_url": "/data/briefs-media/39a05ee9-109e-4c80-a87c-7889d5c49196-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/39a05ee9-109e-4c80-a87c-7889d5c49196-1.jpg",
+        "/data/briefs-media/39a05ee9-109e-4c80-a87c-7889d5c49196-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          1600
+        ],
+        [
+          1024,
+          684
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Kashmir, investigated",
@@ -266,42 +294,6 @@
         [
           1280,
           720
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Banana-leaf season",
-      "title": "BATA Sankranti Sambaralu tickets are 20% off until Dec. 31",
-      "brief": "The Bay Area Telugu Association hosts Sankranti Sambaralu 2027 from 11 a.m. on January 24, 2027, at the India Community Centre in Milpitas. Its traditional Andhra, Telangana and Rayalaseema feast…",
-      "body_text": [
-        "The Bay Area Telugu Association hosts Sankranti Sambaralu 2027 from 11 a.m. on January 24, 2027, at the India Community Centre in Milpitas. Its traditional Andhra, Telangana and Rayalaseema feast runs to more than 40 dishes."
-      ],
-      "rows": [
-        [
-          "Single ticket",
-          "$29.54"
-        ],
-        [
-          "Couple ticket",
-          "$27.85"
-        ],
-        [
-          "Group of 4, per ticket",
-          "$25.32"
-        ]
-      ],
-      "url": "https://events.sulekha.com/buzz/blog/celebrate-sankranti-sambaralu-2027-with-bata-get-flat-20-off-on-tickets",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/e164d621-a39f-40bd-9d1a-cfda9c40d9f7-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/e164d621-a39f-40bd-9d1a-cfda9c40d9f7-1.jpg"
-      ],
-      "image_dims": [
-        [
-          615,
-          871
         ]
       ]
     }
