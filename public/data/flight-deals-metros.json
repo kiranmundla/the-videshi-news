@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T01:11:41Z",
-  "as_of": "2026-12-27",
+  "generated_at": "2026-12-28T01:12:41Z",
+  "as_of": "2026-12-28",
   "market": "india-metros",
   "band": {
     "id": "in-3wk",
@@ -1171,16 +1171,16 @@
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2026-12-29 \u2192 2027-01-20",
-          "dep_date": "2026-12-29",
-          "ret_date": "2027-01-20",
+          "date_range": "2026-12-31 \u2192 2027-01-22",
+          "dep_date": "2026-12-31",
+          "ret_date": "2027-01-22",
           "duration_days": 22,
           "band": "in-3wk",
-          "price_min": 1519,
-          "price_max": 2680,
-          "cheapest_airline": "Qatar Airways",
+          "price_min": 1751,
+          "price_max": 1897,
+          "cheapest_airline": "Etihad Airways",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-08",
+          "fetched_as_of": "2026-12-28",
           "cache_samples": 0,
           "year": 2026,
           "month": 12,
@@ -1188,13 +1188,13 @@
           "origin_metro": "New York",
           "dest_metro": "Hyderabad",
           "change_vs_prev": {
-            "prev_price_min": 1316,
-            "prev_as_of": "2026-11-21",
-            "delta": -203,
-            "delta_pct": -15.4,
-            "trailing_avg_price_min": 1431,
-            "delta_vs_trailing_avg": -88,
-            "delta_vs_trailing_avg_pct": -6.1
+            "prev_price_min": 1519,
+            "prev_as_of": "2026-12-08",
+            "delta": -232,
+            "delta_pct": -15.3,
+            "trailing_avg_price_min": 1444,
+            "delta_vs_trailing_avg": -307,
+            "delta_vs_trailing_avg_pct": -21.3
           }
         },
         {
@@ -1203,54 +1203,60 @@
           "ret_date": "2027-02-15",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 856,
-          "price_max": 1135,
-          "cheapest_airline": "Qatar Airways",
+          "price_min": 969,
+          "price_max": 1102,
+          "cheapest_airline": "Emirates",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-08",
+          "fetched_as_of": "2026-12-28",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
           "route": "JFK-HYD",
           "origin_metro": "New York",
           "dest_metro": "Hyderabad",
-          "cheapest_month": true,
           "change_vs_prev": {
-            "prev_price_min": 859,
-            "prev_as_of": "2026-11-21",
-            "delta": 3,
-            "delta_pct": 0.3,
+            "prev_price_min": 856,
+            "prev_as_of": "2026-12-08",
+            "delta": -113,
+            "delta_pct": -13.2,
             "trailing_avg_price_min": 852,
-            "delta_vs_trailing_avg": -4,
-            "delta_vs_trailing_avg_pct": -0.5
+            "delta_vs_trailing_avg": -117,
+            "delta_vs_trailing_avg_pct": -13.7
           }
         },
         {
-          "date_range": "2027-02-09 \u2192 2027-03-01",
-          "dep_date": "2027-02-09",
-          "ret_date": "2027-03-01",
-          "duration_days": 20,
+          "date_range": "2027-02-23 \u2192 2027-03-17",
+          "dep_date": "2027-02-23",
+          "ret_date": "2027-03-17",
+          "duration_days": 22,
           "band": "in-3wk",
-          "price_min": 856,
-          "price_max": 1019,
-          "cheapest_airline": "Qatar Airways",
+          "price_min": 880,
+          "price_max": 969,
+          "cheapest_airline": "Air India",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-08",
+          "fetched_as_of": "2026-12-28",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
           "route": "JFK-HYD",
           "origin_metro": "New York",
-          "dest_metro": "Hyderabad"
+          "dest_metro": "Hyderabad",
+          "cheapest_month": true,
+          "change_vs_prev": {
+            "prev_price_min": 856,
+            "prev_as_of": "2026-12-08",
+            "delta": -24,
+            "delta_pct": -2.8
+          }
         }
       ],
       "cheapest_overall": {
         "year": 2027,
-        "month": 1,
+        "month": 2,
         "band": "in-3wk",
-        "duration_days": 20,
-        "price_min": 856,
-        "date_range": "2027-01-26 \u2192 2027-02-15"
+        "duration_days": 22,
+        "price_min": 880,
+        "date_range": "2027-02-23 \u2192 2027-03-17"
       }
     },
     "JFK-CCU": {
@@ -3447,40 +3453,7 @@
       }
     }
   },
-  "biggest_drops": [
-    {
-      "route": "SEA-HYD",
-      "origin_metro": "Seattle",
-      "dest_metro": "Hyderabad",
-      "year": 2027,
-      "month": 2,
-      "band": "in-3wk",
-      "duration_days": 20,
-      "date_range": "2027-02-23 \u2192 2027-03-15",
-      "was": 1376,
-      "now": 1253,
-      "drop_abs": 123,
-      "drop_pct": 8.9,
-      "baseline_as_of": "2026-12-07",
-      "cheapest_airline": "Singapore Airlines"
-    },
-    {
-      "route": "SEA-HYD",
-      "origin_metro": "Seattle",
-      "dest_metro": "Hyderabad",
-      "year": 2026,
-      "month": 12,
-      "band": "in-3wk",
-      "duration_days": 20,
-      "date_range": "2026-12-31 \u2192 2027-01-20",
-      "was": 2062,
-      "now": 1980,
-      "drop_abs": 82,
-      "drop_pct": 4.0,
-      "baseline_as_of": "2026-12-07",
-      "cheapest_airline": "KLM"
-    }
-  ],
+  "biggest_drops": [],
   "festival_seasons": [
     {
       "id": "diwali-2026",
@@ -3578,6 +3551,6 @@
   },
   "cadence": "weekly",
   "indicative": true,
-  "fetched_as_of_oldest": "2026-12-08",
-  "fetched_as_of_newest": "2026-12-27"
+  "fetched_as_of_oldest": "2026-12-09",
+  "fetched_as_of_newest": "2026-12-28"
 }
