@@ -324,7 +324,16 @@ def fetch_page(state_slug: str, term: str, page: int = 1) -> tuple:
         "-H", "Accept-Language: en-US,en;q=0.9",
         url,
     ]
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
+    except subprocess.TimeoutExpired:
+        # A stalled curl must never hang or kill the run (2026-12-28):
+        # treat it as an empty page; the caller moves to the next term.
+        print(f"    ⚠ Eventbrite fetch timed out ({state_slug}/{term} p{page}) — skipping page", flush=True)
+        return [], 0, 0
+    except Exception as e:
+        print(f"    ⚠ Eventbrite fetch failed ({state_slug}/{term} p{page}): {type(e).__name__} — skipping page", flush=True)
+        return [], 0, 0
     if r.returncode != 0 or not r.stdout:
         return [], 0, 0
 
@@ -498,46 +507,59 @@ def parse_event(e: dict, state_abbr: str) -> dict | None:
     return row
 
 
-def scrape_state(state: dict, existing_fps: set) -> list:
-    """Scrape all Indian/desi/bollywood events for one US state."""
+def scrape_state_terms(state: dict, existing_fps: set):
+    """Yield (term, events) for each search term in one US state.
+
+    Incremental by design (2026-12-28): the caller enriches + upserts
+    each term's events before the next term is scraped, so a timeout or
+    kill mid-state keeps everything already found. Previously the whole
+    state was accumulated in memory and inserted only after the state
+    finished — and slow Eventbrite responses through the proxy could
+    burn the weekly sweep's entire 1200s budget inside the FIRST state
+    (Dec 21 + Dec 28 sweeps saved zero Eventbrite events).
+    """
     state_slug = state["slug"]
     state_abbr = state["abbr"]
 
     seen_ids = set()  # Dedupe across search terms
-    all_events = []
 
     for term in SEARCH_TERMS:
-        # Fetch page 1
-        results, total, page_count = fetch_page(state_slug, term)
-        if not results:
-            time.sleep(0.5)
-            continue
+        term_events = []
+        try:
+            # Fetch page 1
+            results, total, page_count = fetch_page(state_slug, term)
+            if results:
+                for e in results:
+                    eid = str(e.get("id", ""))
+                    if eid in seen_ids:
+                        continue
+                    seen_ids.add(eid)
+                    row = parse_event(e, state_abbr)
+                    if row and row["content_fingerprint"] not in existing_fps:
+                        term_events.append(row)
 
-        for e in results:
-            eid = str(e.get("id", ""))
-            if eid in seen_ids:
-                continue
-            seen_ids.add(eid)
-            row = parse_event(e, state_abbr)
-            if row and row["content_fingerprint"] not in existing_fps:
-                all_events.append(row)
+                # Fetch remaining pages (max 5 pages = 100 events per term)
+                for pg in range(2, min(page_count + 1, 6)):
+                    time.sleep(1.0)
+                    results, _, _ = fetch_page(state_slug, term, page=pg)
+                    for e in results:
+                        eid = str(e.get("id", ""))
+                        if eid in seen_ids:
+                            continue
+                        seen_ids.add(eid)
+                        row = parse_event(e, state_abbr)
+                        if row and row["content_fingerprint"] not in existing_fps:
+                            term_events.append(row)
+            else:
+                time.sleep(0.5)
+        except Exception as ex:
+            # One bad term must never kill the state — log and move on.
+            print(f"    ⚠ {state_abbr} term \"{term}\" failed: {type(ex).__name__}: {ex} — skipping term", flush=True)
+            term_events = []
 
-        # Fetch remaining pages (max 5 pages = 100 events per term)
-        for pg in range(2, min(page_count + 1, 6)):
-            time.sleep(1.0)
-            results, _, _ = fetch_page(state_slug, term, page=pg)
-            for e in results:
-                eid = str(e.get("id", ""))
-                if eid in seen_ids:
-                    continue
-                seen_ids.add(eid)
-                row = parse_event(e, state_abbr)
-                if row and row["content_fingerprint"] not in existing_fps:
-                    all_events.append(row)
+        yield term, term_events
 
         time.sleep(1.0)  # Rate limit between terms
-
-    return all_events
 
 
 # ── Detail page enrichment ─────────────────────────────────────────────────
@@ -708,46 +730,57 @@ def main():
 
     for state in states:
         try:
-            events = scrape_state(state, existing_fps)
-            # Enrich events with full descriptions + addresses from detail pages
-            if events:
+            state_new = 0
+            state_sample = []
+            # Incremental per-term save (2026-12-28): enrich + rehost +
+            # upsert each search term's events as soon as that term
+            # finishes, instead of after the whole state. A kill/timeout
+            # mid-state now keeps every term already saved. Upserts merge
+            # on (source, source_id), so reruns stay idempotent.
+            for term, events in scrape_state_terms(state, existing_fps):
+                if not events:
+                    continue
+                # Enrich events with full descriptions + addresses from detail pages
                 events = enrich_events(events)
-            # Re-host images into our storage at insert (2026-11-11 weekly
-            # audit: the Nov 9 Eventbrite batch landed 60+ hotlinked
-            # img.evbuc.com URLs because this scraper never called the
-            # rehost helper and rehost-event-images.py has no scheduled
-            # caller). rehost_image returns the original URL on ANY
-            # failure, so this can never blank or break an image.
-            if events and not args.dry_run:
-                try:
-                    from event_image_rehost import rehost_image
-                    for ev in events:
-                        if ev.get("image_url"):
-                            ev["image_url"] = rehost_image(ev["image_url"])
-                except Exception as e:
-                    print(f"  ⚠ image rehost skipped ({e})", flush=True)
-            total_found_state = len(events)
-            total_found += total_found_state
+                # Re-host images into our storage at insert (2026-11-11 weekly
+                # audit: the Nov 9 Eventbrite batch landed 60+ hotlinked
+                # img.evbuc.com URLs because this scraper never called the
+                # rehost helper and rehost-event-images.py has no scheduled
+                # caller). rehost_image returns the original URL on ANY
+                # failure, so this can never blank or break an image.
+                if not args.dry_run:
+                    try:
+                        from event_image_rehost import rehost_image
+                        for ev in events:
+                            if ev.get("image_url"):
+                                ev["image_url"] = rehost_image(ev["image_url"])
+                    except Exception as e:
+                        print(f"  ⚠ image rehost skipped ({e})", flush=True)
+                state_new += len(events)
+                total_found += len(events)
 
-            if events and not args.dry_run:
-                # Insert in batches of 20
-                for i in range(0, len(events), 20):
-                    batch = events[i : i + 20]
-                    ok = supabase_post("events", batch)
-                    if ok:
-                        total_inserted += len(batch)
-                        # Add fingerprints to avoid cross-state dupes
-                        for ev in batch:
-                            existing_fps.add(ev["content_fingerprint"])
-                    else:
-                        errors.append(f"{state['abbr']}: batch insert failed")
+                if args.dry_run:
+                    state_sample.extend(events)
+                else:
+                    # Insert in batches of 20
+                    for i in range(0, len(events), 20):
+                        batch = events[i : i + 20]
+                        ok = supabase_post("events", batch)
+                        if ok:
+                            total_inserted += len(batch)
+                            # Add fingerprints to avoid cross-state dupes
+                            for ev in batch:
+                                existing_fps.add(ev["content_fingerprint"])
+                        else:
+                            errors.append(f"{state['abbr']}/{term}: batch insert failed")
+                    print(f"  💾 {state['abbr']} term \"{term}\": {len(events)} new events saved (state total {state_new}, run total inserted {total_inserted})", flush=True)
 
-                total_new += total_found_state
-                print(f"  ✅ {state['abbr']} ({state['slug']}): {total_found_state} new events inserted")
-            elif events and args.dry_run:
-                total_new += total_found_state
-                print(f"  🔍 {state['abbr']} ({state['slug']}): {total_found_state} new events (dry-run)")
-                for ev in events[:3]:
+            total_new += state_new
+            if state_new and not args.dry_run:
+                print(f"  ✅ {state['abbr']} ({state['slug']}): {state_new} new events inserted")
+            elif state_new and args.dry_run:
+                print(f"  🔍 {state['abbr']} ({state['slug']}): {state_new} new events (dry-run)")
+                for ev in state_sample[:3]:
                     print(f"      → {ev['title'][:50]} | {ev['date']} | {ev['city']}, {ev['state']}")
             else:
                 print(f"  ⬚ {state['abbr']} ({state['slug']}): no new events")

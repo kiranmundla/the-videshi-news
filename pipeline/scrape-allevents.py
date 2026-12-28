@@ -818,6 +818,7 @@ def main():
 
     # Get existing events for dedup
     existing_ids, existing_title_dates = set(), set()
+    existing_fingerprints = set()
     existing_norm_titles = set()
     if not args.dry_run:
         print("📋 Fetching existing events for deduplication...")
@@ -827,6 +828,8 @@ def main():
     all_events = []
     seen_source_ids = set()
     seen_batch_keys = set()
+    total_found = 0     # new relevant events across all cities
+    total_upserted = 0  # rows saved so far (incremental per-city upserts)
 
     print(f"\n🔍 Scraping AllEvents.in ({len(cities)} cities × {len(KEYWORDS)} keywords)...\n")
 
@@ -837,56 +840,87 @@ def main():
         for keyword in KEYWORDS:
             print(f"  📍 {city['display']}: \"{keyword}\"...", end=" ", flush=True)
 
-            cards = scrape_listing_page(city, keyword)
-            new_cards = [c for c in cards if c["ae_id"] not in city_cards_seen]
+            try:
+                cards = scrape_listing_page(city, keyword)
+                new_cards = [c for c in cards if c["ae_id"] not in city_cards_seen]
 
-            relevant_count = 0
-            for card in new_cards:
-                city_cards_seen.add(card["ae_id"])
+                relevant_count = 0
+                for card in new_cards:
+                    city_cards_seen.add(card["ae_id"])
 
-                # Quick relevance check on name before fetching details
-                name = card.get("name", "")
-                if is_false_positive(name):
-                    continue
+                    # Quick relevance check on name before fetching details
+                    name = card.get("name", "")
+                    if is_false_positive(name):
+                        continue
 
-                # Fetch full details
-                event = process_event(card, city)
-                if not event:
-                    continue
+                    # Fetch full details. One malformed page/card must never
+                    # kill the run (2026-12-28) — log it and move on.
+                    try:
+                        event = process_event(card, city)
+                    except Exception as ex:
+                        print(f"\n    ⚠ Skipping card {card.get('ae_id')} ({card.get('link')}): {type(ex).__name__}: {ex}")
+                        continue
+                    if not event:
+                        continue
 
-                # Check relevance with full description
-                if not is_relevant(event["title"], event.get("description", "")):
-                    continue
+                    # Check relevance with full description
+                    if not is_relevant(event["title"], event.get("description", "")):
+                        continue
 
-                # Dedup check
-                if event["source_id"] in seen_source_ids:
-                    continue
-                batch_key = normalize_title(event["title"])[:25] + "|" + event["date"]
-                if batch_key in seen_batch_keys:
-                    continue
-                if not args.dry_run and is_duplicate(event, existing_ids, existing_title_dates, existing_fingerprints, existing_norm_titles):
-                    continue
+                    # Dedup check
+                    if event["source_id"] in seen_source_ids:
+                        continue
+                    batch_key = normalize_title(event["title"])[:25] + "|" + event["date"]
+                    if batch_key in seen_batch_keys:
+                        continue
+                    if not args.dry_run and is_duplicate(event, existing_ids, existing_title_dates, existing_fingerprints, existing_norm_titles):
+                        continue
 
-                seen_source_ids.add(event["source_id"])
-                seen_batch_keys.add(batch_key)
-                city_events.append(event)
-                relevant_count += 1
+                    seen_source_ids.add(event["source_id"])
+                    seen_batch_keys.add(batch_key)
+                    city_events.append(event)
+                    relevant_count += 1
 
-                # Rate limit — be nice to AllEvents
-                time.sleep(0.8)
+                    # Rate limit — be nice to AllEvents
+                    time.sleep(0.8)
 
-            print(f"{len(cards)} cards, {len(new_cards)} new, {relevant_count} relevant")
+                print(f"{len(cards)} cards, {len(new_cards)} new, {relevant_count} relevant")
 
-            # Rate limit between listing pages
-            time.sleep(1.0)
+                # Rate limit between listing pages
+                time.sleep(1.0)
+            except Exception as ex:
+                print(f"\n    ⚠ Keyword \"{keyword}\" in {city['display']} failed: {type(ex).__name__}: {ex} — skipping keyword")
 
-        all_events.extend(city_events)
+        total_found += len(city_events)
+
+        # Incremental save (2026-12-28): upsert each city as soon as it
+        # finishes instead of holding the whole run in memory for one
+        # final upsert. The Dec 21 + Dec 28 weekly sweeps were killed /
+        # timed out mid-run and lost EVERYTHING because nothing had been
+        # written yet. Upserts merge on (source, source_id), so a rerun
+        # or resume stays idempotent.
+        if args.dry_run:
+            all_events.extend(city_events)
+        elif city_events:
+            saved = upsert_events(city_events)
+            total_upserted += saved
+            # Register what we just saved so later cities dedup against
+            # it exactly as if it had been in the start-of-run snapshot.
+            for e in city_events:
+                existing_ids.add(e["source_id"])
+                t = re.sub(r'[^a-z0-9]', '', e["title"].lower())
+                existing_title_dates.add((t, e["date"]))
+                existing_norm_titles.add((normalize_title(e["title"]), e["date"]))
+                if e.get("content_fingerprint"):
+                    existing_fingerprints.add(e["content_fingerprint"])
+            print(f"  💾 {city['display']}: upserted {saved} events (running total saved: {total_upserted})")
+
         if city_events:
             print(f"  ✅ {city['display']}: {len(city_events)} new relevant events\n")
         else:
             print(f"  ⚪ {city['display']}: no new events\n")
 
-    print(f"\n📊 Total new relevant events: {len(all_events)}")
+    print(f"\n📊 Total new relevant events: {total_found}")
 
     if args.dry_run:
         print("\n🔍 DRY RUN — events that would be inserted:\n")
@@ -899,10 +933,8 @@ def main():
             print()
         return
 
-    if all_events:
-        print(f"\n💾 Upserting {len(all_events)} events to Supabase...")
-        count = upsert_events(all_events)
-        print(f"✅ Upserted {count} events")
+    if total_found:
+        print(f"✅ Upserted {total_upserted} events (saved incrementally per city)")
     else:
         print("No new events to insert.")
 
