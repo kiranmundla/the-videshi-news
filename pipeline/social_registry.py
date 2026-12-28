@@ -302,6 +302,40 @@ def load_org_ig_handles():
     return out
 
 
+def collect_threads_handles():
+    """Return sorted, lowercased Threads handles from the registry.
+
+    Kept separate from collect_handles() (which returns the X/IG pair
+    refresh-embed-cache.py has always unpacked) so the Threads lane
+    added 2026-12-28 doesn't change that call's shape."""
+    rows = _fetch_all_rows()
+    return sorted({r["handle"].lower() for r in rows
+                   if r.get("platform") == "threads"})
+
+
+def load_org_threads_handles():
+    """Return the set of lowercased Threads handles that belong to
+    organization entities (notes='org' — see _is_org_row).
+
+    Mirror of load_org_ig_handles(), used by refresh-embed-cache.py to
+    give organization accounts the same first-in-rotation priority on
+    Threads that they have on Instagram."""
+    rows = _fetch_all_rows()
+    org_keys = set()
+    for row in rows:
+        name = (row.get("name") or "").strip().lower()
+        if name and _is_org_row(row):
+            org_keys.add(((row.get("category") or ""), name))
+    out = set()
+    for row in rows:
+        if row.get("platform") != "threads":
+            continue
+        name = (row.get("name") or "").strip().lower()
+        if name and ((row.get("category") or ""), name) in org_keys:
+            out.add(row["handle"].lower())
+    return out
+
+
 def load_name_to_handles():
     """Return {name_lower: {name, instagram, x}} for person matching.
     
