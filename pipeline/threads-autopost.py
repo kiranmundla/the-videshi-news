@@ -65,6 +65,8 @@ FB_PARKED = os.path.join(BASE, "social-fb-posts-staged-1107.json")
 TWEET_LOG = os.path.expanduser(
     "~/workspace/the-videshi-news/pipeline/tweet-log.json")
 STATE_FILE = os.path.join(BASE, "threads-posted.json")
+PARKED_FILE = os.path.join(BASE, "threads-parked.json")
+AUTO_LOG_FILE = os.path.join(BASE, "threads-auto-log.json")
 
 MAX_PER_RUN = 4           # drains the FB pick set (10/day) across 5 slots
 MIRROR_WINDOW_HOURS = 48  # only mirror picks still fresh enough to matter
@@ -110,6 +112,70 @@ def save_state(posted, pending, abandoned, pending_since, post_ids):
                    "abandoned_slugs": sorted(abandoned),
                    "pending_since": pending_since,
                    "post_ids": post_ids}, f)
+
+
+# threads_auto log actions that leave a slug attempted-but-unverified,
+# and the later actions that resolve such a record (the attempt is
+# then known-landed, manually confirmed, superseded by a deliberate
+# replacement entry, or posted through another path).
+_LOG_PARK_ACTIONS = {"parked_unverified", "flush_stopped"}
+_LOG_RESOLVE_ACTIONS = {"parked_resolved_landed",
+                        "parked_resolved_superseded",
+                        "confirmed_live_manual", "posted"}
+
+
+def parked_unverified_slugs():
+    """slug -> reason for every Threads slug carrying a live parked /
+    attempted-unverified record. A publish attempt whose outcome was
+    never confirmed may secretly have landed, so staging a FRESH
+    mirror for the slug is how duplicate posts happen (Fresno,
+    2026-12-27: threads_auto parked the attempted entry as
+    unverified, then staging — which only checked the live queue —
+    created a second entry for the same story).
+
+    Sources, first hit wins the reason: unverified entries still in
+    the shared queue, threads-parked.json (where threads_auto moves
+    halted entries), the legacy pending_slugs ledger in
+    threads-posted.json, and threads-auto-log.json (per slug, the
+    latest park/resolve action decides — a resolved park no longer
+    blocks)."""
+    blocked = {}
+
+    def note(slug, reason):
+        if slug and slug not in blocked:
+            blocked[slug] = reason
+
+    for e in social_queue.load_entries():
+        if e.get("channel") == "threads" and e.get("unverified"):
+            note(social_queue.entry_ref(e),
+                 "unverified entry still in the queue")
+    parked = load_json(PARKED_FILE, {})
+    for e in parked.get("entries", []):
+        if e.get("channel") in (None, "threads"):
+            note(social_queue.entry_ref(e),
+                 "parked in threads-parked.json "
+                 f"({e.get('parked_reason') or 'unverified'})")
+    state = load_json(STATE_FILE, {}) or {}
+    for slug in state.get("pending_slugs", []):
+        note(slug, "pending verification in threads-posted.json")
+    log = load_json(AUTO_LOG_FILE, [])
+    if isinstance(log, list):
+        latest = {}
+        for rec in log:
+            if not isinstance(rec, dict):
+                continue
+            slug, action = rec.get("slug"), rec.get("action")
+            if not slug:
+                continue
+            if action in _LOG_PARK_ACTIONS:
+                latest[slug] = ("parked", action)
+            elif action in _LOG_RESOLVE_ACTIONS:
+                latest[slug] = ("resolved", action)
+        for slug, (status, action) in latest.items():
+            if status == "parked":
+                note(slug,
+                     f"threads-auto-log: {action} (unresolved)")
+    return blocked
 
 
 def fetch_articles(slugs):
@@ -334,7 +400,10 @@ def stage_main():
     queue them. No Threads calls; threads-posted.json is written by
     the flush on publish, never at stage time. Pending slugs from
     earlier immediate publishes cannot be re-verified here (that
-    needs a connector read), so they are excluded and noted."""
+    needs a connector read), so they are excluded and noted. Slugs
+    with a parked / attempted-unverified record (see
+    parked_unverified_slugs) are likewise excluded — a fresh entry
+    for one could double-post an attempt that secretly landed."""
     picks = collect_picks()
     if not picks:
         print("No source picks found — nothing to mirror.")
@@ -378,6 +447,16 @@ def stage_main():
     for slug in sorted(list(candidates)):
         if flag_quarantine.is_flagged(slug=slug):
             print(f"  SKIP flagged score<5: {slug}")
+            del candidates[slug]
+    # Parked / attempted-unverified guard (2026-12-28): never stage a
+    # fresh mirror for a slug whose earlier publish attempt was
+    # parked as unverified — the attempt may secretly have landed,
+    # and a fresh entry would double-post it (Fresno, 2026-12-27).
+    blocked = parked_unverified_slugs()
+    for slug in sorted(list(candidates)):
+        if slug in blocked:
+            print(f"  SKIP parked-unverified: {slug} "
+                  f"({blocked[slug]})")
             del candidates[slug]
     if not candidates:
         print("Threads mirror is up to date.")
