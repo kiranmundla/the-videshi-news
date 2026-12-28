@@ -120,13 +120,6 @@
     "added_date": "2026-05-01"
   },
   {
-    "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/eid-celebration-india-33238364.jpg",
-    "label": "Crowds gather at a mosque in Lucknow, India during a vibrant Eid celebration. · 📷 Yash Rai",
-    "source": "pexels",
-    "added_date": "2026-06-07",
-    "pexels_id": 33238364
-  },
-  {
     "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/indian-temple-festival-36587841.jpg",
     "label": "Vibrant crowd gathers for theru festival at Hindu temple, Matale, Sri Lanka. · 📷 Thilina Alagiyawanna",
     "source": "pexels",
@@ -258,5 +251,12 @@
     "source": "pexels",
     "added_date": "2026-12-21",
     "pexels_id": 29232390
+  },
+  {
+    "src": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/diaspora/snapshots/taj-mahal-agra-11948442.jpg",
+    "label": "Beautiful view of the Taj Mahal with clear skies, a UNESCO World Heritage Site in Agra, India. · 📷 Abhinav Sharma",
+    "source": "pexels",
+    "added_date": "2026-12-28",
+    "pexels_id": 11948442
   }
 ]
