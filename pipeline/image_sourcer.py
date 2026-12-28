@@ -317,6 +317,12 @@ _ROOT_SOCIAL_FILENAMES = {
 # and any subdomain of the listed domains.
 _AGGREGATOR_GRAPHIC_HOSTS = {
     "inshorts.com",
+    # YouTube thumbnail CDNs (2026-12-28 audit): an og:image
+    # served from YouTube's thumbnail hosts is a video promo
+    # graphic, never an editorial photo — barred wherever it
+    # appears as an og:image.
+    "i.ytimg.com",
+    "img.youtube.com",
 }
 _OG_IMAGE_BLOCKLIST_PATTERNS = [
     "logo", "default", "placeholder", "social-card", "meta-image",
@@ -787,7 +793,37 @@ def fetch_youtube_thumbnail(entity_name, headline):
         vid_id = best["id"]["videoId"]
         title = best["snippet"]["title"]
         channel = best["snippet"]["channelTitle"]
-        
+
+        # Shorts bar (2026-12-28 image audit): a ≤60s video's
+        # maxres frame is a designed Shorts promo graphic, not an
+        # editorial photo — ~20 YouTube/social thumbnail graphics
+        # were placed as heroes in 7 days and nulled downstream.
+        # One extra quota unit (videos.list contentDetails) buys
+        # the duration. If the lookup fails, fall through to the
+        # previous behavior unchanged (conservative).
+        try:
+            import requests as _rq_dur
+            _vr = _rq_dur.get(
+                "https://www.googleapis.com/youtube/v3/videos",
+                params={"part": "contentDetails", "id": vid_id},
+                headers={"Authorization": f"Bearer {token}"},
+                timeout=10)
+            _YT_IMG_QUOTA_USED += 1
+            if _vr.status_code == 200:
+                _vitems = _vr.json().get("items", [])
+                _dur = (_vitems[0].get("contentDetails", {})
+                        .get("duration", "") if _vitems else "")
+                _dm = re.fullmatch(
+                    r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", _dur or "")
+                if _dm:
+                    _secs = (int(_dm.group(1) or 0) * 3600
+                             + int(_dm.group(2) or 0) * 60
+                             + int(_dm.group(3) or 0))
+                    if _secs <= 60:
+                        return None, None, None
+        except Exception:
+            pass
+
         # YouTube thumbnail quality (2026-10-11): maxresdefault (1280x720) only.
         # Lower qualities (sddefault 640x480, hqdefault 480x360) fail the 800px
         # hero bar. Never use default.jpg (120x90) or mqdefault.jpg (320x180).
