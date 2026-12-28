@@ -1027,6 +1027,10 @@ def apply_followup_lane(balanced, now=None):
     was assigned to look for the review / Day 1 numbers). Additive
     only: no existing candidate's score, gate, cap or order changes;
     at most FOLLOWUP_PER_CAT_CAP injected candidates per category.
+    A beat whose story was already published today (the writer may
+    have covered it from a regular candidate, without the follow-up
+    markers that close the beat) is skipped — see
+    _followup_published_today.
     A missing or unreadable register makes this a no-op.
     Mutates `balanced`; returns the count injected.
     """
@@ -1041,13 +1045,21 @@ def apply_followup_lane(balanced, now=None):
         return 0
     injected = 0
     per_cat = {}
+    today_tokens = None  # lazy: fetched only when a beat is due
     for entry, beat in due:
         cat = entry.get("category")
         if not cat or per_cat.get(cat, 0) >= FOLLOWUP_PER_CAT_CAP:
             continue
+        label = sf.beat_label(beat["type"])
+        if today_tokens is None:
+            today_tokens = _published_today_tokens(now)
+        if _followup_published_today(entry["entity"], label,
+                                      today_tokens):
+            print(f"  🔗 Follow-up [{cat}]: '{entry['entity']}' — "
+                  f"{label} already published today, skipped")
+            continue
         prev = sf.previous_stage(entry, beat["type"])
         prev_slug = prev.get("published_slug") if prev else None
-        label = sf.beat_label(beat["type"])
         hint = sf.BEAT_HINTS.get(beat["type"], "")
         balanced.append({
             "topic_id": None,
@@ -1120,6 +1132,63 @@ def _audit_jaccard(a, b):
     if not a or not b:
         return 0.0
     return len(a & b) / len(a | b)
+
+
+def _published_today_tokens(now=None):
+    """Token sets of every headline published TODAY (UTC calendar
+    day of `now`), across ALL categories — the same-day re-serve
+    guard shared by the injection lanes (Steps 6e/6f/6g).
+
+    The lanes inject from state computed earlier in the day (the
+    audit's misses file, the deadline watcher's candidate file, the
+    story-chain register). When the writer has already published the
+    story that same day — from any lane or a regular candidate —
+    re-injecting it wastes a priority slot: the downstream dedup
+    catches it, but the slot is gone (2026-12-27: the Fresno
+    consular-camp deadline, published in the morning, was re-served
+    to the evening run from the stale watcher file). Each lane's own
+    dedupe only sees its own paperwork, never the day's actual
+    output; this check does. Returns [] when the fetch fails — the
+    guard must never take the selector down, and the lanes' existing
+    dedupes still apply.
+    """
+    now = now or NOW
+    day_start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    rows = sb_get("p2_articles", {
+        "select": "headline",
+        "status": "eq.published",
+        "published_at": f"gte.{day_start.isoformat()}",
+        "order": "published_at.desc",
+        "limit": "300",
+    })
+    if not isinstance(rows, list):
+        return []
+    return [_audit_tokens(r.get("headline", "")) for r in rows]
+
+
+def _matches_published_today(toks, today_tokens):
+    """Title-token Jaccard match against today's published
+    headlines (same AUDIT_MATCH_THRESHOLD bar as the other dedupes)."""
+    return any(_audit_jaccard(toks, pt) >= AUDIT_MATCH_THRESHOLD
+               for pt in today_tokens)
+
+
+def _followup_published_today(entity, label, today_tokens):
+    """Same-day guard for the follow-up lane, whose candidate
+    titles are synthetic ('<entity> — <label> (story follow-up)')
+    and cannot Jaccard-match a real headline. A beat counts as
+    already published today when a headline from today names the
+    entity (all its tokens) and at least half the beat label's
+    tokens — the review and the Day 1 numbers for the same film
+    stay distinguishable by their label tokens."""
+    etoks = _audit_tokens(entity)
+    ltoks = _audit_tokens(label)
+    if not etoks or not ltoks or not today_tokens:
+        return False
+    for pt in today_tokens:
+        if etoks <= pt and 2 * len(ltoks & pt) >= len(ltoks):
+            return True
+    return False
 
 
 def _audit_miss_key(item):
@@ -1217,6 +1286,11 @@ def apply_audit_miss_lane(balanced, now=None):
         return toks
 
     balanced_tokens = [_audit_tokens(c.get("title", "")) for c in balanced]
+    # Same-day guard (2026-12-28): the 7-day check above is
+    # per-category; a story published TODAY under a different
+    # category than the miss's would slip past it. Check today's
+    # headlines across all categories too.
+    today_tokens = _published_today_tokens(now)
 
     # Selection order: freshest first, but at most one item per source
     # per run in the first pass — a single panel member's firehose
@@ -1245,6 +1319,10 @@ def apply_audit_miss_lane(balanced, now=None):
                for pt in _published_tokens(cat)):
             print(f"  🔍 Audit miss [{cat}] already covered, skipped: "
                   f"'{topic[:70]}'")
+            continue
+        if _matches_published_today(toks, today_tokens):
+            print(f"  🔍 Audit miss [{cat}] already published today, "
+                  f"skipped: '{topic[:70]}'")
             continue
         if any(_audit_jaccard(toks, bt) >= AUDIT_MATCH_THRESHOLD
                for bt in balanced_tokens):
@@ -1329,7 +1407,9 @@ def apply_deadline_lane(balanced, now=None):
     by us. The candidate carries the PRIMARY source URL; the writer
     verifies the date and rules against it and the usual gates apply
     unchanged. Deduped against candidates already in this run by
-    deadline_id and by title match. Additive only. A missing, stale or
+    deadline_id and by title match, and against today's published
+    headlines (the same-day guard — the watcher file predates the
+    day's writing). Additive only. A missing, stale or
     unreadable watcher file is a no-op. Mutates `balanced`; returns
     the count injected.
     """
@@ -1352,6 +1432,12 @@ def apply_deadline_lane(balanced, now=None):
     have_ids = {c.get("deadline_id") for c in balanced
                 if c.get("deadline_id")}
     balanced_tokens = [_audit_tokens(c.get("title", "")) for c in balanced]
+    # Same-day guard (2026-12-28): the watcher file is computed
+    # once a day, so a deadline the writer already published this
+    # morning would be re-served to every later run (2026-12-27:
+    # the Fresno consular camp). Check today's published headlines
+    # before injecting.
+    today_tokens = _published_today_tokens(now)
     injected = 0
     for cand in cands:
         if injected >= DEADLINE_CAP:
@@ -1367,6 +1453,10 @@ def apply_deadline_lane(balanced, now=None):
                for bt in balanced_tokens):
             print(f"  ⏰ Deadline '{cand.get('title', '')[:70]}' "
                   f"already a candidate this run, skipped")
+            continue
+        if _matches_published_today(toks, today_tokens):
+            print(f"  ⏰ Deadline '{cand.get('title', '')[:70]}' "
+                  f"already published today, skipped")
             continue
         balanced.append(cand)
         balanced_tokens.append(toks)
