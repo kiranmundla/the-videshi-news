@@ -1,6 +1,57 @@
 {
-  "generated_at": "2026-12-28T04:48:45.400572+00:00",
+  "generated_at": "2026-12-28T06:48:09.935135+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Houston, new year",
+      "title": "Raxstar plays Houston on January 2, 2027",
+      "brief": "The Raxstar New Year Concert lands at The Indian Deck Bar & Bistro, 3622 Aldine Mail Rte Rd in Houston. DJ Nelson John performs live on the Saturday night bill.",
+      "body_text": [
+        "The Raxstar New Year Concert lands at The Indian Deck Bar & Bistro, 3622 Aldine Mail Rte Rd in Houston. DJ Nelson John performs live on the Saturday night bill."
+      ],
+      "rows": [],
+      "url": "https://www.facebook.com/groups/1509769917778748/permalink/1510508587704881/",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/71e4fa68-822c-4fb2-bbad-f9c44e73d80c-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/71e4fa68-822c-4fb2-bbad-f9c44e73d80c-1.jpg"
+      ],
+      "image_dims": [
+        [
+          480,
+          853
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "Secret in Ooty",
+      "title": "Manju Warrier's Happiloop trailer promises a quirky family tale",
+      "brief": "Manju Warrier's Jayasree Kunnamkulam shakes up her uneventful everyday life by revealing a new venture involving a medical facility in Ooty in the Happiloop trailer unveiled Sunday. Anand Menen's…",
+      "body_text": [
+        "Manju Warrier's Jayasree Kunnamkulam shakes up her uneventful everyday life by revealing a new venture involving a medical facility in Ooty in the Happiloop trailer unveiled Sunday. Anand Menen's Malayalam family entertainer reaches theatres on January 8, 2027."
+      ],
+      "rows": [],
+      "url": "https://www.cinemaexpress.com/malayalam/news/2026/Dec/27/happiloop-trailer-manju-warriers-colourful-family-entertainer-promises-a-quirky-tale-of-unexpected-turns",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/5cb46de2-19b9-4bf1-82a2-bf0ab8657361-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/5cb46de2-19b9-4bf1-82a2-bf0ab8657361-1.jpg",
+        "/data/briefs-media/5cb46de2-19b9-4bf1-82a2-bf0ab8657361-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ],
+        [
+          1200,
+          675
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Empty worksites",
@@ -271,57 +322,6 @@
         [
           2000,
           1331
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Whose money, really",
-      "title": "Money in a parent's India account can still be the sender's",
-      "brief": "A December 21 guide says money sent to a parent in India remains the sender's for US tax when the sender still controls it or expects it back. A genuine gift made by December 31 can use the 2026…",
-      "body_text": [
-        "A December 21 guide says money sent to a parent in India remains the sender's for US tax when the sender still controls it or expects it back. A genuine gift made by December 31 can use the 2026 exclusion of $19,000 per parent with no gift-tax form."
-      ],
-      "rows": [
-        [
-          "2027 exclusion, per parent",
-          "$20,000 from Jan. 1"
-        ]
-      ],
-      "url": "https://lesser.tax/blog/invest-through-parents-account-india-us-tax",
-      "days_left": null,
-      "category": "markets-finance",
-      "image_url": "/data/briefs-media/153e1735-084f-45c9-bea6-1c16598236f7-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/153e1735-084f-45c9-bea6-1c16598236f7-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          630
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Cop, cracking",
-      "title": "Mohanlal's Athimanoharam grosses Rs 61.08 crore worldwide in three days",
-      "brief": "Collections stayed strong on Sunday despite mixed reviews for Tharun Moorthy's Malayalam Christmas release. Mohanlal plays TS Lovelajan, a Kerala Police sub-inspector struggling with his mental…",
-      "body_text": [
-        "Collections stayed strong on Sunday despite mixed reviews for Tharun Moorthy's Malayalam Christmas release. Mohanlal plays TS Lovelajan, a Kerala Police sub-inspector struggling with his mental health."
-      ],
-      "rows": [],
-      "url": "https://www.cinemaexpress.com/malayalam/news/2026/Dec/27/athimanoharam-box-office-mohanlal-tharun-moorthy-film-grosses-rs-6108-crore-worldwide-in-three-days",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/086419a7-8e23-42b6-8eac-47f640f67b80-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/086419a7-8e23-42b6-8eac-47f640f67b80-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          684
         ]
       ]
     }
