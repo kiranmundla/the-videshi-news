@@ -155,23 +155,32 @@ def parse_flush_output(stdout, eligible):
     posted: [(slug, result_id)] for "[threads/article_post]" success
     and already-published lines belonging to the eligible set.
     stopped_slug: slug of the entry the flush halted at, or None.
+
+    Each post is recorded ONCE: the flush prints every success line
+    twice — once inline as it publishes and once again in its
+    end-of-run recap — so without dedupe the run's POSTED lines (and
+    its log records) doubled every post (2026-12-27 evening run).
     """
     by_headline = {e.get("headline"): e.get("slug") for e in eligible}
     posted, stopped = [], None
+    seen = set()
+
+    def _record(slug, rid):
+        pair = (slug, rid)
+        if slug and pair not in seen:
+            seen.add(pair)
+            posted.append(pair)
+
     for line in stdout.splitlines():
         line = line.strip()
         if line.startswith("✓ [threads/article_post]"):
             label, _, rid = line.partition(" -> ")
             headline = label[len("✓ [threads/article_post]"):].strip()
-            slug = by_headline.get(headline)
-            if slug:
-                posted.append((slug, rid.strip()))
+            _record(by_headline.get(headline), rid.strip())
         elif line.startswith("Already published per ledger — dropped: "
                              "[threads/article_post]"):
             headline = line.split("[threads/article_post]", 1)[1].strip()
-            slug = by_headline.get(headline)
-            if slug:
-                posted.append((slug, "already-published"))
+            _record(by_headline.get(headline), "already-published")
         elif line.startswith("STOPPED at: [threads/article_post]"):
             headline = line.split("[threads/article_post]", 1)[1].strip()
             stopped = by_headline.get(headline)

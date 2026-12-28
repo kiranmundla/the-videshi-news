@@ -178,6 +178,25 @@ check("summary separates posted / parked / skipped / dropped / done",
       and summary["dropped_skip_list"] == ["skip-me"]
       and summary["verified_done"] == ["unver-one"])
 
+# --- flush recap duplication: each post recorded once -----------------------
+# The flush prints every success line twice (inline as it publishes,
+# then again in its end-of-run recap). parse_flush_output must record
+# each post once, or the run's POSTED lines double (2026-12-27).
+dup_out = (
+    "Flushing 2 queued item(s) in created order.\n"
+    "Publishing: [threads/article_post] Headline clean-1\n"
+    "  ✓ [threads/article_post] Headline clean-1 -> 18134406793849201\n"
+    "Publishing: [threads/article_post] Headline clean-2\n"
+    "  ✓ [threads/article_post] Headline clean-2 -> 18134406793849202\n"
+    "\nFlush complete: 2 published, queue empty.\n"
+    "  ✓ [threads/article_post] Headline clean-1 -> 18134406793849201\n"
+    "  ✓ [threads/article_post] Headline clean-2 -> 18134406793849202\n"
+)
+posted, stopped = TA.parse_flush_output(dup_out, eligible)
+check("flush recap lines do not double-count posts",
+      posted == [("clean-1", "18134406793849201"),
+                 ("clean-2", "18134406793849202")] and stopped is None)
+
 print(f"\n{TOTAL[0] - len(FAILURES)}/{TOTAL[0]} checks passed")
 if FAILURES:
     print("FAILURES:", FAILURES)
