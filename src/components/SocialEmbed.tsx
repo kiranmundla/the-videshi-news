@@ -9,7 +9,7 @@ import {
 } from "@/lib/tweetMedia";
 
 interface SocialEmbedProps {
-  platform: "instagram" | "twitter";
+  platform: "instagram" | "twitter" | "threads";
   url: string;
   caption?: string;
 }
@@ -17,6 +17,15 @@ interface SocialEmbedProps {
 function extractInstaShortcode(url: string): string | null {
   const m = url.match(/instagram\.com\/(?:p|reel|tv)\/([A-Za-z0-9_-]+)/);
   return m ? m[1] : null;
+}
+
+/** Parse a Threads post URL (threads.com or threads.net) and return its
+ *  canonical threads.com permalink — threads.net BREAKS embeds, so every
+ *  URL is normalized to threads.com before it reaches the embed markup. */
+function canonicalThreadsUrl(url: string): string | null {
+  const m = url.match(/threads\.(?:com|net)\/@([\w.]+)\/post\/([\w-]+)/);
+  if (!m) return null;
+  return `https://www.threads.com/@${m[1]}/post/${m[2]}`;
 }
 
 function extractTweetId(url: string): string | null {
@@ -440,6 +449,110 @@ function InstagramEmbed({ url, caption }: { url: string; caption?: string }) {
   );
 }
 
+function ThreadsEmbed({ url, caption }: { url: string; caption?: string }) {
+  const permalink = canonicalThreadsUrl(url);
+  const ref = useRef<HTMLDivElement>(null);
+  const [loaded, setLoaded] = useState(false);
+  const [timedOut, setTimedOut] = useState(false);
+
+  useEffect(() => {
+    if (!permalink) return;
+
+    // Watch for embed.js replacing the blockquote with an iframe
+    const observer = new MutationObserver(() => {
+      if (ref.current?.querySelector("iframe")) {
+        setLoaded(true);
+        observer.disconnect();
+      }
+    });
+    if (ref.current) {
+      observer.observe(ref.current, { childList: true, subtree: true });
+    }
+
+    // Threads' official embed is a blockquote + embed.js, the same
+    // mechanism as Instagram's (and the one SocialEmbeds' ThreadsCard
+    // already uses for the social_embeds block). The script registers
+    // window.instgrm and self-processes .text-post-media blockquotes.
+    const w = window as unknown as { instgrm?: { Embeds: { process: (el?: HTMLElement) => void } } };
+    const process = () => w.instgrm?.Embeds?.process(ref.current || undefined);
+    if (!document.querySelector('script[src="https://www.threads.com/embed.js"]')) {
+      const script = document.createElement("script");
+      script.src = "https://www.threads.com/embed.js";
+      script.async = true;
+      script.onload = process;
+      document.body.appendChild(script);
+    } else {
+      process();
+    }
+
+    // Fallback: if embed.js doesn't render within 5s, show a link instead
+    const timeout = setTimeout(() => {
+      if (!ref.current?.querySelector("iframe")) {
+        setTimedOut(true);
+      }
+    }, 5000);
+
+    return () => {
+      observer.disconnect();
+      clearTimeout(timeout);
+    };
+  }, [permalink]);
+
+  if (!permalink) return null;
+
+  // If embed.js failed, show a compact fallback link instead of blank space
+  if (timedOut && !loaded) {
+    return (
+      <figure className="my-6 flex flex-col items-center">
+        <a
+          href={permalink}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-2 px-4 py-3 rounded-lg border border-gray-200 hover:bg-gray-50 transition-colors text-sm"
+          style={{ maxWidth: 540, width: "100%" }}
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.93"/></svg>
+          <span>View on Threads</span>
+        </a>
+        {caption && (
+          <figcaption className="mt-2 text-sm text-muted-foreground text-center">
+            {caption}
+          </figcaption>
+        )}
+      </figure>
+    );
+  }
+
+  return (
+    <figure className="my-6 flex flex-col items-center" ref={ref}>
+      <div style={{ maxWidth: 540, width: '100%', borderRadius: 8, position: 'relative', overflow: 'hidden' }}>
+        <blockquote
+          className="text-post-media"
+          data-text-post-permalink={permalink}
+          data-text-post-version="0"
+          style={{
+            background: "#FFF",
+            border: 0,
+            borderRadius: 3,
+            margin: "0 auto",
+            maxWidth: 540,
+            width: "100%",
+            minWidth: 326,
+            padding: 0,
+          }}
+        >
+          <a href={permalink} target="_blank" rel="noopener noreferrer">Loading Threads post…</a>
+        </blockquote>
+      </div>
+      {caption && (
+        <figcaption className="mt-2 text-sm text-muted-foreground text-center">
+          {caption}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 function TwitterEmbed({ url, caption }: { url: string; caption?: string }) {
   const tweetId = extractTweetId(url);
   if (!tweetId) return null;
@@ -463,6 +576,7 @@ function TwitterEmbed({ url, caption }: { url: string; caption?: string }) {
 export default function SocialEmbed({ platform, url, caption }: SocialEmbedProps) {
   if (platform === "instagram") return <InstagramEmbed url={url} caption={caption} />;
   if (platform === "twitter") return <TwitterEmbed url={url} caption={caption} />;
+  if (platform === "threads") return <ThreadsEmbed url={url} caption={caption} />;
   return null;
 }
 
@@ -470,11 +584,17 @@ export default function SocialEmbed({ platform, url, caption }: SocialEmbedProps
 
 const INSTA_RE = /^https?:\/\/(?:www\.)?instagram\.com\/(?:p|reel|tv)\/[A-Za-z0-9_-]+\/?$/;
 const TWEET_RE = /^https?:\/\/(?:(?:www\.)?(?:twitter|x)\.com)\/\w+\/status\/\d+\/?$/;
+const THREADS_RE = /^https?:\/\/(?:www\.)?threads\.(?:com|net)\/@[\w.]+\/post\/[\w-]+\/?(?:\?\S*)?$/;
 
-export function detectSocialUrl(line: string): { platform: "instagram" | "twitter"; url: string } | null {
+export function detectSocialUrl(line: string): { platform: "instagram" | "twitter" | "threads"; url: string } | null {
   const trimmed = line.trim();
   if (INSTA_RE.test(trimmed)) return { platform: "instagram", url: trimmed };
   if (TWEET_RE.test(trimmed)) return { platform: "twitter", url: trimmed };
+  if (THREADS_RE.test(trimmed)) {
+    // Canonicalize to threads.com — threads.net URLs break embeds.
+    const canonical = canonicalThreadsUrl(trimmed);
+    if (canonical) return { platform: "threads", url: canonical };
+  }
   return null;
 }
 

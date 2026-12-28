@@ -903,7 +903,7 @@ export default function ArticlePage() {
               // Detect bare social-embed URLs in the HTML body and render
               // them as React components (same logic as MarkdownWithEmbeds).
               const htmlLines = processedHtml.split("\n");
-              const htmlChunks: Array<{ kind: "html"; html: string } | { kind: "embed"; platform: "instagram" | "twitter"; url: string }> = [];
+              const htmlChunks: Array<{ kind: "html"; html: string } | { kind: "embed"; platform: "instagram" | "twitter" | "threads"; url: string }> = [];
               let htmlBuf: string[] = [];
               const flushHtml = () => {
                 if (htmlBuf.length) {
