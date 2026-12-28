@@ -289,20 +289,23 @@ for i, article in enumerate(articles):
     post_text = compose_post(article, with_link=with_link)
     print(f"  Post length: {len(post_text)} chars (link: {with_link})")
 
-    # Card carousel (Kiran's format map, 2026-10-24): generate the
-    # article's card SET (hook + key-takeaway cards + closer) and
-    # attach up to X's 4-image cap. All-or-nothing — see x_cards.py;
+    # Carousel cards (Kiran 2026-12-28): attach the article's
+    # NEW-style full-bleed carousel cards — the same
+    # carousel_builder set Instagram gets — up to X's 4-image
+    # cap. All-or-nothing — see x_carousel.py; a gate failure or
     # any failure leaves media_ids empty and the fallbacks below
-    # run exactly as before card sets existed.
+    # run exactly as before. (Replaces the old navy social_card
+    # set x_cards.py attached; x_cards itself is unchanged for
+    # the social flush path.)
     media_ids = []
     try:
-        import x_cards
-        media_ids = x_cards.card_set_media_ids(
+        import x_carousel
+        media_ids = x_carousel.card_set_media_ids(
             api_v1, article, compress_for_upload, upload_image_file)
         if media_ids:
-            print(f"  🃏 Card set attached: {len(media_ids)} cards")
+            print(f"  🃏 Carousel cards attached: {len(media_ids)} cards")
     except Exception as e:
-        print(f"  Card set failed ({e}), falling back")
+        print(f"  Carousel cards failed ({e}), falling back")
         media_ids = []
 
     # Check for carousel images from prebuilt_reels (up to 4 image slides)
