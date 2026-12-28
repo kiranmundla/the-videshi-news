@@ -808,6 +808,13 @@ Output JSON:
         vetoes = 0
 
         for m in result["matches"]:
+            # Guardrail: a non-dict match entry (GPT occasionally returns a
+            # bare int/str in the matches list) can't be read at all — skip
+            # it; its signal falls through to the individual-topic fallback
+            # below. (2026-12-28: an int entry crashed the 12:59 EST run at
+            # this line; the relaunch recovered, the crash should not recur.)
+            if not isinstance(m, dict):
+                continue
             sig_raw = m.get("signal", 0)
             # Guardrail: non-integer signal refs (bool/float/str) can't index
             # the chunk reliably — skip to the individual-topic fallback.
