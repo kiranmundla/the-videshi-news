@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-28T22:43:24.172940+00:00",
+  "generated_at": "2026-12-28T22:48:04.721985+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "New England, rerouted",
+      "title": "Boston consulate takes over passport services for five states",
+      "brief": "From today, December 28, Indian passport applicants in Maine, Massachusetts, New Hampshire, Rhode Island and Vermont select USA Boston on the passport portal. The printed application then goes by…",
+      "body_text": [
+        "From today, December 28, Indian passport applicants in Maine, Massachusetts, New Hampshire, Rhode Island and Vermont select USA Boston on the passport portal. The printed application then goes by courier or mail to VFS Boston at 90 Canal St, Boston, MA 02114."
+      ],
+      "rows": [],
+      "url": "https://www.instagram.com/p/DhYPMxEFlMy/",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": "/data/briefs-media/5e782026-15e8-4770-b871-72f384704da8-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/5e782026-15e8-4770-b871-72f384704da8-1.jpg",
+        "/data/briefs-media/5e782026-15e8-4770-b871-72f384704da8-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1199,
+          1312
+        ],
+        [
+          1199,
+          1312
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "Three generations",
+      "title": "Ravi Teja and Nani join Chiranjeevi's Megaverse",
+      "brief": "The third episode lands on Netflix on January 1, 2027, at 7 p.m. In the promo, Ravi Teja tries out Chiranjeevi's hosting chair and gets teased for his outspoken nature.",
+      "body_text": [
+        "The third episode lands on Netflix on January 1, 2027, at 7 p.m. In the promo, Ravi Teja tries out Chiranjeevi's hosting chair and gets teased for his outspoken nature."
+      ],
+      "rows": [],
+      "url": "https://skycmedia.com/en/movies/chiranjeevi-satire-ravi-teja-you-talk-too-much-32425",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/42f363f9-e444-412f-aab0-5f15f96fccee-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/42f363f9-e444-412f-aab0-5f15f96fccee-1.jpg",
+        "/data/briefs-media/42f363f9-e444-412f-aab0-5f15f96fccee-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1440,
+          1800
+        ],
+        [
+          1200,
+          673
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Stateside opener",
@@ -229,71 +285,6 @@
         [
           1200,
           675
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Empty worksites",
-      "title": "HSI and USCIS conducted STEM OPT compliance operation",
-      "brief": "In a December 21 release, USCIS said officers visited 16 STEM OPT employers across northern Virginia, Maryland and Washington, D.C., between November 12 and 17. Several of those businesses kept…",
-      "body_text": [
-        "In a December 21 release, USCIS said officers visited 16 STEM OPT employers across northern Virginia, Maryland and Washington, D.C., between November 12 and 17. Several of those businesses kept employment verification records, payroll and management functions in India, limiting investigators' ability to verify the arrangements."
-      ],
-      "rows": [],
-      "url": "https://www.uscis.gov/newsroom/news-releases/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-national-capital-region",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": "/data/briefs-media/869199e2-b1dc-41fd-82c6-41b93c071387-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/869199e2-b1dc-41fd-82c6-41b93c071387-1.jpg",
-        "/data/briefs-media/869199e2-b1dc-41fd-82c6-41b93c071387-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1600,
-          628
-        ],
-        [
-          1600,
-          1066
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Sunday held steady",
-      "title": "King reaches Rs 326.82 crore worldwide in four days",
-      "brief": "Sacnilk estimates Shah Rukh Khan's King took Rs 36.75 crore net in India on Sunday, a 0.5% rise on Saturday. Overseas markets added Rs 25 crore on the day, lifting their gross to Rs 125 crore.",
-      "body_text": [
-        "Sacnilk estimates Shah Rukh Khan's King took Rs 36.75 crore net in India on Sunday, a 0.5% rise on Saturday. Overseas markets added Rs 25 crore on the day, lifting their gross to Rs 125 crore."
-      ],
-      "rows": [
-        [
-          "India net, 4 days",
-          "Rs 168.30 crore"
-        ],
-        [
-          "India gross, 4 days",
-          "Rs 201.82 crore"
-        ]
-      ],
-      "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_4",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/af84bb5d-63a1-498d-94b3-6d5fcc388c25-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/af84bb5d-63a1-498d-94b3-6d5fcc388c25-1.jpg",
-        "/data/briefs-media/af84bb5d-63a1-498d-94b3-6d5fcc388c25-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          675
-        ],
-        [
-          1280,
-          720
         ]
       ]
     }
