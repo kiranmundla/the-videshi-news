@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-12-28T01:18:36.217024+00:00",
+  "generated_at": "2026-12-28T02:48:51.757661+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Sunday held steady",
+      "title": "King reaches Rs 326.82 crore worldwide in four days",
+      "brief": "Sacnilk estimates Shah Rukh Khan's King took Rs 36.75 crore net in India on Sunday, a 0.5% rise on Saturday. Overseas markets added Rs 25 crore on the day, lifting their gross to Rs 125 crore.",
+      "body_text": [
+        "Sacnilk estimates Shah Rukh Khan's King took Rs 36.75 crore net in India on Sunday, a 0.5% rise on Saturday. Overseas markets added Rs 25 crore on the day, lifting their gross to Rs 125 crore."
+      ],
+      "rows": [
+        [
+          "India net, 4 days",
+          "Rs 168.30 crore"
+        ],
+        [
+          "India gross, 4 days",
+          "Rs 201.82 crore"
+        ]
+      ],
+      "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_4",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/af84bb5d-63a1-498d-94b3-6d5fcc388c25-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/af84bb5d-63a1-498d-94b3-6d5fcc388c25-1.jpg",
+        "/data/briefs-media/af84bb5d-63a1-498d-94b3-6d5fcc388c25-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ],
+        [
+          1280,
+          720
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Banana-leaf season",
@@ -289,44 +326,6 @@
         [
           450,
           300
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Smoke and gold",
-      "title": "Bhansali's Love & War trailer lands Jan. 21, 2027",
-      "brief": "Bhansali Productions marked Christmas Day with first-look stills of Ranbir Kapoor and Alia Bhatt lighting each other's cigarettes. Vicky Kaushal completes the headline cast of Sanjay Leela Bhansali's…",
-      "body_text": [
-        "Bhansali Productions marked Christmas Day with first-look stills of Ranbir Kapoor and Alia Bhatt lighting each other's cigarettes. Vicky Kaushal completes the headline cast of Sanjay Leela Bhansali's romantic-noir epic."
-      ],
-      "rows": [],
-      "url": "https://www.instagram.com/p/DhXJGuUCMs-/",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-1.jpg",
-        "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-2.jpg",
-        "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-3.jpg",
-        "/data/briefs-media/8c56fcd2-2916-4f54-95fc-7722538ee531-4.jpg"
-      ],
-      "image_dims": [
-        [
-          1080,
-          1350
-        ],
-        [
-          1080,
-          1350
-        ],
-        [
-          1080,
-          1350
-        ],
-        [
-          1080,
-          1350
         ]
       ]
     }
