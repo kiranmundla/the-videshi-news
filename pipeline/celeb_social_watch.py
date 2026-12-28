@@ -33,14 +33,17 @@ the account is verified once per run via instagram-cli
 `user-profile` (full data); candidate post URLs are taken in rank
 order; and every new candidate is PROVEN through its public embed
 page — the page's Username anchor must name the handle exactly,
-and the caption is recovered from that page. Media: the same
-embed page (https://www.instagram.com/p/<shortcode>/embed/
-captioned/) fetched with curl — urllib/requests fail through this
-box's proxy. If the embed page yields no scontent photo URLs the
-post is skipped and the run report says so; there is no fallback
-source. A post whose embed proof fails is left UNSEEN so the next
-run retries it; a post the page proves belongs to a different
-owner is rejected definitively (marked seen, loudly logged).
+and the caption is recovered from that page. Media (switched
+2026-12-28): the logged-out embed page now serves only ~240px
+renditions, so its photos all failed the 800px floor; frames are
+sourced from the connected instagram-cli instead — the rich
+saved-posts record when the backend populates its media URLs,
+else the analytics top-post cover (verified full-res). A post
+the CLI can serve no media for is skipped and the run report
+says so. A post whose embed proof fails is left UNSEEN so the
+next run retries it; a post the page proves belongs to a
+different owner is rejected definitively (marked seen, loudly
+logged).
 
 State: pipeline/.state/celeb-watch-state.json
   {handle: {"seen_post_ids": [...], "reel_candidates": [...],
@@ -381,6 +384,11 @@ def mark_candidate_seen(seen, cand):
 
 
 # ── embed-page media extraction ───────────────────────────────────
+# Retained for the embed parser tests and as a record of the old
+# frame source; download_frames no longer uses it (the embed now
+# serves only ~240px renditions — frames come from the CLI, see
+# "CLI media sourcing" below). The embed page itself is still
+# fetched for the ownership + caption proof.
 _SCONTENT_RE = re.compile(r"https?://[^\"'\\<>\s]+?\.jpg[^\"'\\<>\s]*")
 _SIZE_RE = re.compile(r"[?&]stp=dst-jpg_e35_s(\d+)x(\d+)")
 _SIZE_PATH_RE = re.compile(r"/s(\d+)x(\d+)/")
@@ -555,6 +563,7 @@ def prove_candidate(handle, cand):
         return "mismatch", owner
     post = {"post_id": canonical_post_id(cand),
             "url": cand["url"],
+            "handle": handle,
             "post_caption": caption,
             "media_type": "reel" if url_is_reel(cand["url"])
             else "photo",
@@ -562,44 +571,169 @@ def prove_candidate(handle, cand):
     return "ok", post
 
 
+# ── CLI media sourcing (frames) ─────────────────────────────────
+# Sourcing switched 2026-12-28 (Kiran's pre-launch reliability
+# pass): the logged-out embed page now serves only ~240px
+# renditions of a post's photos, so every frame failed the
+# MIN_LONG_SIDE floor and photo posts skipped as no-frames
+# (2026-12-27 run: 6 posts across SRK / Salman / Deepika /
+# Allu Arjun / Rashmika / Anil Kapoor). Frames now come from
+# the connected instagram-cli (authenticated as @the.videshi),
+# READ-ONLY — the watcher never writes to the account (the
+# CLI's save route was rejected for this: global unsaving is
+# unsupported, so saved media would accumulate on the account):
+#   1. the rich saved-posts record, when the post is already
+#      in the account's saved collection and the backend
+#      populates its media_url / carousel children — every
+#      frame full-res;
+#   2. the analytics top-post cover — when the post is the
+#      account's most-liked of the window, its media_url is a
+#      verified full-res original (SRK Christmas post: the CLI
+#      served 1280x1707 where the embed served 240x240).
+# The embed page is still fetched by prove_candidate — for the
+# ownership + caption PROOF only; it no longer sources frames.
+# A post the CLI can serve no media for returns no frames and
+# stays unseen for the next run, exactly as a no-media embed
+# did. The floor and the download path are unchanged.
+
+
+def _cli_media_id(post):
+    """Numeric IG media id for the post: the canonical post_id
+    when it is numeric, else resolved from the shortcode via the
+    CLI `post` read. None when unresolvable."""
+    pid = str(post.get("post_id") or "")
+    if pid.isdigit():
+        return pid
+    sc = shortcode_from_url(post.get("url"))
+    if not sc:
+        return None
+    try:
+        data = ig_cli_json("post", ["--id", sc])
+    except Exception:
+        return None
+    rows = data.get("posts") or []
+    if rows and str(rows[0].get("post_id") or "").isdigit():
+        return str(rows[0]["post_id"])
+    return None
+
+
+def _media_urls_from_record(rec):
+    """Ordered full-res image URLs from a rich CLI media record
+    (saved-posts shape): the record's own media_url first, then
+    carousel children in order (top-level carousel_children and
+    unified_media.children). Author/profile pictures are never
+    collected. Deduped by filename stem."""
+    urls, seen = [], set()
+
+    def stem(u):
+        m = _STEM_RE.search(u or "")
+        return m.group(1) if m else (u or "")
+
+    def take(u):
+        if isinstance(u, str) and "scontent" in u and ".jpg" in u \
+                and "t51.2885-19" not in u \
+                and "t51.82787-19" not in u and stem(u) not in seen:
+            seen.add(stem(u))
+            urls.append(u)
+
+    if not isinstance(rec, dict):
+        return urls
+    take(rec.get("media_url"))
+    children = list(rec.get("carousel_children") or [])
+    um = rec.get("unified_media") or {}
+    if isinstance(um, dict):
+        take(um.get("media_url"))
+        children += list(um.get("children") or [])
+    for ch in children:
+        if isinstance(ch, dict):
+            take(ch.get("media_url"))
+            take(ch.get("display_url"))
+    return urls
+
+
+def _cli_saved_media_urls(media_id):
+    """Full-res media URLs for one post from its CLI saved-posts
+    record — READ-ONLY, and only when the post is already in the
+    connected account's saved collection (the watcher never
+    saves on the account's behalf: the CLI cannot globally
+    unsave, so watcher saves would accumulate there). Returns
+    (urls, note); an absent record or unpopulated media fields
+    (the connector backend flaps) yields no URLs."""
+    try:
+        data = ig_cli_json("saved-posts", ["--limit", "50"])
+    except Exception as e:
+        return [], f"CLI saved-posts read failed: {e}"
+    for rec in data.get("posts") or []:
+        if str(rec.get("media_id")) == str(media_id):
+            return _media_urls_from_record(rec), ""
+    return [], "post not in the account's saved collection"
+
+
+def _cli_top_post_media_url(handle, media_id):
+    """Full-res cover URL via CLI analytics-top-post when this
+    post is the account's most-liked in the window; else None."""
+    if not handle:
+        return None
+    try:
+        data = ig_cli_json("analytics-top-post",
+                           ["--username", handle, "--days", "30"])
+    except Exception:
+        return None
+    for acc in data.get("accounts") or []:
+        if str(acc.get("media_id")) == str(media_id) \
+                and acc.get("media_url"):
+            return acc["media_url"]
+    return None
+
+
+def cli_frame_urls(post):
+    """All full-res photo URLs the connected instagram-cli can
+    give for this post, in post order. (urls, source_note)"""
+    media_id = _cli_media_id(post)
+    if not media_id:
+        return [], "no numeric media id resolvable via the CLI"
+    urls, note = _cli_saved_media_urls(media_id)
+    if urls:
+        return urls, f"instagram-cli saved-posts ({len(urls)} media)"
+    cover = _cli_top_post_media_url(post.get("handle"), media_id)
+    if cover:
+        return [cover], "instagram-cli analytics-top-post cover"
+    return [], (note or "instagram-cli returned no media URLs "
+                "for this post")
+
+
 def download_frames(post):
-    """Fetch the post's embed page and download its photos.
+    """Download the post's photos via the connected instagram-cli.
     Returns (frames, note): frames is a list of PIL Images (RGB)
     that clear the size floor; note explains an empty result.
-    There is deliberately NO fallback source. A page already
-    fetched by prove_candidate rides on post['_embed_html'] and
-    is consumed here instead of being refetched."""
+    The embed page prove_candidate fetched rides on
+    post['_embed_html'] — it is proof only now and is discarded
+    here, never a frame source."""
     shortcode = shortcode_from_url(post.get("url"))
     if not shortcode:
         return [], f"no shortcode in post url {post.get('url')!r}"
-    page = post.pop("_embed_html", None)
-    if page is None:
-        page = curl_text(
-            f"https://www.instagram.com/p/{shortcode}"
-            f"/embed/captioned/")
-    photos = extract_scontent_photos(page)
-    if not photos:
-        return [], (f"embed page for {shortcode} returned "
-                    f"{len(page)} bytes with 0 scontent photo URLs "
-                    f"(Instagram served no media — likely a "
-                    f"logged-out/challenge page from this box)")
+    post.pop("_embed_html", None)
+    urls, source = cli_frame_urls(post)
+    if not urls:
+        return [], (f"instagram-cli gave no media for "
+                    f"{shortcode}: {source}")
     tmp = OUT_ROOT / ".download-tmp"
     tmp.mkdir(parents=True, exist_ok=True)
     frames, dropped = [], []
-    for i, ph in enumerate(photos):
+    for i, url in enumerate(urls):
         dest = tmp / f"{shortcode}-{i}.jpg"
         try:
-            curl_download(ph["url"], dest)
+            curl_download(url, dest)
             img = Image.open(dest)
             from PIL import ImageOps
             img = ImageOps.exif_transpose(img).convert("RGB")
             img.load()
         except Exception as e:
-            dropped.append(f"{ph['stem']}: {e}")
+            dropped.append(f"frame {i}: {e}")
             continue
         long_side = max(img.size)
         if long_side < MIN_LONG_SIDE:
-            dropped.append(f"{ph['stem']}: {img.size[0]}x{img.size[1]} "
+            dropped.append(f"frame {i}: {img.size[0]}x{img.size[1]} "
                            f"below {MIN_LONG_SIDE}px floor")
             continue
         frames.append(img)
@@ -1329,6 +1463,7 @@ def _find_post(post_id):
                 return celeb, {
                     "post_id": str(cand.get("post_id")),
                     "url": cand.get("url"),
+                    "handle": handle,
                     "post_caption": cand.get("caption") or "",
                     "media_type": "reel"}
 
