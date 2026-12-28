@@ -206,7 +206,7 @@ The reader is asking: *what is this, who's in it, and how do I watch it?*
 3. **When and where the reader can watch** — release date, theatres/streaming, US availability for the diaspora reader.
 4. **The news itself** — the trailer, announcement, or development, with the official trailer embed placed per Enrichment Bar §12.
 - **Image relevance = the production or its people (2026-11-15).** A hero or inline must depict THIS film/series, its cast, or its makers. Artwork of the underlying story, character or mythology is NOT relevance — a traditional Rama/Ravana painting is not an image for a story about an actor's dubbing work, however the file is tagged. A character name matching is a keyword match, not a subject match (the image doctrine's stork test, applied to entertainment). No verified production image → run imageless or with a verified cast/production still; never reach for the source material's illustrations.
-- Reviews are a different form: narrative critic synthesis under the **Movie Review Format** section at the end of this document, which governs. Body 500-800 words. **Done bar:** the reader knows what it is, who is in it, and exactly how and when they could watch it.
+- Reviews are a different form: a synthesized single-voice review in our own voice (the Voice rule in §3e9 governs the voice; the **Movie Review Format** section at the end of this document governs the structure). Body 500-800 words. **Done bar:** the reader knows what it is, who is in it, and exactly how and when they could watch it.
 
 #### PLAYBOOK — Awards & Events Explainer (prizes, ceremonies, finalists, winners)
 The reader is asking: *what is this, who are the people in it, and how do I follow it?* An awards story is a people story wearing a news story's clothes — write the people, not just the announcement. (Added 2026-11-15 after GPT's Earthshot package exposed the gap: our article had every fact right and still read as a wire brief, because nothing required the finalist profiles. Correctness gates reject bad content; this playbook is the affirmative half.)
@@ -702,15 +702,17 @@ Every article should end with the reader able to DO something they couldn't do b
 13. **Help links for stories about people in need (2026-10-21, Kiran's reader-perspective rule).** Judge every enrichment from the reader's seat: after reading, what would the reader want to DO next? When a story centers on a person or family in need — a death, a disaster, a medical crisis, a community loss — and a VERIFIED fundraiser or relief channel exists (e.g., a GoFundMe organized by the family, confirmed as genuine by reputable coverage), the article MUST link it with a clear help line naming the organizer, the purpose, and the goal. Link only fundraisers whose identity is verified (organizer is the family or a named party, corroborated by a reputable outlet); never link an unverified or lookalike campaign. The same reader-seat test applies broadly: official sign-up/registration links for events and programs, helpline numbers for crisis stories, application links for benefits — if the reader's next step exists, the article carries it.
 
 ## Movie Review Format (when writing a movie review article)
+**Voice rule (Kiran, 2026-11-15 — see §3e9):** a Videshi review is a SYNTHESIZED single-voice review. Published critic reviews are the evidence base, never the prose: render OUR judgment directly, name no outlet or critic in the prose, use no "critics say" scaffolding, and cite no review counts or averages of other outlets' scores. (The `critic_table` card is the one exception, and only for pieces explicitly framed and headlined as roundups — §3e9.) This section governs the review's STRUCTURE and rating fields; the Voice rule governs its voice. Where older wording in this section suggested aggregating or quoting critics, the Voice rule wins.
+
 All movie reviews MUST follow The Videshi Rating format:
 1. **Rating data** (stored as article fields, rendered as "THE VIDESHI RATING" card):
-   - `star_rating`: overall rating out of 5 (half-star increments, e.g. 3.5)
+   - `star_rating`: overall rating out of 5 (half-star increments, e.g. 3.5) — our editorial rating, synthesized from the evidence
    - `category_ratings`: exactly these four keys — "Story", "Direction", "Climax", "Performances" — each out of 5
-   - `rating_consensus`: editorial paragraph (e.g. "Critics broadly praise the finale's face-off, docking it for a slow first half — a 3.5-star consensus across 18 published reviews.")
+   - `rating_consensus`: OUR editorial verdict paragraph in our own voice (e.g. "The finale's face-off earns its 3.5 stars; the slow first half is the price of admission.") — never a summary of what other critics said, never a count of reviews
 2. **Body structure** using these exact bullet headers:
-   - "The consensus:" — X published critic reviews average Y/5, range, where most land
-   - "What's praised:" — specific things critics praised
-   - "What's criticized:" — specific criticisms (even for well-reviewed films)
+   - "The consensus:" — our verdict, up front: where the film lands and why, in our voice
+   - "What's praised:" — what works in the film, on the evidence (performances, craft, moments) — stated as our assessment, not attributed to critics
+   - "What's criticized:" — what doesn't work (even for well-reviewed films) — our assessment, same rule
    - "What this means for you:" — should the diaspora audience watch it, practical info
 
 Report a brief summary: headlines, categories, and total articles published.
