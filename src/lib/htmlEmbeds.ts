@@ -1,7 +1,8 @@
 /* ── Bare social-embed URL handling for article bodies ──────────────────
  *
- * Article bodies carry social embeds as a bare IG/X URL on its own line;
- * the renderer isolates those lines and swaps them for embed components.
+ * Article bodies carry social embeds as a bare IG/X/Threads URL on its
+ * own line; the renderer isolates those lines and swaps them for embed
+ * components.
  *
  * 2026-12-25 defect (King LED-trucks article): the isolation step ran a
  * regex over the RAW HTML string, so it also matched a URL sitting inside
@@ -20,7 +21,19 @@
  */
 
 const SOCIAL_URL_PATTERN =
-  "https?:\\/\\/(?:(?:www\\.)?(?:twitter|x)\\.com\\/\\w+\\/status\\/\\d+|(?:www\\.)?instagram\\.com\\/(?:p|reel)\\/[\\w-]+)\\/?";
+  "https?:\\/\\/(?:(?:www\\.)?(?:twitter|x)\\.com\\/\\w+\\/status\\/\\d+|(?:www\\.)?instagram\\.com\\/(?:p|reel)\\/[\\w-]+|(?:www\\.)?threads\\.(?:com|net)\\/@[\\w.]+\\/post\\/[\\w-]+)\\/?";
+
+/**
+ * Anchored full-line test for a bare social-embed URL. ArticlePage's
+ * HTML-body renderer uses this to leave a bare-URL chunk unwrapped (no
+ * <p> around it) so the per-line detectSocialUrl pass can match it.
+ * Exported so the renderer and the tests share ONE definition — the
+ * renderer previously kept an inline copy of this pattern, and when
+ * Threads support was added to detectSocialUrl the copy was missed,
+ * so bare threads.com lines were <p>-wrapped and fell through to
+ * plain text (2026-12-28, Pranav World Rapid article).
+ */
+export const BARE_SOCIAL_URL_RE = new RegExp(`^${SOCIAL_URL_PATTERN}$`);
 
 const ISOLATE_RE = new RegExp(
   `(\\n?)(\\s*)(${SOCIAL_URL_PATTERN})\\s*(\\n?)`,
@@ -63,6 +76,8 @@ export function embedCanonicalKey(url: string): string | null {
   if (ig) return `instagram:${ig[1]}`;
   const x = url.match(/(?:twitter|x)\.com\/\w+\/status\/(\d+)/i);
   if (x) return `twitter:${x[1]}`;
+  const th = url.match(/threads\.(?:com|net)\/@[\w.]+\/post\/([\w-]+)/i);
+  if (th) return `threads:${th[1]}`;
   return null;
 }
 

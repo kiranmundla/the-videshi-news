@@ -3,6 +3,7 @@ import {
   isolateBareSocialUrls,
   embedCanonicalKey,
   createEmbedDeduper,
+  BARE_SOCIAL_URL_RE,
 } from "@/lib/htmlEmbeds";
 
 /* Regression test for the 2026-12-25 King LED-trucks defect:
@@ -30,8 +31,11 @@ const DEFECT_BODY = [
   `<p>The reel shows the trucks on city streets by day and by night.</p>`,
 ].join("\n");
 
-const BARE_URL_LINE =
-  /^https?:\/\/(?:(?:www\.)?(?:twitter|x)\.com\/\w+\/status\/\d+|(?:www\.)?instagram\.com\/(?:p|reel)\/[\w-]+)\/?$/;
+// The renderer's own shipped pattern (ArticlePage imports the same
+// BARE_SOCIAL_URL_RE) — previously this test kept a hand copy, which is
+// how the Threads gap shipped unnoticed: the copy and the renderer
+// could drift apart.
+const BARE_URL_LINE = BARE_SOCIAL_URL_RE;
 
 /** Simulate the ArticlePage HTML-path chunking: isolate, split into
  *  paragraph chunks, then pick out bare-URL lines as embeds (deduped). */
@@ -128,5 +132,64 @@ describe("embedCanonicalKey", () => {
 
   it("returns null for non-embed URLs", () => {
     expect(embedCanonicalKey("https://example.com/some/page")).toBeNull();
+  });
+});
+
+/* Regression tests for the 2026-12-28 Threads gap: detectSocialUrl and
+ * the ThreadsEmbed component shipped, but the HTML-body pipeline pieces
+ * in this module (isolation pattern + the renderer's leave-unwrapped
+ * pattern + the dedupe key) only knew IG/X, so a bare threads.com line
+ * in an HTML body was <p>-wrapped and rendered as plain text. */
+const THREADS_POST = "https://www.threads.com/@fide_chess/post/DhgToAVvmqn";
+const THREADS_POST_NET = "https://www.threads.net/@fide_chess/post/DhgToAVvmqn";
+
+describe("Threads URLs in the HTML-body pipeline", () => {
+  it("matches a bare threads.com line with the renderer's pattern", () => {
+    expect(BARE_SOCIAL_URL_RE.test(THREADS_POST)).toBe(true);
+    expect(BARE_SOCIAL_URL_RE.test(THREADS_POST_NET)).toBe(true);
+    // The <p>-wrapped form must NOT match — that mismatch is exactly
+    // what used to leak the URL as plain text.
+    expect(BARE_SOCIAL_URL_RE.test(`<p>${THREADS_POST}</p>`)).toBe(false);
+  });
+
+  it("renders the proof-article body shape as exactly one embed", () => {
+    // Shape of pranav-venkatesh-wins-world-rapid-championship-istanbul-2026:
+    // HTML body, bare Threads URL on its own line between paragraphs.
+    const body = [
+      `<p>Four players began the last round tied on nine points.</p>`,
+      ``,
+      THREADS_POST,
+      ``,
+      `<p>Pranav won his game first, converting a kingside initiative.</p>`,
+    ].join("\n");
+    expect(renderEmbedUrls(body)).toEqual([THREADS_POST]);
+  });
+
+  it("isolates a bare Threads line that is not blank-line separated", () => {
+    const body = `<p>Intro.</p>\n${THREADS_POST}\n<p>More.</p>`;
+    const out = isolateBareSocialUrls(body);
+    expect(out.split(/\n\n+/).map((c) => c.trim())).toContain(THREADS_POST);
+    expect(renderEmbedUrls(body)).toEqual([THREADS_POST]);
+  });
+
+  it("does not touch a Threads URL inside an anchor href or anchor text", () => {
+    const body =
+      `<p>Posted <a href="${THREADS_POST}" target="_blank" rel="noopener">on Threads</a> today.</p>`;
+    expect(isolateBareSocialUrls(body)).toBe(body);
+    expect(renderEmbedUrls(body)).toEqual([]);
+    const asText = `<p>See <a href="${THREADS_POST}">${THREADS_POST}</a> for the post.</p>`;
+    expect(isolateBareSocialUrls(asText)).toBe(asText);
+    expect(renderEmbedUrls(asText)).toEqual([]);
+  });
+
+  it("dedupes the same Threads post across .com/.net and repeats", () => {
+    expect(embedCanonicalKey(THREADS_POST)).toBe("threads:DhgToAVvmqn");
+    expect(embedCanonicalKey(THREADS_POST_NET)).toBe("threads:DhgToAVvmqn");
+    const isFirst = createEmbedDeduper();
+    expect(isFirst(THREADS_POST)).toBe(true);
+    expect(isFirst(THREADS_POST_NET)).toBe(false);
+    expect(isFirst(THREADS_POST)).toBe(false);
+    const body = `${THREADS_POST}\n<p>Text.</p>\n${THREADS_POST}`;
+    expect(renderEmbedUrls(body)).toEqual([THREADS_POST]);
   });
 });

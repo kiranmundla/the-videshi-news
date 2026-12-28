@@ -5,7 +5,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import SocialEmbed, { detectSocialUrl, MinimalTweetEmbed } from "@/components/SocialEmbed";
-import { isolateBareSocialUrls, createEmbedDeduper } from "@/lib/htmlEmbeds";
+import { isolateBareSocialUrls, createEmbedDeduper, BARE_SOCIAL_URL_RE } from "@/lib/htmlEmbeds";
 import XOfficialEmbed from "@/components/XOfficialEmbed";
 import SocialPhotoStrip, { parseSocialPhotos } from "@/components/SocialPhotoStrip";
 import HeroImage from "@/components/HeroImage";
@@ -876,8 +876,10 @@ export default function ArticlePage() {
                 if (/^\s*<(?:div|h[1-6]|figure|blockquote|ul|ol|table|section|article|aside|nav|header|footer|iframe|style|p[\s>])/i.test(trimmed)) {
                   return trimmed;
                 }
-                // Bare social-embed URL — leave unwrapped so detectSocialUrl can match it
-                if (/^https?:\/\/(?:(?:www\.)?(?:twitter|x)\.com\/\w+\/status\/\d+|(?:www\.)?instagram\.com\/(?:p|reel)\/[\w-]+)\/?$/.test(trimmed)) {
+                // Bare social-embed URL — leave unwrapped so detectSocialUrl can match it.
+                // Shared pattern from htmlEmbeds (IG/X/Threads): an inline copy of
+                // this regex missed Threads and <p>-wrapped its URLs into plain text.
+                if (BARE_SOCIAL_URL_RE.test(trimmed)) {
                   return trimmed;
                 }
                 // Plain text — wrap in <p>

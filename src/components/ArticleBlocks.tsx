@@ -9,7 +9,7 @@ type Block =
   | { type: "context_box"; title?: string; text?: string; content?: string; items?: string[] }
   | { type: "nri_angle"; text?: string; content?: string; title?: string }
   | { type: "key_facts"; title?: string; items?: string[]; facts?: string[] }
-  | { type: "social_embed"; platform: "instagram" | "twitter"; url: string; caption?: string }
+  | { type: "social_embed"; platform: "instagram" | "twitter" | "threads"; url: string; caption?: string }
   | { type: string; [k: string]: unknown };
 
 // Convert "• **Label:** text" or "• text" runs into a real markdown list so
