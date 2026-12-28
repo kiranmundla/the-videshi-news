@@ -25,7 +25,7 @@ from datetime import datetime, timezone, timedelta
 
 _dir = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, _dir)
-from social_registry import collect_handles  # DB-backed
+from social_registry import collect_handles, load_org_ig_handles  # DB-backed
 CACHE_DIR = os.path.join(_dir, "cache")
 CACHE_PATH = os.path.join(CACHE_DIR, "embed_cache.json")
 
@@ -337,13 +337,32 @@ def fetch_ig_posts_batch(handles, results_limit=12):
     return by_handle
 
 
-def refresh_ig_cache(handles, existing_cache, max_handles=IG_MAX_HANDLES_PER_REFRESH):
+# Organization priority in the IG rotation (2026-12-28 embed audit,
+# fix #5): governing-body / organization accounts (fide_chess, bcci,
+# icc, uscis, …) are the highest-value embed sources — their same-day
+# posts are exactly what article enrichment looks for — but the plain
+# oldest-first rotation left every handle equally stale (~32h for a
+# full cycle). Org handles now fill up to this share of every run's
+# slice, oldest first; person handles take the rest, oldest first.
+# There are ~131 org IG handles vs a 60-handle slice, so an uncapped
+# orgs-first order would starve person handles entirely; the share
+# keeps both classes moving while orgs stay strictly ahead.
+ORG_PRIORITY_SHARE = 2 / 3
+
+
+def refresh_ig_cache(handles, existing_cache, max_handles=IG_MAX_HANDLES_PER_REFRESH,
+                     org_handles=None):
     """Refresh a bounded, rotating slice of the IG registry.
 
     Handles with no cache entry go first, then the oldest entries. This
     respects Meta's practical per-account lookup limits instead of trying
     to read the entire registry in one run. Unreached handles keep their
     existing cache entries untouched.
+
+    Ordering (2026-12-28): organization handles refresh FIRST within
+    their priority share of the slice (see ORG_PRIORITY_SHARE);
+    person handles fill the remaining slots. Total volume per run is
+    unchanged — this is ordering only.
     """
     ig_cache = dict(existing_cache.get("ig", {}))
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -356,11 +375,31 @@ def refresh_ig_cache(handles, existing_cache, max_handles=IG_MAX_HANDLES_PER_REF
         entry = ig_cache.get(handle)
         return entry.get("fetched_at", "") if isinstance(entry, dict) else ""
 
-    ordered = sorted(handles, key=lambda h: (_fetched_at(h), h))
-    selected = ordered[:max_handles] if max_handles else []
-    deferred = ordered[len(selected):]
-    print(f"  IG rotation: refreshing {len(selected)} of {len(handles)} handles; "
-          f"{len(deferred)} deferred to a later refresh")
+    org_set = {h.lower().lstrip("@") for h in (org_handles or set())}
+    orgs = sorted((h for h in handles if h in org_set),
+                  key=lambda h: (_fetched_at(h), h))
+    persons = sorted((h for h in handles if h not in org_set),
+                     key=lambda h: (_fetched_at(h), h))
+    if max_handles:
+        org_slots = int(max_handles * ORG_PRIORITY_SHARE)
+        take_orgs = orgs[:org_slots]
+        take_persons = persons[:max_handles - len(take_orgs)]
+        # One class ran short — the other class takes the leftover slots.
+        leftover = max_handles - len(take_orgs) - len(take_persons)
+        if leftover > 0:
+            take_orgs += orgs[len(take_orgs):len(take_orgs) + leftover]
+            leftover = max_handles - len(take_orgs) - len(take_persons)
+            if leftover > 0:
+                take_persons += persons[len(take_persons):
+                                        len(take_persons) + leftover]
+        selected = take_orgs + take_persons
+    else:
+        selected = []
+        take_orgs = []
+    deferred_count = len(handles) - len(selected)
+    print(f"  IG rotation: refreshing {len(selected)} of {len(handles)} handles "
+          f"({len(take_orgs)} org-priority); "
+          f"{deferred_count} deferred to a later refresh")
 
     results = fetch_ig_posts_batch(selected, results_limit=12)
     total_posts = 0
@@ -437,7 +476,8 @@ def main():
     if do_ig:
         print("\n── Instagram / Meta connector ──")
         cache["ig"] = refresh_ig_cache(
-            ig_handles, cache, max_handles=max(0, args.ig_limit))
+            ig_handles, cache, max_handles=max(0, args.ig_limit),
+            org_handles=load_org_ig_handles())
 
     cache["refreshed_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     save_cache(cache)
