@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-28T14:43:54.948185+00:00",
+  "generated_at": "2026-12-28T14:48:15.419536+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Bahu gives orders",
+      "title": "Taapsee and Sakshi play cop saas-bahu duo in Baawri trailer",
+      "brief": "Prime Video's Baawri trailer pairs sub-inspector Durga with constable Binda, her mother-in-law and junior at work. The Hindi film premieres on Prime Video on January 8, 2027, in India and over 240…",
+      "body_text": [
+        "Prime Video's Baawri trailer pairs sub-inspector Durga with constable Binda, her mother-in-law and junior at work. The Hindi film premieres on Prime Video on January 8, 2027, in India and over 240 countries and territories."
+      ],
+      "rows": [],
+      "url": "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/5e289fec-6db4-4c51-b17b-b6841560f976-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/5e289fec-6db4-4c51-b17b-b6841560f976-1.jpg",
+        "/data/briefs-media/5e289fec-6db4-4c51-b17b-b6841560f976-2.jpg",
+        "/data/briefs-media/5e289fec-6db4-4c51-b17b-b6841560f976-3.jpg"
+      ],
+      "image_dims": [
+        [
+          770,
+          515
+        ],
+        [
+          1200,
+          675
+        ],
+        [
+          600,
+          450
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Before you fly",
@@ -272,42 +305,6 @@
         [
           1229,
           1536
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Old copies expire",
-      "title": "Five USCIS forms get January edition deadlines",
-      "brief": "EB-5 investors filing Form I-829 face the first cutoff, with only the 11/30/26 edition accepted from January 4, 2027. Attorney appearance Forms G-28 and G-28I follow on January 7, 2027, when only the…",
-      "body_text": [
-        "EB-5 investors filing Form I-829 face the first cutoff, with only the 11/30/26 edition accepted from January 4, 2027. Attorney appearance Forms G-28 and G-28I follow on January 7, 2027, when only the 09/14/26 editions will be accepted."
-      ],
-      "rows": [
-        [
-          "N-400 cutoff",
-          "Jan. 19, 2027 · 01/30/26"
-        ],
-        [
-          "G-1566 cutoff",
-          "Jan. 21, 2027 · 12/03/26"
-        ],
-        [
-          "G-884 cutoff",
-          "Jan. 21, 2027 · 12/03/26"
-        ]
-      ],
-      "url": "https://usciscasetracker.com/news/uscis-form-edition-deadlines-january-2027.html",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": "/data/briefs-media/a2d78133-0ed6-4e2a-96ac-af9a47a8e133-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/a2d78133-0ed6-4e2a-96ac-af9a47a8e133-1.jpg"
-      ],
-      "image_dims": [
-        [
-          480,
-          480
         ]
       ]
     }
