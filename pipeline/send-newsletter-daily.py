@@ -2,7 +2,8 @@
 """
 The Videshi Daily Briefing
 Sends a short daily news digest to all newsletter subscribers via Resend.
-Skips Sundays — the weekly edition covers that day.
+Runs every day, Sundays included (Kiran's decision 2026-12-27 — the weekly
+edition is disabled, so the daily covers Sundays too).
 
 Structure (revised 2026-10-08):
   1. TOP STORY — one story with hero image + a fresh "why it matters" take
@@ -677,14 +678,10 @@ def main():
     parser.add_argument("--dry-run", action="store_true", help="Build HTML and save locally, don't send")
     args = parser.parse_args()
 
-    # Sunday check — weekly edition runs on Sundays instead
     now = datetime.now(timezone.utc)
-    # Use PT for day-of-week check
+    # Use PT for date labels
     from zoneinfo import ZoneInfo
     now_pt = now.astimezone(ZoneInfo("America/Los_Angeles"))
-    if now_pt.weekday() == 6 and not args.test and not args.dry_run:
-        print("☀️ Sunday — skipping daily (weekly edition runs today)")
-        sys.exit(0)
 
     # Load env
     supabase_env = load_env("~/workspace/.env.supabase")
