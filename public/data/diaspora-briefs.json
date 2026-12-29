@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-29T11:33:09.266605+00:00",
+  "generated_at": "2026-12-29T12:48:21.442495+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Delhi opens up",
+      "title": "Tracker counts 49 F-1 interview slots in India",
+      "brief": "CheckVisaSlots estimated 49 F-1 interview slots across India on December 28, up from one the day before. The earliest date it saw was January 20, 2027, in Mumbai.",
+      "body_text": [
+        "CheckVisaSlots estimated 49 F-1 interview slots across India on December 28, up from one the day before. The earliest date it saw was January 20, 2027, in Mumbai."
+      ],
+      "rows": [
+        [
+          "New Delhi slots",
+          "41"
+        ],
+        [
+          "Mumbai slots",
+          "8"
+        ]
+      ],
+      "url": "https://www.instagram.com/reel/DhhOR62g08M/",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": "/data/briefs-media/34c51737-6e5e-4146-b2be-31b26853fdbd-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/34c51737-6e5e-4146-b2be-31b26853fdbd-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1080,
+          1920
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Pool, not pitch",
@@ -285,39 +317,6 @@
         [
           1024,
           684
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Kashmir, investigated",
-      "title": "Operation Tral trailer puts Jayasurya on convoy ambush case",
-      "brief": "The Operation Tral trailer casts Jayasurya as NIA officer Harshavardhan IPS investigating a fatal convoy ambush in Tral, Jammu and Kashmir. The investigative action thriller reaches theatres…",
-      "body_text": [
-        "The Operation Tral trailer casts Jayasurya as NIA officer Harshavardhan IPS investigating a fatal convoy ambush in Tral, Jammu and Kashmir. The investigative action thriller reaches theatres worldwide on January 22, 2027, in Malayalam, Tamil, Telugu, Kannada and Hindi."
-      ],
-      "rows": [],
-      "url": "https://www.bollywoodhungama.com/news/south-cinema/operation-tral-trailer-out-jayasurya-investigates-deadly-convoy-ambush-in-ratheesh-vegas-directorial-debut/",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/104bc451-47e5-47c5-8411-576cb625588e-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/104bc451-47e5-47c5-8411-576cb625588e-1.jpg",
-        "/data/briefs-media/104bc451-47e5-47c5-8411-576cb625588e-2.jpg",
-        "/data/briefs-media/104bc451-47e5-47c5-8411-576cb625588e-3.jpg"
-      ],
-      "image_dims": [
-        [
-          620,
-          450
-        ],
-        [
-          1200,
-          674
-        ],
-        [
-          1200,
-          675
         ]
       ]
     }
