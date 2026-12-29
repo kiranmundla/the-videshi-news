@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-12-28T23:12:59.968393+00:00",
+  "generated_at": "2026-12-29T00:47:28.379484+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Bhangra past midnight",
+      "title": "Bollywood New Year's Eve in Indianapolis is Dec. 31",
+      "brief": "The fifth annual Bollywood New Year's Eve party runs from 8 p.m. on December 31 to 2 a.m. on January 1, 2027, at Garnet Waterfront Event Center. Single tickets are $30.",
+      "body_text": [
+        "The fifth annual Bollywood New Year's Eve party runs from 8 p.m. on December 31 to 2 a.m. on January 1, 2027, at Garnet Waterfront Event Center. Single tickets are $30."
+      ],
+      "rows": [
+        [
+          "Couple ticket",
+          "$50"
+        ],
+        [
+          "Kids 5–12",
+          "$10"
+        ]
+      ],
+      "url": "https://www.midwestshowmakerz.com/events/nye-2027",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/a35d8bc5-24f7-4aa7-be49-d27c91626926-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/a35d8bc5-24f7-4aa7-be49-d27c91626926-1.jpg",
+        "/data/briefs-media/a35d8bc5-24f7-4aa7-be49-d27c91626926-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1152,
+          1536
+        ],
+        [
+          1536,
+          1152
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "New England, rerouted",
@@ -257,34 +294,6 @@
         [
           480,
           853
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Secret in Ooty",
-      "title": "Manju Warrier's Happiloop trailer promises a quirky family tale",
-      "brief": "Manju Warrier's Jayasree Kunnamkulam shakes up her uneventful everyday life by revealing a new venture involving a medical facility in Ooty in the Happiloop trailer unveiled Sunday. Anand Menen's…",
-      "body_text": [
-        "Manju Warrier's Jayasree Kunnamkulam shakes up her uneventful everyday life by revealing a new venture involving a medical facility in Ooty in the Happiloop trailer unveiled Sunday. Anand Menen's Malayalam family entertainer reaches theatres on January 8, 2027."
-      ],
-      "rows": [],
-      "url": "https://www.cinemaexpress.com/malayalam/news/2026/Dec/27/happiloop-trailer-manju-warriers-colourful-family-entertainer-promises-a-quirky-tale-of-unexpected-turns",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/5cb46de2-19b9-4bf1-82a2-bf0ab8657361-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/5cb46de2-19b9-4bf1-82a2-bf0ab8657361-1.jpg",
-        "/data/briefs-media/5cb46de2-19b9-4bf1-82a2-bf0ab8657361-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          675
-        ],
-        [
-          1200,
-          675
         ]
       ]
     }
