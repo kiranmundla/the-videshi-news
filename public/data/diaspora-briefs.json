@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-29T13:25:36.115884+00:00",
+  "generated_at": "2026-12-29T14:55:57.741235+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Mass anthem morning",
+      "title": "Kaaka's second single goes online at 7:33 a.m. ET",
+      "brief": "Bangaaru Ravanamma went online this morning after its launch event at Surya Mahal Theatre in Srikakulam. Chiranjeevi's Kaaka opens in theaters on January 13, 2027.",
+      "body_text": [
+        "Bangaaru Ravanamma went online this morning after its launch event at Surya Mahal Theatre in Srikakulam. Chiranjeevi's Kaaka opens in theaters on January 13, 2027."
+      ],
+      "rows": [],
+      "url": "https://teluguthoranam.com/en/news/kaaka-bangaaru-ravanamma-srikakulam-launch-time",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/e68ed5fc-564d-42db-b22b-e9821ed0fb37-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/e68ed5fc-564d-42db-b22b-e9821ed0fb37-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1199,
+          675
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Delhi opens up",
@@ -289,34 +312,6 @@
         [
           1200,
           673
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Stateside opener",
-      "title": "Jamaica bids late to host India and England in 2027",
-      "brief": "Jamaica Cricket Association president Donovan Bennett said on December 23 that the first two India T20s will be played in the US, likely in New York or Fort Lauderdale. Cricket West Indies is…",
-      "body_text": [
-        "Jamaica Cricket Association president Donovan Bennett said on December 23 that the first two India T20s will be played in the US, likely in New York or Fort Lauderdale. Cricket West Indies is expected to announce its host decisions by February 2027."
-      ],
-      "rows": [],
-      "url": "https://CaribbeanCricket.com/news/2026/12/23/12172",
-      "days_left": null,
-      "category": "sports",
-      "image_url": "/data/briefs-media/39a05ee9-109e-4c80-a87c-7889d5c49196-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/39a05ee9-109e-4c80-a87c-7889d5c49196-1.jpg",
-        "/data/briefs-media/39a05ee9-109e-4c80-a87c-7889d5c49196-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          1600
-        ],
-        [
-          1024,
-          684
         ]
       ]
     }
