@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-29T02:48:25.511232+00:00",
+  "generated_at": "2026-12-29T04:48:25.359254+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "First Monday test",
+      "title": "King crosses Rs 350 crore worldwide in five days",
+      "brief": "Sacnilk estimates King's India net fell 61.6% on Monday, its first weekday in theatres. Overseas markets added Rs 7 crore the same day, lifting their gross to Rs 132 crore.",
+      "body_text": [
+        "Sacnilk estimates King's India net fell 61.6% on Monday, its first weekday in theatres. Overseas markets added Rs 7 crore the same day, lifting their gross to Rs 132 crore."
+      ],
+      "rows": [
+        [
+          "Worldwide gross",
+          "Rs 352.73 crore"
+        ],
+        [
+          "Monday India net",
+          "Rs 14.60 crore"
+        ]
+      ],
+      "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_5",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/40702ead-5f9b-45c2-b18d-e597132ed2b6-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/40702ead-5f9b-45c2-b18d-e597132ed2b6-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1280,
+          720
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Twenty-nine, with an asterisk",
@@ -275,39 +307,6 @@
         [
           1080,
           1080
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Fourth on Earth",
-      "title": "King ranks No. 4 worldwide over Christmas weekend",
-      "brief": "Comscore estimates put Shah Rukh Khan's King fourth on the global chart for the weekend ending December 27. Only Avengers: Doomsday, Jumanji: Open World and Dune: Part Three finished ahead of it.",
-      "body_text": [
-        "Comscore estimates put Shah Rukh Khan's King fourth on the global chart for the weekend ending December 27. Only Avengers: Doomsday, Jumanji: Open World and Dune: Part Three finished ahead of it."
-      ],
-      "rows": [],
-      "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-creates-global-box-office-record-shah-rukh-khan-starrer-ranks-no-4-worldwide-over-christmas-weekend/",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/d68d4139-22fb-4d8b-9c82-0104560e9262-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/d68d4139-22fb-4d8b-9c82-0104560e9262-1.jpg",
-        "/data/briefs-media/d68d4139-22fb-4d8b-9c82-0104560e9262-2.jpg",
-        "/data/briefs-media/d68d4139-22fb-4d8b-9c82-0104560e9262-3.jpg"
-      ],
-      "image_dims": [
-        [
-          620,
-          450
-        ],
-        [
-          1920,
-          1080
-        ],
-        [
-          1600,
-          1066
         ]
       ]
     }
