@@ -31,6 +31,7 @@ Article content is the site's retention lever; Kiran's standing posture is ~20 a
 - **Deadline picks first (2026-12-26):** a candidate marked `"deadline_watch": true` (with `"deadline_id"`, `"deadline_date"`, `"days_remaining"`) is an upcoming diaspora deadline from the deadline registry (`pipeline/deadline-registry.json`, maintained by `pipeline/deadline_watch.py`), injected by Step 6g in the selector — e.g. India's belated ITR filing deadline or an OCI services window closing. Take deadline picks into the batch BEFORE unmarked candidates, alongside the other marked picks — still at most 2 per category, and still under the full-treatment checklist below. The candidate's `source_urls` carry the PRIMARY source (the tax department, the agency, the consulate): verify the date and the rules against that primary document before writing — a deadline claim without the primary source is a HOLD, per §3b. A deadline candidate has `topic_id: null`; skip the §3a topic write-back for these.
 - **Full-treatment checklist — every item must be true before insert:** (1) the article follows its type playbook (§3c) end to end, including the boxes/cards the playbook requires; (2) ≥2 INDEPENDENT legitimate sources (the independence rule in §3b — dependent sources count as one), primaries preferred, the originating primary document recorded (§3e), every material claim traced (claim discipline below); (3) the hero is resolved — a verified image per §3d, or an honest intentional null with backfill blocked when no verified image exists — never a placeholder, aggregator graphic, or social-post graphic; (4) the embed pass has been attempted for the article's subjects (official posts/videos where they exist); (5) key takeaways + summary card present.
 - **If any checklist item cannot be completed in this run, HOLD the candidate:** do not insert it, do not mark its topic as written, and report it as held with the missing element named. A held story can complete in a later run; a thin published story is a defect that a reviewer then has to catch. Never lower the standard to fill the batch.
+- **Standing verification targets (2026-12-29, from the agentic verification pilot readout, Kiran approved):** the §3e0 claim loop and §4.4 image loop are permanent standing procedure, and the standing quality targets are a reviewer average of ~5.9–6.0 and a sub-5 rate under 8%. (An earlier 6.5 average target was mis-set off a single 4-article run and is retired — do not use it.)
 
 ### CLAIM DISCIPLINE — editorial law, applies to every sentence
 1. **Source hierarchy.** Original announcements, organizer pages, official documents, regulator/company releases, and direct reporting outrank everything. When a source is itself reporting someone else's announcement, follow it back to the origin and read that. Wire copy is a lead, not a resting place.
@@ -366,16 +367,16 @@ A story is a chain, not an article: our Dec 23 King advance-booking piece sat st
 `"followup_of": "<entity, exactly as in the candidate's followup_entity>", "followup_beat": "<the candidate's followup_beat>"`.
 On insert, the inserter closes that beat, prepends a dated update line ("Update Dec 26: …") at the top of the PREVIOUS stage article linking to your piece, and appends an "Earlier in this story" back-link to your body. Write the piece to the full standard like any other — the register guarantees the slot, never a lower bar. If the beat genuinely cannot be covered (the event did not happen, the numbers were never published), report it held with the reason; the beat stays open and the audit keeps flagging it until it is covered or the chain is superseded.
 
-### 3e0. AGENTIC CLAIM VERIFICATION — PILOT (2026-12-22, Kiran's go) — before insert, no exceptions
+### 3e0. AGENTIC CLAIM VERIFICATION — PERMANENT (built as a pilot 2026-12-22; made permanent standing procedure 2026-12-29 on Kiran's approval of the Dec 29 pilot readout) — before insert, no exceptions
 
-The draft is NOT inserted until it passes this loop. This replaces the old write-then-let-the-reviewer-catch-it flow for the pilot window (Dec 22–29); the reviewer still scores after publish, which is how the pilot is measured.
+The draft is NOT inserted until it passes this loop. This replaced the old write-then-let-the-reviewer-catch-it flow and is now permanent standing procedure; the reviewer still scores after publish, which is how the standing verification metrics are measured.
 
 1. **Extract the load-bearing claims** from your draft: every number, date, score/result, named appointment/role change, quote, and "first/only/biggest" superlative. List them.
 2. **Verify each claim against the source texts you actually read in §3b** — not the headline, not your memory of the story. A claim is SUPPORTED only if you can point to the sentence in a read source that states it.
 2b. **Independence check (2026-12-24).** For each claim, also note WHICH origin it traces to. If every source supporting a claim traces to the same originating document (two firm blogs paraphrasing one USCIS release; an aggregator summarizing a firm post), the claim has ONE independent source, however many pages repeat it. Apply the SOURCE INDEPENDENCE RULE (§3b): a rules/dates/fees/eligibility/deadline claim must trace to the primary document itself; any other load-bearing claim carried by dependent-only sources needs an independent second source found, or it is repaired/dropped like any unsupported claim.
 3. **Repair or remove:** an unsupported claim is either (a) rewritten to exactly what the source supports, or (b) deleted. Never soften a fabrication into a vaguer claim that is still unsupported. Estimates stay labelled as estimates.
 4. **Loop:** after repairs, re-extract and re-verify. Maximum 2 repair rounds. If a load-bearing claim (the story's central fact) still cannot be supported after round 2 → **HOLD the article**: do not insert, do not mark the topic written, report it held with the unsupported claim named.
-5. **Log it:** append one JSON line per article to `pipeline/.state/agentic-pilot-log.jsonl`:
+5. **Log it:** append one JSON line per article to the standing verification log, `pipeline/.state/agentic-pilot-log.jsonl` (the filename is unchanged from the pilot era — other jobs read and write it):
    `{"ts": "<UTC ISO>", "slug": "<slug>", "stage": "claims", "claims_checked": N, "claims_repaired": N, "claims_dropped": N, "rounds": N, "outcome": "pass|held", "held_reason": "<claim or null>", "origin_document": "<originating document URL or null>", "second_source": "independent|dependent|none"}`
    The last two fields are the independence note (2026-12-24): `origin_document` is the article's recorded originating primary document; `second_source` states whether the article's second source is independent of the first under the §3b rule (`dependent` when the two sources trace to the same origin document, `none` when the article has a single source).
 
@@ -630,9 +631,9 @@ cd ~/workspace/the-videshi-news/pipeline
 python3 -u image_sourcer.py --backfill --hours 3 --apply 2>&1
 ```
 
-## Step 4.4 — AGENTIC IMAGE VERIFICATION LOOP — PILOT (2026-12-22, Kiran's go)
+## Step 4.4 — AGENTIC IMAGE VERIFICATION LOOP — PERMANENT (built as a pilot 2026-12-22; made permanent standing procedure 2026-12-29 on Kiran's approval of the Dec 29 pilot readout)
 
-Runs AFTER Step 4.3 (hero backfill) and BEFORE Step 5 (feeds). Nothing reaches the feeds until every image on this run's articles passes this loop. Pilot window Dec 22–29, measured against downstream reviewer strips.
+Runs AFTER Step 4.3 (hero backfill) and BEFORE Step 5 (feeds). Nothing reaches the feeds until every image on this run's articles passes this loop. Standing procedure, measured against downstream reviewer strips.
 
 For EACH article published in this run:
 
@@ -642,7 +643,7 @@ For EACH article published in this run:
    - Hero: null it with the intentional-null payload (`image_backfill_blocked: true`), record the removal in the image ledger (`image_ledger.py record-removal` with `--entity`, verify `blocked_file()` = True), then ONE re-source attempt via `source-image.py` with a corrected, more specific query/Wikipedia page. View the replacement and re-check from step 2. If the replacement also fails → leave the honest null.
    - Inline: strip the `<figure>` block, record the removal in the ledger the same way. Do NOT re-place an inline in this loop — a missing inline costs nothing; a wrong one costs trust.
 4. **Caption check:** the caption must describe what is actually in the frame (subject named) — if the caption splices file-title fragments or describes something not visible, fix the caption or strip the image.
-5. **Log it:** append one JSON line per article to `pipeline/.state/agentic-pilot-log.jsonl`:
+5. **Log it:** append one JSON line per article to the standing verification log, `pipeline/.state/agentic-pilot-log.jsonl` (the filename is unchanged from the pilot era — other jobs read and write it):
    `{"ts": "<UTC ISO>", "slug": "<slug>", "stage": "images", "images_checked": N, "heroes_replaced": N, "heroes_nulled": N, "inlines_stripped": N, "outcome": "pass|honest-null"}`
 
 Why this exists: the one-shot sourcer/picture-pass keeps placing wrong images that the reviewer then strips downstream (Dec 20–22 alone: predecessor's photo as hero, a Tallinn Street View car, a 2011 World Cup stadium shot, a beach film-shoot photo, a foreign airport as kelp). Viewing-and-retrying at publish time stops them before a reader sees them.
@@ -658,7 +659,7 @@ cd ~/workspace/the-videshi-news && git add -A && git commit -m "V3 pipeline arti
 ```
 
 ## RULES
-- **PILOT reporting (Dec 22–29):** your run report MUST include the agentic pilot summary — per article: claims checked/repaired/dropped, image-loop outcome, and any article HELD by §3e0 with the unsupported claim named.
+- **Standing verification reporting (permanent, 2026-12-29):** your run report MUST include the verification summary — per article: claims checked/repaired/dropped, image-loop outcome, and any article HELD by §3e0 with the unsupported claim named.
 - Write ONLY candidates from the JSON. No extras.
 - Skip any candidate that duplicates an existing article.
 - If `coverage` is "update" but dedup shows we already covered the SAME new development, skip.

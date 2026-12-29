@@ -2954,6 +2954,68 @@ def _removed_file_keys(article):
     return keys
 
 
+def _inline_topicality_reject_reason(article, entity_rec, cand,
+                                     all_entities=None):
+    """Topical-relevance gate for INLINE placements (2026-12-29,
+    enricher phase 2 — Kiran approved the Dec 29 agentic pilot
+    readout's recommendations). The identity route proves a
+    file is ASSOCIATED with the resolved entity; it does not
+    prove the file is about THIS story. Dec 28–29 the pass
+    placed — and the enricher's Step 0.3 visual loop then
+    stripped — a Tang Dynasty Bodhisattva statue for the
+    entity 'China' on a launch-records story, Bangladesh
+    football ultras on a cricket captain's arrest story,
+    Gulmarg in green summer on a −12.5 °C cold-wave story,
+    and an Apple TV rear-ports hardware diagram on a
+    TV-dramas listicle. Every one matched its entity and
+    shared no topical vocabulary with the article.
+
+    The gate mirrors the hero path's topicality check in
+    evaluate_article_candidate (itself the article-side form
+    of image_sourcer.fetch_wikipedia_image's zero-overlap
+    relevance guard): the candidate's own evidence — file
+    title + Commons description (the candidate's `subject`)
+    — must share the story's hint terms (_story_hint_terms:
+    headline content words + the other entities' tokens,
+    this entity's own tokens removed): at least 2 when the
+    story offers 3 or more, else at least 1. FAIL CLOSED:
+    zero overlap — including a story that offers no hint
+    terms at all — places no inline. Persons are exempt,
+    exactly as on the hero path: an exact-name verified
+    portrait of a person the story names is on-topic by
+    construction, and person candidates carry the namesake
+    gate instead. The hero path is untouched. Returns a
+    reject reason, or None when the candidate passes.
+
+    One exemption, by the same construction doctrine as the
+    subject-presentation gate above: the resolved entity's
+    OWN P18 file is the item's own image property — identity
+    by construction proper — and is exempt (the keeper tests
+    pin this: Infosys's own P18, the Wooster courthouse P18,
+    a subject place's own P18 all still source). The four
+    Dec 28–29 failures were depicts-route or synthetic-title
+    files, which this gate covers in full."""
+    if entity_rec.get("kind") == "person":
+        return None
+    if "P18 of" in (cand.get("route") or ""):
+        return None
+    hint_terms = _story_hint_terms(article, entity_rec["name"],
+                                   all_entities=all_entities)
+    ev_tokens = set(RES._tokens(
+        f"{cand.get('title') or ''} {cand.get('subject') or ''}"))
+    matched = {t for t in hint_terms if t in ev_tokens}
+    need = 2 if len(hint_terms) >= 3 else 1
+    if len(matched) >= need:
+        return None
+    return ("topicality (inline gate, 2026-12-29): the file's "
+            f"title/description shares {len(matched)} of the "
+            f"story's topical terms (needs {need}) — the file "
+            "matches its entity but not this story (the Dec "
+            "28–29 statue / football-ultras / summer-Gulmarg / "
+            "hardware-diagram class); fail closed — no inline "
+            "is better than an off-topic one")
+
+
 def _source_inlines(article, entities, hint, net, want, seen_titles,
                     rec, log, hero_url=None, hero_pick=None,
                     exclude_urls=frozenset()):
@@ -3106,6 +3168,14 @@ def _source_inlines(article, entities, hint, net, want, seen_titles,
                                "the raw URL) — never illustrate "
                                "one article twice with the "
                                "same picture"})
+                continue
+            _top_reason = _inline_topicality_reject_reason(
+                article, rec_e, c, all_entities=entities)
+            if _top_reason:
+                rec["ledger"].append(
+                    {"candidate": c["title"], "route": c["route"],
+                     "entity": c["entity"], "verdict": "rejected",
+                     "reason": _top_reason})
                 continue
             if _verify_pick(c, net, DOWNLOAD_DIR, slug, log,
                             min_w=INLINE_MIN_W,

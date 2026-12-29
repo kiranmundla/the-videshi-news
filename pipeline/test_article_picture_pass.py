@@ -1065,6 +1065,76 @@ cand, row = P.evaluate_article_candidate(
 check("topicality: substring 'sale' in 'Salem' does not count",
       cand is None and "topicality" in row.get("reason", ""))
 
+# (9) Inline topicality gate (2026-12-29, enricher phase 2):
+# an identity-matched inline whose own title/description shares
+# no topical vocabulary with the story is rejected, fail closed.
+# The four Dec 28–29 Step 0.3 strips are the regression shapes.
+LAUNCH_ART = {"headline": "India Flew Four Times in a 309-Launch "
+                          "Year as China Set a Record and SpaceX "
+                          "Flew 139"}
+check("inline gate: Tang Bodhisattva statue for 'China' rejected",
+      P._inline_topicality_reject_reason(
+          LAUNCH_ART, {"name": "China", "kind": "org/place"},
+          {"title": "File:Tang dynasty Bodhisattva statue.jpg",
+           "subject": "A Tang dynasty statue of a Bodhisattva, "
+                      "carved stone figure"}) is not None)
+COLD_ART = {"headline": "Kashmir Cold Wave Freezes Dal Lake, "
+                        "Gulmarg Drops to Minus 12.5 Degrees"}
+check("inline gate: summer Gulmarg on cold-wave story rejected",
+      P._inline_topicality_reject_reason(
+          COLD_ART, {"name": "Gulmarg", "kind": "org/place"},
+          {"title": "File:Gulmarg in summer.jpg",
+           "route": "identity — depicts (P180) of Q312332",
+           "subject": "Green meadows of Gulmarg in June, "
+                      "gondola cabins above the grass"}) is not None)
+check("inline gate: the entity's own P18 is exempt by construction",
+      P._inline_topicality_reject_reason(
+          COLD_ART, {"name": "Gulmarg", "kind": "org/place"},
+          {"title": "File:Gulmarg in summer.jpg",
+           "route": "identity — P18 of Q312332",
+           "subject": "Green meadows of Gulmarg in June, "
+                      "gondola cabins above the grass"}) is None)
+DRAMA_ART = {"headline": "Ten UK Dramas to Watch in 2027, From "
+                         "Peter Morgan's Return to Doctor Foster's "
+                         "Finale"}
+check("inline gate: Apple TV hardware diagram on dramas rejected",
+      P._inline_topicality_reject_reason(
+          DRAMA_ART, {"name": "Apple TV", "kind": "org"},
+          {"title": "File:AppleTV connectors.png",
+           "subject": "Rear ports of the second-generation "
+                      "Apple TV: HDMI, optical audio and "
+                      "ethernet"}) is not None)
+ARREST_ART = {"headline": "Former Bangladesh Captain Mashrafe "
+                          "Mortaza Arrested in Dhaka, Remanded "
+                          "for Six Days"}
+check("inline gate: football ultras on cricket arrest rejected",
+      P._inline_topicality_reject_reason(
+          ARREST_ART, {"name": "Bangladesh", "kind": "org/place"},
+          {"title": "File:Bangladesh football ultras.jpg",
+           "subject": "Bangladesh national football team "
+                      "supporters (ultras) at a match"}) is not None)
+check("inline gate: on-topic frozen Dal Lake file passes",
+      P._inline_topicality_reject_reason(
+          COLD_ART, {"name": "Dal Lake", "kind": "org/place"},
+          {"title": "File:Dal Lake frozen in winter.jpg",
+           "subject": "Shikaras on a frozen Dal Lake during "
+                      "the Kashmir cold wave in Srinagar"})
+      is None)
+check("inline gate: persons are exempt (verified portrait route)",
+      P._inline_topicality_reject_reason(
+          ARREST_ART, {"name": "Mashrafe Mortaza",
+                       "kind": "person"},
+          {"title": "Mashrafe Mortaza (verified portrait, "
+                    "person_images cache)",
+           "subject": "Portrait of Mashrafe Mortaza"}) is None)
+check("inline gate: fail closed when the story offers no terms",
+      P._inline_topicality_reject_reason(
+          {"headline": "Gulmarg"},
+          {"name": "Gulmarg", "kind": "org/place"},
+          {"title": "File:Gulmarg in summer.jpg",
+           "subject": "Green meadows of Gulmarg in June"})
+      is not None)
+
 print()
 if FAILS:
     print(f"FAILED: {len(FAILS)} check(s): {FAILS}")
