@@ -1,6 +1,47 @@
 {
-  "generated_at": "2026-12-29T07:33:06.215574+00:00",
+  "generated_at": "2026-12-29T08:48:01.368336+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Return to roots",
+      "title": "Registration closing soon for Pravasi Bharatiya Divas in Kolkata",
+      "brief": "Seats for the January 7–9, 2027 convention in Kolkata are filling fast, and no closing date has been given. Settle travel dates before paying, because registration fees are not refundable.",
+      "body_text": [
+        "Seats for the January 7–9, 2027 convention in Kolkata are filling fast, and no closing date has been given. Settle travel dates before paying, because registration fees are not refundable."
+      ],
+      "rows": [
+        [
+          "NRI one-day fee",
+          "₹5,000"
+        ],
+        [
+          "OCI one-day fee",
+          "US$55"
+        ],
+        [
+          "Venue",
+          "Biswa Bangla Mela Prangan, Kolkata"
+        ]
+      ],
+      "url": "https://pravasisamwad.com/kolkata-pbd-2027-registration-closing-soon-for-overseas-indians/",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/f332d054-9224-410e-9b3a-c315cf8ab7c4-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/f332d054-9224-410e-9b3a-c315cf8ab7c4-1.jpg",
+        "/data/briefs-media/f332d054-9224-410e-9b3a-c315cf8ab7c4-2.jpg"
+      ],
+      "image_dims": [
+        [
+          678,
+          452
+        ],
+        [
+          1200,
+          630
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Chase rehearsal",
@@ -276,39 +317,6 @@
       "image_url": null,
       "image_urls": [],
       "image_dims": []
-    },
-    {
-      "kind": "feed",
-      "kicker": "Bahu gives orders",
-      "title": "Taapsee and Sakshi play cop saas-bahu duo in Baawri trailer",
-      "brief": "Prime Video's Baawri trailer pairs sub-inspector Durga with constable Binda, her mother-in-law and junior at work. The Hindi film premieres on Prime Video on January 8, 2027, in India and over 240…",
-      "body_text": [
-        "Prime Video's Baawri trailer pairs sub-inspector Durga with constable Binda, her mother-in-law and junior at work. The Hindi film premieres on Prime Video on January 8, 2027, in India and over 240 countries and territories."
-      ],
-      "rows": [],
-      "url": "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/5e289fec-6db4-4c51-b17b-b6841560f976-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/5e289fec-6db4-4c51-b17b-b6841560f976-1.jpg",
-        "/data/briefs-media/5e289fec-6db4-4c51-b17b-b6841560f976-2.jpg",
-        "/data/briefs-media/5e289fec-6db4-4c51-b17b-b6841560f976-3.jpg"
-      ],
-      "image_dims": [
-        [
-          770,
-          515
-        ],
-        [
-          1200,
-          675
-        ],
-        [
-          600,
-          450
-        ]
-      ]
     }
   ]
 }
