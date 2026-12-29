@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-12-29T01:36:35.240490+00:00",
+  "generated_at": "2026-12-29T02:48:25.511232+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Twenty-nine, with an asterisk",
+      "title": "India break own record with 29 T20I wins in 2026",
+      "brief": "Sunday's 17-run win over Sri Lanka in Pune took India past the 28 victories they managed in 2022. Bahrain still hold the outright calendar-year mark with 33 wins in 2025.",
+      "body_text": [
+        "Sunday's 17-run win over Sri Lanka in Pune took India past the 28 victories they managed in 2022. Bahrain still hold the outright calendar-year mark with 33 wins in 2025."
+      ],
+      "rows": [
+        [
+          "Matches in 2026",
+          "43"
+        ],
+        [
+          "Defeats",
+          "12"
+        ]
+      ],
+      "url": "https://www.cricketnews.com/en/cricket/news/most-t20i-wins-team-calendar-year-record/9190fa7f2cb85570e857e225",
+      "days_left": null,
+      "category": "sports",
+      "image_url": "/data/briefs-media/b0a1718f-7ae2-4378-8357-def43b367be7-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/b0a1718f-7ae2-4378-8357-def43b367be7-1.jpg",
+        "/data/briefs-media/b0a1718f-7ae2-4378-8357-def43b367be7-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1280,
+          720
+        ],
+        [
+          1200,
+          675
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Bhangra past midnight",
@@ -271,29 +308,6 @@
         [
           1600,
           1066
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Houston, new year",
-      "title": "Raxstar plays Houston on January 2, 2027",
-      "brief": "The Raxstar New Year Concert lands at The Indian Deck Bar & Bistro, 3622 Aldine Mail Rte Rd in Houston. DJ Nelson John performs live on the Saturday night bill.",
-      "body_text": [
-        "The Raxstar New Year Concert lands at The Indian Deck Bar & Bistro, 3622 Aldine Mail Rte Rd in Houston. DJ Nelson John performs live on the Saturday night bill."
-      ],
-      "rows": [],
-      "url": "https://www.facebook.com/groups/1509769917778748/permalink/1510508587704881/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/71e4fa68-822c-4fb2-bbad-f9c44e73d80c-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/71e4fa68-822c-4fb2-bbad-f9c44e73d80c-1.jpg"
-      ],
-      "image_dims": [
-        [
-          480,
-          853
         ]
       ]
     }
