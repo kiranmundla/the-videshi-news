@@ -1,0 +1,79 @@
+[
+  {
+    "id": "dadfbe26-ec5b-4023-9bb6-ef8de4b04cc3",
+    "headline": "Kohli Says Fans Mobbing His Car in Kabini 'Crosses a Line'",
+    "slug": "virat-kohli-fans-mob-car-kabini-privacy-plea",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph largely restate the incident and Kohli\u2019s response. Use one concise lead, then move directly to the trip details and the chief minister\u2019s response.",
+        "Link to Kohli\u2019s original X post and attribute each account precisely. The article cites IANS and ANI through different outlets; make clear which details come from which report, and fix the stray spaces before punctuation in \u201cIANS .\u201d and \u201cIndia ,\u201d.",
+        "Add a confirmed update on whether local police or Karnataka officials have opened an inquiry or taken any action. If no response is available, say that; it would help readers distinguish a reported account from any official finding."
+      ],
+      "embed_opportunities": [
+        "Embed Kohli\u2019s original X post containing his account and appeal for privacy."
+      ]
+    }
+  },
+  {
+    "id": "bc19675c-0bf8-4176-8b67-e0439661c972",
+    "headline": "Air India to Add 14 International Destinations From Mumbai by April 2027",
+    "slug": "air-india-mumbai-hub-14-new-international-destinations-april-2027",
+    "category": "travel",
+    "structural_issues": [
+      "Inline caption names venue 'Vancouver International Airport' not supported by the image file name (Air_India_777.jpg\u2026) \u2014 verify the venue or reword",
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Air India plans to add 14 international destinations from Mumbai by April 10, 20\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "The article repeats the announcement and booking caveat in the opening and again under \u201cAnnounced, not yet operating.\u201d Consolidate these into one concise lead, then move directly to the route list.",
+        "Attribute the precise April 10, 2027 target and the route-by-route frequencies to a primary Air India announcement or quote. The article cites two outlets for the plan, but readers need a clear source for these specific details.",
+        "Clarify what the \u201c21 to 43 weekly services\u201d figure counts. As written, it could be mistaken for total weekly flights rather than the stated total of international operations from Mumbai.",
+        "Remove or replace the Vancouver aircraft photo caption: it repeats the hub announcement but does not explain the image\u2019s connection to this Mumbai route expansion."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "31980e9e-b8d8-4ffb-926b-b98a0f126baa",
+    "headline": "Anil Menon Installs Spare Space Station Cooling Pump in Six-Hour Spacewalk",
+    "slug": "anil-menon-joshua-kutryk-install-spare-iss-pump-spacewalk-103",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Revise the headline to make clear the repair is incomplete: the spare pump was bolted in place and tested, but its four fluid lines still need to be connected. The current headline can sound like the cooling loop is already restored.",
+        "Remove the repeated account of the spacewalk\u2019s time, duration and pump replacement in the opening paragraph and the next paragraph; keep one concise lead, then move into the earlier failed attempt and the clamp fix.",
+        "Clarify what \u201cthe station is stable on Loop A\u201d means operationally, using NASA\u2019s specific assessment if available. Readers need to know whether the remaining loop is functioning normally or whether NASA has described any restrictions or risks while Loop B is offline.",
+        "Clean up the stray space before the period after \u201cNASA reported\u201d and ensure the quote\u2019s speaker and context are clear in the article itself, not only through the SpaceQ attribution."
+      ],
+      "embed_opportunities": [
+        "Embed NASA\u2019s official spacewalk coverage or an official NASA post showing the pump installation and stating that a follow-up spacewalk is still required to connect the fluid lines."
+      ]
+    }
+  },
+  {
+    "id": "0405e196-4f54-4aaa-a499-597c4467a0f1",
+    "headline": "Sooryavanshi's 66 Powers India to 17-Run Win and 3-0 Sweep of Sri Lanka",
+    "slug": "india-beat-sri-lanka-17-runs-pune-3-0-t20i-sweep",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs both say India won by 17 runs and completed a 3-0 sweep. Keep one concise lead, then move into the match details.",
+        "Clarify the decisive dismissal by naming who bowled the short ball that Shanaka edged and give Sri Lanka\u2019s score at that point. That would make the claim that his wicket proved decisive easier to assess.",
+        "Link the Reuters report and the IANS scorecard or, preferably, the official match scorecard. The story attributes several specific figures to different outlets but gives readers no way to check them, and the full bowling figures would help verify the match summary."
+      ],
+      "embed_opportunities": [
+        "If available, embed the BCCI\u2019s official post-match scorecard or match-highlights post for the third T20I; it would let readers check the result and key performances directly."
+      ]
+    }
+  }
+]

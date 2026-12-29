@@ -1,0 +1,83 @@
+[
+  {
+    "id": "3904768d-8b4b-4455-97ef-62d79d8e462a",
+    "headline": "Quebec Immigration Fees Rise 3.15% on January 1, 2027",
+    "slug": "quebec-immigration-fees-increase-january-1-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "Inline caption names venue 'Montreal's Olympic Stadium' not supported by the image file name (Montage_photo_Qu%C3%A9bec.png\u2026) \u2014 verify the venue or reword",
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Quebec's immigration ministry will raise its application fees by 3.15% from Janu\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Resolve the filing-date ambiguity before telling readers that filing by December 31 preserves the current fee. The article says the ministry has not clarified whether the submission, receipt or processing date controls, so qualify the advice and point to the ministry\u2019s exact rule or contact channel.",
+        "Give the old and new financial-capacity thresholds, or remove the claim that those requirements rise. Readers cannot work out the practical effect from the current wording, which names no program, household size or amounts.",
+        "Tighten the opening: the first two sentences repeat the same announcement. Use the saved space to clarify why the comparative-evaluation fee rises about 36% while the general indexation is 3.15%, and attribute the \u201cfee catch-up\u201d explanation directly to the ministry."
+      ],
+      "embed_opportunities": [
+        "Embed the Quebec immigration ministry\u2019s December 21 announcement or official 2027 fee schedule, with the fee table visible so readers can verify the amounts and check the rule for applications filed around January 1."
+      ]
+    }
+  },
+  {
+    "id": "ad95bc57-40da-454a-80a1-022f43727e79",
+    "headline": "CERT-In Warns Apple Flaw Is Being Actively Exploited; Update to iOS 27.3.1",
+    "slug": "cert-in-apple-vulnerability-actively-exploited-ios-27-3-1",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Link to CERT-In\u2019s December 28 advisory and Apple\u2019s corresponding security release. The article relies on reports by BusinessLine and Upstox for key details, and readers need a primary source to verify the CVE and affected products.",
+        "Add the exact affected and fixed software versions for Macs, Apple Watch, Apple TV, Vision Pro and Safari. The article gives iOS/iPadOS 27.3.1 as the threshold but tells users of other products only to install the latest update, leaving them without a way to check whether they are protected.",
+        "Tighten the structure: the opening repeats the same warning and the final paragraphs repeat that this is the second advisory in a week. Remove the duplication and use the space to clarify the advisory date and the scope of the actively exploited flaw.",
+        "Make the headline cover the full scope: the article says the warning affects several Apple products, but the headline directs readers only to update iOS. Name the broader Apple-device warning while retaining the 27.3.1 detail if space allows."
+      ],
+      "embed_opportunities": [
+        "Embed CERT-In\u2019s original December 28 advisory, or Apple\u2019s security-release page listing the affected products and fixed versions."
+      ]
+    }
+  },
+  {
+    "id": "4c6d13c9-9df1-4e1f-abcb-80cbd490a668",
+    "headline": "Pranav V Beats Praggnanandhaa, Outlasts Carlsen to Win World Rapid Title",
+    "slug": "pranav-venkatesh-wins-world-rapid-championship-istanbul-2026",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Revise the headline: \u201cOutlasts Carlsen\u201d can imply Pranav beat Carlsen directly, but the story says Carlsen drew Nodirbek Abdusattorov while Pranav beat Praggnanandhaa. Make that distinction clear in the headline.",
+        "Fix the source attribution in the opening: \u201cChess.com 's championship report and Reuters .\u201d is malformed, and the article relies on those sources for key claims. Add clean, clickable links and attribute the tournament details and quotes precisely.",
+        "Remove or properly attach \u201cMagnus Carlsen at the 2016 Chess Olympiad.\u201d As written, it reads like an orphaned photo caption, with no indication that an image follows or who supplied it."
+      ],
+      "embed_opportunities": [
+        "Embed FIDE\u2019s official final standings or its post announcing Pranav\u2019s title; this would let readers verify the final scores and see the tournament\u2019s own confirmation."
+      ]
+    }
+  },
+  {
+    "id": "b0413dea-569f-4d9a-86e6-6826280bdcef",
+    "headline": "Marlin 'Boots' Southerland, Yellowstone's Wade Morrow, Dies at 80",
+    "slug": "marlin-boots-southerland-yellowstone-actor-dies-80",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs both announce Southerland\u2019s death, age, role and family statement. Use one concise lead, then move into the circumstances and sourcing.",
+        "Attribute the precise details more consistently. The 3:07 p.m. time and the claim that he died one day after his brother Joe appear in the second account of the Facebook post; make clear which details come from the post or People\u2019s report, and verify them against the original post if possible.",
+        "The career section relies on IMDb for early television credits, while the film and stunt credits are attributed to other outlets. Verify the key credits against production or reputable reporting records, and distinguish clearly between acting, stunt work and other crew roles.",
+        "The closing streaming information is not central to the death report and could quickly become outdated. Either remove it or verify the current availability on Paramount+ and Peacock and state when that information was checked."
+      ],
+      "embed_opportunities": [
+        "Embed Tara Danielle Southerland\u2019s Facebook announcement, if it is publicly accessible, so readers can see the family\u2019s statement and the information about the celebration of life."
+      ]
+    }
+  }
+]

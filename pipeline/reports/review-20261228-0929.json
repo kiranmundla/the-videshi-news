@@ -1,0 +1,85 @@
+[
+  {
+    "id": "66a44d91-0232-48ad-b190-aa8a71c522d7",
+    "headline": "Robert Eggers Says His 'A Christmas Carol' With Willem Dafoe Was Shelved After a",
+    "slug": "robert-eggers-willem-dafoe-christmas-carol-shelved-ebenezer",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Separate Eggers\u2019 confirmed remarks from the article\u2019s explanation of why the project stopped: he said another duo beat them to it, while Deadline and TheWrap identify the rival as Ti West and Johnny Depp\u2019s Ebenezer. Attribute the causal link clearly rather than presenting it as independently established fact.",
+        "Fix the chronology around the rival film. The story says Ebenezer was announced in October 2025 and premiered in November 2026; verify both dates and clarify whether Eggers specifically meant the rival\u2019s announcement or its theatrical release when he said they were beaten to it.",
+        "Remove the repeated summary paragraphs and the two image-caption fragments about unrelated Dafoe appearances; they interrupt the story and could mislead readers about what the images show. Also replace the raw \u201c&amp;\u201d and \u201c&#x27;\u201d entities in the source line with readable punctuation.",
+        "Add a direct link to the Christmas Day Stavvy\u2019s World episode, ideally at the quoted remarks, so readers can hear Eggers\u2019 wording and distinguish it from the rival-project identification supplied by other outlets."
+      ],
+      "embed_opportunities": [
+        "Embed the specific Stavvy\u2019s World episode published December 25, with a timestamp or clip of Eggers discussing the planned adaptation."
+      ]
+    }
+  },
+  {
+    "id": "5eabe1b1-93d5-40e7-a3d0-02551ade7b17",
+    "headline": "Critics Split on HBO's 'Harry Potter': A Reboot Worth Embracing, or an Empty Ret",
+    "slug": "hbo-harry-potter-series-first-reviews-critics-divided",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'The first two episodes, released on Christmas Day, adapt the opening of Harry Po\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the apparent publishing or image-caption corruption after the Times review: \u201cWarner Bros Harry Potter Studio, London\u201d is followed by a broken, repeated sentence fragment (\u201cThe first two episodes\u2026 the first of J.K.\u201d).",
+        "Trim the duplicated setup: the opening paragraph and the next paragraph both explain the split verdict and the book-by-book format. Keep the key facts once, then move directly into the critics\u2019 arguments.",
+        "Attribute review claims precisely. The article says Variety\u2019s Tinubu is \u201cat the centre of the magazine\u2019s roundup\u201d and the Guardian\u2019s Hogan is \u201cas quoted in the roundup\u201d; link or cite each original review and verify the quoted wording and scores against those reviews.",
+        "Clarify the viewing details for readers: state whether HBO Max availability and the weekly Sunday schedule apply in the United States, and avoid implying worldwide availability if release timing varies by market."
+      ],
+      "embed_opportunities": [
+        "Consider embedding HBO\u2019s official post announcing the two-episode premiere or the season\u2019s episode schedule, to substantiate the release and weekly-airing details."
+      ]
+    }
+  },
+  {
+    "id": "e872256f-1285-45d0-9058-08d13cca32d4",
+    "headline": "Japan's SMFG Plans to Raise Yes Bank Stake to a Majority 51%, Reuters Reports",
+    "slug": "smfg-smbc-plan-majority-51-percent-yes-bank-stake",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the later \u201cJapan's Sumitomo\u2026\u201d paragraph restate the same reported 51% plan. Use the space to clarify what is confirmed versus sourced to Reuters or Nikkei.",
+        "Verify or remove the comparison saying Fairfax has a $5 billion deal to acquire IDBI Bank. As written, this appears potentially inaccurate; identify the specific transaction and source, or omit the comparison.",
+        "Check the December 30 board-meeting filing and state its disclosed purpose. The article calls it the first formal step attached to the reported plan, which could imply a connection the filing does not establish.",
+        "Make the timeline more precise: replace \u201cJanuary this year\u201d with the year and give the date of the RBI approval for SMBC\u2019s 24.99% stake, so readers can distinguish completed approvals from approvals still needed for the proposed increase."
+      ],
+      "embed_opportunities": [
+        "Embed or link Yes Bank\u2019s December 27 stock-exchange filing announcing the December 30 board meeting, with a clear note about whether it mentions the reported SMFG transaction."
+      ]
+    }
+  },
+  {
+    "id": "510abbe9-c563-4c2f-bcf5-f2c653057c05",
+    "headline": "Joe Root Becomes First Batter to Reach 7,000 World Test Championship Runs",
+    "slug": "joe-root-first-batter-7000-world-test-championship-runs",
+    "category": "sports",
+    "structural_issues": [
+      "Inline caption names venue 'SuperSport Park' not supported by the image file name (1_37_Root_out.jpg\u2026) \u2014 verify the venue or reword",
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Root became the first batter to reach 7,000 runs in the World Test Championship,\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Verify the milestone figures against the ICC\u2019s official WTC stats or match scorecard and attribute them directly. The article relies on secondary reports for the record and does not make clear where the innings, match and career totals were checked.",
+        "Add the score and match situation as of publication, including the live score or the end-of-day position. \u201cThe Centurion Test continues with England holding a narrow first-innings lead\u201d is too vague for breaking coverage, especially when the article gives England\u2019s final first-innings total as 267.",
+        "Remove the duplicated milestone passages and the unrelated line \u201cIf the spinner bowls, can lunch be far away?\u201d Also remove or verify the repeated caption-like text after the Atkinson paragraph; it interrupts the story and appears to repeat earlier copy."
+      ],
+      "embed_opportunities": [
+        "Embed the ICC\u2019s official post or WTC statistics page confirming Root\u2019s 7,000-run milestone, alongside the current official match scorecard."
+      ]
+    }
+  }
+]

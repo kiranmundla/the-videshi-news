@@ -1,0 +1,51 @@
+[
+  {
+    "id": "61dc546b-7f26-4dc0-8922-fe92f510b4f1",
+    "headline": "Air India's 2026 Wrapped: 11 Million Cups of Chai Beat 8 Million Coffees",
+    "slug": "air-india-2026-wrapped-chai-coffee-delhi-london",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "a22a0d25-6f81-4b3f-be57-5169036e4ad1",
+    "headline": "Pilgrimage Trips and Solo Women Travellers Reshaped India's Travel in 2026: ixig",
+    "slug": "ixigo-great-indian-travel-index-2026-pilgrimage-hotels-ai",
+    "category": "travel",
+    "structural_issues": [
+      "Caption names venue 'The Venkateswara Temple' not supported by the image file name (Maha_Dwaram_of_Venkateswara_temples%2C_Tirupati.jpg\u2026) \u2014 verify the venue or reword",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Internationally, Bangkok led growth in flight bookings on ixigo at 35%, followed\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "c38d6f5b-8c74-46aa-a159-0ee305a92356",
+    "headline": "Infosys May Give 4-6% Average Hikes, Arrears With January Salary: Report",
+    "slug": "infosys-salary-hike-4-6-percent-january-2027-arrears-report",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Infosys is reported to be preparing average salary hikes of 4-6% for three job l\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "094e6a88-e8c8-416b-98f8-020cca468e51",
+    "headline": "Salman Khan's SVC63 Is Now 'Monster', Confirmed for May 27, 2027",
+    "slug": "salman-khan-monster-title-glimpse-may-27-2027-release",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": null
+  },
+  {
+    "id": "22edbc04-3582-474d-9e5e-55392f60a18f",
+    "headline": "Baawri \u2013 Taapsee Pannu Trailer Out",
+    "slug": "baawri-taapsee-pannu-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": null
+  }
+]

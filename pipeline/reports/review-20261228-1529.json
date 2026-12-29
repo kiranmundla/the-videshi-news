@@ -1,0 +1,85 @@
+[
+  {
+    "id": "f3adb13f-6dee-4a1b-8cde-6e3fa4dc3c7b",
+    "headline": "US Strikes Havana Military Sites; Airlines Barred From Cuban Airspace",
+    "slug": "us-strikes-havana-cuba-faa-airspace-ban-flights",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Revise the headline: \u201cAirlines Barred From Cuban Airspace\u201d overstates the FAA notice, which the article says applied to US airlines and pilots; distinguish that restriction from EASA\u2019s advice to airlines.",
+        "The opening repeats the account of the strikes and Cuba\u2019s response later in the story. Consolidate those passages, then clearly separate what the US says it hit from what Cuba confirms and what reporters independently observed.",
+        "For a breaking report of this magnitude, make the sourcing for the central claims more precise: identify which details come from Trump, Hegseth, Cuban state media, Reuters or AP, and state plainly what remains unverified\u2014including the alleged weapons programme and the reported damage.",
+        "Add the article\u2019s publication or update time and verify the live status of the FAA notice and named flight cancellations. The notice is said to expire at 1900 GMT Monday, so readers need to know whether it has been extended and which disruptions are confirmed at the time of publication."
+      ],
+      "embed_opportunities": [
+        "Embed the FAA\u2019s official notice or flight-restriction update, with its stated geographic scope and expiry time."
+      ]
+    }
+  },
+  {
+    "id": "0e588cb0-c4f2-45c1-8a57-ea23c884a08c",
+    "headline": "Salman Khan Greets Fans From Behind Bulletproof Glass on His 61st Birthday",
+    "slug": "salman-khan-greets-fans-galaxy-apartments-61st-birthday",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The actor greeted hundreds of fans gathered outside his residence on December 27\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph repeats the balcony appearance, Mumbai stay and film announcement covered again in the body.",
+        "Clarify the timeline of the two balcony appearances. The article says the first greeting came shortly after midnight, then describes a \u201clater\u201d appearance; give the time or otherwise distinguish the events and identify which one Salman\u2019s Instagram video shows.",
+        "Attribute the security claims more precisely. State who reported the glass was installed after the April 2024 firing and who linked it to threats; avoid presenting those explanations as established fact without a direct source.",
+        "Verify and clearly source the claim that Maatrubhumi opened earlier this month, and add its release date or remove the detail if it is not relevant to this birthday report."
+      ],
+      "embed_opportunities": [
+        "Embed Salman Khan\u2019s Instagram video of the birthday balcony appearance, the primary source for the article\u2019s central event.",
+        "Embed the film-makers\u2019 official Monster first-glimpse video, with its title and runtime checked against the article."
+      ]
+    }
+  },
+  {
+    "id": "1db29bdb-0236-4894-a3ce-5121f195a6b3",
+    "headline": "Koffee With Karan Semi-Finale: Six Friends Judge the Season's Best Moments",
+    "slug": "koffee-with-karan-season-9-semi-finale-promo-six-guests",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Confirm the December 30, 2026, 7 p.m. schedule and the exact platform name against JioHotstar or the show's official announcement; attribute the details directly and specify the time zone.",
+        "Clarify the Best Koffee Debut category: the article says Shanaya Kapoor appeared on the show in Season 7 and again this season, so explain why her appearance is being considered a debut\u2014or correct the description.",
+        "Attribute the claim that this is the show's final season to a named source or official statement. The current phrase \u201cwhat its makers describe\u201d does not identify who said it.",
+        "Tighten the repeated opening: the first two paragraphs both explain the jury and Koffee Awards, while the unconfirmed finale-guest reports add little to this episode announcement."
+      ],
+      "embed_opportunities": [
+        "Embed Karan Johar\u2019s official Instagram promo Reel, already linked in the article, so readers can watch the panel and hear the category reveals directly."
+      ]
+    }
+  },
+  {
+    "id": "822ec754-8a8f-4aee-8236-3b37b70c641c",
+    "headline": "India's Industrial Output Growth Slows Sharply to 2.8% in November",
+    "slug": "india-industrial-output-growth-2-8-percent-november-2026",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both report November\u2019s 2.8% growth and October\u2019s 14.2% figure. Use one concise lead, then move directly to the sector breakdown.",
+        "Verify the line saying water supply, sewerage and waste management grew 5.1% as part of the IIP data. The article otherwise describes IIP through manufacturing, mining and electricity; identify the exact index or source for this figure, or remove it if it is not an IIP component.",
+        "Make the source trail more precise for key claims: link the NSO/PIB release and attribute the 13-month-low description, 4.5% forecast and two-month average directly to the named ICRA economist and the cited report.",
+        "Tighten the headline\u2019s framing: the body argues that festive-calendar effects and the October\u2013November average temper the headline slowdown. Consider a headline that preserves the sharp drop while signaling that context, without overstating a trend."
+      ],
+      "embed_opportunities": [
+        "If the Press Information Bureau or NSO published a social post announcing the November IIP release, embed that post and link the underlying release."
+      ]
+    }
+  }
+]

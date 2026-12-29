@@ -48,7 +48,8 @@
     "calendula, lodhi gardens, delhi.jpg",
     "delhi, india, diwan-i-khas.jpg",
     "delhi, india, interiors of red fort, mughal architecture.jpg",
-    "delhi, india, interiors of red fort.jpg"
+    "delhi, india, interiors of red fort.jpg",
+    "pti10-22-2026-000110b-0 1792911334689 g21c 1792911355869 y0if 98bab095-957e-4e48-aa59-871cd4b5e0a0 z2fg.jpg"
    ],
    "notes": "primary topic by sitelinks (221 vs 3) | 2026-11-15: armor-exhibit file blocklisted — it is a depicts-pool file for Q987 but depicts a museum exhibit, not the city; placed as an inline in a U19 cricket article (Kiran flag)."
   },
@@ -177,7 +178,9 @@
     "maxresdefault.jpg",
     "boeing 777-337er - air india (vt-alk).jpg",
     "air-india-mumbai.webp",
-    "pexels-photo-7414934.jpeg"
+    "pexels-photo-7414934.jpeg",
+    "air india-outage us flights 1794623183893 ih2o 1794623184004 ga59 3fcbee74-d4ab-4f67-ac15-d17e35485c94 b9im.jpg",
+    "air india jet.jpg"
    ],
    "notes": ""
   },
@@ -236,7 +239,9 @@
    "p18_quality": 4500,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "mohammed-shami-bowls-during-the-duleep-trophy-fina 1791731466098 7fqc.jpg"
+   ],
    "notes": ""
   },
   {
@@ -341,7 +346,9 @@
    "p18_quality": 1614,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "katie zacharia 1792172905118 fsfp 1792172905252 8k6g 5283296a-ef14-4299-afcc-61e64806a444 vz1t.jpg"
+   ],
    "notes": "primary topic by sitelinks (143 vs 0)"
   },
   {
@@ -2067,7 +2074,9 @@
    "p18_quality": null,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "jordan-church--21 1792838651903 ymi5 1792838667073 slax 09f45b3e-b11d-40c2-b337-8bae4450a0ec rzvw.jpg"
+   ],
    "notes": ""
   },
   {
@@ -2159,7 +2168,9 @@
      "why": "The only Wikidata item with this name is the 2014 film. The Mysuru Dasara procession our articles cover has no Wikidata item — do not resolve to the film."
     }
    ],
-   "blocked_files": [],
+   "blocked_files": [
+    "mysuru dasara 1792578276682 jrz7 1792578276818 3b5z b9acb877-477c-4663-b66f-e1264aed4992 c4uc.png"
+   ],
    "notes": "Only Wikidata item is the 2014 film of the same name; the Mysuru Dasara procession our articles cover has no item."
   },
   {
@@ -3219,7 +3230,9 @@
    "p18_quality": 4640,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "elegant diwali home decoration ideas 1793361390673 kk3n 1793361400080 cptm 3744f980-4c84-432c-8b6a-7a5e358d1abc q1j7.jpg"
+   ],
    "notes": "Curated 2026-10-31 from corpus-replay-live.json curation list (#112/#15/#117): festival entry — makes Diwali eligible where it is a genuine headline subject. P18 4640px, CC BY-SA 4.0."
   },
   {
@@ -3605,7 +3618,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "ashutosh dixit 1793438873251 yvh9 1793438879294 h98c 6ab8b8f0-7c0e-43d5-bfe6-be577610296d nsbw.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Ashutosh Dixit Takes Charge as 29th IAF Chief Amid Modernisation Push Air Chief Marshal Ashutosh Dixit succeeded A.P. Singh on October 31 after serving as Vice Chief, taking over the Indian Air Force during a programme of new aircraft, air defence and indigenous manufacturing. Air Chief Marshal Ashutosh Dixit succeeded A.P. Singh on October 31 after serving as Vice Chief, taking over the Indian Ai",
@@ -3755,7 +3770,8 @@
     }
    ],
    "blocked_files": [
-    "Darasuram, Airavatesvara Temple, Mandapa at night 4, India.jpg"
+    "Darasuram, Airavatesvara Temple, Mandapa at night 4, India.jpg",
+    "jd vance usha vance 1792308690241 h2zi 1792308690447 acnb f5373e04-4f7e-4653-a00e-48e6f0ba86a7 idqp.jpg"
    ],
    "notes": "Verified against the live Wikidata API 2026-11-01 (P18 is a territory map SVG, not a photo — left null). The blocked Darasuram Airavatesvara Temple night photo was served as the picture FOR the region 'South India' on the Jailer 2 deck (2026-11-01) — one temple in the region is not the region. SHA1-exact identification from the card download cache."
   },
@@ -5929,7 +5945,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "ranbir 1793704115445 t35h 1793704115631 qj2w 5f4d04fc-018f-4dd6-ac16-d566f747e238 mgpk.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "'Kuch Toh Log Kahenge': Ranbir Kapoor Shrugs Off Ramayana Trolling Before Release   <div class=\"key-takeaways\"><ul>\n<li>Ranbir Kapoor has answered the online trolling around Ramayana by invoking the Kishore Kumar classic \"Kuch Toh Log Kahenge\" — people will always talk.</li>\n<li>Speaking with more than 18,000 students, he said what matters is the people who care about his work, his intentions and ",
@@ -5991,7 +6009,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "paneer wrap 1789966431822 0anx 1789966431945 gr2a 8eec1512-5c8b-4761-82f4-be7f2db05a26 s7ao.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Six Simple Ways to Add More Protein to Your Child's Diet   <div class=\"key-takeaways\"><ul>\n<li>Protein builds muscle, supports brain development and keeps children's energy levels stable through the day, according to The Times of India — but getting enough into picky eaters is the hard part.</li>\n<li>Six breakfast-friendly fixes: eggs in any form, nut butters on toast or fruit, Greek yogurt bowls,",
@@ -7042,7 +7062,11 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "united states passport.svg",
+    "south korea visa 1789732381422 8dmt 1789732387220 fuxx 94414495-5fdc-421a-bc5b-639a3e879041 uufn.png",
+    "usa-trump-visa-india-gcc-10 1759363078472 1759363086973 1792715991255 cwbc 114a902d-1286-4c75-aeab-419f2f197520 tznh.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "India to Cut Visa Form Fields by Around 70% in Overhaul for Foreign Travellers   <div class=\"key-takeaways\"><ul>\n<li>India plans to cut the number of fields on its visa application forms by around 70%, across all 22 visa categories, a senior government official told The Hindu.</li>\n<li>The 'district' field will be dropped, and foreign tourists will be able to give a hotel or guest house address in",
@@ -8660,7 +8684,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "rajiv gandhi international airport 2024 logo.svg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Cosmoserve Raises $6 Million to Remove Space Debris, Opens Hyderabad Facility   <div class=\"key-takeaways\"><ul><li>Hyderabad spacetech startup Cosmoserve Space has raised $6 million in a seed round led by Japan's Rebright Partners, taking its total funding past $9 million since it was founded last year.</li><li>The company inaugurated Base 1, which it calls India's first private space debris remov",
@@ -9344,7 +9370,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "nasa astronaut scott kelly took this aurora image over canada on jan. 21, 2016 01.jpg"
+    "nasa astronaut scott kelly took this aurora image over canada on jan. 21, 2016 01.jpg",
+    "flag of canada (pantone).svg.png"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
@@ -9863,7 +9890,9 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "ripon building aerial view.jpg"
+    "ripon building aerial view.jpg",
+    "icon of the seas puerto rico 2025 (cropped).jpg",
+    "private construction worker at lt 1790961640657 vwlc 1790961640931 tbnc 514ea808-4548-4f37-9c47-f2b5a9e5cf74 n5zy.png"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
@@ -11329,7 +11358,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "elegant diwali home decoration ideas 1793361390673 kk3n 1793361400080 cptm 3744f980-4c84-432c-8b6a-7a5e358d1abc q1j7.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Ready-To-Drink Cocktails Move Into India's Deepavali Party Season   <div class=\"key-takeaways\"><ul><li>India's ready-to-drink (RTD) alcohol market crossed $200 million in value in 2025, registering 11 percent year-on-year growth, according to IWSR data cited by Mint.</li><li>Diageo India says the RTD category is growing 12 percent in volume versus last year, and launched Smirnoff ICE in Goa, Benga",
@@ -12607,7 +12638,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "global entry participants.svg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Drone Show and Fireworks Cap Edison's Fifth Annual Diwali Festival of Lights   <div class=\"key-takeaways\"><ul><li>Edison's fifth annual Diwali Festival of Lights was scheduled for Saturday, November 7, from 2 to 9 p.m. at Papaianni Park, 100 Municipal Blvd, closing with a drone and fireworks show sponsored by Patel Brothers.</li><li>The programme, themed \"Celebrating Diwali in America 250,\" includ",
@@ -13391,7 +13424,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "jiniya 1794135077217 xjm2 1794135086530 aqy0 b60d75a0-0f2c-4af3-b99e-747e83120253 55kj.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "low",
    "resolved_context": "Mumbai's Jiniya Chatterjee Wins Rs 9.6 Lakh as Wakefit Sleep Champion   <div class=\"key-takeaways\"><ul>\n<li>Jiniya Chatterjee of Mumbai was crowned Sleep Champion of Wakefit's Sleep Internship Season 5, winning Rs 9.6 lakh and a sponsored vacation.</li>\n<li>The contest drew nearly two lakh applications; 10 interns were selected to sleep at home for 60 consecutive nights on a Wakefit mattress, trac",
@@ -17231,7 +17266,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "sonu nigam twitter 1747909082412 1794132181782 ydtc 6b684220-e549-456f-bf62-635f5a2318a5 v8au.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Sonu Nigam Buys Rs 44.30 Crore Apartment in Mumbai's Andheri West   <div class=\"key-takeaways\"><ul><li>Singer Sonu Nigam has bought a 3,055 sq ft carpet-area apartment in Andheri West, Mumbai, for Rs 44.30 crore, according to property registration documents accessed by Liases Foras and reported by Hindustan Times.</li><li>The apartment is on the upper floor of Vartamaan, formerly known as Mannat, ",
@@ -18329,7 +18366,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "maxresdefault.jpg"
+    "maxresdefault.jpg",
+    "anthropic-ipo--0 1794796966558 nouw 1794796976527 1796293477135 3wau 1796293477294 ocmj ac531317-7799-4ea7-a4d4-69ae84efb9de h2er.jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
@@ -20158,7 +20196,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "amul official logo.svg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Amul Raises Milk Prices by Up to Rs 4 a Litre, Second Hike in Six Months   <div class=\"key-takeaways\"><ul><li>Amul has raised fresh pouch milk prices by ₹2-4 per litre across India from November 12, its second increase in six months.</li><li>Amul Taaza toned milk (3% fat) rises ₹2 per litre, a 3.3% increase; Amul Gold full-cream milk (6% fat) rises ₹4 per litre, up 5.5%.</li><li>GCMMF blames a ste",
@@ -20707,7 +20747,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "flag of iran (official).svg.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Iran Claims Strike on U.S. Radar in Bahrain; No U.S. Confirmation Yet   <div class=\"key-takeaways\"><ul><li>Iran's Revolutionary Guards said on Friday they targeted a U.S. early-warning radar in Bahrain — a claim, not a confirmed strike.</li><li>The Guards said the move retaliated for what they described as an air attack on a telecommunications tower in Sirik county in southern Iran.</li><li>There ",
@@ -25812,7 +25854,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "priyagoldd 1792480828735 vphk 1792480836799 k6nr 09868adc-f3f1-4723-90b9-7d9f6d9b3be4 m2oz.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "India A Bowl Nepal Out for 26 in 306-Run Rising Stars Win in Doha   <div class=\"key-takeaways\"><ul>\n<li>India A beat Nepal by 306 runs in Doha on Friday: 332 for 9 against 26 all out in 11.3 overs, in the ACC Men's Asia Cup Rising Stars.</li>\n<li>Kumar Kushagra (117 off 102) and captain Tilak Varma (107 off 113) added 206 for the fourth wicket after India A had slipped to 42 for 3.</li>\n<li>Prince",
@@ -27172,7 +27216,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "neena 1795357908803 edzy 1795358066937 fxbn 37a71c55-ef87-432c-8b4c-6fe4ae874cee upjp.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Neena Gupta, Who Answered a 70-Year-Old Maths Problem, Named to TIME100 Next India   <div class=\"key-takeaways\"><ul>\n<li>Neena Gupta, a professor at the Indian Statistical Institute in Kolkata, has been named to the TIME100 Next India 2026 list in its Health and Science Innovators category.</li>\n<li>In 2014 she found a counterexample to a version of the Zariski Cancellation Problem, a question in ",
@@ -38220,7 +38266,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "essel-group-chairperson-subhash-chandra--file-phot 1797398793607 p0r9.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "ED Searches 17 Essel Group Premises in ₹1,322 Crore Loan Fraud Probe   <div class=\"key-takeaways\"><ul>\n<li>The Enforcement Directorate searched 17 premises linked to Essel Group promoter Subhash Chandra in Delhi and Mumbai on Wednesday, including his Delhi residence.</li>\n<li>The money-laundering case rests on an alleged ₹1,322 crore loss to LIC Housing Finance from two loans totalling ₹980 crore ",
@@ -42837,7 +42885,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "zepto logo.svg.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Google Brings Connected Apps to AI Mode and Gemini in India, Starting With Eight Apps GOOGLE BRINGS CONNECTED APPS TO AI MODE AND GEMINI IN INDIA, STARTING WITH EIGHT APPS Google is rolling out Connected Apps in India, starting in English on Android and iOS, across AI Mode in Search and the Gemini app, Google announced on December 22. Users can build a grocery cart inside the chat with live local ",
@@ -45845,7 +45895,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "festi 1789283098165 438d810b-3cd9-48c4-b41d-8f99ec1c5b0c 1789283196459 7b56efa4-71b0-488a-a27a-1d063964ed4d 8f2aed22-6477-484e-9934-e06f39e6afe7 aa10a395-fa0c-469b-a734-9ad9e87c048c.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Srinagar Flights Cancelled for Third Day as Snow Shuts Highway, Halts Vaishno Devi Yatra   <div class=\"key-takeaways\"><ul><li>All flights at Srinagar airport were cancelled on Sunday, December 27, 2026, for a third consecutive day, and the airport said several flights scheduled for Monday, December 28 had already been cancelled by airlines.</li><li>The Jammu-Srinagar National Highway (NH-44) staye",
@@ -46422,6 +46474,115 @@
    "resolved_confidence": "high",
    "resolved_context": "Infosys May Give 4-6% Average Hikes, Arrears With January Salary: Report",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Infosys May Give 4-6% Average Hikes, Arrears With January Salary: Report'; description: remuneration paid by an employer to an employee periodically, rather than based on actual time worked"
+  },
+  {
+   "name": "Nu Skin Enterprises",
+   "aliases": [
+    "Nu Skin",
+    "Nu Skin Enterprises"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1764040",
+   "p18_file": "NuskinBuildingProvo (cropped).jpg",
+   "p18_quality": 750,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Nu Skin India Partners with Akshaya Patra to Fund 700,000 School Meals",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Nu Skin India Partners with Akshaya Patra to Fund 700,000 School Meals'; description: American company that develops and distributes personal care products and nutritional supplements"
+  },
+  {
+   "name": "Katie Zacharia",
+   "aliases": [
+    "Katie Zacharia"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q141681561",
+   "p18_file": "Press Secretary Katie Zacharia holds first press briefing in the James S Brady Press Briefing Room, October 13, 2026 (P20261013AH-0626) (cropped).jpg",
+   "p18_quality": 825,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "White House Press Secretary Katie Zacharia Is Out After Five Days and One Briefing hollywoodreporter.com Katie Zacharia Main 2026.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'White House Press Secretary Katie Zacharia Is Out After Five Days and One Briefing hollywoodreporter.com Katie Zacharia Main 2026.jpg'; description: American political spokesperson (born 1984)"
+  },
+  {
+   "name": "Cordelia Cruises",
+   "aliases": [
+    "Cordelia Cruises"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q140248460",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Cordelia Cruises Is Sailing from Chennai to Singapore This Summer — and NRIs Should Take Note",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Cordelia Cruises Is Sailing from Chennai to Singapore This Summer — and NRIs Should Take Note'; description: Indian Cruise Line"
+  },
+  {
+   "name": "Harpal Singh",
+   "aliases": [
+    "Harpal Singh"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q26844400",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "How Chef Harpal Singh Sokhi Built Karigari Into a Culinary Movement curlytales.com Harpal Singh Sokhi.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'How Chef Harpal Singh Sokhi Built Karigari Into a Culinary Movement curlytales.com Harpal Singh Sokhi.jpg'; description: Indian field hockey player (1983-)"
+  },
+  {
+   "name": "Sanjeev Kapoor",
+   "aliases": [
+    "Sanjeev Kapoor"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7409654",
+   "p18_file": "Sanjeev Kapoor in 2016.jpg",
+   "p18_quality": 146,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Sanjeev Kapoor's Pineapple Sheera: A Step-by-Step Guide to the Festive Dessert",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Sanjeev Kapoor's Pineapple Sheera: A Step-by-Step Guide to the Festive Dessert\"; description: Indian chef and entrepreneur"
+  },
+  {
+   "name": "Megan Thee Stallion",
+   "aliases": [
+    "Megan Thee Stallion"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q59268408",
+   "p18_file": "Megan Thee Stallion Adweek 02.jpg",
+   "p18_quality": 572,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Megan Thee Stallion Names Priyanka Chopra Jonas Her Honorary Victoria's Secret Angel",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Megan Thee Stallion Names Priyanka Chopra Jonas Her Honorary Victoria's Secret Angel\"; description: American rapper, singer and songwriter"
   }
  ]
 }

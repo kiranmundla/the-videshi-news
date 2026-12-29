@@ -1,0 +1,80 @@
+[
+  {
+    "id": "caf3fd71-9b88-44e3-a901-c458fa3d4a19",
+    "headline": "Disney Becomes First Studio to Cross $6 Billion at 2026 Global Box Office",
+    "slug": "disney-first-studio-2026-cross-6-billion-global-box-office",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated milestone setup: the opening paragraph and the next paragraph restate the $6 billion claim, the six-year history and the lack of an exact total. Use the space to explain how the milestone was calculated.",
+        "Clarify the box-office timeline and figures. The article gives *Avengers: Doomsday* an opening of $977.55 million worldwide, says it passed $1 billion in six days, then reports $1.545 billion by December 27; specify the dates and whether each figure is an opening-period or cumulative total, and reconcile the apparent gap.",
+        "Attribute the ranking claims more precisely. Identify which report supports Disney being No. 1 in 10 of the last 11 years and Universal reaching $5 billion in late September, and state the comparison period or measurement basis where available.",
+        "Tighten the headline or add a clear date boundary in the opening: say the $6 billion figure is for 2026 through December 27, since the article gives no final year-end total and the year is not yet over. "
+      ],
+      "embed_opportunities": [
+        "If available, embed Deadline\u2019s December 27 post or report announcing Disney\u2019s $6 billion milestone; it would give readers a direct link to the breaking-news claim and its reported tally."
+      ]
+    }
+  },
+  {
+    "id": "3da4046b-f06b-4af3-83bc-8bffdb7ea4ad",
+    "headline": "'King' First Weekend: India Net Between \u20b9162 and \u20b9168 Crore in Four Days",
+    "slug": "king-first-weekend-box-office-india-net-162-168-crore",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the comparison behind \u201cthe year\u2019s biggest Hindi opener\u201d: name the year and say whether this means opening-day India net, four-day weekend net, or another measure.",
+        "Make the four-day range\u2019s basis explicit. It uses Sacnilk and Pinkvilla, while Bollywood Hungama is also cited elsewhere; briefly explain why its \u20b9162 crore figure is included in the India-net range and why the producer\u2019s higher three-day figure is not directly comparable.",
+        "Tighten the repeated opening summary: the opening paragraph and the next section both give the tracker totals and explain the discrepancy. Keep one concise summary, then move to the day-wise figures.",
+        "Add the dates alongside Thursday through Sunday, and give the date of Monday\u2019s first-weekday test. This makes the timeline easier to follow in a breaking-news update."
+      ],
+      "embed_opportunities": [
+        "Embed Red Chillies Entertainment\u2019s official post reporting the three-day worldwide gross of \u20b9271.05 crore, clearly labelled as the producer\u2019s figure and not a tracker estimate."
+      ]
+    }
+  },
+  {
+    "id": "48cff263-5d12-49a5-a3d6-cc4f83df077b",
+    "headline": "OCI Holders: Three Days Left to Update Passport Details Without the $25 Late Fee",
+    "slug": "oci-passport-update-fee-waiver-last-days-december-31-2026",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Correct the claim that every OCI holder must update passport details each time a new passport is issued. The age-based guidance generally requires updates for passports issued before age 20 and once after age 50\u2014not for every renewal at every age. Verify the current rule against the Ministry of Home Affairs\u2019 OCI guidance and explain how the waiver applies to people who are not otherwise required to update.",
+        "Make the waiver\u2019s scope easier to verify: link the November 5, 2026 Pretoria notice and identify the specific mission notices supporting the statement that missions worldwide use the same terms. The article currently moves from one notice to a worldwide claim without showing that broader evidence.",
+        "Clarify the deadline and application timing: say whether an application must be submitted by December 31 or merely received by then, since the article uses both formulations. This distinction matters to readers trying to qualify for the waiver."
+      ],
+      "embed_opportunities": [
+        "Embed the official High Commission of India in Pretoria notice announcing the waiver, or an official Ministry of Home Affairs OCI Services portal explainer showing the applicable passport-update rules and submission steps."
+      ]
+    }
+  },
+  {
+    "id": "910d7956-fdd1-43a6-b291-28a91f909f11",
+    "headline": "EB-5 Rule Text Published: $1.25 Million Minimum Takes Effect January 1, 2027",
+    "slug": "eb5-federal-register-notice-minimum-125-million-january-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Change \u201cRule Text Published\u201d in the headline: the article itself says DHS published a Federal Register notice, not a rule or regulation. A more precise headline would be \u201cDHS Publishes EB-5 Investment Increases: New Minimums Start Jan. 1, 2027.\u201d",
+        "Remove the repeated notice summary and the stray fragment \u201cfederal register - u.s.\u201d The duplicated material interrupts the story and makes it harder to distinguish the key update from background.",
+        "Link directly to the Federal Register notice and USCIS alert, and clarify that the filing-date cutoff means the petition must be properly filed by USCIS by Dec. 31, 2026\u2014not merely sent or accompanied by an investment. This makes the deadline actionable and lets readers verify the controlling text."
+      ],
+      "embed_opportunities": [
+        "If USCIS has posted a social update announcing the new EB-5 minimums, embed that official post; it would provide a timely, primary-source confirmation of the amounts and effective date."
+      ]
+    }
+  }
+]

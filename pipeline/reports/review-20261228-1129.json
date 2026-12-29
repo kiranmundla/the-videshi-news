@@ -1,0 +1,102 @@
+[
+  {
+    "id": "61dc546b-7f26-4dc0-8922-fe92f510b4f1",
+    "headline": "Air India's 2026 Wrapped: 11 Million Cups of Chai Beat 8 Million Coffees",
+    "slug": "air-india-2026-wrapped-chai-coffee-delhi-london",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Clean up the copy before publication: the sentence \u201cThe 11-million-cup figure sits on a deliberate product bet\u201d appears twice, an unexplained quotation mark precedes it, and the raw Instagram URL and \u201cPhoto of an Air India 777 at YVR\u201d caption interrupt the article.",
+        "Attribute the recap\u2019s figures directly and precisely. Link the airline\u2019s original post or newsroom material for the passenger, booking, destination and pet-travel claims; identify which details come from AviationJeta or the Hindustan Times report, rather than leaving readers to infer their sourcing.",
+        "Clarify what the 30.5 million figure counts\u2014Air India passengers, journeys or another measure\u2014and what period and network the recap covers. The article should also distinguish airline-reported figures from independently verified data.",
+        "Remove or substantiate the claim that the chai \u201cbet\u201d is \u201clanding with the passengers it was aimed at\u201d: the recap\u2019s consumption totals alone do not establish why passengers chose the drink or whether the product strategy succeeded. Add the article\u2019s publication date so readers can assess the year-end and April 2027 references."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "a22a0d25-6f81-4b3f-be57-5169036e4ad1",
+    "headline": "Pilgrimage Trips and Solo Women Travellers Reshaped India's Travel in 2026: ixig",
+    "slug": "ixigo-great-indian-travel-index-2026-pilgrimage-hotels-ai",
+    "category": "travel",
+    "structural_issues": [
+      "Caption names venue 'The Venkateswara Temple' not supported by the image file name (Maha_Dwaram_of_Venkateswara_temples%2C_Tirupati.jpg\u2026) \u2014 verify the venue or reword",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Internationally, Bangkok led growth in flight bookings on ixigo at 35%, followed\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the stray text \u201c\u0410\u0431\u0443-\u0414\u0430\u0431\u0438 (Abu Dhabi)\u201d and fix the spacing before the period in \u201cindex .\u201d These look like copy or encoding errors.",
+        "Clarify what each percentage measures and its comparison period. The article says bookings rose year-on-year, but does not establish whether the index compares the same January\u2013November periods or give booking counts; the figures are otherwise hard to assess.",
+        "Cut the repeated figures: international flight growth for Bangkok and Abu Dhabi appears twice, and the 116% hotel-growth figure is repeated. Use the space to explain the index\u2019s coverage and limits.",
+        "Attribute the TARA examples and the claim that festival dates are \u201cthe demand peaks that fill hotels first\u201d more precisely. The latter is presented as practical guidance, but the article gives no booking-timing data or festival dates to substantiate it."
+      ],
+      "embed_opportunities": [
+        "Embed ixigo\u2019s official announcement or a link to the Great Indian Travel Index 2026, so readers can check the underlying figures and methodology."
+      ]
+    }
+  },
+  {
+    "id": "c38d6f5b-8c74-46aa-a159-0ee305a92356",
+    "headline": "Infosys May Give 4-6% Average Hikes, Arrears With January Salary: Report",
+    "slug": "infosys-salary-hike-4-6-percent-january-2027-arrears-report",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Infosys is reported to be preparing average salary hikes of 4-6% for three job l\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs largely restate the same reported figures and caveat. Use one concise lede, then move directly to what is reported and what Infosys has confirmed.",
+        "Clarify the reported eligibility rule. \u201cEmployees below JL5\u201d is ambiguous alongside separate JL4, JL5 and JL6 hike figures; specify exactly which levels the one-year service requirement applies to, or say the report does not make that clear.",
+        "Explain the nine months of arrears with the reported effective date or pay period they cover. Without that, readers cannot tell what the January payment is meant to make up for; if the source report does not specify, state that explicitly.",
+        "Distinguish independent confirmation from repetition: Storyboard18 and BLR Today appear to be relaying Moneycontrol\u2019s reporting, not separately verifying it. Make that sourcing relationship explicit and keep the unnamed-source caveat prominent."
+      ],
+      "embed_opportunities": [
+        "If available, embed the official Infosys October 23 press-conference video or transcript excerpt in which CFO Jayesh Sanghrajka describes the October and January phases; it would let readers check the company-confirmed timeline against the separately reported percentages."
+      ]
+    }
+  },
+  {
+    "id": "094e6a88-e8c8-416b-98f8-020cca468e51",
+    "headline": "Salman Khan's SVC63 Is Now 'Monster', Confirmed for May 27, 2027",
+    "slug": "salman-khan-monster-title-glimpse-may-27-2027-release",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Attribute the May 27, 2027 date and five-language release plan directly to the production announcement or an official post; the article currently states both as confirmed but mainly cites entertainment outlets for other details.",
+        "Verify and source the claim that overseas cinemas will release the film on the same date. \u201cWorldwide theatrical release\u201d does not by itself establish that every overseas market has that date.",
+        "Tighten the opening: the title and release date are repeated almost immediately, and the phrase \u201cMonster ,\u201d has an extra space. Use the freed-up space to distinguish what the title glimpse confirms from details that remain unknown, such as Nayanthara\u2019s role and character."
+      ],
+      "embed_opportunities": [
+        "Embed the makers\u2019 official Monster Title Glimpse post or video, which is the primary announcement behind the title and release-date news."
+      ]
+    }
+  },
+  {
+    "id": "22edbc04-3582-474d-9e5e-55392f60a18f",
+    "headline": "Baawri \u2013 Taapsee Pannu Trailer Out",
+    "slug": "baawri-taapsee-pannu-trailer-out",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the production credits: the names and roles are currently run together, making it unclear who directed and who produced the series.",
+        "Add a brief, specific description of the trailer\u2019s premise or what it reveals, if confirmed by the official trailer or source.",
+        "Attribute the January 8 premiere date and platform directly to Prime Video India, and clarify whether the date applies to India only."
+      ],
+      "embed_opportunities": [
+        "Keep the official YouTube trailer embedded and verify that it plays correctly."
+      ]
+    }
+  }
+]
