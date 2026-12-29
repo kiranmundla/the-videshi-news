@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-29T10:16:31.124348+00:00",
+  "generated_at": "2026-12-29T10:48:27.719774+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Pool, not pitch",
+      "title": "Tairaki trailer pairs 12-year-old swimmer with fallen champion",
+      "brief": "Billed as India's first Hindi swimming sports drama, the Tairaki trailer follows former champion Shipra as she trains Dhula, a gifted 12-year-old from rural Rajasthan. Kunal Mehta's film opens in…",
+      "body_text": [
+        "Billed as India's first Hindi swimming sports drama, the Tairaki trailer follows former champion Shipra as she trains Dhula, a gifted 12-year-old from rural Rajasthan. Kunal Mehta's film opens in cinemas across India on January 15, 2027."
+      ],
+      "rows": [],
+      "url": "https://homebollywood.com/news/movies/tairaki-trailer-swimming-drama-january-15-2027",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/b1f4a792-2710-4a80-8b5f-4919deb80b4a-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/b1f4a792-2710-4a80-8b5f-4919deb80b4a-1.jpg",
+        "/data/briefs-media/b1f4a792-2710-4a80-8b5f-4919deb80b4a-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ],
+        [
+          1200,
+          630
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Return to roots",
@@ -292,31 +320,6 @@
           675
         ]
       ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Three days left",
-      "title": "FAST-DS foreign-asset disclosure closes December 31",
-      "brief": "Indians now living abroad can still use FAST-DS if they were resident in India in the year the income arose or the asset was acquired. Only the Form 1 declaration must be filed by December 31, 2026…",
-      "body_text": [
-        "Indians now living abroad can still use FAST-DS if they were resident in India in the year the income arose or the asset was acquired. Only the Form 1 declaration must be filed by December 31, 2026; payment can come later."
-      ],
-      "rows": [
-        [
-          "Already taxed, unreported (to ₹5 crore)",
-          "₹1 lakh flat fee"
-        ],
-        [
-          "Never taxed (to ₹1 crore)",
-          "60% of value"
-        ]
-      ],
-      "url": "https://taxnao.com/blog/fast-ds-2026-foreign-assets-disclosure-scheme-31-december",
-      "days_left": null,
-      "category": "markets-finance",
-      "image_url": null,
-      "image_urls": [],
-      "image_dims": []
     }
   ]
 }
