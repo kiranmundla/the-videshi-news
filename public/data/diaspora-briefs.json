@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-29T17:33:09.654645+00:00",
+  "generated_at": "2026-12-29T18:48:20.511445+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Year-end summit",
+      "title": "Mandhana consolidates No. 1 spot in ICC women's ODI batting rankings",
+      "brief": "Smriti Mandhana's 137 against South Africa stretched her lead at the top from 14 to 31 rating points in the year-end update. Shafali Verma's unbeaten 61 in Benoni lifted her past Laura Wolvaardt to…",
+      "body_text": [
+        "Smriti Mandhana's 137 against South Africa stretched her lead at the top from 14 to 31 rating points in the year-end update. Shafali Verma's unbeaten 61 in Benoni lifted her past Laura Wolvaardt to second in the T20I batting rankings, 23 points from regaining top spot."
+      ],
+      "rows": [],
+      "url": "https://icc-cricket.com/media-releases/mandhana-consolidates-no-1-position-in-icc-women-s-odi-batting-rankings",
+      "days_left": null,
+      "category": "sports",
+      "image_url": null,
+      "image_urls": [],
+      "image_dims": []
+    },
     {
       "kind": "feed",
       "kicker": "Sending home",
@@ -272,34 +288,6 @@
         [
           1536,
           1152
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "New England, rerouted",
-      "title": "Boston consulate takes over passport services for five states",
-      "brief": "From today, December 28, Indian passport applicants in Maine, Massachusetts, New Hampshire, Rhode Island and Vermont select USA Boston on the passport portal. The printed application then goes by…",
-      "body_text": [
-        "From today, December 28, Indian passport applicants in Maine, Massachusetts, New Hampshire, Rhode Island and Vermont select USA Boston on the passport portal. The printed application then goes by courier or mail to VFS Boston at 90 Canal St, Boston, MA 02114."
-      ],
-      "rows": [],
-      "url": "https://www.instagram.com/p/DhYPMxEFlMy/",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": "/data/briefs-media/5e782026-15e8-4770-b871-72f384704da8-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/5e782026-15e8-4770-b871-72f384704da8-1.jpg",
-        "/data/briefs-media/5e782026-15e8-4770-b871-72f384704da8-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1199,
-          1312
-        ],
-        [
-          1199,
-          1312
         ]
       ]
     }
