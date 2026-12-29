@@ -14,7 +14,9 @@
    "p18_quality": 5515,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "map high-speed line mumbai–ahmedabad.png"
+   ],
    "notes": ""
   },
   {
@@ -29,7 +31,10 @@
    "p18_quality": 1536,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "china-apec-37 1795054733127 ughq 1795054746279 jq3n ae874104-2c90-42f4-9e93-d83c6ac339e1 nepa.jpg",
+    "usa-trump--169 1791680886042 rk1n 1791680892337 xisf 46c9ee83-0b6e-4492-b3b2-5d53b690c7cf fcvz.jpg"
+   ],
    "notes": "primary topic by sitelinks (334 vs 6)"
   },
   {
@@ -49,7 +54,8 @@
     "delhi, india, diwan-i-khas.jpg",
     "delhi, india, interiors of red fort, mughal architecture.jpg",
     "delhi, india, interiors of red fort.jpg",
-    "pti10-22-2026-000110b-0 1792911334689 g21c 1792911355869 y0if 98bab095-957e-4e48-aa59-871cd4b5e0a0 z2fg.jpg"
+    "pti10-22-2026-000110b-0 1792911334689 g21c 1792911355869 y0if 98bab095-957e-4e48-aa59-871cd4b5e0a0 z2fg.jpg",
+    "luce 1792259287780 dgoj 1792259339756 hkix e8bed1a1-2173-4732-b8e9-aea6e4db8563 tyrg.jpg"
    ],
    "notes": "primary topic by sitelinks (221 vs 3) | 2026-11-15: armor-exhibit file blocklisted — it is a depicts-pool file for Q987 but depicts a museum exhibit, not the city; placed as an inline in a U19 cricket article (Kiran flag)."
   },
@@ -103,7 +109,9 @@
    "p18_quality": 3024,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "global entry participants.svg"
+   ],
    "notes": ""
   },
   {
@@ -728,7 +736,8 @@
     "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 109.jpg",
     "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 148.jpg",
     "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 154.jpg",
-    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 200.jpg"
+    "antony blinken farewell at the u.s. state department in washington, d.c. on january 17 2025 - 200.jpg",
+    "us visa 1791024074026 fyf7 1791024083958 h044 39841dda-7a3d-4d3c-a104-fea17cfb8063 8o77.jpg"
    ],
    "notes": ""
   },
@@ -1603,7 +1612,9 @@
    "p18_quality": 245,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "sai pallavi 1794062813452 p4qt 1794062813664 rtav dd315448-7699-4237-ad9c-a2d373bf44a8 2s5d.jpg"
+   ],
    "notes": ""
   },
   {
@@ -1681,7 +1692,9 @@
    "p18_quality": 4288,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "vaishnavi sharma 1794061018077 rcfi 1794061018242 xndf c8dfbfd1-b6ff-4376-9783-b198d37001e3 fuhp.jpg"
+   ],
    "notes": "primary topic by sitelinks (147 vs 0)"
   },
   {
@@ -2935,7 +2948,9 @@
      "why": "The scholar's portrait (Comic NY symposium, Columbia) was captioned as Blackstone president/COO Jonathan Gray in a Blackstone article (corpus #88)."
     }
    ],
-   "blocked_files": [],
+   "blocked_files": [
+    "blackstone 1791951115440 01bh 1791951123210 xrem 270376f8-55fc-4ef6-9d0a-e70243a5656a 6et8.jpg"
+   ],
    "notes": "Blackstone president & COO (Jonathan D. Gray)."
   },
   {
@@ -3231,7 +3246,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "elegant diwali home decoration ideas 1793361390673 kk3n 1793361400080 cptm 3744f980-4c84-432c-8b6a-7a5e358d1abc q1j7.jpg"
+    "elegant diwali home decoration ideas 1793361390673 kk3n 1793361400080 cptm 3744f980-4c84-432c-8b6a-7a5e358d1abc q1j7.jpg",
+    "modi 1794121492810 nzlt 1794121492931 gdya 73d4f1c8-07db-4ab5-b5e4-243e91638453 benm.jpg"
    ],
    "notes": "Curated 2026-10-31 from corpus-replay-live.json curation list (#112/#15/#117): festival entry — makes Diwali eligible where it is a genuine headline subject. P18 4640px, CC BY-SA 4.0."
   },
@@ -3248,7 +3264,9 @@
    "confusables": [],
    "blocked_files": [
     "delhi, india, interiors of red fort.jpg",
-    "26 01 2020 cerimônia de apresentação de altos dignitários (49443924038).jpg"
+    "26 01 2020 cerimônia de apresentação de altos dignitários (49443924038).jpg",
+    "mann 1792650580426 vnay 1792650580548 qjrz 69cc4eec-da2d-4e1b-9097-d47315d48e21 kxkd.jpg",
+    "raihan 1792661534094 wu6i 1792661538161 xacj 3ec064dd-7582-472f-847f-9634fee8bbd9 9cmc.jpg"
    ],
    "notes": "Curated 2026-10-31 from corpus-replay-live.json curation list: single-token place eligibility generally (#23 was served via its person subject regardless). P18 is the Red Fort (5387px); its license is the Free Art License — recorded as a curation fact; it sits outside the CC0/PD/BY/BY-SA set the depicts route filters by."
   },
@@ -3659,7 +3677,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "kempegowda international airport bengaluru logo.svg.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Bengaluru-Mumbai Vande Bharat Sleeper Bookings Open, Fares Start at Rs 2,810 The first regular train leaves Bengaluru at 7:45 p.m. on November 3 and Mumbai on November 2, with confirmed berths only and full-route fares from Rs 2,810 to Rs 4,450. The first regular train leaves Bengaluru at 7:45 p.m. on November 3 and Mumbai on November 2, with confirmed berths only and full-route fares from Rs 2,81",
@@ -3747,7 +3767,8 @@
     }
    ],
    "blocked_files": [
-    "Dudda RS town, Hassan.jpg"
+    "Dudda RS town, Hassan.jpg",
+    "fssai logo.png"
    ],
    "notes": "Verified against the live Wikidata API 2026-11-01 (P18 is a location map SVG, not a photo — left null). The blocked Dudda RS town photo was served for the fragment card entity 'Karnataka Rs' on the Jailer 2 deck (2026-11-01): 'RS' token collision (Dudda RS is a place in Hassan district). SHA1-exact identification from the card download cache."
   },
@@ -5023,7 +5044,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "student 1792995769477 nbeu 1792995773758 tqhh 7f8b69b2-d038-410b-9297-be045f5358c4 1mjq.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Indian Americans on the Ballot: Nine Races to Watch on Election Day   <div class=\"key-takeaways\"><ul><li>At least 57 Indian American candidates are on the November 3 ballot — 1 for the Senate, 11 for the House, 3 statewide, 36 for state legislatures and 6 for local posts (IANS).</li><li>Four House incumbents — Ro Khanna, Pramila Jayapal, Ami Bera and Suhas Subramanyam — are rated Solid D by the Co",
@@ -6416,7 +6439,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "kempegowda international airport bengaluru logo.svg.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Diwali in Dubai 2026: Where to Book, From Dhs99 Feasts to Dhs1,260 Tastings   <div class=\"key-takeaways\"><ul><li>Diwali falls on Sunday, November 8, 2026 in Dubai, and Indian restaurants across the city are running festive menus from Dhs99 to Dhs1,260 per person.</li><li>The best-value verified option is Ziya at Anantara Downtown, with its Swad Mahal vegetarian menu at Dhs99 per person from Novemb",
@@ -7658,7 +7683,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "map high-speed line mumbai–ahmedabad.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Tandoori Flames Opens in Champaign With Gujarati, Bombay Chaat and Tandoor Menus   <div class=\"key-takeaways\"><ul><li>Tandoori Flames opened on Wednesday, November 4, 2026, at 1005 S Neil Street in Champaign, in the former El Toro space, starting with a limited menu and a brand-new staff, according to Smile Politely.</li><li>The family-owned restaurant is open for lunch and dinner seven days a wee",
@@ -9024,7 +9051,8 @@
    "confusables": [],
    "blocked_files": [
     "queens montage 2012 1.png",
-    "brookfield place new york august 2017 003.jpg"
+    "brookfield place new york august 2017 003.jpg",
+    "2014 us open (tennis) - tournament - francesca schiavone (15112740062).jpg"
    ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
@@ -10171,7 +10199,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "elephanta caves trimurti.jpg"
+    "elephanta caves trimurti.jpg",
+    "drought crisis a leader reflects 1793097565187 iwcb 1793097573788 crvr aae8603b-9902-42a2-8b87-b52ae6faafaa jlp6.png"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
@@ -11359,7 +11388,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "elegant diwali home decoration ideas 1793361390673 kk3n 1793361400080 cptm 3744f980-4c84-432c-8b6a-7a5e358d1abc q1j7.jpg"
+    "elegant diwali home decoration ideas 1793361390673 kk3n 1793361400080 cptm 3744f980-4c84-432c-8b6a-7a5e358d1abc q1j7.jpg",
+    "modi 1794121492810 nzlt 1794121492931 gdya 73d4f1c8-07db-4ab5-b5e4-243e91638453 benm.jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
@@ -14729,7 +14759,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "pahalgam valley.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Game Swingers Baramulla Win Arni Maal as Kashmir Girls Take the Cricket Field   <div class=\"key-takeaways\"><ul>\n<li>Eight girls' teams from six districts of Kashmir competed in Arni Maal, a four-day knockout cricket tournament at the Pattan Higher Secondary School ground in Baramulla district.</li>\n<li>Game Swingers Baramulla won the title, beating Kashmir Knights Women's Cricket Club of Bandipora",
@@ -20073,7 +20105,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "cancer drugs 1794505775898 s8hy 1794505776195 e2rs 34698776-b4b1-4e53-b0c2-9ac59486b3ef ss6o.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "NPPA Orders Strict Checks So Cancer Drug Price Cuts Reach Patients   <div class=\"key-takeaways\"><ul><li>The National Pharmaceutical Pricing Authority (NPPA) has ordered strict checks to enforce the price cuts on 137 anti-cancer drugs, Mint reported, as the revised prices that took effect on November 9 are tested at pharmacy counters.</li><li>The cuts come from a 30% cap on trade margins: 76 compan",
@@ -22134,7 +22168,10 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "perm 1791493987880 jaic 1791493996798 xwv9 93426c8c-e7dc-4c83-bae5-d2b6277752ae yybc.jpg",
+    "usa-trump-visa-india-gcc-3 1760670557426 1760670568326 1787732209097 8031f16c-bbf6-484c-b213-aa41fe2add91.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Labor Watchdog Warns More H-1B and PERM Suspensions Are Coming   <div class=\"key-takeaways\"><ul><li>The Labor Department's inspector general, Anthony D'Esposito, warned on Friday, November 14 that more colleges and companies will be suspended from the H-1B visa and PERM labour certification programmes.</li><li>He named no institutions and gave no timetable. The warning extends a fraud investigatio",
@@ -24130,7 +24167,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "protest 1792031148749 oo0z 1792031155131 zzxq de18ccae-b7fa-43ae-be40-ca23abf0dd00 fkqg.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "13 Lawmakers Seek Federal Probe Into Seattle Diwali Event Disruption 13 LAWMAKERS SEEK FEDERAL PROBE INTO SEATTLE DIWALI EVENT DISRUPTION Thirteen US lawmakers, including all six Indian American House members, have asked the Justice Department to investigate whether the November 7 disruption of a Diwali festival in Seattle violated federal civil rights laws. The Justice Department has not publicly",
@@ -29432,7 +29471,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "pti10-20-2026-000244b-0 1792513235081 oe0n 1792513248727 yj3d 45f27068-4a3a-431f-ad65-7ce3f28bd0b0 a8us.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Kejriwal, Daughter Threatened in Call Demanding Rs 7 Crore in Bishnoi Gang's Name   Threat conveyed through AAP MLA Jarnail Singh, not directly to Kejriwal. \n  \n Former Delhi Chief Minister Arvind Kejriwal and his daughter Harshita have received a death threat from a caller who claimed to be a member of the Lawrence Bishnoi gang and demanded Rs 7 crore, according to the complaint reported by ANI. ",
@@ -30895,7 +30936,10 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "iran-crisis-saudi 1792343649523 quxx 1792343649622 2ggy 86534643-9038-4559-a6b7-bd5277020bfd bijh.jpg",
+    "iran-crisis-saud 1791996221801 zphl 1791996221997 0oo8 671d1c25-0573-42f7-851a-36bdc8f8d31c tcdr.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "IndiGo Resumes Select Jeddah, Madinah Flights; Akasa Extends Saudi Suspension to January   <div class=\"key-takeaways\"><ul>\n<li>IndiGo resumed select flights to and from Jeddah and Madinah on Friday, November 27, after a careful assessment of the situation, the airline said in a travel advisory.</li>\n<li>IndiGo flights to and from Riyadh and Dammam remain cancelled until December 7, 2026, inclusive",
@@ -31753,7 +31797,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "flag of australia (converted).svg.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Australia Adds A$1,500 Onshore Charge, Graduate Visa Now Costs A$7,250   <div class=\"key-takeaways\"><ul>\n<li>Australia has added an A$1,500 onshore application charge for visa applications lodged in Australia on or after 28 November 2026, under regulations registered on 27 November.</li>\n<li>The charge is per person, not per application: a first Temporary Graduate (subclass 485) visa now costs the",
@@ -32710,7 +32756,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "idbi-bank-stake-salefairfax-fin-0 1787303622426 1 1792076024398 ehfm 1792076024613 ive8 13a6d30e-9d47-4aa4-aea0-0e17900062d1 cy5c.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "India Approves Rs 2,814-Crore Scheme for Lithium, Nickel Processing Plants   India approves Rs 2,814 crore for lithium and nickel processing plants.    The Union Cabinet  approved Rs 2,814 crore  over five years, FY 2026-27 to 2030-31, as a 30% capital subsidy for four critical mineral processing plants.  Two lithium plants of at least 30 kt each are capped at Rs 500 crore per beneficiary; two nic",
@@ -37537,7 +37585,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "156375773.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Mann Says Delhi Airport Hold-Up Was Revenge, Links Customs Chief to CEC   Bhagwant Mann claims airport hold-up was political revenge.    Punjab Chief Minister Bhagwant Mann told the state Assembly on Friday that his hold-up at Delhi's IGI Airport was political revenge, alleging Delhi Customs chief Manish Kumar is the brother of Chief Election Commissioner Gyanesh Kumar.  Mann said officials made h",
@@ -42364,7 +42414,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "appletv connectors.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "CERT-In Flags High-Severity Flaws Across iPhone, Mac and Other Apple Devices   <div class=\"key-takeaways\"><ul>\n<li>CERT-In, India's cybersecurity agency, issued a high-severity advisory on December 21 (CIAD-2026-0067) covering multiple vulnerabilities across iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro, plus Safari and Xcode.</li>\n<li>A remote attacker could exploit the flaws — via a cr",
@@ -43495,7 +43547,8 @@
    "confusables": [],
    "blocked_files": [
     "adoration of the shepherds, murillo (prado museum).jpg",
-    "nativitychristmaslights2.jpg"
+    "nativitychristmaslights2.jpg",
+    "020211219 122659 christmas market in sanok.jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
@@ -43576,7 +43629,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "hawaiian airlines logo 2017.svg.png"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Air India Puts New Boeing 787-9s on All Mumbai–New York Flights From January 9",
@@ -43595,7 +43650,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "israel-gulf-flight-pilot-0 1790861081826 o6mf 1790861097907 eg7k d75b52fc-5f2a-4e02-9f13-634e790e0d41 efjr.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Air India Puts New Boeing 787-9s on All Mumbai–New York Flights From January 9",
@@ -46583,6 +46640,488 @@
    "resolved_confidence": "high",
    "resolved_context": "Megan Thee Stallion Names Priyanka Chopra Jonas Her Honorary Victoria's Secret Angel",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Megan Thee Stallion Names Priyanka Chopra Jonas Her Honorary Victoria's Secret Angel\"; description: American rapper, singer and songwriter"
+  },
+  {
+   "name": "Ferrari Luce",
+   "aliases": [
+    "Ferrari Luce",
+    "Ferrari Elettrica",
+    "F222"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q136672133",
+   "p18_file": "2027 Ferrari Luce, front left.jpg",
+   "p18_quality": 1800,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ferrari Luce, First Electric Ferrari, Makes India Debut in New Delhi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ferrari Luce, First Electric Ferrari, Makes India Debut in New Delhi'; description: battery electric executive car"
+  },
+  {
+   "name": "Hawaiian Airlines",
+   "aliases": [
+    "Hawaiian Airlines",
+    "Hawaiian Air"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q642610",
+   "p18_file": "Hawaiian B763ER N584HA 2009-02-01.jpg",
+   "p18_quality": 3071,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Hawaiian Airlines To Retire Boeing 717 Fleet, Shift to Larger 737s for Inter-Island Flights",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Hawaiian Airlines To Retire Boeing 717 Fleet, Shift to Larger 737s for Inter-Island Flights'; description: airline in the western United States"
+  },
+  {
+   "name": "Rujuta Diwekar",
+   "aliases": [
+    "Rujuta Diwekar"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q56169",
+   "p18_file": "Rujuta Diwekar launching her book (sq cropped).jpg",
+   "p18_quality": 192,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Rujuta Diwekar's Lauki Paneer Tikki Offers a Clever Fix for Fussy Young Eaters",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Rujuta Diwekar's Lauki Paneer Tikki Offers a Clever Fix for Fussy Young Eaters\"; description: Indian nutritionist and author"
+  },
+  {
+   "name": "Raihan Vadra",
+   "aliases": [
+    "Raihan Vadra",
+    "Raihan Rajiv Vadra"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q101533820",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Raihan Vadra Says 74 Protest Photographs Pulled From Delhi Exhibition Hours Before Opening",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Raihan Vadra Says 74 Protest Photographs Pulled From Delhi Exhibition Hours Before Opening'; description: "
+  },
+  {
+   "name": "Parineeti Chopra",
+   "aliases": [
+    "Parineeti Chopra",
+    "Parineeti"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q2995813",
+   "p18_file": "Parineeti Chopra snapped at the launch of ORIGEM’s flagship store in Bandra.jpg",
+   "p18_quality": 522,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Parineeti Chopra Calls JOALI Maldives' Villas the Best After Motherhood Getaway",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Parineeti Chopra Calls JOALI Maldives' Villas the Best After Motherhood Getaway\"; description: Indian actress and singer"
+  },
+  {
+   "name": "group of humans",
+   "aliases": [
+    "Multiple People",
+    "group of humans",
+    "multiple humans",
+    "human group",
+    "group of people",
+    "group of persons",
+    "multiple people",
+    "multiple persons",
+    "humans"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q16334295",
+   "p18_file": "Wikimania 2016 - group photo 02.jpg",
+   "p18_quality": 3905,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Queens Christmas Shooting Kills Welder, Leaves DJ Brother Seriously Injured nypost.com hp shutterstock editorial Multiple People Shot On Chris 17592429dt 1 copy.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Queens Christmas Shooting Kills Welder, Leaves DJ Brother Seriously Injured nypost.com hp shutterstock editorial Multiple People Shot On Chris 17592429dt 1 copy.jpg'; description: any group or collective of human beings"
+  },
+  {
+   "name": "Cuba",
+   "aliases": [
+    "Cuba",
+    "Republic of Cuba",
+    "cu"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q241",
+   "p18_file": "Santa Clara (Cuba).jpg",
+   "p18_quality": 2907,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "cuba - a street merchant.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Trump Insists Cuba Strikes Answered Direct Threat, Warns 'We're Not Finished'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Trump Insists Cuba Strikes Answered Direct Threat, Warns 'We're Not Finished'\"; description: island country in the Caribbean and a socialist republic under the one-party rule of the Communist Party of Cuba"
+  },
+  {
+   "name": "play",
+   "aliases": [
+    "Dramas",
+    "play",
+    "drama",
+    "drama play",
+    "dramas",
+    "dramatic theatrical work",
+    "plays",
+    "stage drama",
+    "stage play",
+    "theater play",
+    "theatre drama",
+    "theatre play",
+    "theatrical play",
+    "staged dramatic work",
+    "theatrical dramatic work"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q25379",
+   "p18_file": "Sarria 0024.jpg",
+   "p18_quality": 1062,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Ten UK Dramas to Watch in 2027, From Peter Morgan's Return to Doctor Foster's Finale",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Ten UK Dramas to Watch in 2027, From Peter Morgan's Return to Doctor Foster's Finale\"; description: theatrical dramatic work intended to be performed by actors (in theatre, radio or recorded for TV)"
+  },
+  {
+   "name": "Doctor Foster",
+   "aliases": [
+    "Doctor Foster"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q16988855",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ten UK Dramas to Watch in 2027, From Peter Morgan's Return to Doctor Foster's Finale",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Ten UK Dramas to Watch in 2027, From Peter Morgan's Return to Doctor Foster's Finale\"; description: British TV drama series"
+  },
+  {
+   "name": "Legacy of Spies",
+   "aliases": [
+    "Legacy of Spies"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q140277482",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Ten UK Dramas to Watch in 2027, From Peter Morgan's Return to Doctor Foster's Finale   <div class=\"key-takeaways\"><ul><li>Deadline's year-ahead list of ten buzzy UK dramas for 2027 is led by two Netflix titles: Peter Morgan's <em>The Boys From Brazil</em>, his first series since <em>The Crown</em>, and Michael Dobbs' <em>The Lords' Day</em>, produced by Bad Wolf.</li><li>The BBC's <em>Doctor Foste",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Ten UK Dramas to Watch in 2027, From Peter Morgan\\'s Return to Doctor Foster\\'s Finale   <div class=\"key-takeaways\"><ul><li>Deadline\\'s year-ahead list of ten buzzy UK dramas for 2027 is led by two Netfl'; description: British spy drama series"
+  },
+  {
+   "name": "Council of Economic Advisers",
+   "aliases": [
+    "Council of Economic Advisers",
+    "United States Council of Economic Advisers",
+    "CEA",
+    "USCEA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1137023",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Trump Orders Reviews of White-Collar Offshoring; No New Curbs on Indian IT Firms Yet   <div class=\"key-takeaways\"><ul><li>President Trump has signed a memorandum ordering two reviews of white-collar offshoring — a 45-day economic assessment and a 90-day federal procurement review — but it imposes no ban, tax, fee or H-1B change.</li><li>The only action track in the memo concerns federal contractor",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Trump Orders Reviews of White-Collar Offshoring; No New Curbs on Indian IT Firms Yet   <div class=\"key-takeaways\"><ul><li>President Trump has signed a memorandum ordering two reviews of white-collar o'; description: U.S. presidential advisory committee on economic policy"
+  },
+  {
+   "name": "Maritime Executive",
+   "aliases": [
+    "Maritime Executive"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q124607318",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Indian Seafarer Tudar Bellarmine Fernando Killed in Drone Attack on MV Ocean Freedom   <div class=\"key-takeaways\"><ul><li>Indian seafarer Tudar Bellarmine Fernando died of injuries sustained in a drone attack on the Antigua and Barbuda-flagged MV Ocean Freedom on December 28, Shipping Minister Sarbananda Sonowal announced.</li><li>The vessel carried 17 Indian seafarers and diverted to Khor Fakkan ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Indian Seafarer Tudar Bellarmine Fernando Killed in Drone Attack on MV Ocean Freedom   <div class=\"key-takeaways\"><ul><li>Indian seafarer Tudar Bellarmine Fernando died of injuries sustained in a dron'; description: maritime trade publication"
+  },
+  {
+   "name": "Musandam Peninsula",
+   "aliases": [
+    "Musandam Peninsula",
+    "Ras Musandam",
+    "Musandam"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3246200",
+   "p18_file": "Musandam Peninsula, Oman.jpg",
+   "p18_quality": 3108,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Indian Seafarer Tudar Bellarmine Fernando Killed in Drone Attack on MV Ocean Freedom   <div class=\"key-takeaways\"><ul><li>Indian seafarer Tudar Bellarmine Fernando died of injuries sustained in a drone attack on the Antigua and Barbuda-flagged MV Ocean Freedom on December 28, Shipping Minister Sarbananda Sonowal announced.</li><li>The vessel carried 17 Indian seafarers and diverted to Khor Fakkan ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Indian Seafarer Tudar Bellarmine Fernando Killed in Drone Attack on MV Ocean Freedom   <div class=\"key-takeaways\"><ul><li>Indian seafarer Tudar Bellarmine Fernando died of injuries sustained in a dron'; description: peninsula in Oman and in the United Arab Emirates"
+  },
+  {
+   "name": "Tarique Rahman",
+   "aliases": [
+    "Tarique",
+    "Tarique Rahman",
+    "Tarique Zia"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7686199",
+   "p18_file": "Prime Minister Tarique Rahman addressing 13th National Parliament, Dhaka, 2026-03-12 (cropped).jpg",
+   "p18_quality": 574,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Pakistan Courts Tarique Rahman With Five-Year Trade Plan as Hasina's Return Is Blocked",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Pakistan Courts Tarique Rahman With Five-Year Trade Plan as Hasina's Return Is Blocked\"; description: Prime Minister of Bangladesh"
+  },
+  {
+   "name": "United States dollar",
+   "aliases": [
+    "Dollar",
+    "United States dollar",
+    "USD",
+    "$",
+    "US$",
+    "American dollar",
+    "US $",
+    "U.S. Dollar",
+    "U. S. Dollar",
+    "US-$",
+    "dollar",
+    "dollars",
+    "US dollar",
+    "buck",
+    "greenback",
+    "$USD",
+    "USD$",
+    "US dollars",
+    "United States dollars",
+    "American dollars",
+    "USA dollar",
+    "USA dollars",
+    "American money"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4917",
+   "p18_file": "USDnotes.png",
+   "p18_quality": 2380,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Rupee Hits Over One-Month Low as Oil Firms, Corporates Step Up Dollar Buying",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Rupee Hits Over One-Month Low as Oil Firms, Corporates Step Up Dollar Buying'; description: official currency of the United States"
+  },
+  {
+   "name": "Pennsylvania Department of Transportation",
+   "aliases": [
+    "PennDOT",
+    "Pennsylvania Department of Transportation",
+    "PADOT"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5569650",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania'; description: government agency of Pennsylvania, United States"
+  },
+  {
+   "name": "Waymo",
+   "aliases": [
+    "Waymo",
+    "Google Self-Driving Car",
+    "Google driverless car"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q15330",
+   "p18_file": "Waymo Zeekr Vehicle at Bayshore Depot oblique view dllu.jpg",
+   "p18_quality": 9942,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania'; description: autonomous car technology company"
+  },
+  {
+   "name": "Pittsburgh",
+   "aliases": [
+    "Pittsburgh",
+    "Pittsburgh, Pennsylvania",
+    "City of Bridges",
+    "Steel City",
+    "Pgh",
+    "Pittsburg, Pennsylvania",
+    "Pittsburg",
+    "Iron City",
+    "Smoky City",
+    "Pittsburgh, PA",
+    "City of Pittsburgh",
+    "Dayaogeh"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1342",
+   "p18_file": "Duquesne Incline (50076338942) (cropped).jpg",
+   "p18_quality": 1452,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania'; description: city and county seat in Allegheny County, Pennsylvania, United States"
+  },
+  {
+   "name": "Pennsylvania",
+   "aliases": [
+    "Pennsylvania",
+    "Commonwealth of Pennsylvania",
+    "PA",
+    "Keystone State",
+    "Penna.",
+    "Pennsylvania, United States",
+    "State of Pennsylvania",
+    "Pa.",
+    "US-PA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1400",
+   "p18_file": "ISS033-E-22378 - View of Pennsylvania.jpg",
+   "p18_quality": 1440,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania'; description: state of the United States of America"
+  },
+  {
+   "name": "Gulmarg",
+   "aliases": [
+    "Gulmarg",
+    "Gulmarag",
+    "Gulmurg"
+   ],
+   "type": "place",
+   "wikidata_qid": "Q1025272",
+   "p18_file": "Gulmarg - Jannat on Earth.jpg",
+   "p18_quality": 3072,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Kashmir Cold Wave Freezes Dal Lake, Gulmarg Drops to Minus 12.5 Degrees",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Kashmir Cold Wave Freezes Dal Lake, Gulmarg Drops to Minus 12.5 Degrees'; description: hill station and town in India"
+  },
+  {
+   "name": "Northern Herald",
+   "aliases": [
+    "Northern Herald"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q25303142",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Kashmir Cold Wave Freezes Dal Lake, Gulmarg Drops to Minus 12.5 Degrees   <div class=\"key-takeaways\"><ul><li>Srinagar recorded minus 4.5 degrees Celsius on Monday night, its coldest night of this winter and the lowest minimum recorded this December, as parts of Dal Lake froze under a thin layer of ice.</li><li>Gulmarg was the coldest place in the Valley at minus 12.5 degrees Celsius; Qazigund reco",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Kashmir Cold Wave Freezes Dal Lake, Gulmarg Drops to Minus 12.5 Degrees   <div class=\"key-takeaways\"><ul><li>Srinagar recorded minus 4.5 degrees Celsius on Monday night, its coldest night of this wint'; description: newspaper published in Cairns, Queensland, Australia between 1913 and 1939."
+  },
+  {
+   "name": "Pennsylvania Public Utility Commission",
+   "aliases": [
+    "Pennsylvania Public Utility Commission",
+    "PA PUC"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7164035",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania   <div class=\"key-takeaways\"><ul><li>PennDOT announced on December 28 that Waymo met the legal requirements under Act 130 of 2022 to operate driverless vehicles in select municipalities in Allegheny, Delaware, Montgomery and Philadelphia counties.</li><li>It is the first approval for driverless operations",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania   <div class=\"key-takeaways\"><ul><li>PennDOT announced on December 28 that Waymo met the legal requirement'; description: regulatory agency in Pennsylvania"
   }
  ]
 }

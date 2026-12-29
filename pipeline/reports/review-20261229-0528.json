@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5fe36f82-0630-4f65-a823-e7c2f3ea44ad",
+    "headline": "Trump Insists Cuba Strikes Answered Direct Threat, Warns 'We're Not Finished'",
+    "slug": "trump-insists-cuba-strikes-direct-threat-warns-not-finished",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "For a major claim of U.S. strikes on Cuba, distinguish verified facts from each side\u2019s assertions: say explicitly whether the target, damage and reported injury have been independently confirmed, and link to the underlying White House fact sheet and Cuban government statement.",
+        "Resolve the diplomatic-status discrepancy. The article says Cuba severed diplomatic relations, but later says its foreign minister ordered U.S. diplomats to leave and Reuters reported a departure deadline was still to come. State precisely what Havana announced and whether relations were formally severed.",
+        "Tighten the congressional-consultation passage by laying out the competing accounts and their timing: Schumer says Congress was not consulted, Trump says Rubio called lawmakers, and officials briefed senior lawmakers after the strikes. Identify which lawmakers were contacted, if reporting establishes that.",
+        "Remove the repeated opening summary: the first paragraph and the next paragraph restate the same claim. Use the opening to give the confirmed strike details and the clearest unresolved question, then proceed to the U.S. and Cuban accounts."
+      ],
+      "embed_opportunities": [
+        "Embed the Cuban president\u2019s official statement or post rejecting the U.S. justification, if available, alongside the linked White House fact sheet so readers can compare the two governments\u2019 claims directly."
+      ]
+    }
+  },
+  {
+    "id": "3af174a3-edcf-4962-8411-f79f3b12d5d5",
+    "headline": "Queens Christmas Shooting Kills Welder, Leaves DJ Brother Seriously Injured",
+    "slug": "queens-christmas-shooting-kills-niraj-dasilva-brother-injured",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Niraj Dasilva was killed and his brother Deochond was seriously injured outside \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the account of how many people were injured and who they were: the article says five pedestrians were struck, names three by age, and separately identifies a 29-year-old man shot in the abdomen. State clearly whether the shot man is included among the five pedestrians and give each victim\u2019s known condition.",
+        "Use more precise language about the suspects. The story alternates between \u201cgunmen\u201d and a singular shooter, while reporting that police seek two suspects; clarify what investigators say each person did, or avoid implying both fired.",
+        "Remove the repeated opening summary: the first two paragraphs restate the same death, getaway-car injury and police search. Use the space to clarify the timeline and distinguish police-confirmed details from information attributed to friends and media reports.",
+        "Make the source list match the article\u2019s attributions: it cites the Post, amNewYork Metro, WABC and IANS, but lists only the Post. Identify and link each report, and link directly to the NYPD suspect images and Crime Stoppers page if available."
+      ],
+      "embed_opportunities": [
+        "Embed the NYPD\u2019s official surveillance-image appeal for the two suspects, with a caption noting when it was released and the official tip number."
+      ]
+    }
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "68a09572-0361-40ce-87b8-fec2b923a302",
+    "headline": "Four Soldiers Identified as Kashmir Avalanche Toll Rises to at Least 16",
+    "slug": "kashmir-avalanche-toll-16-four-soldiers-machil-identified",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both report the four soldiers\u2019 recovery and the toll reaching 16. Use the space to clarify the toll\u2019s breakdown; the article names the four soldiers and two civilians but says the total includes five tourists, leaving five deaths unexplained.",
+        "Add the publication date and year. References to Sunday, Monday and January 3\u20134 are difficult to interpret without them, especially for readers assessing current travel disruption.",
+        "Attribute the quoted account of avalanches over the past four days. It appears twice, but the article does not identify who said it; either name the source and context or paraphrase it with attribution."
+      ],
+      "embed_opportunities": [
+        "Embed the Chinar Corps\u2019 official X post naming the four soldiers and expressing condolences; it directly supports a central detail in the report."
+      ]
+    }
+  },
+  {
+    "id": "1f20c9e0-9a79-4273-b10f-3f78de6ffc5d",
+    "headline": "King Day 5: First Monday Brings a Roughly 62% Dip as India Net Reaches \u20b9184.15 C",
+    "slug": "king-day-5-monday-dip-five-day-india-net-184-crore",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph already gives Monday\u2019s estimate and the five-day totals, then the next paragraph repeats the same figures and drop. Use the space to clarify the key comparison instead.",
+        "Make the Monday estimate\u2019s status and cutoff consistent throughout. It is described as an estimate counted to about 10 p.m., so label the \u20b914.60 crore figure provisional wherever it appears and distinguish it from any final figure.",
+        "Clarify the comparison behind Bollywood Hungama\u2019s reported roughly 60% drop: the article says that is from Friday, while Sacnilk\u2019s roughly 62% comparison is from Sunday. State both baselines and avoid implying the trackers are comparing the same days.",
+        "Add the year to \u201cMonday, December 28\u201d and verify the date against the stated Thursday, December 24 opening; the chronology is important in a day-by-day box-office report."
+      ],
+      "embed_opportunities": [
+        "If available, embed Sacnilk\u2019s dated Day 5 update or chart showing the Monday estimate and its reporting cutoff, so readers can inspect the underlying figures."
+      ]
+    }
+  },
+  {
+    "id": "8fd30d5c-3234-4044-b9ef-3b58a3b0466a",
+    "headline": "Kit Harington Calls Bond Shortlist 'Shockingly White,' Backs Pattinson as Right ",
+    "slug": "kit-harington-bond-shortlist-shockingly-white-pattinson-right-fit",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 1,
+      "suggestions": [
+        "Verify the central claim before publication: the article says Robert Pattinson was officially announced as James Bond on November 16, but provides no year or link, and the quoted announcement needs confirmation against the official James Bond account or production company. Do not present the casting as fact unless that announcement can be verified; otherwise correct or remove the claim.",
+        "Link and precisely attribute the original Independent interview and the cited Entertainment Weekly and People reports. Make clear that the five names were a reported shortlist, not a confirmed final list, and distinguish Harington\u2019s own words from paraphrases and other outlets\u2019 descriptions.",
+        "Fix the broken, duplicated structure: the opening repeats the same point, the Villeneuve announcement quote appears twice, and the Venice photo caption is followed by an unrelated announcement quote. Remove the duplicate closing sentence and ensure every caption and quotation is attached to the correct context."
+      ],
+      "embed_opportunities": [
+        "If the casting announcement is verified, embed the official James Bond account\u2019s announcement clip; otherwise, do not embed it as confirmation."
+      ]
+    }
+  },
+  {
+    "id": "0968b480-5f4a-487c-99d2-791817fc287c",
+    "headline": "EB-5 Investors Have Until December 31 to File at the $1.05 Million Minimum",
+    "slug": "eb5-deadline-reminder-file-by-december-31-lower-minimum",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify what counts as \u201cfiled\u201d for the December 31 cutoff\u2014especially whether USCIS must receive the petition by that date, and how the rule applies to mailed or couriered packets. \u201cSubmitted within the window\u201d could lead readers to assume mailing by December 31 is enough.",
+        "Trim the repeated urgency and duplicate references to the earlier report; the three-day deadline and the rule\u2019s effective date are restated several times. Use the space to explain the practical filing cutoff instead.",
+        "Link the Federal Register notice and USCIS\u2019s EB-5 page directly at their first mentions, and make clear that the filing-date rule and new amounts come from the notice. This would let readers verify the key claims quickly."
+      ],
+      "embed_opportunities": [
+        "If USCIS has published a post announcing the new EB-5 minimums, embed that official USCIS social post; it would give readers a timely primary-source reference for the amounts and effective date."
+      ]
+    }
+  }
+]

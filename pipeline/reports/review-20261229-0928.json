@@ -1,0 +1,43 @@
+[
+  {
+    "id": "b7280076-eda9-4323-9de4-480c47d3937a",
+    "headline": "Ten UK Dramas to Watch in 2027, From Peter Morgan's Return to Doctor Foster's Fi",
+    "slug": "uk-dramas-2027-boys-from-brazil-doctor-foster-legacy-of-spies",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Fix the apparent copy-and-paste errors: \u201cThe new, second-generation Apple TV.\u201d is a fragment, and the Highland-estate synopsis appears both there and under Monarch of the Glen. Restore the missing title and place each synopsis under the correct heading.",
+        "Reconcile the scope claim that all ten are British productions with Boys of Tommen, described here as an Irish romance set at Tommen College in Ballylaggin. Clarify its production country and whether \u201cUK dramas\u201d is meant to include it.",
+        "Tighten and attribute platform and release claims title by title. The article says the streaming titles will be watchable in the US on the same platforms, but also notes that some US dates are unannounced; distinguish confirmed US distribution from an expected platform home, especially for Legacy of Spies and the BBC titles."
+      ],
+      "embed_opportunities": [
+        "Add the official BBC trailer or announcement for Doctor Foster\u2019s third series, which can substantiate the January 1, 2027 premiere date and returning cast."
+      ]
+    }
+  },
+  {
+    "id": "bb685236-78b5-4636-9f58-ff9d15bd0f06",
+    "headline": "Delhi High Court Refuses to Order Netflix to Remove Sukesh Chandrashekhar Docume",
+    "slug": "delhi-high-court-refuses-remove-netflix-sukesh-documentary",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph restate the same ruling and rationale almost verbatim, delaying the article\u2019s distinct details.",
+        "Link or cite the Delhi High Court order directly and attribute the key legal findings to it. The current account relies on two secondary reports, and the quoted passage is attributed only as \u201creported by Bar and Bench.\u201d",
+        "Clarify the chronology around the release: the article says the documentary premiered on the night of December 17\u201318, while also saying it premiered on December 18. Use one precise date and distinguish the premiere from the platform\u2019s availability in India and the United States.",
+        "Make the headline more precise by signaling that the court denied only interim relief and that the main petition remains pending; this avoids implying the dispute has been finally decided."
+      ],
+      "embed_opportunities": [
+        "If available, embed Bar and Bench\u2019s post reporting the December 24 order, alongside a direct link to the court order for readers who want to check the ruling."
+      ]
+    }
+  }
+]

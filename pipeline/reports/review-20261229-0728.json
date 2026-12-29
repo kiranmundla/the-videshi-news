@@ -1,0 +1,59 @@
+[
+  {
+    "id": "d9d844a0-8ffd-4836-a007-15ec9e6c78ac",
+    "headline": "Chinakuri Rescue Enters Day 16: 42 Confirmed Dead, 20 Still Feared Trapped",
+    "slug": "chinakuri-mine-rescue-day-16-42-confirmed-dead-20-feared-trapped",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Resolve the day-count and date discrepancy: the article says the rescue entered its 16th day on December 29, but counting December 13 as day one makes December 29 day 17. Verify the incident year and state the date and day count consistently.",
+        "Remove the repeated opening: the first paragraph and the next paragraph both say the rescue entered its 16th day and report the death and missing-worker figures. Use one concise lead, then move into rescue details.",
+        "Add a clear publication or update time and pin the key figures to their source and timestamp. The death toll, number feared trapped, team deployments and pump status may change quickly; make clear when officials last confirmed each figure.",
+        "Clarify the compensation total: Rs 25 lakh plus about Rs 40 lakh and Rs 12.5 lakh adds up to about Rs 77.5 lakh. Either explain why the package is described as roughly Rs 77 lakh or use a consistent rounded figure."
+      ],
+      "embed_opportunities": [
+        "Embed the latest verified update from ECL or the Paschim Bardhaman district administration on the rescue operation, if one is publicly available, so readers can check the current official figures."
+      ]
+    }
+  },
+  {
+    "id": "6f616833-9642-4264-9ead-cb6e99dbe3c7",
+    "headline": "Trump Orders Reviews of White-Collar Offshoring; No New Curbs on Indian IT Firms",
+    "slug": "trump-offshoring-reviews-indian-it-kotak-warning",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Name and link the publication or research notes behind the Kotak Neo and Equirus analysis, and give the date of each. Phrases such as \u201ccoverage of the memorandum noted\u201d leave readers unable to verify those claims.",
+        "Clarify that the 90-day review may recommend a draft executive order; the article\u2019s line that the administration will decide after the review implies a definite next step that the memo may not promise.",
+        "Make the deadline dates explicit rather than approximate: 45 and 90 days from December 24 fall around February 7 and March 24, 2027, respectively. The article\u2019s \u201cearly February\u201d and \u201clate March\u201d are less useful for readers tracking the reviews."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "b21b004c-3c9e-4a0c-9882-733649438b81",
+    "headline": "Indian Seafarer Tudar Bellarmine Fernando Killed in Drone Attack on MV Ocean Fre",
+    "slug": "indian-seafarer-tudar-fernando-killed-drone-attack-ocean-freedom",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "The opening summary substantially repeats the next paragraph. Keep one concise lead that states Fernando\u2019s death, the date of the attack, the ship\u2019s diversion and the status of the other crew members.",
+        "Revisit the headline\u2019s definitive \u201cDrone Attack\u201d wording: the article says India did not give the attack location, while UKMTO described an \u201cunknown projectile\u201d and did not name the vessel. Attribute the drone description to its source, or use a more cautious headline until the incident is officially matched to MV Ocean Freedom.",
+        "Make the 187-incident and 32-death figures more precise in the article: state the IMO log\u2019s exact geographic scope and what counts as an incident, and distinguish that broader total from the Strait of Hormuz-specific figure of 16 ships hit since December 1."
+      ],
+      "embed_opportunities": [
+        "Embed the official UKMTO incident advisory or its post about the December 28 report, if available, so readers can inspect the original account and its caveat that the vessel was not identified."
+      ]
+    }
+  }
+]
