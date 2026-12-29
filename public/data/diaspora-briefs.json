@@ -1,6 +1,57 @@
 {
-  "generated_at": "2026-12-29T21:19:22.046140+00:00",
+  "generated_at": "2026-12-29T22:47:54.259573+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Check how you pay",
+      "title": "Trump's planned remittance ban names Somalia, not India",
+      "brief": "No executive order had appeared on the White House list as of the morning of December 29. Paying from a US bank account avoids the 1% federal tax that cash-funded transfers have carried since January…",
+      "body_text": [
+        "No executive order had appeared on the White House list as of the morning of December 29. Paying from a US bank account avoids the 1% federal tax that cash-funded transfers have carried since January 1, 2026."
+      ],
+      "rows": [],
+      "url": "https://legalyti.ai/blog/trump-remittance-ban-somalia-sending-money-to-india-1-percent-tax",
+      "days_left": null,
+      "category": "markets-finance",
+      "image_url": "/data/briefs-media/15e3fc0b-8107-41ed-936b-77a35676d1e7-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/15e3fc0b-8107-41ed-936b-77a35676d1e7-1.jpg"
+      ],
+      "image_dims": [
+        [
+          3200,
+          1801
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "Six men, one bike",
+      "title": "Golmaal 5 brings back Rehja Re, new version out Dec. 30",
+      "brief": "The original Rehja Re belonged to Golmaal: Fun Unlimited in 2006. Twenty years on, Rohit Shetty's Golmaal 5 opens in cinemas on January 8, 2027.",
+      "body_text": [
+        "The original Rehja Re belonged to Golmaal: Fun Unlimited in 2006. Twenty years on, Rohit Shetty's Golmaal 5 opens in cinemas on January 8, 2027."
+      ],
+      "rows": [],
+      "url": "https://homebollywood.com/news/music/golmaal-5-rehja-re-2-song-december-30",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/85d27112-875c-4fb2-be54-75c205449477-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/85d27112-875c-4fb2-be54-75c205449477-1.jpg",
+        "/data/briefs-media/85d27112-875c-4fb2-be54-75c205449477-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1280,
+          720
+        ],
+        [
+          900,
+          600
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Postmark decides it",
@@ -215,75 +266,6 @@
         [
           1280,
           720
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "First Monday test",
-      "title": "King crosses Rs 350 crore worldwide in five days",
-      "brief": "Sacnilk estimates King's India net fell 61.6% on Monday, its first weekday in theatres. Overseas markets added Rs 7 crore the same day, lifting their gross to Rs 132 crore.",
-      "body_text": [
-        "Sacnilk estimates King's India net fell 61.6% on Monday, its first weekday in theatres. Overseas markets added Rs 7 crore the same day, lifting their gross to Rs 132 crore."
-      ],
-      "rows": [
-        [
-          "Worldwide gross",
-          "Rs 352.73 crore"
-        ],
-        [
-          "Monday India net",
-          "Rs 14.60 crore"
-        ]
-      ],
-      "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_5",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/40702ead-5f9b-45c2-b18d-e597132ed2b6-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/40702ead-5f9b-45c2-b18d-e597132ed2b6-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1280,
-          720
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Twenty-nine, with an asterisk",
-      "title": "India break own record with 29 T20I wins in 2026",
-      "brief": "Sunday's 17-run win over Sri Lanka in Pune took India past the 28 victories they managed in 2022. Bahrain still hold the outright calendar-year mark with 33 wins in 2025.",
-      "body_text": [
-        "Sunday's 17-run win over Sri Lanka in Pune took India past the 28 victories they managed in 2022. Bahrain still hold the outright calendar-year mark with 33 wins in 2025."
-      ],
-      "rows": [
-        [
-          "Matches in 2026",
-          "43"
-        ],
-        [
-          "Defeats",
-          "12"
-        ]
-      ],
-      "url": "https://www.cricketnews.com/en/cricket/news/most-t20i-wins-team-calendar-year-record/9190fa7f2cb85570e857e225",
-      "days_left": null,
-      "category": "sports",
-      "image_url": "/data/briefs-media/b0a1718f-7ae2-4378-8357-def43b367be7-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/b0a1718f-7ae2-4378-8357-def43b367be7-1.jpg",
-        "/data/briefs-media/b0a1718f-7ae2-4378-8357-def43b367be7-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1280,
-          720
-        ],
-        [
-          1200,
-          675
         ]
       ]
     }
