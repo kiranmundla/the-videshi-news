@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-29T16:16:41.249171+00:00",
+  "generated_at": "2026-12-29T16:47:31.140651+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Sending home",
+      "title": "Rupee closes at ₹93.51 per dollar after 51-paise slide",
+      "brief": "The rupee's sharpest fall in weeks came as a stronger dollar and surging crude oil weighed on Monday's close. At that close, $1,000 converts to ₹93,510 before provider fees, ₹510 more than at…",
+      "body_text": [
+        "The rupee's sharpest fall in weeks came as a stronger dollar and surging crude oil weighed on Monday's close. At that close, $1,000 converts to ₹93,510 before provider fees, ₹510 more than at Thursday's close."
+      ],
+      "rows": [],
+      "url": "https://www.fxratelive.in/2026/10/usd-to-inr-today.html",
+      "days_left": null,
+      "category": "markets-finance",
+      "image_url": null,
+      "image_urls": [],
+      "image_dims": []
+    },
     {
       "kind": "feed",
       "kicker": "Mass anthem morning",
@@ -284,34 +300,6 @@
         [
           1199,
           1312
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Three generations",
-      "title": "Ravi Teja and Nani join Chiranjeevi's Megaverse",
-      "brief": "The third episode lands on Netflix on January 1, 2027, at 7 p.m. In the promo, Ravi Teja tries out Chiranjeevi's hosting chair and gets teased for his outspoken nature.",
-      "body_text": [
-        "The third episode lands on Netflix on January 1, 2027, at 7 p.m. In the promo, Ravi Teja tries out Chiranjeevi's hosting chair and gets teased for his outspoken nature."
-      ],
-      "rows": [],
-      "url": "https://skycmedia.com/en/movies/chiranjeevi-satire-ravi-teja-you-talk-too-much-32425",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/42f363f9-e444-412f-aab0-5f15f96fccee-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/42f363f9-e444-412f-aab0-5f15f96fccee-1.jpg",
-        "/data/briefs-media/42f363f9-e444-412f-aab0-5f15f96fccee-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1440,
-          1800
-        ],
-        [
-          1200,
-          673
         ]
       ]
     }
