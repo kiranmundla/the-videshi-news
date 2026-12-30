@@ -1,6 +1,6 @@
 {
   "editorial_intro": "Spider-Man just dethroned The Force Awakens — $944.5M domestic, the all-time North American record — while Resident Evil took the weekend with a $60M franchise-best opening. In Indian cinema, the weekend's real story is survival: Mandaadi crossed ₹100 Cr worldwide and flattened Sardar 2, Hanuman Ansh hit ₹272 Cr India on 151x its ₹2 Cr budget, and Mirzapur: The Movie is now Pankaj Tripathi's most profitable film ever. Bollywood's Friday newcomers struggled — Vibe's ₹7.45 Cr opening beat Daayra's ₹5.63 Cr, but neither found the audience it needed.",
-  "generated_at": "2026-12-21T17:02:03Z",
+  "generated_at": "2026-12-28T17:01:58Z",
   "movies": [
     {
       "cast": [
@@ -685,6 +685,33 @@
       "fandango_url": "https://www.fandango.com/maatrubhumi-may-war-rest-in-peace-248550/movie-overview"
     },
     {
+      "title": "Eetha",
+      "slug": "eetha-2026",
+      "release_date": "2026-12-04",
+      "status": "now_playing",
+      "language": "Hindi",
+      "director": "Laxman Utekar",
+      "cast": [
+        "Shraddha Kapoor Randeep Hooda Mohammed Zeeshan Ayyub Siddharth Jadhav Ishtiyak Khan Anant Joshi"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2026,
+      "ticket_url": "https://www.google.com/search?q=Eetha%20showtimes%20near%20me",
+      "why_watch": "Eetha is a Hindi film directed by Laxman Utekar, starring Shraddha Kapoor Randeep Hooda Mohammed Zeeshan Ayyub Siddharth Jadhav Ishtiyak Khan Anant Joshi.",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster_width": 283,
+      "poster_height": 354,
+      "trailer_url": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
+      "cast_details": [
+        {
+          "name": "Shraddha Kapoor Randeep Hooda Mohammed Zeeshan Ayyub Siddharth Jadhav Ishtiyak Khan Anant Joshi",
+          "photo_url": ""
+        }
+      ],
+      "fandango_url": "https://www.fandango.com/eetha-2026-248462/movie-overview"
+    },
+    {
       "title": "Ganesh: Dust to Stardust",
       "slug": "ganesh-dust-to-stardust-2026",
       "release_date": "2026-12-11",
@@ -743,5 +770,5 @@
       "fandango_url": "https://www.fandango.com/king-2026-248678/movie-overview"
     }
   ],
-  "week_of": "Dec 21 – Dec 27, 2026"
+  "week_of": "Dec 28 – Jan 03, 2027"
 }
