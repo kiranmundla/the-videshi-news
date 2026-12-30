@@ -1,0 +1,135 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5",
+  "verdict": "fail",
+  "held_claims": [
+    "key_entities:Jammu and Kashmir weather"
+  ],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Kashmir Cold Wave Freezes Dal Lake, Gulmarg Drops to Minus 12.5 Degrees",
+      "numbers": [
+        12.5
+      ],
+      "entities": [
+        "Kashmir Cold Wave Freezes Dal Lake",
+        "Gulmarg Drops"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states Gulmarg dropped to minus 12.5 degrees.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Srinagar recorded minus 4.5\u00b0C, its coldest night of this winter and the lowest minimum recorded this December.",
+      "numbers": [
+        4.5
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article confirms Srinagar's temperature and its significance.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Gulmarg was the Valley\u2019s coldest place at minus 12.5\u00b0C.",
+      "numbers": [
+        12.5
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article identifies Gulmarg as the coldest place at minus 12.5 degrees.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Ice covered parts of Dal Lake, roads froze, and water supply pipes froze in parts of Srinagar.",
+      "numbers": [],
+      "entities": [
+        "Dal Lake"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article mentions ice on Dal Lake and frozen roads and pipes.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "Sonamarg received up to 14 feet of snow in the past few days.",
+      "numbers": [
+        14.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states snow accumulation in Sonamarg reached 14 feet.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Kashmir",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Srinagar",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Gulmarg",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Sonamarg",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Dal Lake",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Jammu and Kashmir weather",
+      "deterministic": "fail"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000418,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}
