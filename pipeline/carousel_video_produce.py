@@ -59,7 +59,12 @@ carousel manifest: per-card PNG, offset, duration, and motion —
 kind / z0 / z1 / fy — plus canvas, output size, fps, fade, total
 duration). Without a plan there is nothing truthful to grade
 against, so the verdict is HELD at stage "frame_qa" — the driver
-never invents one.
+never invents one. The driver also validates the plan itself:
+a card whose motion gives the crop window zero travel under the
+renderer's effective crop model (window size fixed by z0, x/y
+clamped to its slack — e.g. a zoomin from z0=1.000) would render
+pixel-static, so the verdict is HELD naming those cards before
+the QA runs; the QA's motion checks remain the backstop.
 
 Usage:
   set -a; source ~/workspace/.env.supabase; source ~/workspace/.env.openai; set +a
@@ -79,6 +84,51 @@ import carousel_frame_qa
 
 PIPELINE_DIR = Path(__file__).resolve().parent
 CAROUSEL_STATE = PIPELINE_DIR / ".state" / "carousels"
+
+
+def zero_travel_cards(plan):
+    """Card indices in a renderer qa-plan whose motion cannot move
+    the crop window. Under the renderer's effective crop model the
+    window SIZE is fixed by z0 and x/y clamp to its actual slack,
+    so a zoomin from z0=1.000 (or any z0=z1=1.000 plan) renders
+    pixel-static — the defect that held the first gated carousel
+    run at frame QA (motion:card1 / motion:card4). Catching it here
+    names the broken plan instead of grading a frozen render; the
+    frame QA's own motion checks remain the backstop. Mirrors
+    build_sample_v2.window_rect / carousel_frame_qa's model."""
+    try:
+        cw, ch = plan["canvas"]
+    except Exception:
+        return []
+    bad = []
+    for card in plan.get("cards") or []:
+        m = card.get("motion") or {}
+        try:
+            z0, z1, fy = float(m["z0"]), float(m["z1"]), float(m["fy"])
+            kind = m["kind"]
+        except Exception:
+            continue
+        w, h = cw / z0, ch / z0
+        slack_x, slack_y = cw - w, ch - h
+
+        def corner(e):
+            z = z0 + (z1 - z0) * e
+            rsx, rsy = cw - cw / z, ch - ch / z
+            if kind in ("zoomin", "zoomout"):
+                x = rsx * 0.5
+            elif kind == "pan_lr":
+                x = rsx * e
+            elif kind == "pan_rl":
+                x = rsx * (1 - e)
+            else:
+                x = 0.0
+            return (min(max(x, 0.0), slack_x),
+                    min(max(rsy * fy, 0.0), slack_y))
+
+        (x0, y0), (x1, y1) = corner(0.0), corner(1.0)
+        if abs(x1 - x0) + abs(y1 - y0) < 4.0:
+            bad.append(card.get("index"))
+    return bad
 
 
 def build_script(carousel_manifest, article):
@@ -210,6 +260,24 @@ def main():
               file=sys.stderr)
         return finish(1)
     verdict["qa_plan"] = str(plan_path)
+    try:
+        plan_doc = json.loads(plan_path.read_text())
+    except Exception:
+        plan_doc = {}
+    frozen = zero_travel_cards(plan_doc)
+    if frozen:
+        verdict["stage"] = "frame_qa"
+        verdict["qa"] = {
+            "score": None, "passed": False,
+            "module": "carousel_frame_qa.py",
+            "failing_checks": [
+                f"qa_plan:motion:card{i} zero-travel motion in the "
+                f"renderer plan — the crop window cannot move, the "
+                f"card would render pixel-static; fix the render "
+                f"plan, not the QA" for i in frozen]}
+        print(f"🚫 HELD at frame QA: zero-travel motion for "
+              f"card(s) {frozen} in {plan_path}", file=sys.stderr)
+        return finish(1)
     try:
         qa = carousel_frame_qa.run_qa(video, plan_path, outdir / "qa")
     except Exception as e:
