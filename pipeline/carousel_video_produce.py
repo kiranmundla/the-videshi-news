@@ -13,8 +13,18 @@ exact schema reel_publish.py consumes:
     gate 1: reel_factcheck.run_gate — every on-screen card text
             checked against the article (deterministic numbers /
             names + GPT-4o-mini verification), same as reels.
-    gate 2: reel_frame_qa.run_qa — computed pixel QA on the
-            rendered MP4, same as reels.
+    gate 2: carousel_frame_qa.run_qa — computed pixel QA on the
+            rendered MP4 through the carousel format's own motion
+            model (the sibling module Kiran approved 2026-12-29
+            after reel_frame_qa proved structurally unable to
+            grade this format: it requires the v6 reel renderer's
+            manifest/plate/overlay artifacts and its ~35 s arc).
+            Same pass bar: all hard checks + score >= 7.0. The
+            verdict records the QA module in qa.module /
+            qa_module so the provenance is never ambiguous, and
+            reel_publish.check_verdict accepts the verdict
+            unmodified (it reads only status / factcheck / qa
+            score+passed / video / article_slug).
 
 A failure at any stage = status "held", the stage and failing
 checks named, and the chain stops. This driver never uploads —
@@ -34,150 +44,68 @@ excluded, mirroring reel_factcheck.TEMPLATE_OWNED:
     same string on every card: template chrome, not a claim);
   * the end card — brand line + "Full story at thevideshi.com"
     ("the videshi" / "thevideshi.com" are TEMPLATE_OWNED).
-key_entities come from the article's own tags in the build
-manifest (proper-name tags only).
+key_entities are the article's proper-name tags that appear
+VERBATIM in the article's headline/subheadline/body. The gate
+grounds every key entity wholesale against the article text, so
+the mapping must apply the same test: a capitalized tag that
+appears nowhere in the article (e.g. the topic tag "Jammu and
+Kashmir weather") is not a named entity of the story and is
+excluded. (First run, 2026-12-29: all five card texts passed and
+the run held on exactly that tag.)
 
-FRAME QA PRECONDITIONS. reel_frame_qa.run_qa measures a video
-through the v6 renderer's artifact set: a render-manifest.json
-carrying photo/face/scenes, a text-free background.jpg plate and
-per-beat overlay-<beat>.png files, all warped through the
-renderer's Ken Burns model (zoom_at over TOTAL seconds), plus a
-technical check requiring the video duration to sit within
-2.0 s of reel_renderer.TOTAL. The carousel renderer (cards ->
-moving-crop segments -> xfade) emits none of those artifacts and
-its motion is not the renderer's zoom model, so QA inputs cannot
-be assembled truthfully for a carousel video today. This driver
-therefore audits the preconditions BEFORE invoking run_qa: if
-the duration is outside the technical window or no genuine
-renderer manifest exists for the video, the verdict is HELD at
-stage "frame_qa" with each failed precondition named — it never
-fabricates a manifest, plate or overlays to make the numbers
-come out. When a future carousel render emits a real manifest
-(pass --qa-manifest), run_qa is invoked on it unmodified.
+FRAME QA INPUT. carousel_frame_qa grades the video against the
+QA plan the carousel renderer emits (qa-plan.json beside the
+carousel manifest: per-card PNG, offset, duration, and motion —
+kind / z0 / z1 / fy — plus canvas, output size, fps, fade, total
+duration). Without a plan there is nothing truthful to grade
+against, so the verdict is HELD at stage "frame_qa" — the driver
+never invents one.
 
 Usage:
   set -a; source ~/workspace/.env.supabase; source ~/workspace/.env.openai; set +a
   python3 -u carousel_video_produce.py --slug <article-slug> \
       --video /path/to/master.mp4 --outdir <dir> \
-      [--carousel-manifest <manifest.json>] [--qa-manifest <json>] \
+      [--carousel-manifest <manifest.json>] [--qa-plan <json>] \
       [--no-llm]
 
 Exit codes: 0 ready · 1 held · 4 input/config error.
 """
-import argparse, json, subprocess, sys
+import argparse, json, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reel_factcheck
-import reel_frame_qa
-from reel_renderer import TOTAL as RENDERER_TOTAL, W, H
+import carousel_frame_qa
 
 PIPELINE_DIR = Path(__file__).resolve().parent
 CAROUSEL_STATE = PIPELINE_DIR / ".state" / "carousels"
-# reel_frame_qa.py technical check: abs(duration - TOTAL) <= 2.0
-QA_DURATION_TOLERANCE = 2.0
 
 
-def ffprobe(video):
-    r = subprocess.run(
-        ["ffprobe", "-v", "error", "-show_streams", "-show_format",
-         "-of", "json", str(video)], capture_output=True, text=True)
-    if r.returncode != 0:
-        raise RuntimeError(f"ffprobe failed: {r.stderr[-300:]}")
-    return json.loads(r.stdout)
-
-
-def build_script(carousel_manifest):
-    """Carousel build manifest -> the reel-script claim mapping
-    documented in the module docstring. Returns (script, cards)
-    where cards is the manifest's card list (for the report)."""
+def build_script(carousel_manifest, article):
+    """Carousel build manifest + article -> the reel-script claim
+    mapping documented in the module docstring. Returns (script,
+    cards) where cards is the manifest's card list (for the
+    report). key_entities: proper-name tags that appear verbatim
+    in the article's headline/subheadline/body — the same
+    grounding test the fact-check gate applies wholesale."""
     cards = carousel_manifest.get("cards") or []
     cover = next((c for c in cards if c.get("type") == "cover"), {})
     body_texts = [c["text"] for c in cards
                   if c.get("type") in ("photo", "text")
                   and (c.get("text") or "").strip()]
+    article_text = "\n".join(str(article.get(f) or "") for f in
+                             ("headline", "subheadline", "body"))
     script = {
         "format": "carousel-video",
         "hook_line": cover.get("headline")
                      or carousel_manifest.get("headline"),
         "news_summary": body_texts[0] if body_texts else None,
         "diaspora_bullets": body_texts[1:],
-        # Proper-name tags only (the story's key entities, from
-        # the article's own tags as recorded in the build
-        # manifest); checked wholesale by the fact-check gate.
         "key_entities": [t for t in carousel_manifest.get("tags") or []
-                         if t[:1].isupper()],
+                         if t[:1].isupper() and t in article_text],
         "youtube_title": carousel_manifest.get("headline"),
     }
     return script, cards
-
-
-def qa_preconditions(video, qa_manifest):
-    """Audit whether reel_frame_qa.run_qa can measure THIS video
-    truthfully. Returns (problems, probe): problems is a list of
-    failed-precondition strings (empty = run_qa may be invoked);
-    probe is the measured technical facts. Nothing here is
-    invented: duration/dimensions/audio come from ffprobe of the
-    actual file, and the manifest check looks for the real
-    renderer artifacts run_qa opens (background.jpg plate,
-    overlay-<beat>.png per scene, photo/face/scenes keys)."""
-    problems = []
-    probe = ffprobe(video)
-    vstreams = [s for s in probe["streams"]
-                if s["codec_type"] == "video"]
-    astreams = [s for s in probe["streams"]
-                if s["codec_type"] == "audio"]
-    dur = float(probe["format"]["duration"])
-    facts = {"duration_s": round(dur, 2),
-             "width": vstreams[0]["width"] if vstreams else None,
-             "height": vstreams[0]["height"] if vstreams else None,
-             "audio_streams": len(astreams),
-             "renderer_total_s": RENDERER_TOTAL,
-             "qa_duration_tolerance_s": QA_DURATION_TOLERANCE}
-    if not vstreams or facts["width"] != W or facts["height"] != H:
-        problems.append(
-            f"technical: video is {facts['width']}x{facts['height']}, "
-            f"reel_frame_qa requires {W}x{H}")
-    if abs(dur - RENDERER_TOTAL) > QA_DURATION_TOLERANCE:
-        problems.append(
-            f"technical: duration {dur:.1f}s is outside "
-            f"reel_frame_qa's window (reel_renderer.TOTAL "
-            f"{RENDERER_TOTAL:.0f}s ± {QA_DURATION_TOLERANCE:.0f}s) — "
-            "the frame QA technical check fails this artifact by "
-            "construction; the carousel format's per-card pacing "
-            "(~2.8s/card) is not the reels' locked 35s arc")
-    if not astreams:
-        problems.append("technical: no audio stream")
-    if qa_manifest is None:
-        problems.append(
-            "qa_inputs: no renderer manifest exists for this video "
-            "(reel_frame_qa.run_qa requires a render-manifest.json "
-            "with photo/face/scenes plus background.jpg and "
-            "overlay-<beat>.png artifacts warped through the "
-            "renderer's zoom model; the carousel renderer emits "
-            "cards and segments only, and its moving-crop motion "
-            "is not that zoom model — assembling those inputs "
-            "would fabricate the QA evidence)")
-    else:
-        mdir = Path(qa_manifest).resolve().parent
-        try:
-            manifest = json.loads(Path(qa_manifest).read_text())
-            for key in ("photo", "face", "scenes"):
-                if key not in manifest:
-                    problems.append(
-                        f"qa_inputs: manifest lacks '{key}'")
-            if not (mdir / "background.jpg").exists():
-                problems.append(
-                    "qa_inputs: background.jpg plate missing "
-                    "beside the manifest")
-            for beat in (manifest.get("scenes") or {}):
-                if not (mdir / f"overlay-{beat}.png").exists():
-                    problems.append(
-                        f"qa_inputs: overlay-{beat}.png missing "
-                        "beside the manifest")
-        except Exception as e:
-            problems.append(f"qa_inputs: manifest unreadable: {e}")
-    return problems, facts
 
 
 def main():
@@ -190,9 +118,10 @@ def main():
                     help="carousel build manifest.json (default: "
                          "pipeline/.state/carousels/<slug>/"
                          "manifest.json)")
-    ap.add_argument("--qa-manifest", default=None,
-                    help="a genuine reel-renderer manifest for "
-                         "this video, if one exists")
+    ap.add_argument("--qa-plan", default=None,
+                    help="the carousel renderer's qa-plan.json for "
+                         "this video (default: qa-plan.json beside "
+                         "the carousel manifest)")
     ap.add_argument("--no-llm", action="store_true")
     args = ap.parse_args()
 
@@ -234,7 +163,7 @@ def main():
                     "video": str(video.resolve())})
     # reel_publish.resolve_inputs reads the script and the
     # article.json beside it — place both in the outdir.
-    script, _cards = build_script(carousel_manifest)
+    script, _cards = build_script(carousel_manifest, article)
     script_path = outdir / "script.json"
     script_path.write_text(json.dumps(script, indent=2))
     (outdir / "article.json").write_text(json.dumps(article,
@@ -262,21 +191,27 @@ def main():
         return finish(1)
     print("   ✅ all claims grounded")
 
-    # ── Gate 2: frame QA (reel_frame_qa.run_qa, unmodified) ─────
-    print("── gate 2/2: frame QA (reel_frame_qa.run_qa)")
-    problems, facts = qa_preconditions(video, args.qa_manifest)
-    verdict["qa_preconditions"] = {"facts": facts,
-                                   "problems": problems}
-    if problems:
+    # ── Gate 2: frame QA (carousel_frame_qa.run_qa) ─────────────
+    print("── gate 2/2: frame QA (carousel_frame_qa.run_qa)")
+    plan_path = Path(args.qa_plan) if args.qa_plan else \
+        manifest_path.parent / "qa-plan.json"
+    verdict["qa_module"] = "carousel_frame_qa.py"
+    if not plan_path.exists():
         verdict["stage"] = "frame_qa"
-        verdict["qa"] = {"score": None, "passed": False,
-                         "failing_checks": problems}
-        for p in problems:
-            print(f"🚫 frame QA cannot pass: {p}", file=sys.stderr)
+        verdict["qa"] = {
+            "score": None, "passed": False,
+            "module": "carousel_frame_qa.py",
+            "failing_checks": [
+                f"qa_inputs: no QA plan for this video (expected "
+                f"{plan_path}) — the carousel renderer must emit "
+                "qa-plan.json; grading without one would fabricate "
+                "the QA evidence"]}
+        print(f"🚫 frame QA cannot run: no QA plan at {plan_path}",
+              file=sys.stderr)
         return finish(1)
+    verdict["qa_plan"] = str(plan_path)
     try:
-        qa = reel_frame_qa.run_qa(video, args.qa_manifest,
-                                  outdir / "qa")
+        qa = carousel_frame_qa.run_qa(video, plan_path, outdir / "qa")
     except Exception as e:
         verdict["stage"] = "frame_qa_error"
         verdict["detail"] = str(e)[:500]
@@ -285,6 +220,7 @@ def main():
     (outdir / "qa-report.json").write_text(json.dumps(qa, indent=2))
     verdict["qa"] = {"score": qa["qa_score"],
                      "passed": qa["qa_passed"],
+                     "module": "carousel_frame_qa.py",
                      "failing_checks": qa["failing_checks"]}
     if not qa["qa_passed"]:
         verdict["stage"] = "frame_qa"

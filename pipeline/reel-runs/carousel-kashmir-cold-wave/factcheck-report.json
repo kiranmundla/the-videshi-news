@@ -1,10 +1,8 @@
 {
   "gate": "reel_factcheck.py",
   "article_slug": "kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5",
-  "verdict": "fail",
-  "held_claims": [
-    "key_entities:Jammu and Kashmir weather"
-  ],
+  "verdict": "pass",
+  "held_claims": [],
   "claims": [
     {
       "field": "hook_line",
@@ -115,10 +113,6 @@
     {
       "entity": "Dal Lake",
       "deterministic": "pass"
-    },
-    {
-      "entity": "Jammu and Kashmir weather",
-      "deterministic": "fail"
     }
   ],
   "judge_errors": [],

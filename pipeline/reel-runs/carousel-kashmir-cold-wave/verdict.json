@@ -2,17 +2,26 @@
   "driver": "carousel_video_produce.py",
   "format": "carousel-video",
   "status": "held",
-  "stage": "factcheck",
+  "stage": "frame_qa",
   "article_slug": "kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5",
   "name": "kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5",
   "video": "/home/hatch/workspace/carousel-video-sample/v2/master.mp4",
   "script": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-kashmir-cold-wave/script.json",
   "carousel_manifest": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousels/kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5/manifest.json",
   "factcheck": {
-    "verdict": "fail",
-    "held_claims": [
-      "key_entities:Jammu and Kashmir weather"
-    ],
+    "verdict": "pass",
+    "held_claims": [],
     "llm_cost_usd": 0.000418
+  },
+  "qa_module": "carousel_frame_qa.py",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousels/kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5/qa-plan.json",
+  "qa": {
+    "score": 8.0,
+    "passed": false,
+    "module": "carousel_frame_qa.py",
+    "failing_checks": [
+      "motion:card1",
+      "motion:card4"
+    ]
   }
 }

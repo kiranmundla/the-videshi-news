@@ -1,0 +1,420 @@
+{
+  "qa": "carousel_frame_qa.py",
+  "video": "/home/hatch/workspace/carousel-video-sample/v2/master.mp4",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousels/kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5/qa-plan.json",
+  "qa_passed": false,
+  "qa_score": 8.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [
+    "motion:card1",
+    "motion:card4"
+  ],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.6,
+      "plan_duration_s": 18.6,
+      "fps": 30.0,
+      "audio_streams": 1
+    },
+    "end_card": {
+      "pass": true,
+      "footer_gold_px": 6034,
+      "wordmark_white_px": 12708,
+      "mark_px": 1472
+    }
+  },
+  "cards": [
+    {
+      "card": 1,
+      "role": "cover",
+      "card_text_px": 47250,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 0.75,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card1-settle.png",
+          "expected_text_px": 47250,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 129.6,
+            "std": 76.7,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 1.4,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card1-mid.png",
+          "expected_text_px": 47250,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 129.6,
+            "std": 76.7,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": false,
+        "mean_abs_diff_text_region": 0.0
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.0,
+        "bg_luminance": 65.2,
+        "delta": 187.8
+      }
+    },
+    {
+      "card": 2,
+      "role": "photo",
+      "card_text_px": 21768,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 3.55,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card2-settle.png",
+          "expected_text_px": 23310,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 120.0,
+            "std": 93.5,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 4.2,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card2-mid.png",
+          "expected_text_px": 23340,
+          "recall": 0.9949,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 120.1,
+            "std": 93.6,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 63.01
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.4,
+        "bg_luminance": 17.6,
+        "delta": 234.8
+      }
+    },
+    {
+      "card": 3,
+      "role": "photo",
+      "card_text_px": 13126,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 6.35,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card3-settle.png",
+          "expected_text_px": 14734,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 47.6,
+            "std": 36.8,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 7.0,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card3-mid.png",
+          "expected_text_px": 15828,
+          "recall": 0.9356,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 47.8,
+            "std": 36.6,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 62.56
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.0,
+        "bg_luminance": 5.6,
+        "delta": 246.4
+      }
+    },
+    {
+      "card": 4,
+      "role": "text",
+      "card_text_px": 25998,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 9.15,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card4-settle.png",
+          "expected_text_px": 25998,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 8.5,
+            "std": 27.3,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 9.8,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card4-mid.png",
+          "expected_text_px": 25998,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 8.5,
+            "std": 27.3,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": false,
+        "mean_abs_diff_text_region": 0.02
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 250.6,
+        "bg_luminance": 4.9,
+        "delta": 245.7
+      }
+    },
+    {
+      "card": 5,
+      "role": "text",
+      "card_text_px": 18889,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 11.95,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card5-settle.png",
+          "expected_text_px": 20012,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 23.5,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 12.6,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card5-mid.png",
+          "expected_text_px": 20151,
+          "recall": 0.9994,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 23.4,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 61.39
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.5,
+        "bg_luminance": 6.9,
+        "delta": 244.6
+      }
+    },
+    {
+      "card": 6,
+      "role": "end",
+      "card_text_px": 24185,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 14.75,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card6-settle.png",
+          "expected_text_px": 25269,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.0,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 16.0,
+          "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/card6-mid.png",
+          "expected_text_px": 24794,
+          "recall": 0.9995,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 53.28
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.4,
+        "bg_luminance": 6.9,
+        "delta": 244.6
+      }
+    }
+  ],
+  "dissolves": [
+    {
+      "into_card": 2,
+      "t": 3.1,
+      "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/dissolve2.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 124.7,
+        "std": 79.5,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 3,
+      "t": 5.9,
+      "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/dissolve3.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 83.5,
+        "std": 56.5,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 4,
+      "t": 8.7,
+      "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/dissolve4.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 28.5,
+        "std": 23.6,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 5,
+      "t": 11.5,
+      "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/dissolve5.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 8.0,
+        "std": 19.6,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 6,
+      "t": 14.3,
+      "frame": "reel-runs/carousel-kashmir-cold-wave/qa/frames/dissolve6.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 9.3,
+        "std": 17.3,
+        "blank": false
+      }
+    }
+  ]
+}
