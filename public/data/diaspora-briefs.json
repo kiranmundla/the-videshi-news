@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-30T16:17:30.924705+00:00",
+  "generated_at": "2026-12-30T16:47:43.386400+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Mohanlal, center stage",
+      "title": "Sundara Ravanan video song from Athimanoharam is out",
+      "brief": "Sony Music South released the Sundara Ravanan video song from the Malayalam film Athimanoharam on Wednesday. M.G. Sreekumar sings Jakes Bejoy's composition for Mohanlal's stage number.",
+      "body_text": [
+        "Sony Music South released the Sundara Ravanan video song from the Malayalam film Athimanoharam on Wednesday. M.G. Sreekumar sings Jakes Bejoy's composition for Mohanlal's stage number."
+      ],
+      "rows": [],
+      "url": "https://www.youtube.com/watch?v=T7KkQRWjfk0",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/d69277a2-8a18-4dd6-b7c6-59f25f021933-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/d69277a2-8a18-4dd6-b7c6-59f25f021933-1.jpg"
+      ],
+      "image_dims": [
+        [
+          3008,
+          4000
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Dollars stretch further",
@@ -257,29 +280,6 @@
         [
           480,
           360
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Spring in Lynn",
-      "title": "Shankar-Ehsaan-Loy bring Kal Ho Na Ho concert to Boston",
-      "brief": "Tickets start at $55 for Kal Ho Na Ho – Live in Concert at Lynn Memorial Auditorium on April 17, 2027. Shivam Mahadevan joins his father Shankar on the bill, giving the trio's Boston-area night a…",
-      "body_text": [
-        "Tickets start at $55 for Kal Ho Na Ho – Live in Concert at Lynn Memorial Auditorium on April 17, 2027. Shivam Mahadevan joins his father Shankar on the bill, giving the trio's Boston-area night a second generation on stage."
-      ],
-      "rows": [],
-      "url": "https://jay-ho.com/shankar-ehsaan-loy-boston-concert-2027/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/5f48a1e3-f614-457f-ae06-2a6bcb4a0adc-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/5f48a1e3-f614-457f-ae06-2a6bcb4a0adc-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1280,
-          720
         ]
       ]
     }
