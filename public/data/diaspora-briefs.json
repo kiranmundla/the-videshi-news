@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-30T07:01:41.096350+00:00",
+  "generated_at": "2026-12-30T08:48:25.981452+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Pongal, at speed",
+      "title": "Ajith Kumar's Gladiators trailer shows his passion for racing",
+      "brief": "The Gladiators trailer reached YouTube on Wednesday after screening in theatres first. The documentary opens in theatres for Pongal on January 14, 2027.",
+      "body_text": [
+        "The Gladiators trailer reached YouTube on Wednesday after screening in theatres first. The documentary opens in theatres for Pongal on January 14, 2027."
+      ],
+      "rows": [],
+      "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/2878b455-8050-42c5-a1f4-238481a2a550-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/2878b455-8050-42c5-a1f4-238481a2a550-1.jpg",
+        "/data/briefs-media/2878b455-8050-42c5-a1f4-238481a2a550-2.jpg",
+        "/data/briefs-media/2878b455-8050-42c5-a1f4-238481a2a550-3.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ],
+        [
+          1200,
+          675
+        ],
+        [
+          1280,
+          720
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "A million, no shortcut",
@@ -246,29 +279,6 @@
         [
           1920,
           1080
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Check how you pay",
-      "title": "Trump's planned remittance ban names Somalia, not India",
-      "brief": "No executive order had appeared on the White House list as of the morning of December 29. Paying from a US bank account avoids the 1% federal tax that cash-funded transfers have carried since January…",
-      "body_text": [
-        "No executive order had appeared on the White House list as of the morning of December 29. Paying from a US bank account avoids the 1% federal tax that cash-funded transfers have carried since January 1, 2026."
-      ],
-      "rows": [],
-      "url": "https://legalyti.ai/blog/trump-remittance-ban-somalia-sending-money-to-india-1-percent-tax",
-      "days_left": null,
-      "category": "markets-finance",
-      "image_url": "/data/briefs-media/15e3fc0b-8107-41ed-936b-77a35676d1e7-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/15e3fc0b-8107-41ed-936b-77a35676d1e7-1.jpg"
-      ],
-      "image_dims": [
-        [
-          3200,
-          1801
         ]
       ]
     }
