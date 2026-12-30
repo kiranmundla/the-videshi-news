@@ -80,7 +80,7 @@
       "entities": [],
       "deterministic": "pass",
       "detail": {},
-      "llm_reason": "Article states snow accumulation in Sonamarg reached 14 feet.",
+      "llm_reason": "Article states Sonamarg had snow accumulation of up to 14 feet.",
       "verdicts": {
         "deterministic": "pass",
         "llm": "supported"
@@ -120,7 +120,7 @@
     "model": "gpt-4o-mini",
     "ran": true,
     "error": null,
-    "cost_usd": 0.000418,
+    "cost_usd": 0.000419,
     "rounds": 1,
     "reasked_claims": [],
     "unmatched_verdicts": 0,

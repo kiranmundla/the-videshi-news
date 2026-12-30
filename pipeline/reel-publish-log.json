@@ -1551,5 +1551,18 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "Ho8LYUmc6tg",
+    "article_slug": "kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5",
+    "article_id": "5aa285b4-3404-4e3f-8ed8-5b4642a356da",
+    "title": "Kashmir Cold Wave Freezes Dal Lake, Gulmarg Drops to Minus 12.5 Degrees #Shorts #News",
+    "privacy": "public",
+    "uploaded_at": "2026-12-30T02:25:29.405055+00:00",
+    "video_path": "/home/hatch/workspace/carousel-video-sample/v2/master.mp4",
+    "video_sha256": "fef82d5e93fef22c70601f59aa7d7992ceb8a9db475aa91ef7f372914104226b",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]
