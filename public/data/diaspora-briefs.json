@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-30T00:00:01.377265+00:00",
+  "generated_at": "2026-12-30T00:48:05.901652+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Spring in Lynn",
+      "title": "Shankar-Ehsaan-Loy bring Kal Ho Na Ho concert to Boston",
+      "brief": "Tickets start at $55 for Kal Ho Na Ho – Live in Concert at Lynn Memorial Auditorium on April 17, 2027. Shivam Mahadevan joins his father Shankar on the bill, giving the trio's Boston-area night a…",
+      "body_text": [
+        "Tickets start at $55 for Kal Ho Na Ho – Live in Concert at Lynn Memorial Auditorium on April 17, 2027. Shivam Mahadevan joins his father Shankar on the bill, giving the trio's Boston-area night a second generation on stage."
+      ],
+      "rows": [],
+      "url": "https://jay-ho.com/shankar-ehsaan-loy-boston-concert-2027/",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/5f48a1e3-f614-457f-ae06-2a6bcb4a0adc-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/5f48a1e3-f614-457f-ae06-2a6bcb4a0adc-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1280,
+          720
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "Three days to Mysaa",
+      "title": "Rashmika talks Gond culture ahead of Mysaa's Jan. 1 release",
+      "brief": "Rashmika Mandanna said her Mysaa role required a few dialogues in the Gond language. The female-led father-daughter action film opens in cinemas on January 1, 2027.",
+      "body_text": [
+        "Rashmika Mandanna said her Mysaa role required a few dialogues in the Gond language. The female-led father-daughter action film opens in cinemas on January 1, 2027."
+      ],
+      "rows": [],
+      "url": "https://www.bollywoodhungama.com/news/south-cinema/rashmika-mandanna-shares-insights-into-her-mysaa-character-and-gond-culture-ahead-of-january-1-release/",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/9ecf301f-4809-48c3-99b8-21a02b7689d1-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/9ecf301f-4809-48c3-99b8-21a02b7689d1-1.jpg",
+        "/data/briefs-media/9ecf301f-4809-48c3-99b8-21a02b7689d1-2.jpg",
+        "/data/briefs-media/9ecf301f-4809-48c3-99b8-21a02b7689d1-3.jpg"
+      ],
+      "image_dims": [
+        [
+          620,
+          450
+        ],
+        [
+          980,
+          514
+        ],
+        [
+          1280,
+          718
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "Decider tomorrow",
+      "title": "South Africa beat India by 29 runs to level T20I series",
+      "brief": "Chloe Tryon's career-best 5 for 16 broke India's chase of 180, leaving them 150 for 9. The decider comes at the same Potchefstroom venue on Wednesday.",
+      "body_text": [
+        "Chloe Tryon's career-best 5 for 16 broke India's chase of 180, leaving them 150 for 9. The decider comes at the same Potchefstroom venue on Wednesday."
+      ],
+      "rows": [
+        [
+          "South Africa",
+          "179/6"
+        ],
+        [
+          "Marizanne Kapp",
+          "71 off 39 balls"
+        ]
+      ],
+      "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report",
+      "days_left": null,
+      "category": "sports",
+      "image_url": "/data/briefs-media/d433c746-876c-4361-8d0e-7d79654ff64e-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/d433c746-876c-4361-8d0e-7d79654ff64e-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1920,
+          1080
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Check how you pay",
@@ -169,103 +257,6 @@
         [
           1080,
           1920
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Pool, not pitch",
-      "title": "Tairaki trailer pairs 12-year-old swimmer with fallen champion",
-      "brief": "Billed as India's first Hindi swimming sports drama, the Tairaki trailer follows former champion Shipra as she trains Dhula, a gifted 12-year-old from rural Rajasthan. Kunal Mehta's film opens in…",
-      "body_text": [
-        "Billed as India's first Hindi swimming sports drama, the Tairaki trailer follows former champion Shipra as she trains Dhula, a gifted 12-year-old from rural Rajasthan. Kunal Mehta's film opens in cinemas across India on January 15, 2027."
-      ],
-      "rows": [],
-      "url": "https://homebollywood.com/news/movies/tairaki-trailer-swimming-drama-january-15-2027",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/b1f4a792-2710-4a80-8b5f-4919deb80b4a-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/b1f4a792-2710-4a80-8b5f-4919deb80b4a-1.jpg",
-        "/data/briefs-media/b1f4a792-2710-4a80-8b5f-4919deb80b4a-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          675
-        ],
-        [
-          1200,
-          630
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Return to roots",
-      "title": "Registration closing soon for Pravasi Bharatiya Divas in Kolkata",
-      "brief": "Seats for the January 7–9, 2027 convention in Kolkata are filling fast, and no closing date has been given. Settle travel dates before paying, because registration fees are not refundable.",
-      "body_text": [
-        "Seats for the January 7–9, 2027 convention in Kolkata are filling fast, and no closing date has been given. Settle travel dates before paying, because registration fees are not refundable."
-      ],
-      "rows": [
-        [
-          "NRI one-day fee",
-          "₹5,000"
-        ],
-        [
-          "OCI one-day fee",
-          "US$55"
-        ],
-        [
-          "Venue",
-          "Biswa Bangla Mela Prangan, Kolkata"
-        ]
-      ],
-      "url": "https://pravasisamwad.com/kolkata-pbd-2027-registration-closing-soon-for-overseas-indians/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/f332d054-9224-410e-9b3a-c315cf8ab7c4-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/f332d054-9224-410e-9b3a-c315cf8ab7c4-1.jpg",
-        "/data/briefs-media/f332d054-9224-410e-9b3a-c315cf8ab7c4-2.jpg"
-      ],
-      "image_dims": [
-        [
-          678,
-          452
-        ],
-        [
-          1200,
-          630
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Chase rehearsal",
-      "title": "India look to seal South Africa T20I series today",
-      "brief": "Shafali Verma's unbeaten 61 in Benoni made her the first women's player to score 1,000 T20I runs in a calendar year. She called that chase Champions Trophy preparation ahead of today's second T20I in…",
-      "body_text": [
-        "Shafali Verma's unbeaten 61 in Benoni made her the first women's player to score 1,000 T20I runs in a calendar year. She called that chase Champions Trophy preparation ahead of today's second T20I in Potchefstroom."
-      ],
-      "rows": [],
-      "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/focus-on-champions-trophy-as-india-look-to-seal-south-africa-t20is",
-      "days_left": null,
-      "category": "sports",
-      "image_url": "/data/briefs-media/d5338009-b52d-40ce-82ce-91308c90e07c-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/d5338009-b52d-40ce-82ce-91308c90e07c-1.jpg",
-        "/data/briefs-media/d5338009-b52d-40ce-82ce-91308c90e07c-2.jpg"
-      ],
-      "image_dims": [
-        [
-          624,
-          351
-        ],
-        [
-          1280,
-          720
         ]
       ]
     }
