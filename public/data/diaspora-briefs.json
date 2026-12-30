@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-30T05:33:45.991357+00:00",
+  "generated_at": "2026-12-30T06:48:01.943482+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "A million, no shortcut",
+      "title": "Indian Gold Card applicants still wait in EB-1 line",
+      "brief": "USCIS told a federal court approved Gold Card applicants will likely all land in EB-1. Only Indian EB-1 applicants with priority dates before June 1, 2023 can be approved in January 2027.",
+      "body_text": [
+        "USCIS told a federal court approved Gold Card applicants will likely all land in EB-1. Only Indian EB-1 applicants with priority dates before June 1, 2023 can be approved in January 2027."
+      ],
+      "rows": [
+        [
+          "Gift per person",
+          "$1 million"
+        ],
+        [
+          "Final approvals by Aug. 19",
+          "3 of 88 petitions"
+        ]
+      ],
+      "url": "https://thoughtfulindia.com/2026/12/trump-gold-card-india-eb1-backlog-court-filings/",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": "/data/briefs-media/bd167ba9-c74c-43f0-978c-09e77ddb14bc-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/bd167ba9-c74c-43f0-978c-09e77ddb14bc-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1600,
+          890
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Light, shared widely",
@@ -237,34 +269,6 @@
         [
           3200,
           1801
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Six men, one bike",
-      "title": "Golmaal 5 brings back Rehja Re, new version out Dec. 30",
-      "brief": "The original Rehja Re belonged to Golmaal: Fun Unlimited in 2006. Twenty years on, Rohit Shetty's Golmaal 5 opens in cinemas on January 8, 2027.",
-      "body_text": [
-        "The original Rehja Re belonged to Golmaal: Fun Unlimited in 2006. Twenty years on, Rohit Shetty's Golmaal 5 opens in cinemas on January 8, 2027."
-      ],
-      "rows": [],
-      "url": "https://homebollywood.com/news/music/golmaal-5-rehja-re-2-song-december-30",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/85d27112-875c-4fb2-be54-75c205449477-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/85d27112-875c-4fb2-be54-75c205449477-1.jpg",
-        "/data/briefs-media/85d27112-875c-4fb2-be54-75c205449477-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1280,
-          720
-        ],
-        [
-          900,
-          600
         ]
       ]
     }
