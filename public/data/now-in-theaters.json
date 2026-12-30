@@ -768,6 +768,37 @@
       "poster_width": 283,
       "poster_height": 354,
       "fandango_url": "https://www.fandango.com/king-2026-248678/movie-overview"
+    },
+    {
+      "title": "Irandu Vaanam",
+      "slug": "irandu-vaanam-2026",
+      "release_date": "2026-12-25",
+      "status": "now_playing",
+      "language": "Tamil",
+      "director": "Ram Kumar",
+      "cast": [
+        "Vishnu Vishal",
+        "Mamitha Baiju"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2026,
+      "ticket_url": "https://www.google.com/search?q=Irandu%20Vaanam%20showtimes%20near%20me",
+      "why_watch": "Irandu Vaanam is a Tamil film directed by Ram Kumar, starring Vishnu Vishal, Mamitha Baiju.",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster_width": 240,
+      "poster_height": 300,
+      "trailer_url": "https://www.youtube.com/watch?v=Ms6ywcv3gSw",
+      "cast_details": [
+        {
+          "name": "Vishnu Vishal",
+          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Vishnu-vishal-fir-interview_%28cropped%29.jpg/300px-Vishnu-vishal-fir-interview_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Mamitha Baiju",
+          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mamitha2024.jpg/300px-Mamitha2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ]
     }
   ],
   "week_of": "Dec 28 – Jan 03, 2027"
