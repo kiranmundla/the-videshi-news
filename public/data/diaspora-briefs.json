@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-30T02:47:48.754611+00:00",
+  "generated_at": "2026-12-30T04:47:47.810619+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Light, shared widely",
+      "title": "Sewa Diwali food drive tops 710,000 pounds nationwide",
+      "brief": "The Sewa Diwali 2026 campaign collected and distributed its food to 293 local food pantries and community service organizations. Illinois Representative Brad Schneider recognized the effort in…",
+      "body_text": [
+        "The Sewa Diwali 2026 campaign collected and distributed its food to 293 local food pantries and community service organizations. Illinois Representative Brad Schneider recognized the effort in Congress, with his remarks entered in the Congressional Record."
+      ],
+      "rows": [
+        [
+          "Organizations taking part",
+          "800+"
+        ]
+      ],
+      "url": "https://www.einpresswire.com/article-print/965528503/sewa-diwali-2026-hindu-american-community-donates-over-710-000-pounds-of-food-nationwide",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": null,
+      "image_urls": [],
+      "image_dims": []
+    },
     {
       "kind": "feed",
       "kicker": "Kidnapping, no plan",
@@ -244,39 +265,6 @@
         [
           900,
           600
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Postmark decides it",
-      "title": "USCIS changed mailing addresses for 11 forms",
-      "brief": "The December 1 changes cover H-1B petitions on Form I-129, green-card adjustment on Form I-485, work permits on Form I-765 and premium processing on Form I-907. USCIS will still accept a package sent…",
-      "body_text": [
-        "The December 1 changes cover H-1B petitions on Form I-129, green-card adjustment on Form I-485, work permits on Form I-765 and premium processing on Form I-907. USCIS will still accept a package sent to a prior filing location if it is postmarked by January 4, 2027."
-      ],
-      "rows": [],
-      "url": "https://goelite.com/blogs/uscis-changes-mailing-addresses-11-immigration-forms?hs_amp=true",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": "/data/briefs-media/8bae0902-d5c9-4f79-b7ac-5468b05c7f80-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/8bae0902-d5c9-4f79-b7ac-5468b05c7f80-1.jpg",
-        "/data/briefs-media/8bae0902-d5c9-4f79-b7ac-5468b05c7f80-2.jpg",
-        "/data/briefs-media/8bae0902-d5c9-4f79-b7ac-5468b05c7f80-3.jpg"
-      ],
-      "image_dims": [
-        [
-          1536,
-          768
-        ],
-        [
-          640,
-          360
-        ],
-        [
-          1600,
-          900
         ]
       ]
     }
