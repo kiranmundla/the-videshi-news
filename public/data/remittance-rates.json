@@ -1,1 +1,52 @@
-{"as_of":"2026-12-29","generated_at":"2026-12-29T14:27:50Z","note":"Bank deposit to India. Best available advertised rates — some reflect new-customer promos. Providers change rates through the day.","providers":[{"as_of":"2026-12-29","delivery":"Instantly (bank deposit)","fee_usd":0.0,"promo":true,"promo_note":"Welcome rate, new customers","provider":"Remitly","rate":93.98,"recipient_gets_inr":93980.0,"source_url":"https://www.remitly.com/us/en/currency-converter/usd-to-inr-rate"},{"as_of":"2026-12-29","delivery":"Typically in minutes","fee_usd":0.0,"promo":false,"promo_note":null,"provider":"Xoom","rate":93.3676,"recipient_gets_inr":93367.6,"source_url":"https://www.xoom.com/india/send-money"},{"as_of":"2026-12-29","delivery":"Up to 5 days (bank transfer)","fee_usd":0.0,"promo":false,"promo_note":null,"provider":"Western Union","rate":93.0843,"recipient_gets_inr":93084.3,"source_url":"https://www.westernunion.com/us/en/send-money-to-india.html"},{"as_of":"2026-12-29","delivery":"In seconds","fee_usd":6.85,"promo":false,"promo_note":null,"provider":"Wise","rate":93.5923,"recipient_gets_inr":92951.19,"source_url":"https://wise.com/us/compare/?sourceCurrency=USD&targetCurrency=INR&sendAmount=1000"}],"send_usd":1000}
+{
+  "generated_at": "2026-12-30T14:27:46Z",
+  "as_of": "2026-12-30",
+  "send_usd": 1000,
+  "note": "Bank deposit to India. Best available advertised rates \u2014 some reflect new-customer promos. Providers change rates through the day.",
+  "providers": [
+    {
+      "provider": "Remitly",
+      "rate": 94.09,
+      "fee_usd": 0.0,
+      "recipient_gets_inr": 94090.0,
+      "delivery": "Instantly (bank deposit)",
+      "as_of": "2026-12-30",
+      "promo": true,
+      "promo_note": "Welcome rate, new customers",
+      "source_url": "https://www.remitly.com/us/en/currency-converter/usd-to-inr-rate"
+    },
+    {
+      "provider": "Xoom",
+      "rate": 93.48,
+      "fee_usd": 0.0,
+      "recipient_gets_inr": 93480.0,
+      "delivery": "Typically in minutes",
+      "as_of": "2026-12-30",
+      "promo": false,
+      "promo_note": null,
+      "source_url": "https://www.xoom.com/india/send-money"
+    },
+    {
+      "provider": "Western Union",
+      "rate": 93.21,
+      "fee_usd": 0.0,
+      "recipient_gets_inr": 93210.0,
+      "delivery": "Up to 5 days (bank transfer)",
+      "as_of": "2026-12-30",
+      "promo": false,
+      "promo_note": null,
+      "source_url": "https://www.westernunion.com/us/en/send-money-to-india.html"
+    },
+    {
+      "provider": "Wise",
+      "rate": 93.7822,
+      "fee_usd": 6.85,
+      "recipient_gets_inr": 93139.79,
+      "delivery": "In seconds",
+      "as_of": "2026-12-30",
+      "promo": false,
+      "promo_note": null,
+      "source_url": "https://wise.com/us/compare/?sourceCurrency=USD&targetCurrency=INR&sendAmount=1000"
+    }
+  ]
+}
