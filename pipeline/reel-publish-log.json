@@ -1564,5 +1564,18 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "eRpOKn9XWek",
+    "article_slug": "india-four-launches-2026-spacex-139-china-99-record",
+    "article_id": "316ca8cd-d4be-4343-9aff-d4e295819761",
+    "title": "India Flew Four Times in a 309-Launch Year as China Set a Record and SpaceX Flew #Shorts #TechNews",
+    "privacy": "public",
+    "uploaded_at": "2026-12-30T02:53:30.170982+00:00",
+    "video_path": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/india-four-launches-2026-spacex-139-china-99-record/master.mp4",
+    "video_sha256": "2a9bc84cbf6b301b8df834ee25b1fc5488e21b2e557b0dd76515081bfc967f0c",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]

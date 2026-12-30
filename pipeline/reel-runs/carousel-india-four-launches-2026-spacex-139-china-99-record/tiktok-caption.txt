@@ -1,0 +1,10 @@
+VIDEO: /home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/india-four-launches-2026-spacex-139-china-99-record/master.mp4
+
+CAPTION:
+India Flew Four Times in a 309-Launch Year as China Set a Record and SpaceX Flew 139
+
+Global orbital launches fell to 309 in 2026, the first annual decline since 2019.
+
+Full story: https://thevideshi.com/articles/india-four-launches-2026-spacex-139-china-99-record
+
+#TheVideshi #SpaceX #LaunchLibrary #Tech #IndianDiaspora

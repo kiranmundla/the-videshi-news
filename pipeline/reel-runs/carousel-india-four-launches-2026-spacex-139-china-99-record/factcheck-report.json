@@ -1,0 +1,141 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "india-four-launches-2026-spacex-139-china-99-record",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "India Flew Four Times in a 309-Launch Year as China Set a Record and SpaceX Flew 139",
+      "numbers": [
+        139.0,
+        309.0
+      ],
+      "entities": [
+        "India Flew Four Times",
+        "China Set",
+        "SpaceX Flew"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "All facts about launches and records are present in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Global orbital launches fell to 309 in 2026, the first annual decline since 2019.",
+      "numbers": [
+        309.0,
+        2019.0,
+        2026.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2019,
+          2026
+        ]
+      },
+      "llm_reason": "The article states the total launches and the decline since 2019.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The United States launched 173 times; China set a record with 99 launches.",
+      "numbers": [
+        99.0,
+        173.0
+      ],
+      "entities": [
+        "United States"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the launch numbers for both countries.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "India made four launch attempts, succeeding three times.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies India's attempts and successes.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "SpaceX flew 139 orbital missions, while its Falcon launches fell from 165 to 136.",
+      "numbers": [
+        136.0,
+        139.0,
+        165.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article provides the exact numbers for SpaceX's launches.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "SpaceX",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "ISRO",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Starship",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Skyroot Aerospace",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Launch Library",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000398,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "driver": "carousel_video_produce.py",
+  "format": "carousel-video",
+  "status": "ready",
+  "stage": "complete",
+  "article_slug": "india-four-launches-2026-spacex-139-china-99-record",
+  "name": "india-four-launches-2026-spacex-139-china-99-record",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/india-four-launches-2026-spacex-139-china-99-record/master.mp4",
+  "script": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-india-four-launches-2026-spacex-139-china-99-record/script.json",
+  "carousel_manifest": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/india-four-launches-2026-spacex-139-china-99-record/manifest.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000398
+  },
+  "qa_module": "carousel_frame_qa.py",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/india-four-launches-2026-spacex-139-china-99-record/qa-plan.json",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "module": "carousel_frame_qa.py",
+    "failing_checks": []
+  }
+}
