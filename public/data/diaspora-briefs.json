@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-30T11:32:58.916814+00:00",
+  "generated_at": "2026-12-30T12:47:51.490142+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Weekday legs",
+      "title": "King crosses Rs 400 crore worldwide in six days",
+      "brief": "Overseas markets have supplied Rs 157.39 crore of King's worldwide gross after six days. That international leg has lifted it past Peddi to seventh among 2026's Indian releases worldwide.",
+      "body_text": [
+        "Overseas markets have supplied Rs 157.39 crore of King's worldwide gross after six days. That international leg has lifted it past Peddi to seventh among 2026's Indian releases worldwide."
+      ],
+      "rows": [
+        [
+          "India net, 6 days",
+          "Rs 206.5 crore"
+        ]
+      ],
+      "url": "https://www.koimoi.com/box-office/king-worldwide-box-office-day-6-hits-400-club-as-7th-highest-grossing-indian-film-of-2026-globally/",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/f02eefd1-e69c-42a0-99ca-9d60594814d2-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/f02eefd1-e69c-42a0-99ca-9d60594814d2-1.jpg",
+        "/data/briefs-media/f02eefd1-e69c-42a0-99ca-9d60594814d2-2.jpg",
+        "/data/briefs-media/f02eefd1-e69c-42a0-99ca-9d60594814d2-3.jpg"
+      ],
+      "image_dims": [
+        [
+          800,
+          420
+        ],
+        [
+          1200,
+          675
+        ],
+        [
+          1200,
+          675
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Pongal, at speed",
@@ -247,38 +285,6 @@
         [
           1280,
           718
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Decider tomorrow",
-      "title": "South Africa beat India by 29 runs to level T20I series",
-      "brief": "Chloe Tryon's career-best 5 for 16 broke India's chase of 180, leaving them 150 for 9. The decider comes at the same Potchefstroom venue on Wednesday.",
-      "body_text": [
-        "Chloe Tryon's career-best 5 for 16 broke India's chase of 180, leaving them 150 for 9. The decider comes at the same Potchefstroom venue on Wednesday."
-      ],
-      "rows": [
-        [
-          "South Africa",
-          "179/6"
-        ],
-        [
-          "Marizanne Kapp",
-          "71 off 39 balls"
-        ]
-      ],
-      "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report",
-      "days_left": null,
-      "category": "sports",
-      "image_url": "/data/briefs-media/d433c746-876c-4361-8d0e-7d79654ff64e-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/d433c746-876c-4361-8d0e-7d79654ff64e-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1920,
-          1080
         ]
       ]
     }
