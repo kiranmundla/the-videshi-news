@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-30T18:47:28.579520+00:00",
+  "generated_at": "2026-12-30T20:48:15.048179+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Comeback completed in Potchefstroom",
+      "title": "Sekhukhune's stranglehold clinches T20I series for South Africa",
+      "brief": "India's 134 for 7 was never going to stretch South Africa in the decider. Sune Luus finished unbeaten on 66 to complete the seven-wicket win.",
+      "body_text": [
+        "India's 134 for 7 was never going to stretch South Africa in the decider. Sune Luus finished unbeaten on 66 to complete the seven-wicket win."
+      ],
+      "rows": [
+        [
+          "South Africa",
+          "136 for 3 in 17.2 overs"
+        ],
+        [
+          "Sekhukhune",
+          "4 for 20"
+        ]
+      ],
+      "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-t20i-1548870/match-report",
+      "days_left": null,
+      "category": "sports",
+      "image_url": "/data/briefs-media/8e41d5e7-188d-41a0-92ae-988e25b71373-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/8e41d5e7-188d-41a0-92ae-988e25b71373-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1350,
+          1688
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Katy counts down",
@@ -252,34 +284,6 @@
         [
           1344,
           756
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Four names, one farm",
-      "title": "Tampa Sankranti early-bird tickets end Dec. 31",
-      "brief": "Florida Sankranti Utsav brings Pongal, Makar Sankranti, Lohri and Uttarayan to Jyohas Farms in Zephyrhills on January 16, 2027. Early-bird admission is $8 through December 31, 2026, then $9 through…",
-      "body_text": [
-        "Florida Sankranti Utsav brings Pongal, Makar Sankranti, Lohri and Uttarayan to Jyohas Farms in Zephyrhills on January 16, 2027. Early-bird admission is $8 through December 31, 2026, then $9 through January 15 and $10 at the gate."
-      ],
-      "rows": [
-        [
-          "Time",
-          "11 a.m.–4 p.m."
-        ]
-      ],
-      "url": "https://www.facebook.com/reel/1736525411445705/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/2ead77d7-644f-4f4d-bc3a-042872db9317-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/2ead77d7-644f-4f4d-bc3a-042872db9317-1.jpg"
-      ],
-      "image_dims": [
-        [
-          480,
-          853
         ]
       ]
     }
