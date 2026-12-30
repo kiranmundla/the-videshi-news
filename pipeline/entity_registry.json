@@ -79,7 +79,8 @@
    ],
    "blocked_files": [
     "September 14 2001.jpg",
-    "nyc downtown manhattan skyline seen from paulus hook 2019-12-20 img 7347 frd (cropped).jpg"
+    "nyc downtown manhattan skyline seen from paulus hook 2019-12-20 img 7347 frd (cropped).jpg",
+    "brooklyn botanic garden new york may 2015 001.jpg"
    ],
    "notes": "primary topic by sitelinks (325 vs 1)"
   },
@@ -640,7 +641,8 @@
    "confusables": [],
    "blocked_files": [
     "reserve bank of india building.jpg",
-    "maxresdefault.jpg"
+    "maxresdefault.jpg",
+    "pexels-photo-35076286.jpeg"
    ],
    "notes": "primary topic by sitelinks (47 vs 0)"
   },
@@ -1959,7 +1961,9 @@
    "p18_quality": 3363,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "naturalists library - mammalia - volume iii - the thibetian musk.jpg"
+   ],
    "notes": ""
   },
   {
@@ -2484,7 +2488,9 @@
    "p18_quality": null,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "navi mumbai airport.jpg"
+   ],
    "notes": ""
   },
   {
@@ -13106,7 +13112,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "navi mumbai airport.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "Adani Enterprises Plans Rs 35,000-40,000 Crore Annual Capex Over Next Two Years   <div class=\"key-takeaways\"><ul><li>Adani Enterprises plans capital expenditure of Rs 35,000 crore to Rs 40,000 crore a year over the next couple of years, its head of finance said on the earnings call.</li><li>Airports, data centres and the Mundra PVC complex will do \"the heavy lifting\", Manan Vakharia said.</li><li>",
@@ -22825,7 +22833,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "bodhisattva limestone 700 ce tang dynasty (618-907 ce) china penn museum.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "China Upgrades VT-4 Tank Used by Pakistan With Anti-Drone Gun, Stronger Armour   <div class=\"key-takeaways\"><ul>\n<li>China has developed an upgraded version of the VT-4 main battle tank - a key component of Pakistan's armoured fleet - with stronger armour, improved sensors and a larger weapon station, the South China Morning Post reported.</li>\n<li>A 30mm remotely operated weapon station replaces ",
@@ -23246,7 +23256,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "bangladeshi football ultras (2023) bangladesh vs lebanon.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "India Lands 2029 Champions Trophy and 2031 World Cup in ICC Calendar to 2035 INDIA LANDS 2029 CHAMPIONS TROPHY AND 2031 WORLD CUP The ICC Board, meeting in Bali, approved its men's events calendar through 2035: India hosts the Champions Trophy in October 2029 and co-hosts the 2031 Cricket World Cup with Bangladesh. India are the tournament's current holders, so the 2029 edition is a home defence o",
@@ -44254,7 +44266,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "before the night of general election 2026.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "ICC U19 Women's T20 World Cup 2027 Launched in Dhaka; India to Defend Title",
@@ -45714,7 +45728,8 @@
    "confusables": [],
    "blocked_files": [
     "maxresdefault.jpg",
-    "clint-eastwood-06b.jpg"
+    "clint-eastwood-06b.jpg",
+    "how to make video.webm.jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
@@ -46391,7 +46406,8 @@
    "confusables": [],
    "blocked_files": [
     "maxresdefault.jpg",
-    "20 church street, lacock.jpg"
+    "20 church street, lacock.jpg",
+    "directors and producers, harry potter series 07.jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
@@ -46925,7 +46941,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "2026-04-05 protestant church leaders greet prime minister tarique rahman on easter sunday, dhaka secretariat.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Pakistan Courts Tarique Rahman With Five-Year Trade Plan as Hasina's Return Is Blocked",
@@ -47060,7 +47078,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "iss033-e-22378 - view of pennsylvania.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania",
@@ -47080,7 +47100,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "gulmarg - jannat on earth.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Kashmir Cold Wave Freezes Dal Lake, Gulmarg Drops to Minus 12.5 Degrees",
@@ -47122,6 +47144,756 @@
    "resolved_confidence": "low",
    "resolved_context": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania   <div class=\"key-takeaways\"><ul><li>PennDOT announced on December 28 that Waymo met the legal requirements under Act 130 of 2022 to operate driverless vehicles in select municipalities in Allegheny, Delaware, Montgomery and Philadelphia counties.</li><li>It is the first approval for driverless operations",
    "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania   <div class=\"key-takeaways\"><ul><li>PennDOT announced on December 28 that Waymo met the legal requirement'; description: regulatory agency in Pennsylvania"
+  },
+  {
+   "name": "Farrey",
+   "aliases": [
+    "FarEye",
+    "Farrey",
+    "Faré",
+    "Farey",
+    "Fareye"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q125997406",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "fareye-technologes-ipo-drhp.webp"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Microsoft-Backed FarEye Files for IPO Built Entirely on Existing Shareholders' Sale",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Microsoft-Backed FarEye Files for IPO Built Entirely on Existing Shareholders' Sale\"; description: hamlet in Dessa, Niger"
+  },
+  {
+   "name": "Bu Samra",
+   "aliases": [
+    "Bu Samra",
+    "IMO 9388833"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q85978409",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz'; description: LNG tanker built in 2008"
+  },
+  {
+   "name": "Bandar Abbas",
+   "aliases": [
+    "Bandar Abbas",
+    "Gombroon",
+    "Bandar-e Abbas"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q154814",
+   "p18_file": "Bandarabbas-sahel-2.jpg",
+   "p18_quality": 600,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz The rugged, barren mountains of the Musandam Peninsula jut into the Strait of Hormuz, the narrow throughway between Iran (north) and Oman and the United Arab Emirates (south) where the waters from the Gulf of Oman enter the Persian Gulf. Khasab, Oman, the main city sitting on the tip of the Musandam Peninsula, sits onl",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz The rugged, barren mountains of the Musandam Peninsula jut into the Strait of Hormuz, the narrow throughway between Iran'; description: city in Hormozgan Province, Iran"
+  },
+  {
+   "name": "Al Shamal",
+   "aliases": [
+    "Al Shamal"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q310872",
+   "p18_file": "Zubara Fort.jpg",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz   <div class=\"key-takeaways\"><ul>\n<li>Qatar Gas Transport Company (Nakilat) said its LNG carrier Bu Samra was struck by multiple unidentified objects in the Strait of Hormuz on Monday, December 28, and was damaged; no crew member was injured.</li>\n<li>By Al Jazeera's count, this is the fourth incident involving a Qatar",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz   <div class=\"key-takeaways\"><ul>\\n<li>Qatar Gas Transport Company (Nakilat) said its LNG carrier Bu Samra was struck by '; description: administrative territorial entity of Qatar"
+  },
+  {
+   "name": "United Nations Security Council",
+   "aliases": [
+    "Security Council",
+    "United Nations Security Council",
+    "UNSC",
+    "UN Security Council",
+    "U.N. Security Council",
+    "U.N.S.C"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q37470",
+   "p18_file": "UN Security Council Nov 16 2023.jpg",
+   "p18_quality": 4000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz   <div class=\"key-takeaways\"><ul>\n<li>Qatar Gas Transport Company (Nakilat) said its LNG carrier Bu Samra was struck by multiple unidentified objects in the Strait of Hormuz on Monday, December 28, and was damaged; no crew member was injured.</li>\n<li>By Al Jazeera's count, this is the fourth incident involving a Qatar",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz   <div class=\"key-takeaways\"><ul>\\n<li>Qatar Gas Transport Company (Nakilat) said its LNG carrier Bu Samra was struck by '; description: one of the six principal organs of the UN, charged with the maintenance of international peace and security"
+  },
+  {
+   "name": "Centurion",
+   "aliases": [
+    "Centurion",
+    "Lyttelton"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1054450",
+   "p18_file": "SS park.jpg",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "centuriongautrainstation.jpg",
+    "ng gemeente lyttelton.jpg"
+   ],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "South Africa Top WTC Table After Centurion Win; India Fourth, Needing a Sweep",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'South Africa Top WTC Table After Centurion Win; India Fourth, Needing a Sweep'; description: business and residential hub in City of Tshwane, Gauteng, South Africa"
+  },
+  {
+   "name": "silicon",
+   "aliases": [
+    "Silicon",
+    "silicon",
+    "element 14"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q670",
+   "p18_file": "SiliconCroda.jpg",
+   "p18_quality": 1046,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Silicon Valley CEO Pleads Guilty to Running 85 Fake H-1B Applications",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Silicon Valley CEO Pleads Guilty to Running 85 Fake H-1B Applications'; description: chemical element with symbol Si and atomic number 14"
+  },
+  {
+   "name": "valley",
+   "aliases": [
+    "Valley",
+    "valley",
+    "dale",
+    "river valley"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q39816",
+   "p18_file": "Terek Valley, Khevi, Georgia.jpg",
+   "p18_quality": 4912,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Silicon Valley CEO Pleads Guilty to Running 85 Fake H-1B Applications",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Silicon Valley CEO Pleads Guilty to Running 85 Fake H-1B Applications'; description: low area between hills, often with a river running through it"
+  },
+  {
+   "name": "dune",
+   "aliases": [
+    "Dune",
+    "dune",
+    "sand dune",
+    "sand hill"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q25391",
+   "p18_file": "Morocco Africa Flickr Rosino December 2005 84514010.jpg",
+   "p18_quality": 2000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Dune: Part Three Reaches ₹41.49 Crore Net in India After Second Monday Dip",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Dune: Part Three Reaches ₹41.49 Crore Net in India After Second Monday Dip'; description: landform, hill of sand"
+  },
+  {
+   "name": "Part Three",
+   "aliases": [
+    "Part Three",
+    "Melbourne"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q124149417",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Dune: Part Three Reaches ₹41.49 Crore Net in India After Second Monday Dip",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Dune: Part Three Reaches ₹41.49 Crore Net in India After Second Monday Dip'; description: episode of The Pacific"
+  },
+  {
+   "name": "Finance Committee",
+   "aliases": [
+    "Finance Committee"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6677653",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Parliament Panel Seeks Review of 30% Crypto Tax, Says India Not Ready to Regulate bitcoinmagazine.com Indias Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation Urges Review of 30 Tax.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Parliament Panel Seeks Review of 30% Crypto Tax, Says India Not Ready to Regulate bitcoinmagazine.com Indias Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulati'; description: Knesset committee"
+  },
+  {
+   "name": "musk",
+   "aliases": [
+    "Musk",
+    "musk"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q323461",
+   "p18_file": "Primary Form of Musk.jpg",
+   "p18_quality": 1500,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Musk, Altman, Zuckerberg, Pichai and Amodei to Testify on AI Safety February 9   <div class=\"key-takeaways\"><ul><li>The House Energy and Commerce Committee will question the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX on AI safety on February 9, 2027, incoming chairman Frank Pallone announced on December 29.</li><li>It will be one of the first major hearings of the new Democratic-led Congre",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Musk, Altman, Zuckerberg, Pichai and Amodei to Testify on AI Safety February 9   <div class=\"key-takeaways\"><ul><li>The House Energy and Commerce Committee will question the CEOs of Anthropic, Google,'; description: class of aromatic substances used of perfumes, originally from scent glands of animals"
+  },
+  {
+   "name": "Morgan Eastwood",
+   "aliases": [
+    "Morgan Eastwood"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3323973",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Morgan Eastwood's Home Videos Show Clint Eastwood at the Piano and at Her Wedding",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Morgan Eastwood's Home Videos Show Clint Eastwood at the Piano and at Her Wedding\"; description: American actress"
+  },
+  {
+   "name": "leaf",
+   "aliases": [
+    "Leave",
+    "leaf",
+    "leaves",
+    "tree leaf",
+    "plant leaves"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q33971",
+   "p18_file": "Lisc lipy.jpg",
+   "p18_quality": 1014,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "IBM Consulting Staff Face December 31 Deadline: Relocate Abroad or Leave",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'IBM Consulting Staff Face December 31 Deadline: Relocate Abroad or Leave'; description: main organ of photosynthesis and transpiration in higher plants, usually consisting of a flat green blade attached to the stem directly or by a stalk"
+  },
+  {
+   "name": "video recording",
+   "aliases": [
+    "Videos",
+    "video recording",
+    "video",
+    "videotape recording"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q34508",
+   "p18_file": "Betacam SP camera.jpg",
+   "p18_quality": 1160,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Morgan Eastwood's Home Videos Show Clint Eastwood at the Piano and at Her Wedding   <div class=\"key-takeaways\"><ul><li>Morgan Eastwood, 30, Clint Eastwood's youngest daughter, has shared home videos and photos of her father on Instagram, days after he died at 96 on December 22.</li><li>The post shows Eastwood dancing with Morgan at her 2024 wedding, holding her as a baby, being combed by her as a ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Morgan Eastwood\\'s Home Videos Show Clint Eastwood at the Piano and at Her Wedding   <div class=\"key-takeaways\"><ul><li>Morgan Eastwood, 30, Clint Eastwood\\'s youngest daughter, has shared home videos a'; description: technique of recording, copying and broadcasting of moving visual images"
+  },
+  {
+   "name": "Mental health centre",
+   "aliases": [
+    "Mental Health Centre",
+    "Mental health centre"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q73158900",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Ottawa Nurse Neeraj Datta, 42, Killed in Stabbing at Mental Health Centre",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Ottawa Nurse Neeraj Datta, 42, Killed in Stabbing at Mental Health Centre'; description: scientific article published on 01 May 2000"
+  },
+  {
+   "name": "Ottawa",
+   "aliases": [
+    "Ottawa",
+    "Ottawa, Ontario",
+    "Ottawa, ON",
+    "City of Ottawa"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1930",
+   "p18_file": "Ottawa Montage 2020.jpg",
+   "p18_quality": 1153,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Ottawa Nurse Neeraj Datta, 42, Killed in Stabbing at Mental Health Centre",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Ottawa Nurse Neeraj Datta, 42, Killed in Stabbing at Mental Health Centre'; description: capital city of Canada"
+  },
+  {
+   "name": "James McLean",
+   "aliases": [
+    "James McLean",
+    "James McLean (footballer, born 1880)",
+    "John McLean"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q6139469",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "A Bengaluru Chef Has Turned a 120-Year-Old London Pub Into an Indian Drinking Den   <div class=\"key-takeaways\"><ul><li>Bengaluru-born chef Avi Shashidhara and his business partner James McLean have reopened the 120-year-old Queen Adelaide pub in Shepherd's Bush, London, as the Talli Queen, an Indian pub and dining room.</li><li>Shashidhara moved to Britain in 2005, cooked at Claude Bosi's Hibiscus",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'A Bengaluru Chef Has Turned a 120-Year-Old London Pub Into an Indian Drinking Den   <div class=\"key-takeaways\"><ul><li>Bengaluru-born chef Avi Shashidhara and his business partner James McLean have re'; description: Scottish footballer (1880-?)"
+  },
+  {
+   "name": "Carling Avenue",
+   "aliases": [
+    "Carling Avenue"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4215245",
+   "p18_file": "Carling Ottawa.JPG",
+   "p18_quality": 1329,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Ottawa Nurse Neeraj Datta, 42, Killed in Stabbing at Mental Health Centre   <div class=\"key-takeaways\"><ul><li>Neeraj Datta, a 42-year-old registered nurse, died after being stabbed at her workplace, the Royal Ottawa Mental Health Centre, on Tuesday, December 29.</li><li>Ottawa police were called to the hospital on Carling Avenue at about 12:45 p.m., found her with an edged-weapon wound, and say o",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Ottawa Nurse Neeraj Datta, 42, Killed in Stabbing at Mental Health Centre   <div class=\"key-takeaways\"><ul><li>Neeraj Datta, a 42-year-old registered nurse, died after being stabbed at her workplace, '; description: street in Ottawa, Canada"
+  },
+  {
+   "name": "Rotten Tomatoes",
+   "aliases": [
+    "Rotten Tomatoes"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q105584",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Dune: Part Three Review: A Thunderous Finale That Keeps Its Heart at a Distance   <div class=\"key-takeaways\"><ul><li>Dune: Part Three, in English, closes Denis Villeneuve's trilogy, adapting Frank Herbert's Dune Messiah with Timothee Chalamet, Zendaya and Florence Pugh returning and Robert Pattinson and Anya Taylor-Joy joining.</li><li>The spectacle is the strongest of the three films — an opening",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Dune: Part Three Review: A Thunderous Finale That Keeps Its Heart at a Distance   <div class=\"key-takeaways\"><ul><li>Dune: Part Three, in English, closes Denis Villeneuve\\'s trilogy, adapting Frank Her'; description: American review aggregator for film and television"
+  },
+  {
+   "name": "5",
+   "aliases": [
+    "Five",
+    "5",
+    "five",
+    "number 5",
+    "number five"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q203",
+   "p18_file": "MJt5-.svg",
+   "p18_quality": 512,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads'; description: natural number"
+  },
+  {
+   "name": "Mount Everest",
+   "aliases": [
+    "Mount Everest",
+    "Mount Qomolangma",
+    "Mount Sagarmatha",
+    "Chomolangma",
+    "Qomolangma Feng",
+    "Mount Chomolubutangma",
+    "Mt Everest",
+    "Himalaya Peak XV",
+    "Peak XV",
+    "World highest peak"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q513",
+   "p18_file": "Mount Everest as seen from Drukair2 PLW edit.jpg",
+   "p18_quality": 2971,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads I took this picture on May 2006, on my way to Mount Everest base camp. Ilan Adler. Wikimedia Commons Avalanche on Everest.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads I took this picture on May 2006, on my way to Mount Everest base camp. Ilan Adler. Wikimedia Commons Avalanche on Everest'; description: Earth's highest mountain above sea level, located in the Mahalangur Himal sub-range of the Himalayas"
+  },
+  {
+   "name": "Ilan Adler",
+   "aliases": [
+    "Ilan Adler"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q102119954",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads I took this picture on May 2006, on my way to Mount Everest base camp. Ilan Adler. Wikimedia Commons Avalanche on Everest.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads I took this picture on May 2006, on my way to Mount Everest base camp. Ilan Adler. Wikimedia Commons Avalanche on Everest'; description: Ph.D. Stanford University 1971"
+  },
+  {
+   "name": "Kullu Valley",
+   "aliases": [
+    "Kullu Valley"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q42564069",
+   "p18_file": "Himalayas from Kullu Valley, Himachal Pradesh.jpg",
+   "p18_quality": 3648,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads View of the Kullu Valley north of the resort town of Manali in the northern Indian state of Himachal Pradesh, India. Several peaks of the Middle Himalayan Pir Panjal range are visible. Wikimedia Commons 3840px Kullu Valley near Manali%2C Himachal Pradesh%2C India.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads View of the Kullu Valley north of the resort town of Manali in the northern Indian state of Himachal Pradesh, India. Seve'; description: valley in Himachal Pradesh, India"
+  },
+  {
+   "name": "Pir Panjal",
+   "aliases": [
+    "Pir Panjal",
+    "Pir Panjal Range",
+    "Panjal Range",
+    "Pír Punjal",
+    "Pír Punjal Range",
+    "Pir Punjal",
+    "Pir Punjal Range",
+    "Per-Panjal"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2352081",
+   "p18_file": "Pir Panjal 2478293509 8000ae5902 o.jpg",
+   "p18_quality": 718,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads View of the Kullu Valley north of the resort town of Manali in the northern Indian state of Himachal Pradesh, India. Several peaks of the Middle Himalayan Pir Panjal range are visible. Wikimedia Commons 3840px Kullu Valley near Manali%2C Himachal Pradesh%2C India.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads View of the Kullu Valley north of the resort town of Manali in the northern Indian state of Himachal Pradesh, India. Seve'; description: mountains in India"
+  },
+  {
+   "name": "Haryana",
+   "aliases": [
+    "Haryana",
+    "IN-HR",
+    "HR"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1174",
+   "p18_file": "YamunaRiver.jpg",
+   "p18_quality": 1280,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Jaiswal's Unbeaten 137 Carries Mumbai Past Haryana by Six Runs in Vijay Hazare Thriller",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Jaiswal's Unbeaten 137 Carries Mumbai Past Haryana by Six Runs in Vijay Hazare Thriller\"; description: state in North India"
+  },
+  {
+   "name": "Tushar Deshpande",
+   "aliases": [
+    "Tushar Deshpande"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q27448027",
+   "p18_file": "Tushar Deshpande.jpg",
+   "p18_quality": 932,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Jaiswal's Unbeaten 137 Carries Mumbai Past Haryana by Six Runs in Vijay Hazare Thriller   <div class=\"key-takeaways\"><ul><li>Yashasvi Jaiswal scored an unbeaten 137 off 136 balls as Mumbai made 307 and beat Haryana by six runs in their Vijay Hazare Trophy Elite Group B match in Alur on Tuesday.</li><li>Haryana replied with 301 despite Ashish Siwach's 110 and Nishant Sindhu's 75; Tushar Deshpande t",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Jaiswal\\'s Unbeaten 137 Carries Mumbai Past Haryana by Six Runs in Vijay Hazare Thriller   <div class=\"key-takeaways\"><ul><li>Yashasvi Jaiswal scored an unbeaten 137 off 136 balls as Mumbai made 307 an'; description: cricketer"
+  },
+  {
+   "name": "Johnny Flynn",
+   "aliases": [
+    "Johnny Flynn",
+    "Joe Flynn",
+    "Johnny Flynn & The Sussex Wit"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q3893931",
+   "p18_file": "JohnnyFlynn.jpg",
+   "p18_quality": 192,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role'; description: British actor, singer"
+  },
+  {
+   "name": "Lucius Malfoy",
+   "aliases": [
+    "Lucius Malfoy",
+    "Mr. Malfoy"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q842178",
+   "p18_file": "The Making of Harry Potter 29-05-2012 (Lucius Malfoy).jpg",
+   "p18_quality": 3456,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "the making of harry potter 29-05-2012 (lucius malfoy).jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role'; description: fictional character of the Harry Potter series"
+  },
+  {
+   "name": "Jason Isaacs",
+   "aliases": [
+    "Jason Isaacs"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q214223",
+   "p18_file": "Jason Isaacs 2014.jpg",
+   "p18_quality": 2778,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role'; description: British actor (born 1963)"
+  },
+  {
+   "name": "film festival",
+   "aliases": [
+    "Film Festival",
+    "film festival",
+    "movie festival",
+    "motion picture festival",
+    "film fest"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q220505",
+   "p18_file": "70 eme Festival du film Cannes.jpg",
+   "p18_quality": 1500,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role Actor Jason Isaacs at the 75th Berlin International Film Festival Wikimedia Commons Jason Isaacs 45 %28cropped%29.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role Actor Jason Isaacs at the 75th Berlin International Film Festival Wikimedia Commons Jason Isaacs 45 %28cropped%29.jpg'; description: dedicated event to screen films"
+  },
+  {
+   "name": "Irandu Vaanam",
+   "aliases": [
+    "Irandu Vaanam"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q142842627",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Irandu Vaanam Posts Its Biggest Day Yet as Five-Day Worldwide Gross Reaches ₹54 Crore",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Irandu Vaanam Posts Its Biggest Day Yet as Five-Day Worldwide Gross Reaches ₹54 Crore'; description: film by Ram Kumar"
+  },
+  {
+   "name": "Sivanandan",
+   "aliases": [
+    "Sivanandan"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q137920301",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Eleven-Year-Old Bodhana Sivanandan Beats Humpy, Sits Second at World Blitz",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Eleven-Year-Old Bodhana Sivanandan Beats Humpy, Sits Second at World Blitz'; description: "
+  },
+  {
+   "name": "Bibisara Assaubayeva",
+   "aliases": [
+    "Bibisara Assaubayeva",
+    "Bibisara Asaubayeva",
+    "Bibisara Asaubaeva"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q28479507",
+   "p18_file": "Bibissara Assaubayeva photo.jpg",
+   "p18_quality": 1600,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Eleven-Year-Old Bodhana Sivanandan Beats Humpy, Sits Second at World Blitz   <div class=\"key-takeaways\"><ul>\n<li>Eleven-year-old Bodhana Sivanandan of England finished Day 1 of the Women's World Blitz Championship in Istanbul unbeaten on 8.5/10 — seven wins, three draws, no losses.</li>\n<li>In four rounds she beat defending champion Bibisara Assaubayeva, former world champion Mariya Muzychuk and I",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Eleven-Year-Old Bodhana Sivanandan Beats Humpy, Sits Second at World Blitz   <div class=\"key-takeaways\"><ul>\\n<li>Eleven-year-old Bodhana Sivanandan of England finished Day 1 of the Women\\'s World Blitz'; description: Kazakhstani chess player"
+  },
+  {
+   "name": "Bihar",
+   "aliases": [
+    "Behar",
+    "Bihar",
+    "Bahar",
+    "State of Bihar",
+    "Bihar State",
+    "Land of Buddha",
+    "Land of Mahavira",
+    "BR",
+    "IN-BR"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1165",
+   "p18_file": "Mahabodhitemple.jpg",
+   "p18_quality": 1944,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Vedant Sehwag, 16, Takes 50 Wickets in Five Cooch Behar Trophy Matches",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Vedant Sehwag, 16, Takes 50 Wickets in Five Cooch Behar Trophy Matches'; description: state in eastern India"
+  },
+  {
+   "name": "Federation of Indian Airlines",
+   "aliases": [
+    "Federation of Indian Airlines"
+   ],
+   "type": "org",
+   "wikidata_qid": "Q29017979",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Airline Body Asks Government to Act as SpiceJet Crisis Deepens   <div class=\"key-takeaways\"><ul><li>The Federation of Indian Airlines (FIA) wrote to Civil Aviation Minister Kinjarapu Ram Mohan Naidu on Monday, December 28, asking the government to intervene before another Indian airline collapses.</li><li>The letter, reviewed by The Hindu BusinessLine, seeks a coordinated mechanism of ministries, ",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Airline Body Asks Government to Act as SpiceJet Crisis Deepens   <div class=\"key-takeaways\"><ul><li>The Federation of Indian Airlines (FIA) wrote to Civil Aviation Minister Kinjarapu Ram Mohan Naidu o'; description: Indian airline industry body"
+  },
+  {
+   "name": "Destin Daniel Cretton",
+   "aliases": [
+    "Destin Daniel Cretton",
+    "Destin Cretton",
+    "Destin Yori Daniel Cretton"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q15972939",
+   "p18_file": "Destin Daniel Cretton.jpg",
+   "p18_quality": 374,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "'Spider-Man: Brand New Day' Extended Cut Now Streaming on Netflix in the US   <div class=\"key-takeaways\"><ul><li><em>Spider-Man: Brand New Day</em> began streaming on Netflix in the United States on December 29, 2026 — and the version on the service is the extended cut, not the cut that opened in theatres in July.</li><li>The extended cut adds about 10 minutes, including a restored scene with Rosa",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: '\\'Spider-Man: Brand New Day\\' Extended Cut Now Streaming on Netflix in the US   <div class=\"key-takeaways\"><ul><li><em>Spider-Man: Brand New Day</em> began streaming on Netflix in the United States on D'; description: American film director and screenwriter (born 1978)"
   }
  ]
 }
