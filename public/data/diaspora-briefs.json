@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-30T17:18:54.514135+00:00",
+  "generated_at": "2026-12-30T18:47:28.579520+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Katy counts down",
+      "title": "Katy New Year's Eve party runs Dec. 31 at Club 79",
+      "brief": "The Uttardhara Parivar Foundation's New Year's Eve celebration runs Thursday, December 31, from 7 p.m. to 1 a.m. at Club 79 in Katy. Admission is $35 with food included, and kids under 5 enter free.",
+      "body_text": [
+        "The Uttardhara Parivar Foundation's New Year's Eve celebration runs Thursday, December 31, from 7 p.m. to 1 a.m. at Club 79 in Katy. Admission is $35 with food included, and kids under 5 enter free."
+      ],
+      "rows": [],
+      "url": "https://www.instagram.com/reel/Dhi7_8XpXf2/",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/9764babd-d808-4a8e-90ff-1aca6224f308-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/9764babd-d808-4a8e-90ff-1aca6224f308-1.jpg"
+      ],
+      "image_dims": [
+        [
+          480,
+          853
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Mohanlal, center stage",
@@ -257,29 +280,6 @@
         [
           480,
           853
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "An English ghost",
-      "title": "Daijii trailer sets Ramesh Aravind horror for Jan. 14, 2027",
-      "brief": "Daijii's official trailer puts Ramesh Aravind and Radhika Narayan's expectant couple at the center of a Kannada psychological horror. Producer Ravi Kashyap drew the story from unsettling incidents…",
-      "body_text": [
-        "Daijii's official trailer puts Ramesh Aravind and Radhika Narayan's expectant couple at the center of a Kannada psychological horror. Producer Ravi Kashyap drew the story from unsettling incidents his family experienced in Nashville in the winter of 2010, around his daughter's birth."
-      ],
-      "rows": [],
-      "url": "https://stupiddope.com/2026/12/daijii-trailer-ramesh-aravinds-106th-film-is-a-horror-story-born-in-nashville-before-january-14-2027/",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/98429441-ae4f-4153-a9ba-44e974c87025-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/98429441-ae4f-4153-a9ba-44e974c87025-1.jpg"
-      ],
-      "image_dims": [
-        [
-          480,
-          360
         ]
       ]
     }
