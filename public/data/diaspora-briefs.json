@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-31T01:32:54.733917+00:00",
+  "generated_at": "2026-12-31T02:48:22.401795+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Twenty years on",
+      "title": "Golmaal 5 releases Rehja Re 2.0 with Javed Ali vocals",
+      "brief": "The fresh take on the 2006 dance number is now on T-Series' YouTube channel and streaming platforms. Rohit Shetty's comedy reaches cinemas on January 8, 2027.",
+      "body_text": [
+        "The fresh take on the 2006 dance number is now on T-Series' YouTube channel and streaming platforms. Rohit Shetty's comedy reaches cinemas on January 8, 2027."
+      ],
+      "rows": [],
+      "url": "https://www.newkerala.com/news/a/rehja-re-20-song-from-golmaal-out-now-547.htm",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/e39f6a74-be36-48eb-b528-fcb4ec48ce3c-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/e39f6a74-be36-48eb-b528-fcb4ec48ce3c-1.jpg"
+      ],
+      "image_dims": [
+        [
+          480,
+          360
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Sarees on stage",
@@ -258,27 +281,6 @@
           890
         ]
       ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Light, shared widely",
-      "title": "Sewa Diwali food drive tops 710,000 pounds nationwide",
-      "brief": "The Sewa Diwali 2026 campaign collected and distributed its food to 293 local food pantries and community service organizations. Illinois Representative Brad Schneider recognized the effort in…",
-      "body_text": [
-        "The Sewa Diwali 2026 campaign collected and distributed its food to 293 local food pantries and community service organizations. Illinois Representative Brad Schneider recognized the effort in Congress, with his remarks entered in the Congressional Record."
-      ],
-      "rows": [
-        [
-          "Organizations taking part",
-          "800+"
-        ]
-      ],
-      "url": "https://www.einpresswire.com/article-print/965528503/sewa-diwali-2026-hindu-american-community-donates-over-710-000-pounds-of-food-nationwide",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": null,
-      "image_urls": [],
-      "image_dims": []
     }
   ]
 }
