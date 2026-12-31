@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-31T07:02:04.518837+00:00",
+  "generated_at": "2026-12-31T08:47:53.260209+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Bookings are open",
+      "title": "Mysaa clears censorship with a 2-hour-29-minute runtime",
+      "brief": "Advance reservations have opened on major ticket booking platforms. Rashmika Mandanna plays a Gond woman in the film reaching theatres on January 1, 2027.",
+      "body_text": [
+        "Advance reservations have opened on major ticket booking platforms. Rashmika Mandanna plays a Gond woman in the film reaching theatres on January 1, 2027."
+      ],
+      "rows": [
+        [
+          "Certificate",
+          "UA 16+"
+        ]
+      ],
+      "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/30/mysaa-starring-rashmika-mandanna-clears-censorship-runtime-revealed",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/28b6e1c1-5f66-41e6-b81d-5a2eb3c88113-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/28b6e1c1-5f66-41e6-b81d-5a2eb3c88113-1.jpg",
+        "/data/briefs-media/28b6e1c1-5f66-41e6-b81d-5a2eb3c88113-2.jpg",
+        "/data/briefs-media/28b6e1c1-5f66-41e6-b81d-5a2eb3c88113-3.jpg"
+      ],
+      "image_dims": [
+        [
+          1199,
+          675
+        ],
+        [
+          1200,
+          674
+        ],
+        [
+          1280,
+          720
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "New year, old guard",
@@ -257,34 +295,6 @@
         [
           3008,
           4000
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Dollars stretch further",
-      "title": "Rupee's losing streak is longest in 25 years",
-      "brief": "The rupee closed at ₹93.67 to the dollar on Wednesday, down for a tenth straight session. At that close, $1,000 sent home converts to ₹93,670 before provider fees.",
-      "body_text": [
-        "The rupee closed at ₹93.67 to the dollar on Wednesday, down for a tenth straight session. At that close, $1,000 sent home converts to ₹93,670 before provider fees."
-      ],
-      "rows": [
-        [
-          "Lost in 10 days",
-          "₹1.38 per dollar"
-        ]
-      ],
-      "url": "https://www.thehindubusinessline.com/news/rupee-hits-longest-losing-streak-in-25-years/article71872837.ece",
-      "days_left": null,
-      "category": "markets-finance",
-      "image_url": "/data/briefs-media/19100823-7498-4e31-a071-8788af109512-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/19100823-7498-4e31-a071-8788af109512-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          675
         ]
       ]
     }
