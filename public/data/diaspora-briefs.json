@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-31T02:48:22.401795+00:00",
+  "generated_at": "2026-12-31T04:47:39.538309+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Queen meets Scientist",
+      "title": "Kangana Ranaut and R Madhavan reunite for Circle after 11 years",
+      "brief": "Circle opens in cinemas on January 29, 2027. This time Vijay puts the pair in a psychological thriller shot simultaneously in Hindi, Tamil and Telugu.",
+      "body_text": [
+        "Circle opens in cinemas on January 29, 2027. This time Vijay puts the pair in a psychological thriller shot simultaneously in Hindi, Tamil and Telugu."
+      ],
+      "rows": [],
+      "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/30/kangana-ranaut-r-madhavan-reunite-after-11-years-for-circle-release-date-out",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/877f71ae-8507-429b-8414-d796ffe8e29f-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/877f71ae-8507-429b-8414-d796ffe8e29f-1.jpg",
+        "/data/briefs-media/877f71ae-8507-429b-8414-d796ffe8e29f-2.jpg"
+      ],
+      "image_dims": [
+        [
+          620,
+          769
+        ],
+        [
+          1200,
+          676
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "Kirtan, coast to coast",
+      "title": "Krishna Das announces 2027 North American tour",
+      "brief": "Tickets for Into the Infinite Heart go on sale Tuesday, January 5, at 10 AM PST. The first wave of dates runs from March through June 2027, with stops including Houston, Dallas, Los Angeles and San…",
+      "body_text": [
+        "Tickets for Into the Infinite Heart go on sale Tuesday, January 5, at 10 AM PST. The first wave of dates runs from March through June 2027, with stops including Houston, Dallas, Los Angeles and San Francisco."
+      ],
+      "rows": [],
+      "url": "https://www.instagram.com/p/DhmQbeomRvj/",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-1.jpg",
+        "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-2.jpg",
+        "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-3.jpg",
+        "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-4.jpg",
+        "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-5.jpg",
+        "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-6.jpg",
+        "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-7.jpg",
+        "/data/briefs-media/4b719273-7b9c-4089-aaf6-fd0c6d6d3698-8.jpg"
+      ],
+      "image_dims": [
+        [
+          1107,
+          1391
+        ],
+        [
+          1201,
+          1508
+        ],
+        [
+          1201,
+          1508
+        ],
+        [
+          1201,
+          1508
+        ],
+        [
+          1201,
+          1508
+        ],
+        [
+          1201,
+          1508
+        ],
+        [
+          1201,
+          1508
+        ],
+        [
+          1201,
+          1508
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Twenty years on",
@@ -214,71 +300,6 @@
         [
           1200,
           675
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Pongal, at speed",
-      "title": "Ajith Kumar's Gladiators trailer shows his passion for racing",
-      "brief": "The Gladiators trailer reached YouTube on Wednesday after screening in theatres first. The documentary opens in theatres for Pongal on January 14, 2027.",
-      "body_text": [
-        "The Gladiators trailer reached YouTube on Wednesday after screening in theatres first. The documentary opens in theatres for Pongal on January 14, 2027."
-      ],
-      "rows": [],
-      "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/2878b455-8050-42c5-a1f4-238481a2a550-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/2878b455-8050-42c5-a1f4-238481a2a550-1.jpg",
-        "/data/briefs-media/2878b455-8050-42c5-a1f4-238481a2a550-2.jpg",
-        "/data/briefs-media/2878b455-8050-42c5-a1f4-238481a2a550-3.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          675
-        ],
-        [
-          1200,
-          675
-        ],
-        [
-          1280,
-          720
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "A million, no shortcut",
-      "title": "Indian Gold Card applicants still wait in EB-1 line",
-      "brief": "USCIS told a federal court approved Gold Card applicants will likely all land in EB-1. Only Indian EB-1 applicants with priority dates before June 1, 2023 can be approved in January 2027.",
-      "body_text": [
-        "USCIS told a federal court approved Gold Card applicants will likely all land in EB-1. Only Indian EB-1 applicants with priority dates before June 1, 2023 can be approved in January 2027."
-      ],
-      "rows": [
-        [
-          "Gift per person",
-          "$1 million"
-        ],
-        [
-          "Final approvals by Aug. 19",
-          "3 of 88 petitions"
-        ]
-      ],
-      "url": "https://thoughtfulindia.com/2026/12/trump-gold-card-india-eb1-backlog-court-filings/",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": "/data/briefs-media/bd167ba9-c74c-43f0-978c-09e77ddb14bc-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/bd167ba9-c74c-43f0-978c-09e77ddb14bc-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1600,
-          890
         ]
       ]
     }
