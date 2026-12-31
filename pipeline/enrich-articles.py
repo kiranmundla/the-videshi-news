@@ -847,6 +847,33 @@ _SKIP_ENTITIES = {
 _MIN_WORDS_FOR_INLINE = 200
 
 
+def image_backfill_blocked(article):
+    """True when the article carries the intentional-null flag.
+
+    image_backfill_blocked=true means a hero was deliberately
+    nulled (writer §4.4 / reviewer) and NO image placement of any
+    kind may touch the article again — the same rule
+    article_picture_pass.py enforces with its skip-blocked
+    classification. Every image-placing pass in this script
+    (Pexels hero swap, inline images, hero re-source) must
+    honour it; the 2026-12-31 enricher run re-added inline
+    images to the LA28 Olympic cricket article hours after its
+    hero had been intentionally nulled because the inline pass
+    never checked the flag."""
+    return bool((article or {}).get("image_backfill_blocked"))
+
+
+def inline_candidates(articles):
+    """Articles eligible for the inline-image pass: enough body
+    text AND not image_backfill_blocked. Blocked articles are
+    skipped entirely, mirroring article_picture_pass.py."""
+    return [
+        a for a in (articles or [])
+        if not image_backfill_blocked(a)
+        and len((a.get("body") or "").split()) >= _MIN_WORDS_FOR_INLINE
+    ]
+
+
 # Pronouns, verbs, and quantity words that must NOT appear in a "named entity".
 # News headlines are title-cased (every word capitalized), so the proper-noun
 # regex otherwise treats ordinary phrases like "Trap Them" or "Three Tankers"
@@ -1092,7 +1119,8 @@ def _picture_pass_module():
 
 
 def find_inline_images(headline, body, hero_url="", category=None,
-                       net=None, article_id=None, slug=None):
+                       net=None, article_id=None, slug=None,
+                       image_backfill_blocked=False):
     """Find inline images for an article — IDENTITY-ONLY sourcing.
 
     Returns list of (entity, image_url, caption) tuples, the
@@ -1106,7 +1134,15 @@ def find_inline_images(headline, body, hero_url="", category=None,
     entity that cannot be identity-resolved yields no inline,
     and an article with no sourceable entity gets none (fail
     closed). Max 2 inlines — the historical Step 0 cap.
-    `net` overrides picture-pass network seams (tests)."""
+    `net` overrides picture-pass network seams (tests).
+    `image_backfill_blocked` is a hard stop (defense in depth —
+    the inline pass already filters blocked articles out of its
+    candidates): an intentionally-nulled article gets NO inline
+    images, and the identity sourcer is never consulted."""
+    if image_backfill_blocked:
+        print("    ⊘ image_backfill_blocked=true — intentional "
+              "null, no inline images")
+        return []
     app = _picture_pass_module()
     if app is None:
         print("    ⊘ Identity sourcer unavailable — fail closed "
@@ -1779,7 +1815,9 @@ def main():
     if run_images:
         print("\n══ Image Enrichment ══")
         articles = get_recent_articles(hours=args.hours)
-        pexels_articles = [a for a in articles if "pexels.com" in (a.get("image_url") or "")]
+        pexels_articles = [a for a in articles
+                           if not image_backfill_blocked(a)
+                           and "pexels.com" in (a.get("image_url") or "")]
         print(f"Found {len(pexels_articles)} articles with Pexels images (out of {len(articles)} total)")
 
         enriched = 0
@@ -2157,11 +2195,18 @@ def main():
     if run_inline:
         print("\n══ Inline Image + Pull Quote Enrichment ══")
         all_articles = get_recent_articles(hours=args.hours)
-        # Filter: articles with enough body text, no existing inline images
-        candidates = [
-            a for a in all_articles
-            if len((a.get("body") or "").split()) >= _MIN_WORDS_FOR_INLINE
-        ]
+        # Filter: articles with enough body text, no existing inline
+        # images, and NOT image_backfill_blocked — blocked articles
+        # are intentional nulls and are skipped entirely for image
+        # placement (same rule as article_picture_pass.py). This is
+        # the 2026-12-31 LA28 defect: this pass re-added inlines to
+        # an article whose hero had been intentionally nulled.
+        candidates = inline_candidates(all_articles)
+        n_blocked = sum(1 for a in all_articles
+                        if image_backfill_blocked(a))
+        if n_blocked:
+            print(f"Skipped {n_blocked} image_backfill_blocked "
+                  f"article(s) — intentional nulls, never touched")
         print(f"Found {len(candidates)} articles with sufficient body text (out of {len(all_articles)} total)")
 
         inline_enriched = 0
@@ -2185,7 +2230,8 @@ def main():
                 images = find_inline_images(
                     headline, body, hero_url, category=cat,
                     article_id=article.get("id"),
-                    slug=article.get("slug"))
+                    slug=article.get("slug"),
+                    image_backfill_blocked=image_backfill_blocked(article))
                 if images:
                     max_cap = 3 if cat in _VISUAL_CATEGORIES else 2
                     new_body = insert_inline_images(new_body, images, max_cap=max_cap)
@@ -2253,7 +2299,7 @@ def main():
             if code not in ('200', '301', '302'):
                 print(f"\n  ❌ [{code}] {article['headline'][:50]}")
                 print(f"      {img_url[:80]}")
-                if article.get("image_backfill_blocked"):
+                if image_backfill_blocked(article):
                     print(f"      ⏭ Skipped re-source: image_backfill_blocked=true")
                 elif apply:
                     try:
