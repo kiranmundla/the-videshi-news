@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-31T18:48:01.746560+00:00",
+  "generated_at": "2026-12-31T20:48:25.923148+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Uppal opens its gates",
+      "title": "India-Zimbabwe Hyderabad ODI tickets go on sale in three phases",
+      "brief": "The second sale window opens January 1 at 5pm IST, with a third on January 3 at 5pm IST. District by Zomato is the official channel for the January 6, 2027 match at Uppal.",
+      "body_text": [
+        "The second sale window opens January 1 at 5pm IST, with a third on January 3 at 5pm IST. District by Zomato is the official channel for the January 6, 2027 match at Uppal."
+      ],
+      "rows": [
+        [
+          "Tickets",
+          "About 28,000"
+        ],
+        [
+          "Prices",
+          "₹900 to ₹25,000"
+        ],
+        [
+          "Match",
+          "Jan. 6, 2027, 2 p.m. IST"
+        ]
+      ],
+      "url": "https://www.focusmore.in/en/article/telangana-india-zimbabwe-uppal-odi-paid-ticket-sale-phases-december-29-2026",
+      "days_left": null,
+      "category": "sports",
+      "image_url": "/data/briefs-media/52652586-fab7-46de-9be1-41501e714222-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/52652586-fab7-46de-9be1-41501e714222-1.jpg"
+      ],
+      "image_dims": [
+        [
+          3072,
+          4096
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "New Year, delayed",
@@ -285,29 +321,6 @@
         [
           1201,
           1508
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Twenty years on",
-      "title": "Golmaal 5 releases Rehja Re 2.0 with Javed Ali vocals",
-      "brief": "The fresh take on the 2006 dance number is now on T-Series' YouTube channel and streaming platforms. Rohit Shetty's comedy reaches cinemas on January 8, 2027.",
-      "body_text": [
-        "The fresh take on the 2006 dance number is now on T-Series' YouTube channel and streaming platforms. Rohit Shetty's comedy reaches cinemas on January 8, 2027."
-      ],
-      "rows": [],
-      "url": "https://www.newkerala.com/news/a/rehja-re-20-song-from-golmaal-out-now-547.htm",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/e39f6a74-be36-48eb-b528-fcb4ec48ce3c-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/e39f6a74-be36-48eb-b528-fcb4ec48ce3c-1.jpg"
-      ],
-      "image_dims": [
-        [
-          480,
-          360
         ]
       ]
     }
