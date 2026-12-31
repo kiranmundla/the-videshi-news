@@ -1,0 +1,874 @@
+{
+ "description": "Maintained entertainment Instagram handles for The Videshi's embed discovery (enrich-on-publish.py ent-list lane + subject-resolution growth). Seeded 2026-12-31 from celeb-whitelist.json, category-panels.json (entertainment panel) and the social_accounts registry; grows by curation — every subject handle the derivation lane verifies is appended with provenance. Edit by hand freely; keep one entry per handle.",
+ "handles": [
+  {
+   "handle": "primevideoin",
+   "name": "Amazon Prime Video IN",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "realbollywoodhungama",
+   "name": "Bollywood Hungama",
+   "kind": "org",
+   "sources": [
+    "entertainment-panel",
+    "social-registry"
+   ],
+   "provenance": "category-panels.json entertainment source panel",
+   "in_registry": true
+  },
+  {
+   "handle": "deadline",
+   "name": "Deadline Hollywood",
+   "kind": "org",
+   "sources": [
+    "entertainment-panel",
+    "social-registry"
+   ],
+   "provenance": "category-panels.json entertainment source panel",
+   "in_registry": true
+  },
+  {
+   "handle": "dharmaproductions",
+   "name": "Dharma Productions",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "disneyplushotstar",
+   "name": "Disney+ Hotstar",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "filmfare",
+   "name": "Filmfare",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "jiocinema",
+   "name": "JioCinema",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "koimoi",
+   "name": "Koimoi",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "maddockfilms",
+   "name": "Maddock Films",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "netflix_in",
+   "name": "Netflix India",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "pinkvilla",
+   "name": "Pinkvilla",
+   "kind": "org",
+   "sources": [
+    "entertainment-panel",
+    "social-registry"
+   ],
+   "provenance": "category-panels.json entertainment source panel",
+   "in_registry": true
+  },
+  {
+   "handle": "sacnilk",
+   "name": "Sacnilk",
+   "kind": "org",
+   "sources": [
+    "entertainment-panel",
+    "social-registry"
+   ],
+   "provenance": "category-panels.json entertainment source panel",
+   "in_registry": true
+  },
+  {
+   "handle": "sonyliv",
+   "name": "SonyLIV",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "variety",
+   "name": "Variety",
+   "kind": "org",
+   "sources": [
+    "entertainment-panel",
+    "social-registry"
+   ],
+   "provenance": "category-panels.json entertainment source panel",
+   "in_registry": true
+  },
+  {
+   "handle": "yrf",
+   "name": "YRF",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "zee5",
+   "name": "ZEE5",
+   "kind": "org",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "arrahman",
+   "name": "A. R. Rahman",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "aamir_khan",
+   "name": "Aamir Khan",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "adahsharma",
+   "name": "Adah Sharma",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "ajaydevgn",
+   "name": "Ajay Devgn",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "akshaykumar",
+   "name": "Akshay Kumar",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "aliaabhatt",
+   "name": "Alia Bhatt",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "alluarjunonline",
+   "name": "Allu Arjun",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "amitabhbachchan",
+   "name": "Amitabh Bachchan",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "anilskapoor",
+   "name": "Anil Kapoor",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "anupamkher",
+   "name": "Anupam Kher",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "anushkasharma",
+   "name": "Anushka Sharma",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "arijitsingh",
+   "name": "Arijit Singh",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "badshahlive",
+   "name": "Badshah",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "bobbydeol",
+   "name": "Bobby Deol",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "deepikapadukone",
+   "name": "Deepika Padukone",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "devpatel",
+   "name": "Dev Patel",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "diljitdosanjh",
+   "name": "Diljit Dosanjh",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "hasanminhaj",
+   "name": "Hasan Minhaj",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "hrithikroshan",
+   "name": "Hrithik Roshan",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "iamhumaq",
+   "name": "Huma Qureshi",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "janhvikapoor",
+   "name": "Janhvi Kapoor",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "jrntr",
+   "name": "Jr NTR",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "ikamalhaasan",
+   "name": "Kamal Haasan",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "kanganaranaut",
+   "name": "Kangana Ranaut",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "karanjohar",
+   "name": "Karan Johar",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "kartikaaryan",
+   "name": "Kartik Aaryan",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "katrinakaif",
+   "name": "Katrina Kaif",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "kiaraadvani",
+   "name": "Kiara Advani",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "kritisanon",
+   "name": "Kriti Sanon",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "kumailn",
+   "name": "Kumail Nanjiani",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "bajpayee.manoj",
+   "name": "Manoj Bajpayee",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "mindykaling",
+   "name": "Mindy Kaling",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "mrunalthakur",
+   "name": "Mrunal Thakur",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "nawazuddin._siddiqui",
+   "name": "Nawazuddin Siddiqui",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "nayanthara",
+   "name": "Nayanthara",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "nehakakkar",
+   "name": "Neha Kakkar",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "actorprabhas",
+   "name": "Prabhas",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "priyankachopra",
+   "name": "Priyanka Chopra",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "radhikaofficial",
+   "name": "Radhika Apte",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "rajinikanth",
+   "name": "Rajinikanth",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "rajkumarhirani",
+   "name": "Rajkumar Hirani",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "alwaysramcharan",
+   "name": "Ram Charan",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "ranbirtankapoor",
+   "name": "Ranbir Kapoor",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "ranveersingh",
+   "name": "Ranveer Singh",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "rashmika_mandanna",
+   "name": "Rashmika Mandanna",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "rohitshettyproductionz",
+   "name": "Rohit Shetty",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "saipallavi.senthamarai",
+   "name": "Sai Pallavi",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "beingsalmankhan",
+   "name": "Salman Khan",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "samantharuthprabhuoffl",
+   "name": "Samantha Ruth Prabhu",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "saraalikhan95",
+   "name": "Sara Ali Khan",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "iamsrk",
+   "name": "Shah Rukh Khan",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist",
+    "social-registry"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "shahidkapoor",
+   "name": "Shahid Kapoor",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "shraddhakapoor",
+   "name": "Shraddha Kapoor",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "shreyaghoshal",
+   "name": "Shreya Ghoshal",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "sidmalhotra",
+   "name": "Sidharth Malhotra",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "sobhitad",
+   "name": "Sobhita Dhulipala",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "ssrajamouli",
+   "name": "SS Rajamouli",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "iamsunnydeol",
+   "name": "Sunny Deol",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "taapseepannu",
+   "name": "Taapsee Pannu",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "tamannaahspeaks",
+   "name": "Tamannaah Bhatia",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "taranadarsh",
+   "name": "Taran Adarsh",
+   "kind": "person",
+   "sources": [
+    "entertainment-panel",
+    "social-registry"
+   ],
+   "provenance": "category-panels.json entertainment source panel",
+   "in_registry": true
+  },
+  {
+   "handle": "tigerjackieshroff",
+   "name": "Tiger Shroff",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "varundhawan",
+   "name": "Varun Dhawan",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "vickykaushal09",
+   "name": "Vicky Kaushal",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "balanvidya",
+   "name": "Vidya Balan",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "thedeverakonda",
+   "name": "Vijay Deverakonda",
+   "kind": "person",
+   "sources": [
+    "celeb-whitelist"
+   ],
+   "provenance": "celeb-whitelist.json (Kiran-curated celebrity watchlist)",
+   "in_registry": true
+  },
+  {
+   "handle": "actorvijay",
+   "name": "Vijay Thalapathy",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "thenameisyash",
+   "name": "Yash",
+   "kind": "person",
+   "sources": [
+    "social-registry"
+   ],
+   "provenance": "social_accounts registry (entertainment, instagram)",
+   "in_registry": true
+  },
+  {
+   "handle": "lilbhui",
+   "name": "Amreen Bhui",
+   "kind": "person",
+   "sources": [
+    "derived-verified"
+   ],
+   "provenance": "subject-resolution 2026-12-31 — identity signals: name_match+topical_self_post (live acceptance run, enrich-on-publish derived lane)",
+   "added_at": "2026-12-31T17:16:02Z",
+   "in_registry": true
+  }
+ ],
+ "updated": "2026-12-31T17:16:13Z"
+}

@@ -1203,7 +1203,7 @@ def enrich_ig_from_cache(article, cache, registry, live_ig=None):
             matched = [kw for kw in keywords
                        if re.search(r"\b" + re.escape(kw) + r"\b", caption)]
             hits = len(matched)
-            if hits >= 2 or (hits >= 1 and len(keywords) <= 2):
+            if _ig_hits_qualify(matched, keywords):
                 foreign = _ig_caption_foreign_subjects(
                     post.get("caption", ""), article)
                 if foreign:
@@ -1608,11 +1608,11 @@ def pick_account_search_candidates(users, name):
     return out
 
 
-def _verify_ig_profile(handle, candidate_name=None):
-    """Return the profile dict when the handle exists, its profile
-    username matches, it is verified, and — when the candidate came
-    from a name — the profile name agrees with that name. Fail closed
-    on any mismatch or error."""
+def _fetch_ig_profile(handle):
+    """Return the connector's profile dict for @handle when a profile
+    comes back whose username matches the requested handle; None
+    otherwise. No identity bar here — callers decide what evidence
+    they require (badge, exact name match, corroborating posts)."""
     data = _ig_cli_json("user-profile", ["--username", handle])
     if not data:
         return None
@@ -1625,15 +1625,34 @@ def _verify_ig_profile(handle, candidate_name=None):
     if uname != handle:
         print(f"     ⚠ IG derived: profile username @{uname} != @{handle} — rejected")
         return None
-    if prof.get("is_verified") is not True and prof.get("verified") is not True:
+    return prof
+
+
+def _profile_is_badge_verified(prof):
+    return prof.get("is_verified") is True or prof.get("verified") is True
+
+
+def _profile_name_matches(prof, candidate_name):
+    pname = prof.get("name") or prof.get("full_name") or ""
+    return _normalize_name_key(pname) == _normalize_name_key(candidate_name)
+
+
+def _verify_ig_profile(handle, candidate_name=None):
+    """Return the profile dict when the handle exists, its profile
+    username matches, it is verified, and — when the candidate came
+    from a name — the profile name agrees with that name. Fail closed
+    on any mismatch or error."""
+    prof = _fetch_ig_profile(handle)
+    if not prof:
+        return None
+    if not _profile_is_badge_verified(prof):
         print(f"     ⚠ IG derived: @{handle} is not verified — rejected")
         return None
-    if candidate_name:
+    if candidate_name and not _profile_name_matches(prof, candidate_name):
         pname = prof.get("name") or prof.get("full_name") or ""
-        if _normalize_name_key(pname) != _normalize_name_key(candidate_name):
-            print(f"     ⚠ IG derived: profile name {pname!r} != candidate "
-                  f"{candidate_name!r} — rejected")
-            return None
+        print(f"     ⚠ IG derived: profile name {pname!r} != candidate "
+              f"{candidate_name!r} — rejected")
+        return None
     return prof
 
 
@@ -1708,6 +1727,115 @@ def _ig_caption_hits(caption, keywords):
             if re.search(r"\b" + re.escape(kw) + r"\b", low)]
 
 
+# Geographic/generic words that carry no topical specificity on
+# their own — GEO_GENERIC_WORDS (the handle-matching set) plus
+# directionals. Two of these coinciding is not evidence.
+_IG_GENERIC_HIT_WORDS = GEO_GENERIC_WORDS | {
+    "south", "north", "east", "west", "central",
+}
+
+
+def _ig_hits_qualify(matched, keywords):
+    """The shared IG topical bar: >=2 whole-word caption hits (or
+    >=1 when the headline yields <=2 keywords) AND at least one
+    DISTINCTIVE hit — a matched keyword outside the
+    geographic/generic set. The distinctive-hit clause is
+    2026-12-31: a Jr NTR shopping-mall brand reel ("Only with South
+    India Shopping Mall") scored 'south'+'india' against the
+    Dhurandhar 2 / Ramayana box-office analysis and passed the
+    numeric gate; generic coincidences are the exact failure class
+    the Nov 2026 stopword gate was built against, one layer up."""
+    hits = len(matched)
+    if not (hits >= 2 or (hits >= 1 and len(keywords) <= 2)):
+        return False
+    return any(kw not in _IG_GENERIC_HIT_WORDS for kw in matched)
+
+
+# ─── IG subject-announcement match (2026-12-31, entertainment) ─────
+# The Amreen Bhui case: a debutant's own post announcing her role —
+# caption "KING. Big screen debut 💣" on the King article — scores
+# exactly ONE hit under the generic keyword gate (the film's name)
+# and fails it, because the gate counts topic words and her caption
+# is an announcement, not a synopsis. But an announcement carries its
+# own evidence: it names the work the story is about (a capitalized
+# headline title word) AND marks the poster's involvement in it
+# (debut / big screen / trailer / my / our …). Title word +
+# involvement marker, in the subject's own post, is a stronger
+# topical signal than two generic keyword coincidences — and it
+# doubles as the second identity signal for an unbadged account
+# (see enrich_ig_from_derived_handles).
+
+_IG_INVOLVEMENT_MARKERS = {
+    "debut", "my", "our", "starring", "featuring", "introducing",
+    "trailer", "teaser", "poster", "releasing", "releases",
+    "released", "grateful", "honoured", "honored", "excited",
+    "announce", "announcing", "announcement", "premiere",
+    "premieres", "shooting", "wrapped",
+    "big screen", "first look", "in cinemas", "in theatres",
+    "in theaters", "on set",
+}
+
+
+def _ig_caption_involvement(caption):
+    """Involvement markers present in a caption (whole-word for
+    single words, substring for phrases)."""
+    low = (caption or "").lower()
+    found = []
+    for marker in _IG_INVOLVEMENT_MARKERS:
+        if " " in marker:
+            if marker in low:
+                found.append(marker)
+        elif re.search(r"\b" + re.escape(marker) + r"\b", low):
+            found.append(marker)
+    return found
+
+
+def _ig_title_keywords(headline, name):
+    """The headline's capitalized title words: candidate names for
+    the work / event the story is about ('King', 'Burqa', 'Scene').
+    Excludes the person's own name words, stopwords, common words,
+    headline verbs and lead fillers — what remains is distinctive
+    enough that a caption naming one is naming the story's subject."""
+    name_words = {w.lower().strip(".,!?:;-'\"") for w in (name or "").split()}
+    fillers = {f.lower() for f in _HEADLINE_LEAD_FILLERS}
+    exclude = (_IG_TOPIC_STOPWORDS | _IG_SUBJECT_COMMON_WORDS
+               | name_words | fillers | _HEADLINE_NON_NAME_WORDS)
+    out = []
+    for tok in (headline or "").split():
+        word = tok.strip("“”\"'‘’.,!?:;()[]")
+        if not word or not word[0].isupper():
+            continue
+        kw = re.sub(r"['’]s$", "", word).lower()
+        if (len(kw) > 2 and kw not in exclude and kw not in out
+                and any(c.isalpha() for c in kw)):
+            out.append(kw)
+    return out
+
+
+def _ig_title_post_match(caption, headline, name, article):
+    """Judge one of the subject's own posts as a subject
+    announcement: returns (title_hits, involvement_markers) when the
+    caption names a headline title word AND carries an involvement
+    marker AND survives the (Title-Case) foreign-subject veto;
+    (None, None) otherwise."""
+    title_kw = _ig_title_keywords(headline, name)
+    if not title_kw:
+        return None, None
+    hits = _ig_caption_hits(caption, title_kw)
+    if not hits:
+        return None, None
+    markers = _ig_caption_involvement(caption)
+    if not markers:
+        return None, None
+    foreign = _ig_caption_foreign_subjects(caption, article,
+                                           include_allcaps=False)
+    if foreign:
+        print(f"     IG derived: announcement post vetoed — caption "
+              f"subject not in article: {', '.join(foreign)}")
+        return None, None
+    return hits, markers
+
+
 # ─── IG caption subject veto (2026-11-15) ────────────────────────────
 # The keyword-hit gate alone passes captions that share the article's
 # vocabulary but are about a DIFFERENT subject — the Air India case:
@@ -1767,11 +1895,19 @@ _IG_SUBJECT_COMMON_WORDS = {
 }
 
 
-def _ig_caption_foreign_subjects(caption, article):
+def _ig_caption_foreign_subjects(caption, article, include_allcaps=True):
     """Proper-noun subjects named in `caption` that appear nowhere in
     the article (headline + body + key entities). Returns the list of
     foreign subject phrases; non-empty means the caption is about a
-    different subject and the embed must be vetoed."""
+    different subject and the embed must be vetoed.
+
+    include_allcaps=False restricts the scan to Title-Case phrases:
+    the subject-announcement path (see _ig_title_post_match) runs it
+    that way because an all-caps emphasis string in a caption
+    ("MY MAIN GOAL IS TO BLOW UP") is shouting, not a subject — every
+    word of it would otherwise read as an acronym-subject and veto
+    the subject's own post. Title-Case phrases ("PVR Cinemas") are
+    still caught."""
     if not caption:
         return []
     text = " ".join([
@@ -1794,8 +1930,10 @@ def _ig_caption_foreign_subjects(caption, article):
 
     scan = re.sub(r"#(\w+)", _split_tag, caption)
     foreign = []
-    for m in re.finditer(r"[A-Z][a-z]+(?:[ '-][A-Z][a-z]+)*|[A-Z]{2,}",
-                         scan):
+    _subject_re = (r"[A-Z][a-z]+(?:[ '-][A-Z][a-z]+)*|[A-Z]{2,}"
+                   if include_allcaps else
+                   r"[A-Z][a-z]+(?:[ '-][A-Z][a-z]+)*")
+    for m in re.finditer(_subject_re, scan):
         phrase = m.group(0)
         words = [w.lower() for w in re.split(r"[ '-]+", phrase) if w]
         if not words:
@@ -1809,11 +1947,74 @@ def _ig_caption_foreign_subjects(caption, article):
     return foreign
 
 
+# ─── Derived-lane persistence + audit (2026-12-31) ──────────────────
+# A subject handle is resolved ONCE. On --apply runs
+# (IG_PERSIST_VERIFIED, set by main) a newly verified handle is
+# appended to the maintained entertainment list with provenance and
+# mirrored into the social_accounts registry, so later articles
+# match it through the registry lanes directly. Every resolution
+# outcome — verified, rejected, no account — is written to the
+# resolution audit log (ent_ig_handles.record_resolution).
+IG_PERSIST_VERIFIED = False
+_IG_PENDING_VERIFIED = []
+
+
+def _record_ig_resolution(article, name, handle, outcome, signals=None,
+                          post_url=None, reason=None):
+    try:
+        import ent_ig_handles
+        ent_ig_handles.record_resolution({
+            "slug": article.get("slug"),
+            "category": article.get("category"),
+            "name": name, "handle": handle, "outcome": outcome,
+            "signals": signals or [], "post_url": post_url,
+            "reason": reason})
+    except Exception:
+        pass
+
+
+def _persist_verified_handle(handle, name, signals):
+    """Queue + (on apply runs) persist a newly verified subject
+    handle: maintained list entry with provenance, then the registry
+    mirror. Best-effort — persistence never changes the embed
+    decision already made."""
+    _IG_PENDING_VERIFIED.append(
+        {"handle": handle, "name": name, "signals": list(signals or [])})
+    if not IG_PERSIST_VERIFIED:
+        return
+    try:
+        import ent_ig_handles
+        via = ("subject-resolution " +
+               datetime.now(timezone.utc).strftime("%Y-%m-%d") +
+               " — identity signals: " + "+".join(signals or []))
+        added = ent_ig_handles.add_verified_handle(handle, name, via)
+        mirrored = ent_ig_handles.insert_registry_row(handle, name)
+        print(f"     IG derived: @{handle} recorded "
+              f"(list: {'added' if added else 'already present'}, "
+              f"registry: {'mirrored' if mirrored else 'already present'})")
+    except Exception as e:
+        print(f"     ⚠ IG derived: persist for @{handle} failed: {e}")
+
+
 def enrich_ig_from_derived_handles(article, cache=None):
     """Try IG enrichment by deriving the subject's handle from the
     article (see the section header). Returns the same (url, info)
     shape as enrich_ig_from_cache, with info['source'] == 'derived',
-    or (None, None)."""
+    or (None, None).
+
+    Identity bar (2026-12-31): a candidate handle is used only when
+    the account is proven to BE the subject —
+      * badge route (any category, the original rule): profile name
+        matches the candidate name AND the account is badge-verified;
+      * multi-signal route (ENTERTAINMENT ONLY): profile name matches
+        exactly AND one of the account's own posts is a subject
+        announcement for this story (headline title word + involvement
+        marker — _ig_title_post_match). The announcement post is both
+        the corroborating identity signal and the embed.
+    An exact name match alone is NOT enough (namesakes and fan
+    accounts carry the name too); an unbadged account outside
+    entertainment keeps the old badge-only rule. Fail closed on any
+    doubt, exactly as before."""
     global _IG_DERIVED_ATTEMPTS
     if IG_RATE_LIMITED:
         return None, None
@@ -1823,6 +2024,7 @@ def enrich_ig_from_derived_handles(article, cache=None):
     _IG_DERIVED_ATTEMPTS += 1
 
     headline = article.get("headline", "")
+    category = (article.get("category") or "").lower()
 
     # Candidate (name, handle_hint) pairs in priority order:
     # literal handles from the text first, then headline names.
@@ -1851,15 +2053,38 @@ def enrich_ig_from_derived_handles(article, cache=None):
             if not handles_to_try:
                 print(f"     IG derived: account-search found no plausible "
                       f"handle for {cand_name!r}")
+                _record_ig_resolution(
+                    article, cand_name, None, "no_account",
+                    reason="account-search found no plausible handle")
                 continue
 
         for handle in handles_to_try:
             if IG_RATE_LIMITED:
                 break
-            prof = _verify_ig_profile(handle, cand_name)
-            if not prof:
+            raw = _fetch_ig_profile(handle)
+            if not raw:
                 continue
-            display_name = cand_name or prof.get("name") or handle
+            badge = _profile_is_badge_verified(raw)
+            if cand_name and not _profile_name_matches(raw, cand_name):
+                pname = raw.get("name") or raw.get("full_name") or ""
+                print(f"     ⚠ IG derived: profile name {pname!r} != "
+                      f"candidate {cand_name!r} — rejected")
+                _record_ig_resolution(
+                    article, cand_name, handle, "rejected",
+                    reason=f"profile name {pname!r} != {cand_name!r}")
+                continue
+            display_name = cand_name or raw.get("name") or handle
+            # The multi-signal route exists only for name candidates
+            # in entertainment; everything else keeps the badge rule.
+            multi_signal = bool(cand_name) and category == "entertainment"
+            if not badge and not multi_signal:
+                print(f"     ⚠ IG derived: @{handle} is not verified "
+                      f"— rejected")
+                _record_ig_resolution(
+                    article, cand_name, handle, "rejected",
+                    reason="unbadged account; multi-signal lane is "
+                           "entertainment-only")
+                continue
 
             data = _ig_cli_json("posts",
                                 ["--username", handle, "--limit", "8"])
@@ -1878,6 +2103,7 @@ def enrich_ig_from_derived_handles(article, cache=None):
             keywords = _ig_headline_keywords(headline, display_name)
             verified_posts = []
             scored = []
+            title_scored = []
             for rank, url in enumerate(urls[:5]):
                 if rank:
                     time.sleep(0.5)
@@ -1904,7 +2130,7 @@ def enrich_ig_from_derived_handles(article, cache=None):
                 })
                 matched = _ig_caption_hits(caption, keywords)
                 hits = len(matched)
-                if hits >= 2 or (hits >= 1 and len(keywords) <= 2):
+                if _ig_hits_qualify(matched, keywords):
                     foreign = _ig_caption_foreign_subjects(
                         caption, article)
                     if foreign:
@@ -1914,8 +2140,55 @@ def enrich_ig_from_derived_handles(article, cache=None):
                     else:
                         scored.append((hits, -rank, url, caption,
                                        matched))
+                if multi_signal and not badge:
+                    t_hits, t_markers = _ig_title_post_match(
+                        caption, headline, display_name, article)
+                    if t_hits:
+                        title_scored.append(
+                            (len(t_hits), -rank, url, caption,
+                             t_hits, t_markers))
 
-            if verified_posts and isinstance(cache, dict):
+            # Identity decision + embed choice.
+            chosen = None
+            identity_signals = None
+            if badge:
+                identity_signals = (["name_match", "badge"] if cand_name
+                                    else ["badge"])
+                if scored:
+                    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+                    hits, _nr, url, caption, matched = scored[0]
+                    chosen = (url, {
+                        "handle": handle,
+                        "name": display_name,
+                        "score": min(10, 5 + hits),
+                        "matched_keywords": matched,
+                        "caption": caption,
+                        "timestamp": "",
+                        "post_id": "",
+                        "source": "derived",
+                        "identity_signals": identity_signals,
+                    })
+            elif title_scored:
+                identity_signals = ["name_match", "topical_self_post"]
+                title_scored.sort(key=lambda x: (x[0], x[1]),
+                                  reverse=True)
+                t_hits_n, _nr, url, caption, t_hits, t_markers = \
+                    title_scored[0]
+                chosen = (url, {
+                    "handle": handle,
+                    "name": display_name,
+                    "score": min(10, 5 + t_hits_n),
+                    "matched_keywords": t_hits,
+                    "involvement": t_markers,
+                    "caption": caption,
+                    "timestamp": "",
+                    "post_id": "",
+                    "source": "derived",
+                    "identity_signals": identity_signals,
+                })
+
+            if verified_posts and isinstance(cache, dict) \
+                    and (badge or chosen):
                 # Reuse the shared cache shape so later articles (and
                 # later runs) can hit these posts via the cache path.
                 # enrich_ig_from_cache re-checks owner + caption
@@ -1927,24 +2200,116 @@ def enrich_ig_from_derived_handles(article, cache=None):
                         "%Y-%m-%dT%H:%M:%SZ"),
                 }
 
-            if scored:
-                scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
-                hits, _neg_rank, url, caption, matched = scored[0]
-                return url, {
-                    "handle": handle,
-                    "name": display_name,
-                    "score": min(10, 5 + hits),
-                    "matched_keywords": matched,
-                    "caption": caption,
-                    "timestamp": "",
-                    "post_id": "",
-                    "source": "derived",
-                }
-            print(f"     IG derived: @{handle} verified, but no topical "
-                  f"post in its top {min(5, len(urls))} (keywords: "
-                  f"{', '.join(keywords[:6])})")
+            if chosen:
+                _record_ig_resolution(
+                    article, display_name, handle, "verified",
+                    signals=identity_signals, post_url=chosen[0])
+                _persist_verified_handle(handle, display_name,
+                                         identity_signals)
+                return chosen
+            if not badge:
+                print(f"     IG derived: @{handle} name matches but no "
+                      f"corroborating announcement post — rejected")
+                _record_ig_resolution(
+                    article, cand_name, handle, "rejected",
+                    signals=["name_match"],
+                    reason="no corroborating announcement post")
+            else:
+                print(f"     IG derived: @{handle} verified, but no "
+                      f"topical post in its top {min(5, len(urls))} "
+                      f"(keywords: {', '.join(keywords[:6])})")
+                _record_ig_resolution(
+                    article, display_name, handle, "no_topical_post",
+                    signals=identity_signals)
 
     return None, None
+
+
+# ─── IG maintained-list lane (2026-12-31, entertainment only) ───────
+# The registry lane only checks handles whose NAME matches the
+# article, so an on-topic post from a maintained entertainment
+# handle (an outlet like @pinkvilla posting the story's first look,
+# a co-star, a production house) is invisible unless the handle's
+# owner is named in the text. This lane scans the embed cache for
+# EVERY handle on the maintained entertainment list
+# (entertainment-ig-handles.json, see ent_ig_handles.py) against the
+# headline, under the cache lane's exact gates: owner must match the
+# handle, caption must clear the same keyword bar, foreign-subject
+# veto applies. Cache-only — live fetching stays with the registry
+# prefetch and the derivation lane, so this costs no connector calls.
+
+def enrich_ig_from_ent_list(article, cache=None):
+    """Scan maintained entertainment handles' cached posts for a
+    topical match. Returns (url, info) with info['source'] ==
+    'ent-list', or (None, None). Entertainment only."""
+    if (article.get("category") or "").lower() != "entertainment":
+        return None, None
+    if not isinstance(cache, dict):
+        return None, None
+    try:
+        import ent_ig_handles
+        entries = ent_ig_handles.load_ent_ig_handles()
+    except Exception:
+        return None, None
+    if not entries:
+        return None, None
+
+    headline = article.get("headline", "")
+    keywords = _ig_headline_keywords(headline, "")
+    if not keywords:
+        return None, None
+    ig_cache = cache.get("ig", {}) or {}
+
+    scored = []
+    for entry in entries:
+        handle = (entry.get("handle") or "").lower().lstrip("@")
+        if not handle:
+            continue
+        cached = ig_cache.get(handle)
+        if not cached or not cached.get("posts"):
+            continue
+        for post in cached["posts"]:
+            owner = (post.get("ownerUsername") or "").lower().lstrip("@")
+            if owner and owner != handle:
+                continue
+            caption = post.get("caption", "") or ""
+            if not caption:
+                continue
+            matched = _ig_caption_hits(caption, keywords)
+            hits = len(matched)
+            if not _ig_hits_qualify(matched, keywords):
+                continue
+            foreign = _ig_caption_foreign_subjects(caption, article)
+            if foreign:
+                print(f"     IG ent-list: @{handle} post vetoed — "
+                      f"caption subject not in article: "
+                      f"{', '.join(foreign)}")
+                continue
+            url = post.get("url") or ""
+            sc = post.get("shortCode") or _ig_shortcode_from_url(url)
+            url_sc = _ig_shortcode_from_url(url)
+            if not sc or (url_sc and url_sc != sc):
+                continue
+            if not url:
+                url = f"https://www.instagram.com/p/{sc}/"
+            scored.append((hits, post.get("timestamp", ""), url,
+                           handle, entry.get("name") or handle,
+                           caption, matched))
+
+    if not scored:
+        return None, None
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    hits, _ts, url, handle, name, caption, matched = scored[0]
+    return url, {
+        "handle": handle,
+        "name": name,
+        "score": min(10, 5 + hits),
+        "matched_keywords": matched,
+        "caption": caption,
+        "timestamp": _ts,
+        "post_id": "",
+        "source": "ent-list",
+    }
 
 
 # ─── YouTube enrichment ──────────────────────────────────────────────────────
@@ -2632,6 +2997,12 @@ def main():
     parser.add_argument("--max", type=int, default=20, help="Max articles to process")
     args = parser.parse_args()
 
+    # Derived-lane persistence (verified subject handles → maintained
+    # list + registry) happens only on --apply runs; dry runs stay
+    # read-only.
+    global IG_PERSIST_VERIFIED
+    IG_PERSIST_VERIFIED = bool(args.apply)
+
     print("═══ Enrich on Publish ═══")
     start = time.time()
 
@@ -2903,8 +3274,16 @@ def main():
                     article, cache=cache)
                 if ig_url and args.apply:
                     save_cache(cache)
+            if not ig_url:
+                # Maintained-list miss: scan every entertainment
+                # handle's cached posts (2026-12-31) — catches the
+                # on-topic outlet / co-star post whose owner the
+                # article never names.
+                ig_url, info = enrich_ig_from_ent_list(
+                    article, cache=cache)
             if ig_url:
-                source = ("derived" if info.get("source") == "derived"
+                source = (info.get("source")
+                          if info.get("source") in ("derived", "ent-list")
                           else "live" if info["handle"] in live_ig
                           else "cache")
                 ig_score = info.get("score", 5)
@@ -2920,10 +3299,11 @@ def main():
                     article, registry, "instagram")
                 record_embed_rejection(
                     article, "instagram", "discovery/gates",
-                    "no registry handle match (derived path also found "
-                    "no verified topical post)" if not _ig_matches else
+                    "no registry handle match (derived + ent-list "
+                    "paths also found no verified topical post)"
+                    if not _ig_matches else
                     "no verified, topical post found (registry + "
-                    "derived paths)",
+                    "derived + ent-list paths)",
                     {"handles_matched": [m["handle"]
                                          for m in _ig_matches[:3]],
                      "match_source": _ig_src})

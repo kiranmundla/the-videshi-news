@@ -14,7 +14,13 @@ nothing (the Tyra Banks case):
     unrelated latest post);
   - the full enrich_ig_from_derived_handles flow with subprocess
     fully faked (fake instagram-cli + fake curl embed pages);
-  - the per-run derivation cap and the 429 hard stop.
+  - the per-run derivation cap and the 429 hard stop;
+  - the 2026-12-31 multi-signal entertainment lane (Amreen Bhui
+    case): unbadged + exact name match + the subject's own
+    announcement post verifies; name match alone, a different-work
+    announcement, a profile-name mismatch, and any non-entertainment
+    category all fail closed;
+  - the maintained-list lane (entertainment only, cache gates).
 
 Run: python3 test_ig_handle_derivation.py  (exit 0 = all pass)
 """
@@ -263,11 +269,13 @@ url, info = enr.enrich_ig_from_derived_handles(TYRA_ARTICLE, cache={"ig": {}})
 check("one keyword hit with many keywords fails",
       url is None and info is None, f"got {url} {info}")
 
-# Unverified accounts are rejected even with an exact name match.
+# Unverified accounts are rejected even with an exact name match —
+# outside entertainment (no category on this article), where the
+# badge-only rule still applies (2026-12-31 scope).
 enr.subprocess = SimpleNamespace(run=make_fake_run(pages, verified=()))
 enr._IG_DERIVED_ATTEMPTS = 0
 url, info = enr.enrich_ig_from_derived_handles(TYRA_ARTICLE, cache={"ig": {}})
-check("unverified candidate handles are rejected",
+check("unverified candidate handles are rejected outside entertainment",
       url is None and info is None)
 
 # Per-run cap: with the counter at the cap, no connector call is made.
@@ -300,6 +308,171 @@ enr.IG_RATE_LIMITED = False
 url, info = enr.enrich_ig_from_derived_handles(TYRA_ARTICLE, cache={"ig": {}})
 check("429 during derivation sets the run-wide IG stop",
       url is None and info is None and enr.IG_RATE_LIMITED is True)
+
+# ── Multi-signal entertainment lane (2026-12-31, Amreen Bhui case) ──
+# An unbadged account whose profile name matches exactly is accepted
+# in ENTERTAINMENT only when one of its own posts announces the
+# story's subject (title word + involvement marker). The announcement
+# post is the corroborating identity signal and the embed.
+import tempfile
+os.environ["VIDESHI_IG_RESOLUTION_LOG"] = os.path.join(
+    tempfile.mkdtemp(), "resolutions.jsonl")
+enr.IG_RATE_LIMITED = False  # reset the 429 test's run-wide stop
+
+BHUI_ARTICLE = {
+    "headline": ("King Debutant Amreen Bhui on Burqa Bomber Row: "
+                 "'I Did Full Justice to the Scene'"),
+    "body": "<p>She addressed the controversy in an interview.</p>",
+    "sources": [],
+    "category": "entertainment",
+    "slug": "king-amreen-bhui-burqa-bomber-scene-response",
+}
+BHUI_SEARCH = [
+    {"username": "amreen.bhuiya", "full_name": "amreen bhuiya"},
+    {"username": "lilbhui", "full_name": "Amreen Bhui"},
+]
+BHUI_PAGES = {
+    "DIWALI9": embed_fixture("lilbhui", "Diwali with the homies"),
+    "KINGDEC": embed_fixture(
+        "lilbhui", "KING. Big screen debut — MY MAIN GOAL IS TO BLOW UP"),
+}
+enr.subprocess = SimpleNamespace(run=make_fake_run(
+    BHUI_PAGES, verified=(), search_users=BHUI_SEARCH,
+    profile_names={"lilbhui": "Amreen Bhui"}))
+enr._IG_DERIVED_ATTEMPTS = 0
+enr._IG_PENDING_VERIFIED = []
+url, info = enr.enrich_ig_from_derived_handles(BHUI_ARTICLE,
+                                               cache={"ig": {}})
+check("entertainment multi-signal: announcement post is selected",
+      url == "https://www.instagram.com/p/KINGDEC/", f"got {url}")
+check("entertainment multi-signal: identity signals recorded",
+      info and info["identity_signals"] ==
+      ["name_match", "topical_self_post"] and info["handle"] == "lilbhui",
+      f"got {info}")
+check("entertainment multi-signal: verified handle queued for the list",
+      any(p["handle"] == "lilbhui" for p in enr._IG_PENDING_VERIFIED),
+      f"got {enr._IG_PENDING_VERIFIED}")
+check("namesake from account-search is never tried",
+      not any(p["handle"] == "amreen.bhuiya"
+              for p in enr._IG_PENDING_VERIFIED))
+
+# Same account, no announcement post among its posts: name match
+# alone must NOT verify — fail closed.
+enr.subprocess = SimpleNamespace(run=make_fake_run(
+    {"DIWALI9": BHUI_PAGES["DIWALI9"]}, verified=(),
+    search_users=BHUI_SEARCH, profile_names={"lilbhui": "Amreen Bhui"}))
+enr._IG_DERIVED_ATTEMPTS = 0
+enr._IG_PENDING_VERIFIED = []
+url, info = enr.enrich_ig_from_derived_handles(BHUI_ARTICLE,
+                                               cache={"ig": {}})
+check("name match without corroboration is rejected",
+      url is None and info is None and enr._IG_PENDING_VERIFIED == [])
+
+# Same setup, sports category: the multi-signal lane does not apply.
+enr.subprocess = SimpleNamespace(run=make_fake_run(
+    BHUI_PAGES, verified=(), search_users=BHUI_SEARCH,
+    profile_names={"lilbhui": "Amreen Bhui"}))
+enr._IG_DERIVED_ATTEMPTS = 0
+url, info = enr.enrich_ig_from_derived_handles(
+    dict(BHUI_ARTICLE, category="sports"), cache={"ig": {}})
+check("multi-signal lane does not apply to sports",
+      url is None and info is None)
+
+# Profile name mismatch (a different Amreen): rejected before posts.
+enr.subprocess = SimpleNamespace(run=make_fake_run(
+    BHUI_PAGES, verified=(), search_users=BHUI_SEARCH,
+    profile_names={"lilbhui": "Amreen Kaur"}))
+enr._IG_DERIVED_ATTEMPTS = 0
+url, info = enr.enrich_ig_from_derived_handles(BHUI_ARTICLE,
+                                               cache={"ig": {}})
+check("profile name mismatch is rejected",
+      url is None and info is None)
+
+# Announcement for a DIFFERENT film (title word absent): rejected.
+enr.subprocess = SimpleNamespace(run=make_fake_run(
+    {"OTHER1": embed_fixture(
+        "lilbhui", "My debut in Neon Nights — first look out now")},
+    verified=(), search_users=BHUI_SEARCH,
+    profile_names={"lilbhui": "Amreen Bhui"}))
+enr._IG_DERIVED_ATTEMPTS = 0
+url, info = enr.enrich_ig_from_derived_handles(BHUI_ARTICLE,
+                                               cache={"ig": {}})
+check("announcement naming a different work is rejected",
+      url is None and info is None, f"got {url} {info}")
+
+# ── Maintained-list lane ─────────────────────────────────────────────
+import ent_ig_handles as eig
+_tmp_list = os.path.join(tempfile.mkdtemp(), "ent-list.json")
+eig.save_ent_ig_list({
+    "description": "test",
+    "handles": [{"handle": "pinkvilla", "name": "Pinkvilla",
+                 "kind": "org", "sources": ["test"]}],
+}, path=_tmp_list)
+_orig_list_path = eig.LIST_PATH
+eig.LIST_PATH = _tmp_list
+_list_cache = {"ig": {"pinkvilla": {
+    "posts": [{
+        "ownerUsername": "pinkvilla",
+        "caption": ("Amreen Bhui opens up on the King burqa bomber "
+                    "scene controversy"),
+        "url": "https://www.instagram.com/p/PVLIST1/",
+        "shortCode": "PVLIST1", "timestamp": "2026-12-31T00:00:00Z",
+    }],
+    "fetched_at": "2026-12-31T00:00:00Z"}}}
+url, info = enr.enrich_ig_from_ent_list(BHUI_ARTICLE, cache=_list_cache)
+check("ent-list lane finds a topical maintained-handle post",
+      url == "https://www.instagram.com/p/PVLIST1/"
+      and info["source"] == "ent-list" and info["handle"] == "pinkvilla",
+      f"got {url} {info}")
+url, info = enr.enrich_ig_from_ent_list(
+    dict(BHUI_ARTICLE, category="sports"), cache=_list_cache)
+check("ent-list lane is entertainment-only",
+      url is None and info is None)
+url, info = enr.enrich_ig_from_ent_list(
+    BHUI_ARTICLE, cache={"ig": {}})
+check("ent-list lane with an empty cache finds nothing",
+      url is None and info is None)
+
+# Distinctive-hit rule (2026-12-31): two geographic/generic hits do
+# not qualify — the real Jr NTR shopping-mall brand reel that scored
+# 'south'+'india' against a box-office analysis must be rejected,
+# while a caption naming the films still qualifies.
+_BO_ARTICLE = {
+    "headline": ("Dhurandhar 2 and Ramayana End South Cinema's "
+                 "Monopoly on the 1,000 Crore India Net Club"),
+    "body": "<p>Box office analysis.</p>",
+    "category": "entertainment",
+}
+eig.save_ent_ig_list({
+    "description": "test",
+    "handles": [{"handle": "jrntr", "name": "Jr NTR",
+                 "kind": "person", "sources": ["test"]}],
+}, path=_tmp_list)
+_bo_cache = {"ig": {"jrntr": {
+    "posts": [{
+        "ownerUsername": "jrntr",
+        "caption": ("The wait is over. Happy to be part of the "
+                    "biggest family fashion brand. Only with South "
+                    "India Shopping Mall."),
+        "url": "https://www.instagram.com/reel/MALLAD1/",
+        "shortCode": "MALLAD1", "timestamp": "2026-12-12T00:00:00Z",
+    }],
+    "fetched_at": "2026-12-31T00:00:00Z"}}}
+url, info = enr.enrich_ig_from_ent_list(_BO_ARTICLE, cache=_bo_cache)
+check("generic-only hits (south+india) do not qualify",
+      url is None and info is None, f"got {url}")
+_bo_cache["ig"]["jrntr"]["posts"][0]["caption"] = (
+    "Ramayana and Dhurandhar 2 rewrite the box office record books")
+url, info = enr.enrich_ig_from_ent_list(_BO_ARTICLE, cache=_bo_cache)
+check("distinctive hits (film titles) still qualify",
+      url == "https://www.instagram.com/reel/MALLAD1/",
+      f"got {url} {info}")
+check("hits_qualify unit: generic pair fails, distinctive passes",
+      enr._ig_hits_qualify(["south", "india"], ["south", "india", "x"])
+      is False
+      and enr._ig_hits_qualify(["ramayana", "india"],
+                               ["ramayana", "india", "x"]) is True)
+eig.LIST_PATH = _orig_list_path
 
 enr.subprocess = orig_subprocess
 enr.time.sleep = orig_sleep
