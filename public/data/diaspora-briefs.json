@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-31T11:01:33.713815+00:00",
+  "generated_at": "2026-12-31T12:47:59.070865+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Sankranti starts stateside",
+      "title": "Kaaka crosses $100K in US advance bookings",
+      "brief": "Overseas distributor Prathyangira Cinemas shared the milestone on Thursday, December 31, nearly two weeks before the premieres. Premiere tickets are on sale now for January 12, 2027.",
+      "body_text": [
+        "Overseas distributor Prathyangira Cinemas shared the milestone on Thursday, December 31, nearly two weeks before the premieres. Premiere tickets are on sale now for January 12, 2027."
+      ],
+      "rows": [],
+      "url": "https://www.filmibeat.com/telugu/news/2026/kaaka-usa-advance-booking-update-chiranjeevi-film-crosses-100k-in-us-pre-sales-542829.html",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/24d6090f-f0f1-4942-886f-6c4944d00595-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/24d6090f-f0f1-4942-886f-6c4944d00595-1.jpg",
+        "/data/briefs-media/24d6090f-f0f1-4942-886f-6c4944d00595-2.jpg",
+        "/data/briefs-media/24d6090f-f0f1-4942-886f-6c4944d00595-3.jpg"
+      ],
+      "image_dims": [
+        [
+          720,
+          900
+        ],
+        [
+          600,
+          338
+        ],
+        [
+          1200,
+          630
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Many names, one harvest",
@@ -277,29 +310,6 @@
         [
           1350,
           1688
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Katy counts down",
-      "title": "Katy New Year's Eve party runs Dec. 31 at Club 79",
-      "brief": "The Uttardhara Parivar Foundation's New Year's Eve celebration runs Thursday, December 31, from 7 p.m. to 1 a.m. at Club 79 in Katy. Admission is $35 with food included, and kids under 5 enter free.",
-      "body_text": [
-        "The Uttardhara Parivar Foundation's New Year's Eve celebration runs Thursday, December 31, from 7 p.m. to 1 a.m. at Club 79 in Katy. Admission is $35 with food included, and kids under 5 enter free."
-      ],
-      "rows": [],
-      "url": "https://www.instagram.com/reel/Dhi7_8XpXf2/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/9764babd-d808-4a8e-90ff-1aca6224f308-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/9764babd-d808-4a8e-90ff-1aca6224f308-1.jpg"
-      ],
-      "image_dims": [
-        [
-          480,
-          853
         ]
       ]
     }
