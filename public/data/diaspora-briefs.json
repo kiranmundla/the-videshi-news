@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-31T17:04:10.485099+00:00",
+  "generated_at": "2026-12-31T18:48:01.746560+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "New Year, delayed",
+      "title": "Asareeri postponed amid censor board dispute",
+      "brief": "North American distributor Prime Media cancelled the January 1 screenings and said booked tickets would be refunded. Vels Film International cited unforeseen circumstances, with a new date later in…",
+      "body_text": [
+        "North American distributor Prime Media cancelled the January 1 screenings and said booked tickets would be refunded. Vels Film International cited unforeseen circumstances, with a new date later in January 2027 still to be announced."
+      ],
+      "rows": [],
+      "url": "https://madhyamamonline.com/entertainment/fahadh-faasils-asareeri-gets-postponed-due-to-censor-board-hurdles-1587113",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/d99ba353-afc8-46cb-8e03-f629ecd88315-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/d99ba353-afc8-46cb-8e03-f629ecd88315-1.jpg",
+        "/data/briefs-media/d99ba353-afc8-46cb-8e03-f629ecd88315-2.jpg"
+      ],
+      "image_dims": [
+        [
+          823,
+          494
+        ],
+        [
+          1200,
+          676
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Year-end rebound",
@@ -280,34 +308,6 @@
         [
           480,
           360
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Sarees on stage",
-      "title": "Portland harvest celebration is free on January 31",
-      "brief": "Shilpi Chanda International brings Sankranti, Pongal, Lohri and Bihu together at The Harvest Celebration on Sunday, January 31, 2027, from noon to 2 p.m. at Garden Home Recreation Center in Portland.…",
-      "body_text": [
-        "Shilpi Chanda International brings Sankranti, Pongal, Lohri and Bihu together at The Harvest Celebration on Sunday, January 31, 2027, from noon to 2 p.m. at Garden Home Recreation Center in Portland. Adults can enter the free Best in Saree competition in any saree style, with awards including Best in Saree and Audience Favorite."
-      ],
-      "rows": [],
-      "url": "https://www.facebook.com/groups/1457446728134929/permalink/2311288699417390/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/8d7c79e5-c0d7-4a3a-8ed3-313ba0d15c1b-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/8d7c79e5-c0d7-4a3a-8ed3-313ba0d15c1b-1.jpg",
-        "/data/briefs-media/8d7c79e5-c0d7-4a3a-8ed3-313ba0d15c1b-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1414,
-          2000
-        ],
-        [
-          1024,
-          1379
         ]
       ]
     }
