@@ -96,7 +96,9 @@
    "p18_quality": 337,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "maxresdefault.jpg"
+   ],
    "notes": ""
   },
   {
@@ -449,7 +451,8 @@
    "confusables": [],
    "blocked_files": [
     "ciudad del cabo desde cabeza de león, sudáfrica, 2018-07-22, dd 34.jpg",
-    "1983 kapstadt 33.jpg"
+    "1983 kapstadt 33.jpg",
+    "rhinoceros in south africa adjusted.jpg"
    ],
    "notes": "primary topic by sitelinks (368 vs 0)"
   },
@@ -48150,6 +48153,138 @@
    "resolved_confidence": "high",
    "resolved_context": "Minamarg Avalanche Toll Rises to Seven as Evacuation Ends on Fifth Day",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Minamarg Avalanche Toll Rises to Seven as Evacuation Ends on Fifth Day'; description: sudden, drastic flow of snow down a steep slope"
+  },
+  {
+   "name": "kindness",
+   "aliases": [
+    "Kindness",
+    "kindness",
+    "empathic"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q488085",
+   "p18_file": "Karma AS.jpg",
+   "p18_quality": 412,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Harry Potter Producer: Series Puts 'Kindness and Anti-Bullying' First, for 'Obvious Reasons'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Harry Potter Producer: Series Puts 'Kindness and Anti-Bullying' First, for 'Obvious Reasons'\"; description: behavior marked by ethical characteristics, a pleasant disposition, and concern for others"
+  },
+  {
+   "name": "parliament",
+   "aliases": [
+    "Parliament",
+    "parliament",
+    "parlamentary legislature"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q35749",
+   "p18_file": "Swiss Federal Assembly session, with spectators gallery.jpg",
+   "p18_quality": 1536,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Modi Says Tribal Welfare Debate Exposed Opposition's 'Lies' in Parliament",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Modi Says Tribal Welfare Debate Exposed Opposition's 'Lies' in Parliament\"; description: legislative body of government"
+  },
+  {
+   "name": "Tumi Sekhukhune",
+   "aliases": [
+    "Tumi Sekhukhune",
+    "Tumi Sphindile Sekhukhune"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q56641636",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "South Africa Beat India by Seven Wickets to Take Women's T20I Series 2-1   <div class=\"key-takeaways\"><ul>\n<li>South Africa Women beat India Women by seven wickets in the third T20I at Senwes Park, Potchefstroom, on December 30, 2026, chasing 135 in 17.2 overs.</li>\n<li>Tumi Sekhukhune took 4 for 20 as India slipped from 53 for 1 to 58 for 4 and finished on 134 for 7; Smriti Mandhana top-scored wi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'South Africa Beat India by Seven Wickets to Take Women\\'s T20I Series 2-1   <div class=\"key-takeaways\"><ul>\\n<li>South Africa Women beat India Women by seven wickets in the third T20I at Senwes Park, Po'; description: South African cricketer"
+  },
+  {
+   "name": "Senwes Park",
+   "aliases": [
+    "Senwes Park"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7451419",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "South Africa Beat India by Seven Wickets to Take Women's T20I Series 2-1   <div class=\"key-takeaways\"><ul>\n<li>South Africa Women beat India Women by seven wickets in the third T20I at Senwes Park, Potchefstroom, on December 30, 2026, chasing 135 in 17.2 overs.</li>\n<li>Tumi Sekhukhune took 4 for 20 as India slipped from 53 for 1 to 58 for 4 and finished on 134 for 7; Smriti Mandhana top-scored wi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'South Africa Beat India by Seven Wickets to Take Women\\'s T20I Series 2-1   <div class=\"key-takeaways\"><ul>\\n<li>South Africa Women beat India Women by seven wickets in the third T20I at Senwes Park, Po'; description: cricket ground"
+  },
+  {
+   "name": "Deepti Sharma",
+   "aliases": [
+    "Deepti Sharma",
+    "Deepti Bhagwan Sharma"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q21622838",
+   "p18_file": "Deepti Sharma in 2025.jpeg",
+   "p18_quality": 295,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "South Africa Beat India by Seven Wickets to Take Women's T20I Series 2-1   <div class=\"key-takeaways\"><ul>\n<li>South Africa Women beat India Women by seven wickets in the third T20I at Senwes Park, Potchefstroom, on December 30, 2026, chasing 135 in 17.2 overs.</li>\n<li>Tumi Sekhukhune took 4 for 20 as India slipped from 53 for 1 to 58 for 4 and finished on 134 for 7; Smriti Mandhana top-scored wi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'South Africa Beat India by Seven Wickets to Take Women\\'s T20I Series 2-1   <div class=\"key-takeaways\"><ul>\\n<li>South Africa Women beat India Women by seven wickets in the third T20I at Senwes Park, Po'; description: Indian woman cricketer"
+  },
+  {
+   "name": "Heather Pease",
+   "aliases": [
+    "Heather Pease"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q2036729",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Sewa Diwali 2026 Delivers Over 710,000 Pounds of Food to 293 US Pantries   <div class=\"key-takeaways\"><ul>\n<li>Sewa Diwali 2026 collected and distributed over 710,000 pounds of food to 293 food pantries and community organizations across the United States, according to HSS USA's December 29 release.</li>\n<li>More than 800 local, regional and national Dharmic organizations took part in the campaign",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Sewa Diwali 2026 Delivers Over 710,000 Pounds of Food to 293 US Pantries   <div class=\"key-takeaways\"><ul>\\n<li>Sewa Diwali 2026 collected and distributed over 710,000 pounds of food to 293 food pantri'; description: American synchronized swimmer"
+  },
+  {
+   "name": "Andy Greenwald",
+   "aliases": [
+    "Andy Greenwald"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q4760743",
+   "p18_file": "Andy Greenwald 1.jpg",
+   "p18_quality": 100,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Harry Potter Producer: Series Puts 'Kindness and Anti-Bullying' First, for 'Obvious Reasons'   <div class=\"key-takeaways\"><ul>\n<li>Consulting producer Andy Greenwald said the new Harry Potter series aims to restore \"magic, wonder, whimsy and kindness and anti-bullying\" to the story, calling that \"a very important thing to put back into the story for obvious reasons.\"</li>\n<li>Greenwald, a consulti",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Harry Potter Producer: Series Puts \\'Kindness and Anti-Bullying\\' First, for \\'Obvious Reasons\\'   <div class=\"key-takeaways\"><ul>\\n<li>Consulting producer Andy Greenwald said the new Harry Potter series a'; description: American journalist"
   }
  ]
 }
