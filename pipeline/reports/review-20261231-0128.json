@@ -1,0 +1,85 @@
+[
+  {
+    "id": "d752638c-6ed1-48fd-877b-52b135adce0e",
+    "headline": "South Africa Beat India by Seven Wickets to Take Women's T20I Series 2-1",
+    "slug": "south-africa-women-beat-india-seven-wickets-t20i-series-2-1",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the duplicated opening: the first two sentences of the body repeat the result, venue and series outcome already given in the opening summary. Use the space to state the scores and dates of the first two T20Is, so readers can see how South Africa came back from 1-0 down.",
+        "Add a direct link to the ESPNcricinfo match report or scorecard beside the attributed quote. The article currently cites ESPNcricinfo in the text but does not make that attribution easy to verify.",
+        "Clarify the tour-summary line with the Test and ODI dates or results, or trim it. As written, \u201ca drawn Test\u201d and \u201ca 3-0 win\u201d add little context about where this T20I fits in the tour. "
+      ],
+      "embed_opportunities": [
+        "Replace or caption the unexplained Instagram embed with a relevant official Cricket South Africa or BCCI post confirming the 2-1 series result, or an official match-highlights video."
+      ]
+    }
+  },
+  {
+    "id": "50cbec31-aa62-4cc1-a083-08f1f7707d0a",
+    "headline": "Sewa Diwali 2026 Delivers Over 710,000 Pounds of Food to 293 US Pantries",
+    "slug": "sewa-diwali-2026-710000-pounds-food-293-pantries",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify whether the 710,000-pound figure represents food collected, food delivered to pantries, or both. The article uses \u201ccollected and distributed\u201d interchangeably, while HSS USA says the total is based on data received by Dec. 29; explain what was counted and whether the figure is preliminary.",
+        "Remove the repeated opening summary and the duplicated Heather Pease quote. The same national total appears twice near the top, and her statement is printed twice in succession.",
+        "Add direct links to HSS USA\u2019s Dec. 29 release and Schneider\u2019s Congressional Record remarks. The latter is currently referenced without a usable link, making two key claims difficult to verify.",
+        "Attribute and label the Indiana \u201c8,300 meal equivalents\u201d as an organizer estimate, and briefly state the conversion basis if the source provides it; otherwise omit the conversion to avoid implying a standardized measure."
+      ],
+      "embed_opportunities": [
+        "Embed HSS USA\u2019s official Dec. 29 announcement of the national totals, if it has a public social post; this would let readers inspect the source behind the headline figure."
+      ]
+    }
+  },
+  {
+    "id": "8dbc43f7-65f5-47c4-8d13-d12d8b35d63c",
+    "headline": "Modi Says Tribal Welfare Debate Exposed Opposition's 'Lies' in Parliament",
+    "slug": "modi-tribal-welfare-debate-parliament-opposition-lies",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both say Modi praised BJP MPs and accused the Opposition of lies. Keep one concise lead, then move directly to the debate\u2019s main disputes.",
+        "Link or cite the PMO\u2019s December 30 X posts for Modi\u2019s quoted remarks, and provide a source for the parliamentary exchanges. The closing IANS attribution does not make clear which claims elsewhere in the article IANS verified.",
+        "Give readers enough detail to assess the 1.5-lakh-acre allegation: identify the source or basis Gandhi cited, the BJP members who rejected it, and whether either side supplied supporting figures or records. If the debate record does not resolve it, say so.",
+        "Clarify what the article means by commitments on forest rights, PM-JANMAN and sickle-cell screening being \u201creiterated in the House\u201d: name any specific announcement or say explicitly that no new measure or deadline was announced. "
+      ],
+      "embed_opportunities": [
+        "Embed the Prime Minister\u2019s Office X post from December 30 containing Modi\u2019s statement about the debate, with a caption identifying it as the source of the quoted remarks."
+      ]
+    }
+  },
+  {
+    "id": "ac2df0c0-d9f2-4cca-a3b8-554ce99fc372",
+    "headline": "Harry Potter Producer: Series Puts 'Kindness and Anti-Bullying' First, for 'Obvi",
+    "slug": "harry-potter-series-kindness-anti-bullying-greenwald-obvious-reasons",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Consulting producer Andy Greenwald said the adaptation aims to restore kindness \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Verify the central timeline and production claims against HBO or the podcast: the article says the series premiered on Christmas Day, season two is in production, and first-season episodes are still airing. Give the premiere year and dates so readers can tell exactly when each event occurred.",
+        "Link to or quote the relevant passage from the December 28 episode of The Watch, and check the wording against the recording. The article relies on Variety\u2019s account for Greenwald\u2019s remarks, but the quote is the main news.",
+        "Remove the repeated opening: the first paragraph and the next section both recap Greenwald\u2019s comments and the Variety report. Use the space for concrete context, such as the episode date or HBO\u2019s confirmed release schedule.",
+        "Make the headline more specific by naming Andy Greenwald and indicating that he did not name Rowling; the current wording leaves readers unclear about which producer or what the \u201cobvious reasons\u201d refer to."
+      ],
+      "embed_opportunities": [
+        "Embed the December 28 episode of The Watch, or a timestamped clip of Greenwald\u2019s remarks, so readers can hear the comments in context."
+      ]
+    }
+  }
+]

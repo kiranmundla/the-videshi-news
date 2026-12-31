@@ -1,0 +1,81 @@
+[
+  {
+    "id": "eec1fa91-7249-4112-9982-849608f8ff2a",
+    "headline": "Lyon 'In the Plans' for India Tour as McDonald Urges Smith to Keep Playing",
+    "slug": "nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald",
+    "category": "sports",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Temper the headline and lead: McDonald said Lyon is \u201cin the plans,\u201d which signals intent but does not confirm selection. Make clear the India squad is still pending and selectors hope to name it before the Sydney Test.",
+        "Clarify the tour schedule against an official fixture list. The article gives the first and third Test dates but not the full five-Test itinerary; include the remaining dates and venues, or say they have not been confirmed.",
+        "Clean up the image-caption text in the body. The standalone captions about Lyon and McDonald interrupt the story, and the McDonald caption repeats information already in the section.",
+        "Tighten attribution around the claim that no visiting bowler has taken more Test wickets in India than Lyon: name the record or provide his tally and the comparison, so readers can assess the claim."
+      ],
+      "embed_opportunities": [
+        "Embed a clip or official social post of McDonald\u2019s post-Melbourne press conference where he discusses Lyon\u2019s India prospects and appeals to Smith to continue."
+      ]
+    }
+  },
+  {
+    "id": "1ac48fc4-fe43-4dd3-88b2-6514e6e6bd7a",
+    "headline": "37 People of Indian Heritage Named in King Charles's New Year Honours List",
+    "slug": "indian-heritage-37-king-charles-new-year-honours-2027",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'His 2027 New Year Honours list recognises 1,171 people, including 37 of Indian h\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Verify the claim that Andy Burnham is prime minister and that he made the quoted remarks; this is a major factual point. Attribute the quote to its original source and correct the speaker or remove the quote if it cannot be confirmed.",
+        "Reconcile and clearly attribute the figures and recipient names against the Cabinet Office announcement and the Gazette entry. The article says PTI reported the list but does not identify the source for the detailed breakdown or the claims about the oldest and youngest recipients.",
+        "Remove the repeated summary: the opening paragraph and the next paragraph both announce the 37 recipients and repeat the release details. Use the opening for the key numbers, then move directly into the honours breakdown."
+      ],
+      "embed_opportunities": [
+        "Embed the Cabinet Office's official 2027 New Year Honours announcement or link directly to the relevant Gazette list so readers can check the recipients and awards."
+      ]
+    }
+  },
+  {
+    "id": "3c76f623-17e2-40ff-a047-ce3b9088071a",
+    "headline": "Chief Arbiter Admits Error in Bodhana Sivanandan's World Blitz Final Defeat",
+    "slug": "bodhana-sivanandan-world-blitz-final-arbiter-admits-error-draw-claim",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Verify and correct the time penalty for an incorrect repetition claim. The article says Bodhana would receive one minute under Article 9.5.3; check the applicable FIDE rule and revise the rule citation and clock calculation if needed.",
+        "Add the exact calendar date of the final instead of saying it ended \u201con Wednesday,\u201d so readers can place this breaking-news development in time.",
+        "Tighten the opening: the first paragraph and the next paragraph repeat the arbiter\u2019s admission and the outcome. Use the lead to state the error, why the claim was invalid, and why the result stands, then move into the game sequence.",
+        "Clarify the appeal timeline with the specific deadline and when the family was informed, if those details are available. The reported 10-minute miss is central to why the result stands."
+      ],
+      "embed_opportunities": [
+        "Consider embedding ChessBase India's game-three video or board replay showing 41.Rd1, 41...Qf4 and the claim, if available; it would let readers follow the disputed sequence directly."
+      ]
+    }
+  },
+  {
+    "id": "f15e2921-6552-4ccb-87d8-dfdc1ead6d8c",
+    "headline": "H-1B Wage Floors Rise Sharply From February 9 Under Final Labor Department Rule",
+    "slug": "h1b-prevailing-wage-levels-rise-february-9-2027-final-rule",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Identify the occupation and geographic area behind DOL\u2019s $73,279-to-$97,746 example, and state which wage level it represents; without that context, readers could mistake it for a broadly applicable salary change.",
+        "Explain how DOL calculated the estimated $14,000 average annual increase and clarify that it is an estimate, not a required raise for every sponsored worker. The article later notes that employers already above the new floor may not need to adjust pay.",
+        "Pin down the transition rule with the exact distinction between prevailing-wage determination requests and LCAs: state which filing must be submitted before February 9 to retain the old levels, and cite the relevant rule language. The current wording could leave employers unsure which filing date controls their case.",
+        "Give the wage-weighted lottery reference enough context to stand on its own: briefly explain what changes for FY2028 registration and link directly to the explainer, rather than leaving readers with a general reference to a separate article."
+      ],
+      "embed_opportunities": [
+        "Embed the official Federal Register final-rule page or DOL announcement, with the publication date, effective date and transition provisions visible."
+      ]
+    }
+  }
+]

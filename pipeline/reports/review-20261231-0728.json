@@ -1,0 +1,84 @@
+[
+  {
+    "id": "7f046905-802c-4f89-8754-fc2d532925a4",
+    "headline": "Cine Workers' Body Demands Apology Over Neetu Kapoor's Dubai Party Appearance",
+    "slug": "aicwa-neetu-kapoor-dubai-party-ashoke-pandit-apology-demand",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct the timing: the article says Kapoor had not posted by \u201cWednesday,\u201d but December 29, 2026, was a Tuesday and the current date is Thursday, December 31. Give the exact date and time of that social-media check, or remove the relative reference.",
+        "Make the sourcing for the central claims more transparent. Link or identify the specific AICWA post and Pandit statement, and attribute the attendee list and video details directly to the clips or named reporting; the current references to \u201cthe India Press Agency\u201d and \u201caccording to Bollywood Hungama\u201d are too thin to let readers assess them.",
+        "Remove the repeated opening: the first paragraph and the next paragraph both summarize the Dubai party, criticism and lack of a response. Use one concise lead, then move directly to AICWA\u2019s demands and Pandit\u2019s separate comments.",
+        "Clarify the relevance of the May 2025 advisory with one sentence explaining that it concerns distribution of Pakistani-origin content in India, not attendance at a private event in Dubai; this will keep readers from mistaking it for a rule the attendees may have breached."
+      ],
+      "embed_opportunities": [
+        "Embed the original AICWA social-media statement, since its exact demands and wording are central to the story."
+      ]
+    }
+  },
+  {
+    "id": "192d0c3c-d53d-48c3-aa0c-4c2c13a7b6d0",
+    "headline": "BCCI Names Tommy Simsek Head Physiotherapist of India's Men's Team",
+    "slug": "tommy-simsek-bcci-head-physiotherapist-india-mens-team",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated appointment details and the second career-summary section: the article lists Simsek\u2019s roles and dates twice, which makes a short breaking update feel padded.",
+        "Reconcile the claim that Simsek has \u201cover three decades\u201d of experience with the career dates provided, which begin in 2005. Add the earlier experience supporting that figure or revise the claim.",
+        "Attribute the biographical details and job responsibilities directly to the BCCI advisory, and identify which details come from Cricbuzz. The current sourcing is clear for the appointment but less so for the rest of the profile.",
+        "Drop or substantiate the comparison calling him \u201cone of the longest-serving support-staff members in the IPL\u201d; the article gives no basis for that ranking. "
+      ],
+      "embed_opportunities": [
+        "Embed the BCCI\u2019s December 30 media advisory announcing the appointment, if it is publicly available."
+      ]
+    }
+  },
+  {
+    "id": "04c4a511-7b90-402d-b9e0-5152d30e9c0b",
+    "headline": "Zoho Says Hackers Copied Customer Records After Tricking Two Employees",
+    "slug": "zoho-data-breach-customer-records-social-engineering",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Add the date Zoho published its notice and, if the company provides it, when the incident and data copying occurred. The article says those details are unknown, but a dated timeline would help readers judge how current the warning is.",
+        "Clarify the scale and scope: state that Zoho has not disclosed how many customers may be affected, and identify whether it has said which products, regions or customer groups are involved. Avoid implying the exposure affected all Zoho customers.",
+        "Tighten repeated material. The opening and later sections repeat the exposed-data list, the credential reassurance and the payment-fraud warning; consolidate each point once so the incident, risks and customer steps are easier to follow."
+      ],
+      "embed_opportunities": [
+        "Embed or link directly to Zoho\u2019s official security notice, where customers can verify the warning and find the contact details."
+      ]
+    }
+  },
+  {
+    "id": "836fc240-c04f-45f2-b404-da8273a40500",
+    "headline": "IAF Helicopters Evacuate 195 Civilians Across Avalanche-Hit Kashmir and Ladakh",
+    "slug": "iaf-helicopters-evacuate-195-civilians-avalanche-kashmir-ladakh",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Air Force said its helicopters evacuated 195 civilians and airlifted 580 kg \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Resolve the Minamarg casualty-count contradiction: the article says six bodies had been recovered, then says three more raised the toll to seven. Verify the figures and clarify the sequence before publication.",
+        "Remove the repeated opening summary and the duplicated aerial-reconnaissance sentence. The repetition interrupts the progression and makes the article feel unedited.",
+        "Attribute the claims that more than two dozen avalanches occurred and 23 people died over four days to a named official, department or report, and clarify whether those deaths are across Jammu and Kashmir or include Ladakh."
+      ],
+      "embed_opportunities": [
+        "Embed the Ministry of Defence or Press Information Bureau\u2019s official post or statement detailing the IAF missions, so readers can check the evacuation and supply figures against the original source."
+      ]
+    }
+  }
+]

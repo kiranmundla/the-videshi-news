@@ -1,0 +1,83 @@
+[
+  {
+    "id": "44536ac6-5e4c-4c67-a09b-d962b802e15b",
+    "headline": "Salman Khan Has Not Paid for Dinesh Shailendra's Treatment, His Wife Says, Corre",
+    "slug": "salman-khan-dinesh-shailendra-treatment-wife-clarifies",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the distinction between no payment and some contact: Natasha says Being Human\u2019s Dr Sandeep Chopra directed her to KEM and arranged an appointment, while she says no money was sent and there was no follow-up after December 21. Make that distinction prominent so the headline and opening do not imply there was no contact at all.",
+        "Tighten the timeline with exact dates for the original claim, Natasha\u2019s Facebook clarification and the Bollywood Hungama interview. \u201cThis month\u201d and \u201ca round of reports\u201d leave readers unsure when the disputed claim began and how quickly it was corrected.",
+        "Seek and include a specific right-of-reply update from Salman Khan\u2019s representatives and Being Human, or state when they were contacted and whether they responded. The current phrase \u201chad not publicly responded in the reports available\u201d does not tell readers whether the article\u2019s reporters sought comment.",
+        "Remove the repeated opening and near-duplicate quotation: the first paragraph and the later section beginning \u201cA round of reports this month\u201d recap the same claim, and the pull quote repeats Natasha\u2019s statement. Use the space to clarify the status of the IPRS assistance, which she says was secured but not yet received."
+      ],
+      "embed_opportunities": [
+        "Embed Natasha Shailendra\u2019s original Facebook clarification, if the post is public and can be verified, so readers can see her statement directly."
+      ]
+    }
+  },
+  {
+    "id": "db7e8950-8a8a-40e6-9436-98caae1ccf51",
+    "headline": "Dhurandhar 2 and Ramayana End South Cinema's Monopoly on the \u20b91,000 Crore India ",
+    "slug": "dhurandhar-2-ramayana-1000-crore-india-net-box-office-2026",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the box-office figures before publication: Sacnilk\u2019s totals put Dhurandhar 2 ahead, while Pinkvilla\u2019s expected totals put Ramayana ahead. State the precise reporting date and whether each figure is a running total, final estimate or year-end estimate; avoid calling Dhurandhar 2 \u201cclosed\u201d if its figure is not directly comparable to Ramayana\u2019s through-December-28 total.",
+        "Remove the repeated sentence beginning \u201cBollywood, even in its strong 2023\u201d in the opening section; it currently appears twice in succession.",
+        "Support or narrow the claim that Ramayana out-earned South films in southern markets. The cited \u20b9277.13 crore is for all dubbed versions, not just southern markets, and no comparison with other films\u2019 regional collections is provided.",
+        "Clarify what \u201cIndia net\u201d and \u201cworldwide\u201d figures measure, and attribute the \u201chighest-grossing Indian release ever without a China release\u201d claim directly to The Hollywood Reporter India. This would help readers distinguish trade estimates and avoid presenting a tracker\u2019s ranking as a certified record."
+      ],
+      "embed_opportunities": [
+        "If available, embed Sacnilk\u2019s year-end box-office tracker or a dated post showing both films\u2019 India-net totals and language breakdowns; it would make the competing estimates and the article\u2019s central comparison easier to verify."
+      ]
+    }
+  },
+  {
+    "id": "41cc0645-7a81-46c8-8bb4-d17f6cdf5a6f",
+    "headline": "Infosys Rolls Out Reported 3\u20136% Salary Hikes, but Take-Home Pay Will Rise by Les",
+    "slug": "infosys-salary-hikes-3-6-percent-take-home-pay",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Infosys has rolled out salary revision letters with reported hikes of 3\u20136% for m\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both say employees are receiving letters and restate the reported 3\u20136% range. Use the space to explain what is known and what remains unconfirmed.",
+        "Clarify the timing for readers: distinguish the reported date employees receive letters from the October 2026 and January 2027 effective dates, and specify which pay cycle is expected to reflect each phase if reporting supports that detail.",
+        "Tighten the take-home-pay explanation. State that the net change depends on each employee\u2019s pay components, tax situation and deductions; avoid implying that all allowances or variable pay necessarily change with the hike.",
+        "The 2025 comparison and margin-guidance context need direct sourcing and precise attribution in the article. Link the relevant Infosys results or management remarks, and make clear whether the 6\u20138% figure is reported or company-confirmed."
+      ],
+      "embed_opportunities": [
+        "Embed the official Infosys October 23 press-conference clip or earnings-call recording with CFO Jayesh Sanghrajka discussing the hike timetable; it would let readers verify the company-confirmed dates against the separately reported percentages."
+      ]
+    }
+  },
+  {
+    "id": "2a7b5412-8e04-421d-bf2c-4360b132df73",
+    "headline": "First-Time OCI Applicants in the US Must Give Biometrics and Show Originals in P",
+    "slug": "oci-biometrics-in-person-verification-us-january-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Link the December 22, 2026 embassy/consulate notice and the relevant VFS instructions beside the claims they support, especially the January 1 start date and the rule for applications still incomplete on December 31. That lets applicants verify the cutoff and their case status directly.",
+        "Clarify the appointment sequence and locations: the story says applicants must visit a VFS centre for biometrics and the Embassy or jurisdictional consulate for document verification, but does not say whether VFS books both appointments together or how applicants should proceed if either appointment is unavailable.",
+        "Remove the repeated explanation of the December 31 cutoff and the duplicated VFS appointment instruction. The article states both points twice, interrupting the step-by-step process."
+      ],
+      "embed_opportunities": [
+        "Embed the Embassy of India in Washington\u2019s December 22 notice, or an official Embassy/Consulate or VFS post announcing the new process, so readers can check the primary instructions."
+      ]
+    }
+  }
+]

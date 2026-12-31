@@ -1937,7 +1937,8 @@
    ],
    "blocked_files": [
     "A portrait of Maharaja Ranjit Singh seated with Dhian Singh and Kharak Singh.jpg",
-    "Hugh Trenchard was the first Chief of the Air Staff, presiding over the foundation of the RAF in 1918, when the Royal Naval Air Service and the Royal Flying Corps were united as the new Royal Air Force. Art.IWMART325.jpg"
+    "Hugh Trenchard was the first Chief of the Air Staff, presiding over the foundation of the RAF in 1918, when the Royal Naval Air Service and the Royal Flying Corps were united as the new Royal Air Force. Art.IWMART325.jpg",
+    "folland gnat f.1.jpg"
    ],
    "notes": "primary topic by sitelinks (47 vs 2)"
   },
@@ -28041,7 +28042,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "folland gnat f.1.jpg"
+   ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
    "resolved_context": "IAF Helicopter in PM Modi's Convoy Grounded in Mysuru After Technical Snag   IAF helicopter in PM Modi's convoy grounded due to technical snag.    An Indian Air Force helicopter in Prime Minister Narendra Modi's convoy developed a technical snag in Mysuru and remained grounded at the Jayachamaraja Wadiyar helipad near Lalit Mahal Palace on Saturday.  Three helicopters had arrived for the visit. Wh",
@@ -40247,7 +40250,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "20151104 oh h1013410 0003 (22461193847).jpg"
+    "20151104 oh h1013410 0003 (22461193847).jpg",
+    "1200x627.jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
@@ -43251,7 +43255,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "vfs global joint visa application centre at guanghualu soho (20250822155844).jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "New OCI Applicants in US Must Give Biometrics From January 1, 2027   <div class=\"key-takeaways\"><ul>\n<li>From January 1, 2027, first-time OCI applicants in the US must enrol biometrics at a VFS Global centre.</li>\n<li>They must also verify their original documents in person at the Embassy of India or the Consulate General covering their residence.</li>\n<li>Existing OCI cardholders are not affected",
@@ -48285,6 +48291,441 @@
    "resolved_confidence": "medium",
    "resolved_context": "Harry Potter Producer: Series Puts 'Kindness and Anti-Bullying' First, for 'Obvious Reasons'   <div class=\"key-takeaways\"><ul>\n<li>Consulting producer Andy Greenwald said the new Harry Potter series aims to restore \"magic, wonder, whimsy and kindness and anti-bullying\" to the story, calling that \"a very important thing to put back into the story for obvious reasons.\"</li>\n<li>Greenwald, a consulti",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Harry Potter Producer: Series Puts \\'Kindness and Anti-Bullying\\' First, for \\'Obvious Reasons\\'   <div class=\"key-takeaways\"><ul>\\n<li>Consulting producer Andy Greenwald said the new Harry Potter series a'; description: American journalist"
+  },
+  {
+   "name": "department of France",
+   "aliases": [
+    "Department",
+    "department of France",
+    "departments of France",
+    "French department",
+    "department",
+    "French departments",
+    "departments",
+    "départements",
+    "département"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6465",
+   "p18_file": "France départementale.svg",
+   "p18_quality": 2000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "H-1B Wage Floors Rise Sharply From February 9 Under Final Labor Department Rule",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'H-1B Wage Floors Rise Sharply From February 9 Under Final Labor Department Rule'; description: administrative subdivision in France"
+  },
+  {
+   "name": "the Blitz",
+   "aliases": [
+    "Blitz",
+    "the Blitz",
+    "London Blitz"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6900329",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Chief Arbiter Admits Error in Bodhana Sivanandan's World Blitz Final Defeat",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Chief Arbiter Admits Error in Bodhana Sivanandan's World Blitz Final Defeat\"; description: 1940 German bombing of Britain during WWII"
+  },
+  {
+   "name": "2009",
+   "aliases": [
+    "Year",
+    "2009",
+    "year 2009"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1996",
+   "p18_file": "2009 new year's card by David Revoy.jpg",
+   "p18_quality": 2092,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "37 People of Indian Heritage Named in King Charles's New Year Honours List",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"37 People of Indian Heritage Named in King Charles's New Year Honours List\"; description: year"
+  },
+  {
+   "name": "Andrew McDonald",
+   "aliases": [
+    "Andrew McDonald",
+    "Andrew Barry McDonald"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q4757945",
+   "p18_file": "Andrew McDonald 2010.jpg",
+   "p18_quality": 1024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "andrew mcdonald (6299597883).jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Lyon 'In the Plans' for India Tour as McDonald Urges Smith to Keep Playing   <div class=\"key-takeaways\"><ul>\n<li>Australia coach Andrew McDonald says Nathan Lyon, 39, is &ldquo;in the plans&rdquo; for the five-Test tour of India, despite being left out of the New Zealand series.</li>\n<li>McDonald also made a public pitch for Steve Smith, 37, to keep playing and tour: &ldquo;He's a very good player",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Lyon \\'In the Plans\\' for India Tour as McDonald Urges Smith to Keep Playing   <div class=\"key-takeaways\"><ul>\\n<li>Australia coach Andrew McDonald says Nathan Lyon, 39, is &ldquo;in the plans&rdquo; for'; description: Australian cricketer"
+  },
+  {
+   "name": "Nathan Lyon",
+   "aliases": [
+    "Nathan Lyon",
+    "Nathan Michael Lyon"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q6969217",
+   "p18_file": "RSA vs AUS Day 1 - Nathan Lyon-2 (cropped).jpg",
+   "p18_quality": 1753,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Lyon 'In the Plans' for India Tour as McDonald Urges Smith to Keep Playing   <div class=\"key-takeaways\"><ul>\n<li>Australia coach Andrew McDonald says Nathan Lyon, 39, is &ldquo;in the plans&rdquo; for the five-Test tour of India, despite being left out of the New Zealand series.</li>\n<li>McDonald also made a public pitch for Steve Smith, 37, to keep playing and tour: &ldquo;He's a very good player",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Lyon \\'In the Plans\\' for India Tour as McDonald Urges Smith to Keep Playing   <div class=\"key-takeaways\"><ul>\\n<li>Australia coach Andrew McDonald says Nathan Lyon, 39, is &ldquo;in the plans&rdquo; for'; description: Australian cricketer"
+  },
+  {
+   "name": "British Empire",
+   "aliases": [
+    "British Empire",
+    "the British Empire"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q8680",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "37 People of Indian Heritage Named in King Charles's New Year Honours List   <div class=\"key-takeaways\"><ul>\n<li>Thirty-seven people of Indian heritage are among the 1,171 recipients in King Charles III's New Year Honours list, published by the Cabinet Office on Wednesday night.</li>\n<li>Three receive CBEs, including Wales-based pharmacist Raj Kumar Aggarwal for services to healthcare and social c",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '37 People of Indian Heritage Named in King Charles\\'s New Year Honours List   <div class=\"key-takeaways\"><ul>\\n<li>Thirty-seven people of Indian heritage are among the 1,171 recipients in King Charles I'; description: overseas possessions of England and later the United Kingdom (1607–1997)"
+  },
+  {
+   "name": "Cabinet Office",
+   "aliases": [
+    "Cabinet Office"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5995",
+   "p18_file": "The Cabinet Office MOD 45155536.jpg",
+   "p18_quality": 3000,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "37 People of Indian Heritage Named in King Charles's New Year Honours List   <div class=\"key-takeaways\"><ul>\n<li>Thirty-seven people of Indian heritage are among the 1,171 recipients in King Charles III's New Year Honours list, published by the Cabinet Office on Wednesday night.</li>\n<li>Three receive CBEs, including Wales-based pharmacist Raj Kumar Aggarwal for services to healthcare and social c",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '37 People of Indian Heritage Named in King Charles\\'s New Year Honours List   <div class=\"key-takeaways\"><ul>\\n<li>Thirty-seven people of Indian heritage are among the 1,171 recipients in King Charles I'; description: United Kingdom government ministerial department"
+  },
+  {
+   "name": "Raj K. Aggarwal",
+   "aliases": [
+    "Raj Kumar Aggarwal",
+    "Raj K. Aggarwal"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7285300",
+   "p18_file": "Raj Kumar Aggawal OBE DL BPharm MRPharmS.jpg",
+   "p18_quality": 2592,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "37 People of Indian Heritage Named in King Charles's New Year Honours List   <div class=\"key-takeaways\"><ul>\n<li>Thirty-seven people of Indian heritage are among the 1,171 recipients in King Charles III's New Year Honours list, published by the Cabinet Office on Wednesday night.</li>\n<li>Three receive CBEs, including Wales-based pharmacist Raj Kumar Aggarwal for services to healthcare and social c",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: '37 People of Indian Heritage Named in King Charles\\'s New Year Honours List   <div class=\"key-takeaways\"><ul>\\n<li>Thirty-seven people of Indian heritage are among the 1,171 recipients in King Charles I'; description: Anglo-Indian businessman"
+  },
+  {
+   "name": "wage",
+   "aliases": [
+    "Wage",
+    "wage",
+    "wages",
+    "labour cost",
+    "labour costs",
+    "cost of labour",
+    "hourly wage",
+    "nominal wage",
+    "Rroga"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q6821213",
+   "p18_file": "Government of Iraq follows up initial payments, issues SoI salaries for November DVIDS137445.jpg",
+   "p18_quality": 1750,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "H-1B Wage Floors Rise Sharply From February 9 Under Final Labor Department Rule   <div class=\"key-takeaways\"><ul>\n<li>The US Department of Labor's final rule, published December 11, 2026, raises all four prevailing wage levels for H-1B, H-1B1, E-3 and PERM cases, effective February 9, 2027.</li>\n<li>Level I (entry) moves from the 17th to the 34th percentile of local wages; Level IV rises from the ",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'H-1B Wage Floors Rise Sharply From February 9 Under Final Labor Department Rule   <div class=\"key-takeaways\"><ul>\\n<li>The US Department of Labor\\'s final rule, published December 11, 2026, raises all f'; description: distribution of a security paid by an employer to an employee"
+  },
+  {
+   "name": "head",
+   "aliases": [
+    "Head",
+    "head",
+    "heads",
+    "noddles",
+    "cephalic"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q23640",
+   "p18_file": "Head lateral sagittal brain.jpg",
+   "p18_quality": 1205,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "BCCI Names Tommy Simsek Head Physiotherapist of India's Men's Team",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"BCCI Names Tommy Simsek Head Physiotherapist of India's Men's Team\"; description: anterior anatomical region in many animals, which tends to contain sensory and nervous organs and orifices for ingestion and breathing"
+  },
+  {
+   "name": "physiotherapy",
+   "aliases": [
+    "Physiotherapist",
+    "physiotherapy",
+    "PT",
+    "Physical therapist",
+    "physiotherapist"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q186005",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "BCCI Names Tommy Simsek Head Physiotherapist of India's Men's Team",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"BCCI Names Tommy Simsek Head Physiotherapist of India's Men's Team\"; description: is a medical specialty that aims to address the illnesses or injuries that limit a person's abilities to function in everyday lives"
+  },
+  {
+   "name": "Records",
+   "aliases": [
+    "Records"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1091565",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Zoho Says Hackers Copied Customer Records After Tricking Two Employees",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Zoho Says Hackers Copied Customer Records After Tricking Two Employees'; description: 1982 compilation album by Foreigner"
+  },
+  {
+   "name": "Neetu Singh",
+   "aliases": [
+    "Neetu Kapoor",
+    "Neetu Singh",
+    "Neetu Singh Kapoor"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q12069158",
+   "p18_file": "Neetu Singh.jpg",
+   "p18_quality": 1054,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Cine Workers' Body Demands Apology Over Neetu Kapoor's Dubai Party Appearance",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Cine Workers' Body Demands Apology Over Neetu Kapoor's Dubai Party Appearance\"; description: Indian actress"
+  },
+  {
+   "name": "Ministry of Defence",
+   "aliases": [
+    "Ministry of Defence",
+    "Indian Ministry of Defence",
+    "MoD India",
+    "Ministry of Defence India",
+    "Raksha Mantralay"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2641653",
+   "p18_file": "Ministry of Defence India.svg",
+   "p18_quality": 975,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "IAF Helicopters Evacuate 195 Civilians Across Avalanche-Hit Kashmir and Ladakh   \n<div class=\"key-takeaways\"><ul>\n<li>Indian Air Force helicopters have evacuated 195 civilians and airlifted 580 kg of essential rations across avalanche-hit areas of Jammu and Kashmir and Ladakh, the Ministry of Defence said on Wednesday, December 30, 2026.</li>\n<li>Four helicopter types are flying the missions — Chi",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'IAF Helicopters Evacuate 195 Civilians Across Avalanche-Hit Kashmir and Ladakh   \\n<div class=\"key-takeaways\"><ul>\\n<li>Indian Air Force helicopters have evacuated 195 civilians and airlifted 580 kg of '; description: Indian government ministry responsible for military and national defence matters"
+  },
+  {
+   "name": "wife",
+   "aliases": [
+    "Wife",
+    "wife",
+    "married woman"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q188830",
+   "p18_file": "William-Adolphe Bouguereau (1825-1905) - The Proposal (1872).jpg",
+   "p18_quality": 1274,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Salman Khan Has Not Paid for Dinesh Shailendra's Treatment, His Wife Says, Correcting Viral Reports",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"Salman Khan Has Not Paid for Dinesh Shailendra's Treatment, His Wife Says, Correcting Viral Reports\"; description: female spouse; woman who is married"
+  },
+  {
+   "name": "Power Grid Corporation of India",
+   "aliases": [
+    "Power Grid Corporation of India",
+    "Power Grid Corporation of India Limited",
+    "PowerGrid Corporation of India",
+    "PowerGrid"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q3400886",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "IAF Helicopters Evacuate 195 Civilians Across Avalanche-Hit Kashmir and Ladakh   \n<div class=\"key-takeaways\"><ul>\n<li>Indian Air Force helicopters have evacuated 195 civilians and airlifted 580 kg of essential rations across avalanche-hit areas of Jammu and Kashmir and Ladakh, the Ministry of Defence said on Wednesday, December 30, 2026.</li>\n<li>Four helicopter types are flying the missions — Chi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'IAF Helicopters Evacuate 195 Civilians Across Avalanche-Hit Kashmir and Ladakh   \\n<div class=\"key-takeaways\"><ul>\\n<li>Indian Air Force helicopters have evacuated 195 civilians and airlifted 580 kg of '; description: Government of India enterprise"
+  },
+  {
+   "name": "National Disaster Response Force",
+   "aliases": [
+    "National Disaster Response Force"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q16309197",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "IAF Helicopters Evacuate 195 Civilians Across Avalanche-Hit Kashmir and Ladakh   \n<div class=\"key-takeaways\"><ul>\n<li>Indian Air Force helicopters have evacuated 195 civilians and airlifted 580 kg of essential rations across avalanche-hit areas of Jammu and Kashmir and Ladakh, the Ministry of Defence said on Wednesday, December 30, 2026.</li>\n<li>Four helicopter types are flying the missions — Chi",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'IAF Helicopters Evacuate 195 Civilians Across Avalanche-Hit Kashmir and Ladakh   \\n<div class=\"key-takeaways\"><ul>\\n<li>Indian Air Force helicopters have evacuated 195 civilians and airlifted 580 kg of '; description: Indian specialized force"
+  },
+  {
+   "name": "faith",
+   "aliases": [
+    "Faith",
+    "faith",
+    "religious faith",
+    "religious belief",
+    "trust in God"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q5410500",
+   "p18_file": "Shintō prayer.jpg",
+   "p18_quality": 835,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Hanuman Ansh and Ramayana Made Faith Bollywood's Biggest Box-Office Story of 2026",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Hanuman Ansh and Ramayana Made Faith Bollywood's Biggest Box-Office Story of 2026\"; description: basic attitude of trust, especially in the context of religious convictions"
+  },
+  {
+   "name": "Brigade Road",
+   "aliases": [
+    "Brigade Road"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3416185",
+   "p18_file": "Bridage Rd (Early morning) (346713470).jpg",
+   "p18_quality": 1632,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Bengaluru Rings In 2027 With 20,000 Police, 152 Women's Safety Islands and Metro Till 3 AM   <div class=\"key-takeaways\"><ul>\n<li>More than 20,000 police personnel, plus about 1,000 Civil Defence personnel, will be on duty across Bengaluru on New Year's Eve, Thursday, December 31, 2026, the Bengaluru City Police said in a press note.</li>\n<li>The city will have 152 women's safety islands staffed by",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Bengaluru Rings In 2027 With 20,000 Police, 152 Women\\'s Safety Islands and Metro Till 3 AM   <div class=\"key-takeaways\"><ul>\\n<li>More than 20,000 police personnel, plus about 1,000 Civil Defence perso'; description: Road and shopping hub in central Bangalore"
+  },
+  {
+   "name": "Bengaluru City Police",
+   "aliases": [
+    "Bengaluru City Police"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q4855039",
+   "p18_file": "Car Pooling Awareness Campaign 1.jpg",
+   "p18_quality": 954,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Bengaluru Rings In 2027 With 20,000 Police, 152 Women's Safety Islands and Metro Till 3 AM   <div class=\"key-takeaways\"><ul>\n<li>More than 20,000 police personnel, plus about 1,000 Civil Defence personnel, will be on duty across Bengaluru on New Year's Eve, Thursday, December 31, 2026, the Bengaluru City Police said in a press note.</li>\n<li>The city will have 152 women's safety islands staffed by",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Bengaluru Rings In 2027 With 20,000 Police, 152 Women\\'s Safety Islands and Metro Till 3 AM   <div class=\"key-takeaways\"><ul>\\n<li>More than 20,000 police personnel, plus about 1,000 Civil Defence perso'; description: law-enforcement agency of Bengaluru"
+  },
+  {
+   "name": "Neem Karoli Baba",
+   "aliases": [
+    "Neem Karoli Baba",
+    "Lakshmi Narayan Sharma",
+    "Neeb Karori Baba",
+    "Baba Neem Karoli Maharaj",
+    "Lakshman Das",
+    "Tallaiya Baba",
+    "Nib Karori",
+    "Neeb Karauri",
+    "Neeb Karori"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q708116",
+   "p18_file": "Neemkaroli 14.jpg",
+   "p18_quality": 453,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Hanuman Ansh and Ramayana Made Faith Bollywood's Biggest Box-Office Story of 2026   <div class=\"key-takeaways\"><ul>\n<li>Devotional and mythological films became one of Indian cinema's biggest box-office stories of 2026, led by Ranbir Kapoor's Hindi epic <em>Ramayana</em>, which Bollywood Hungama reports crossed Rs. 1,000 crores at the India box office.</li>\n<li>The small-budget Hindi devotional dr",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Hanuman Ansh and Ramayana Made Faith Bollywood\\'s Biggest Box-Office Story of 2026   <div class=\"key-takeaways\"><ul>\\n<li>Devotional and mythological films became one of Indian cinema\\'s biggest box-offi'; description: Hindu religious leader (c.1900–1973)"
   }
  ]
 }
