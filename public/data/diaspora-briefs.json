@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-31T13:33:58.581674+00:00",
+  "generated_at": "2026-12-31T14:47:49.005219+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Two rooms, one countdown",
+      "title": "Two Bollywood New Year's Eve galas share one Irving hotel tonight",
+      "brief": "Lights, Camera, 2027 opens its doors at 8:30 p.m. tonight at the Wyndham DFW Airport Hotel in Irving. The Bolly-Punjabi family gala runs with DJ Vish, while the adults-only Bolly-Tolly gala pairs DJ…",
+      "body_text": [
+        "Lights, Camera, 2027 opens its doors at 8:30 p.m. tonight at the Wyndham DFW Airport Hotel in Irving. The Bolly-Punjabi family gala runs with DJ Vish, while the adults-only Bolly-Tolly gala pairs DJ Sonal with host Pranita Reddy."
+      ],
+      "rows": [],
+      "url": "https://www.eventbrite.com/e/lights-camera-2027-a-lavish-new-years-eve-celebration-tickets-2006655326098",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/f9468565-2927-4b9b-9cb2-1ce6017afa0d-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/f9468565-2927-4b9b-9cb2-1ce6017afa0d-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1880,
+          2822
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Sankranti starts stateside",
@@ -280,38 +303,6 @@
       "image_url": null,
       "image_urls": [],
       "image_dims": []
-    },
-    {
-      "kind": "feed",
-      "kicker": "Comeback completed in Potchefstroom",
-      "title": "Sekhukhune's stranglehold clinches T20I series for South Africa",
-      "brief": "India's 134 for 7 was never going to stretch South Africa in the decider. Sune Luus finished unbeaten on 66 to complete the seven-wicket win.",
-      "body_text": [
-        "India's 134 for 7 was never going to stretch South Africa in the decider. Sune Luus finished unbeaten on 66 to complete the seven-wicket win."
-      ],
-      "rows": [
-        [
-          "South Africa",
-          "136 for 3 in 17.2 overs"
-        ],
-        [
-          "Sekhukhune",
-          "4 for 20"
-        ]
-      ],
-      "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-t20i-1548870/match-report",
-      "days_left": null,
-      "category": "sports",
-      "image_url": "/data/briefs-media/8e41d5e7-188d-41a0-92ae-988e25b71373-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/8e41d5e7-188d-41a0-92ae-988e25b71373-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1350,
-          1688
-        ]
-      ]
     }
   ]
 }
