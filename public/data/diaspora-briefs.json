@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-31T16:16:37.000995+00:00",
+  "generated_at": "2026-12-31T16:48:07.675209+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Year-end rebound",
+      "title": "Rupee ends 2026 down 4% against dollar",
+      "brief": "The rupee closed stronger at ₹93.46 per dollar on Thursday. Incentives for non-resident Indian deposits were among the steps that drew more than $140 billion in capital during the year.",
+      "body_text": [
+        "The rupee closed stronger at ₹93.46 per dollar on Thursday. Incentives for non-resident Indian deposits were among the steps that drew more than $140 billion in capital during the year."
+      ],
+      "rows": [
+        [
+          "All-time low in May",
+          "₹96.96 per dollar"
+        ]
+      ],
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-2026-down-4-against-dollar-after-volatile-year-recovers-from-record-low/article71876300.ece",
+      "days_left": null,
+      "category": "markets-finance",
+      "image_url": "/data/briefs-media/9ff2fb4f-c626-4b9b-856c-a52a8f92cffc-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/9ff2fb4f-c626-4b9b-856c-a52a8f92cffc-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Two rooms, one countdown",
@@ -282,27 +310,6 @@
           1379
         ]
       ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Sixty and saving",
-      "title": "Air India senior discount on US routes ends December 31",
-      "brief": "Passengers aged 60 and over can get 10% off Air India base fares on US routes when they book by December 31, 2026. Travel can run until March 31, 2027.",
-      "body_text": [
-        "Passengers aged 60 and over can get 10% off Air India base fares on US routes when they book by December 31, 2026. Travel can run until March 31, 2027."
-      ],
-      "rows": [
-        [
-          "Free date change",
-          "One, fare difference payable"
-        ]
-      ],
-      "url": "https://www.airindia.com/in/en/book/exclusive-deals/senior-citizen-flight-offer.html?pv=VVBJUFJPTU8=&",
-      "days_left": null,
-      "category": "travel",
-      "image_url": null,
-      "image_urls": [],
-      "image_dims": []
     }
   ]
 }
