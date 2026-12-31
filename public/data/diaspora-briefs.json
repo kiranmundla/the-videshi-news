@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-31T10:16:39.191204+00:00",
+  "generated_at": "2026-12-31T10:47:51.171779+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Many names, one harvest",
+      "title": "Tampa Sankranti Utsav lands Jan. 16, 2027, at Jyohas Farms",
+      "brief": "Florida Sankranti Utsav Tampa 2027 runs Saturday, January 16, 2027, from 11 a.m. to 4 p.m. at Jyohas Farms in Zephyrhills. The festival brings Pongal, Makar Sankranti, Lohri and Uttarayan together…",
+      "body_text": [
+        "Florida Sankranti Utsav Tampa 2027 runs Saturday, January 16, 2027, from 11 a.m. to 4 p.m. at Jyohas Farms in Zephyrhills. The festival brings Pongal, Makar Sankranti, Lohri and Uttarayan together under one harvest celebration."
+      ],
+      "rows": [],
+      "url": "https://www.instagram.com/reel/Dhlo6fTPvaa/",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/ceb87644-0f28-4a93-a271-2707d7fe39c8-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/ceb87644-0f28-4a93-a271-2707d7fe39c8-1.jpg",
+        "/data/briefs-media/ceb87644-0f28-4a93-a271-2707d7fe39c8-2.jpg"
+      ],
+      "image_dims": [
+        [
+          720,
+          1280
+        ],
+        [
+          600,
+          927
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Bookings are open",
@@ -272,29 +300,6 @@
         [
           480,
           853
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Mohanlal, center stage",
-      "title": "Sundara Ravanan video song from Athimanoharam is out",
-      "brief": "Sony Music South released the Sundara Ravanan video song from the Malayalam film Athimanoharam on Wednesday. M.G. Sreekumar sings Jakes Bejoy's composition for Mohanlal's stage number.",
-      "body_text": [
-        "Sony Music South released the Sundara Ravanan video song from the Malayalam film Athimanoharam on Wednesday. M.G. Sreekumar sings Jakes Bejoy's composition for Mohanlal's stage number."
-      ],
-      "rows": [],
-      "url": "https://www.youtube.com/watch?v=T7KkQRWjfk0",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/d69277a2-8a18-4dd6-b7c6-59f25f021933-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/d69277a2-8a18-4dd6-b7c6-59f25f021933-1.jpg"
-      ],
-      "image_dims": [
-        [
-          3008,
-          4000
         ]
       ]
     }
