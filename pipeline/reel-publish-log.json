@@ -1577,5 +1577,44 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "i8zmhFbwViw",
+    "article_slug": "johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter",
+    "article_id": "45ee231b-f68c-4dbd-984e-cb98d5dd1a50",
+    "title": "Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role #Shorts #Entertainment",
+    "privacy": "public",
+    "uploaded_at": "2026-12-30T21:05:06.393649+00:00",
+    "video_path": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/master.mp4",
+    "video_sha256": "10933367fe757b0ffadef57524ccbf29144d28a10eb90c0bd3ab2215102a63e3",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "5AUM5Mc3auY",
+    "article_slug": "varanasi-only-indian-film-time-40-most-anticipated-movies-2027",
+    "article_id": "3bf1d175-1c05-4fe3-8b4c-a0d37f2f659c",
+    "title": "Rajamouli's 'Varanasi' Is the Only Indian Film on TIME's 40 Most Anticipated #Shorts #Entertainment",
+    "privacy": "public",
+    "uploaded_at": "2026-12-30T21:14:59.931508+00:00",
+    "video_path": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/varanasi-only-indian-film-time-40-most-anticipated-movies-2027/master.mp4",
+    "video_sha256": "498fee1be251f1d9ba7f5457c723e5a24cc7f55f02d6851acd763398b50192db",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "jR5uOwIJ26o",
+    "article_slug": "navdeep-randhava-identified-french-camp-gurdwara-shooting",
+    "article_id": "6396e51e-c216-4acd-ad28-5eaf76ba47b6",
+    "title": "Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting #Shorts #NRI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-30T21:26:09.089451+00:00",
+    "video_path": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/navdeep-randhava-identified-french-camp-gurdwara-shooting/master.mp4",
+    "video_sha256": "04b1870808d1f69db5883ad196880a64da0ded848e2834b9c4dda426e5663667",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]

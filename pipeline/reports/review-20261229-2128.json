@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5a686d37-c32d-419e-a1b5-6c4599eaa3ce",
+    "headline": "Parliament Panel Seeks Review of 30% Crypto Tax, Says India Not Ready to Regulat",
+    "slug": "parliament-panel-crypto-tax-review-india-not-ready-regulation",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Revise the headline: \u201cSeeks Review\u201d may imply the panel is reconsidering the 30% tax itself, but the report asks CBDT to assess both levies and says the government may examine rationalising the TDS. Make that distinction clear.",
+        "Fix the broken sentence in the final section: \u201cWhat to watch is the CBDT assessment \u2026 e first formal step\u2026\u201d Also remove the repeated summary in the opening, which restates the report\u2019s central finding before the article repeats it in detail.",
+        "Remove or substantiate \u201cno licensing regime is coming in this session of policy.\u201d The article says the committee opposes a comprehensive framework for now, but gives no basis for predicting what will happen in this session; distinguish the panel\u2019s recommendation from any government timetable.",
+        "Link the specific claims about the tax figures, recommendations and next steps to the relevant pages of the Forty-Sixth Report, rather than relying on secondary summaries for key details. The article should also identify the report\u2019s publication date or link the official press release directly. "
+      ],
+      "embed_opportunities": [
+        "Embed the Lok Sabha Secretariat\u2019s official Forty-Sixth Report or its press release so readers can check the committee\u2019s exact recommendations and wording."
+      ]
+    }
+  },
+  {
+    "id": "4bc1ecab-7dea-4280-8ad3-8de84c26a0d6",
+    "headline": "Dune: Part Three Reaches \u20b941.49 Crore Net in India After Second Monday Dip",
+    "slug": "dune-part-three-india-box-office-day-11-41-crore-net",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the gross figures: the article gives \u20b949.26 crore as India gross, then cites Pinkvilla at \u20b948 crore gross. Label each figure by tracker and explain why the totals differ, or remove the unsupported \u20b949.26 crore figure.",
+        "Cut the repeated lead and box-office recap. The opening paragraphs restate the \u20b941.49 crore net total, Day 11 drop and tracker caveat; use one concise lead, then move to the day-by-day performance and context.",
+        "Source or remove the claim that this is a \u201cstandard second-Monday fall\u201d and the assertion that *King* is on a \u201crecord-setting\u201d run. Both add interpretation that the figures presented do not establish.",
+        "Reconsider the claim that the English/Hindi split demonstrates a broad shift in India\u2019s market for English-language tentpoles. One film\u2019s collections do not support that conclusion; frame it as this film\u2019s split or add comparative data."
+      ],
+      "embed_opportunities": [
+        "If Sacnilk has published a social post with its Day 11 India figures, embed that post and label it as Sacnilk\u2019s estimate; it would give readers a direct reference for the reported net collections."
+      ]
+    }
+  },
+  {
+    "id": "12b5488b-16a3-4c66-8fb6-4bc3a6ce9ef7",
+    "headline": "Silicon Valley CEO Pleads Guilty to Running 85 Fake H-1B Applications",
+    "slug": "namrata-patnaik-perfectvips-h1b-fraud-guilty-plea",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the later \u201cA Silicon Valley chief executive\u2026\u201d paragraph deliver the same news. Keep one concise lede, then move directly to how prosecutors say the scheme worked.",
+        "Clarify the practical significance for H-1B readers: state explicitly that this is a criminal case about allegedly false job, worksite and client-contract claims\u2014not an announced change to H-1B eligibility or filing rules. Keep the caveat that third-party placement itself is not unlawful.",
+        "Replace the fragment \u201cJustice Department: Robert F. Kennedy Department of Justice Building\u201d with a properly captioned image or remove it; as written, it interrupts the account without adding information.",
+        "Link the December 21 DOJ announcement and, if available, the plea agreement or court docket. That would let readers verify the charge-by-charge maximums, forfeiture and restitution figures, and the distinction between the agreed amounts and the sentence the judge will impose."
+      ],
+      "embed_opportunities": [
+        "Embed or link the official DOJ announcement about Patnaik\u2019s guilty plea; it is the most relevant primary-source reference for this breaking story."
+      ]
+    }
+  },
+  {
+    "id": "02f33f2c-1979-4b15-a24b-ab77bd534c6e",
+    "headline": "Musk, Altman, Zuckerberg, Pichai and Amodei to Testify on AI Safety February 9",
+    "slug": "ai-ceos-testify-congress-february-9-pallone-hearing",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Link the committee\u2019s December 29 announcement and make clear which details it confirms. The story attributes the date and witness list to Pallone but does not link the primary announcement, leaving readers unable to verify the central breaking-news claim.",
+        "Add a named source or specific poll for the claims that Americans\u2019 views of AI are worsening and voters overwhelmingly backed data-center restrictions; otherwise remove those claims. \u201cPolls show\u201d and the broad election summary are too vague to assess.",
+        "Tighten the opening: the first two paragraphs repeat the date, hearing purpose and CEO list. Use the space to clarify whether the companies have confirmed their CEOs will appear or whether the committee has only invited or named them as witnesses.",
+        "Recheck the claim that this would be the first time the frontier-lab heads faced lawmakers together, and the description of the committee\u2019s jurisdiction. Both are presented as fact without supporting evidence or attribution."
+      ],
+      "embed_opportunities": [
+        "Embed the House Energy and Commerce Committee\u2019s official announcement of the February 9 hearing, or Pallone\u2019s post announcing it, so readers can check the date, witness list and stated purpose."
+      ]
+    }
+  }
+]

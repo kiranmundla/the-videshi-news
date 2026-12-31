@@ -1,0 +1,417 @@
+{
+  "qa": "carousel_frame_qa.py",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/varanasi-only-indian-film-time-40-most-anticipated-movies-2027/master.mp4",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa-plan.json",
+  "qa_passed": true,
+  "qa_score": 10.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.6,
+      "plan_duration_s": 18.6,
+      "fps": 30.0,
+      "audio_streams": 1
+    },
+    "end_card": {
+      "pass": true,
+      "footer_gold_px": 6031,
+      "wordmark_white_px": 12697,
+      "mark_px": 1473
+    }
+  },
+  "cards": [
+    {
+      "card": 1,
+      "role": "cover",
+      "card_text_px": 60086,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 0.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card1-settle.png",
+          "expected_text_px": 63515,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 112.4,
+            "std": 71.7,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 1.4,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card1-mid.png",
+          "expected_text_px": 63616,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 111.7,
+            "std": 71.8,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 62.75
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.5,
+        "bg_luminance": 40.7,
+        "delta": 211.8
+      }
+    },
+    {
+      "card": 2,
+      "role": "photo",
+      "card_text_px": 21693,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 3.55,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card2-settle.png",
+          "expected_text_px": 23376,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 107.5,
+            "std": 72.7,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 4.2,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card2-mid.png",
+          "expected_text_px": 23326,
+          "recall": 0.995,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 107.6,
+            "std": 72.8,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 60.69
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 249.5,
+        "bg_luminance": 14.9,
+        "delta": 234.6
+      }
+    },
+    {
+      "card": 3,
+      "role": "text",
+      "card_text_px": 30959,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 6.35,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card3-settle.png",
+          "expected_text_px": 32822,
+          "recall": 0.9995,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 11.0,
+            "std": 29.7,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 7.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card3-mid.png",
+          "expected_text_px": 32896,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 11.0,
+            "std": 29.8,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 58.59
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 250.6,
+        "bg_luminance": 6.9,
+        "delta": 243.7
+      }
+    },
+    {
+      "card": 4,
+      "role": "text",
+      "card_text_px": 27129,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 9.15,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card4-settle.png",
+          "expected_text_px": 28857,
+          "recall": 0.9992,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.4,
+            "std": 27.5,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 9.8,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card4-mid.png",
+          "expected_text_px": 28719,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.3,
+            "std": 27.5,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 56.48
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 250.1,
+        "bg_luminance": 6.9,
+        "delta": 243.3
+      }
+    },
+    {
+      "card": 5,
+      "role": "text",
+      "card_text_px": 23785,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 11.95,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card5-settle.png",
+          "expected_text_px": 25267,
+          "recall": 0.9991,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.9,
+            "std": 25.6,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 12.6,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card5-mid.png",
+          "expected_text_px": 25062,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.8,
+            "std": 25.6,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 54.89
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 249.5,
+        "bg_luminance": 6.9,
+        "delta": 242.6
+      }
+    },
+    {
+      "card": 6,
+      "role": "end",
+      "card_text_px": 24185,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 14.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card6-settle.png",
+          "expected_text_px": 25269,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 16.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/card6-mid.png",
+          "expected_text_px": 24794,
+          "recall": 0.9997,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 53.47
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.4,
+        "bg_luminance": 6.9,
+        "delta": 244.6
+      }
+    }
+  ],
+  "dissolves": [
+    {
+      "into_card": 2,
+      "t": 3.1,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/dissolve2.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 108.3,
+        "std": 64.2,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 3,
+      "t": 5.9,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/dissolve3.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 59.3,
+        "std": 40.6,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 4,
+      "t": 8.7,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/dissolve4.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.7,
+        "std": 21.6,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 5,
+      "t": 11.5,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/dissolve5.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.1,
+        "std": 20.0,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 6,
+      "t": 14.3,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-varanasi-only-indian-film-time-40-most-anticipated-movies-2027/qa/frames/dissolve6.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 9.5,
+        "std": 17.9,
+        "blank": false
+      }
+    }
+  ]
+}

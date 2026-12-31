@@ -1,0 +1,84 @@
+[
+  {
+    "id": "2c776896-15c1-43d5-a68e-dc4d569ab796",
+    "headline": "Airline Body Asks Government to Act as SpiceJet Crisis Deepens",
+    "slug": "fia-spicejet-government-intervention-airline-collapse-warning",
+    "category": "travel",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Fix the ending typo: the final sentence currently ends with \u201ccrisis.nded.\u201d Also remove the repeated opening summary and the duplicated flight-status advice to make the breaking-news update tighter.",
+        "Clarify whether SpiceJet has suspended all scheduled flights or only some services. The article says it \u201cstopped operating scheduled flights\u201d but does not explain the scope; specify what the cited reporting says and distinguish scheduled flights from any other operations.",
+        "Make the timeline explicit throughout: add the year to the first December 28 reference and state whether the December 31 suspension end date is confirmed by SpiceJet or reported by Reuters. The story\u2019s practical guidance depends on that date.",
+        "Sharpen the headline to identify the specific ask and the airline at the centre of the crisis\u2014for example, that the FIA is urging a government mechanism to prevent airline failures amid SpiceJet\u2019s flight suspension."
+      ],
+      "embed_opportunities": [
+        "Embed SpiceJet\u2019s official flight-status or suspension update, if available, so readers can check the airline\u2019s latest operational notice directly."
+      ]
+    }
+  },
+  {
+    "id": "306c9de7-a212-4f9c-ac35-ac73a347774a",
+    "headline": "Gadkari: Barrier-Less Tolling on All National Highways Within Six Months",
+    "slug": "gadkari-barrier-less-mlff-tolling-national-highways-six-months",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the rollout\u2019s scope. The headline says \u201cAll National Highways,\u201d but the article says the ministry\u2019s phased rollout covers four-lane-and-above highways. Verify whether Gadkari\u2019s six-month target applies to every national highway or only eligible corridors, then align the headline and story.",
+        "Strengthen attribution for the key figures and operational details. Link the December 24 ministry reply directly, if available, rather than citing it \u201cas reported by FuelPrice\u201d; also identify the source and date for the 19.84% revenue comparison and the \u20b915,000 crore projection.",
+        "Tighten the opening: the first paragraph, the \u201cAnnounced, not yet operating nationwide\u201d note, and the later \u201cBefore planning your trip\u201d section repeat the same rollout status and FASTag advice. Keep one concise status summary near the top and use the space to clarify what is confirmed versus projected."
+      ],
+      "embed_opportunities": [
+        "Embed the official Ministry of Road Transport and Highways or Nitin Gadkari post/video announcing the six-month target, if one is available, so readers can check the statement and its precise scope."
+      ]
+    }
+  },
+  {
+    "id": "20df8415-5303-4637-979f-3aea5ec487e4",
+    "headline": "Vedant Sehwag, 16, Takes 50 Wickets in Five Cooch Behar Trophy Matches",
+    "slug": "vedant-sehwag-50-wickets-cooch-behar-trophy-delhi",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the wicket totals before publication. The match-by-match figures listed add up to 46 wickets (7 + 8 + 12 + 12 + 7), not 50; the article also says he reached 50 against Hyderabad, whose listed figures total seven. Check the scorecards and include the missing innings or correct the totals.",
+        "Add the tournament season and dates for the matches, especially the Hyderabad game that ended Delhi\u2019s group campaign. That would make the timing and status of the record clear to readers.",
+        "Trim the repeated opening: the first paragraph and the later section beginning \u201cThe surname promised a batsman\u201d restate the same key facts. Keep one concise lead, then move directly to the figures and match-by-match details. "
+      ],
+      "embed_opportunities": [
+        "Embed Virender Sehwag\u2019s December 15 social-media post celebrating Vedant\u2019s 31-wicket milestone, referenced in the article."
+      ]
+    }
+  },
+  {
+    "id": "28124c85-ab5d-4472-916c-8fad8c5be3ab",
+    "headline": "'Spider-Man: Brand New Day' Extended Cut Now Streaming on Netflix in the US",
+    "slug": "spider-man-brand-new-day-extended-cut-netflix-streaming",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The extended cut of the film began streaming on Netflix in the United States on \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Add direct links and more precise attribution for the key breaking claims: Netflix\u2019s U.S. availability and cut, the December 4 re-release, and the claimed Disney+ window. The current references to Polygon and MovieWeb are too vague for readers to verify the dates and licensing details.",
+        "Recheck and clearly source the extraordinary box-office figures and records. Specify whether \u201c$968 million\u201d is domestic (U.S. and Canada), identify the source and date of the totals, and substantiate the claims about the opening-weekend record and third-highest worldwide gross.",
+        "Clarify the release timeline: the piece says the extended cut was released in cinemas on December 4, but does not explain how that theatrical re-release differs from the July opening cut or whether the Blu-ray bonus scene is the same version now on Netflix.",
+        "Tighten the Disney+ timing claim. Explain that June 2028 is an estimate based on an approximately 18-month window, not a confirmed date, and attribute the window to the relevant Sony\u2013Netflix agreement or reporting."
+      ],
+      "embed_opportunities": [
+        "If available, embed Netflix\u2019s official post or announcement confirming the U.S. streaming date and that the available version is the extended cut."
+      ]
+    }
+  }
+]

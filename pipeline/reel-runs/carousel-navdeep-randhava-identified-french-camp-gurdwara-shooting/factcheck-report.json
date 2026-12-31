@@ -1,0 +1,112 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "navdeep-randhava-identified-french-camp-gurdwara-shooting",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting",
+      "numbers": [
+        35.0
+      ],
+      "entities": [
+        "Tracy Man Navdeep Randhava",
+        "French Camp Gurdwara Shooting"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Randhava was identified as the victim of the shooting.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Navdeep Randhava, 35, of Tracy, was identified as the man killed in the French Camp gurdwara shooting.",
+      "numbers": [
+        35.0
+      ],
+      "entities": [
+        "Navdeep Randhava",
+        "French Camp"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms Randhava's identity and location.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Six men were shot during the final day of Shaheedi Week; one died and five were hospitalized.",
+      "numbers": [],
+      "entities": [
+        "Shaheedi Week"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states six men were shot, one died, and five were injured.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Between 200 and 300 people had gathered at the temple for the observance.",
+      "numbers": [
+        200.0,
+        300.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions 200 to 300 people gathered for the event.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "No arrests had been made as of December 29, and investigators were still determining how many shooters were involved.",
+      "numbers": [
+        29.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms no arrests and ongoing investigation into shooters.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000416,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "2aab6539-abb2-4f69-b468-b15bc334df5b",
+    "headline": "RBI Asks Banks to Simulate Cyberattacks as AI-Powered Threats Mount",
+    "slug": "rbi-banks-simulate-cyberattacks-ai-threats-stress-tests",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the testing timetable: the article gives banks 10 days to submit results after completing tests, but does not say when tests must be completed or how often they must be repeated. If Reuters did not establish those details, state that explicitly.",
+        "Tighten attribution around the advisory\u2019s contents. It is described as unpublished and sourced to three people familiar with it; make clear which details come from those sources and avoid presenting the scenarios as confirmed RBI requirements beyond what they reported.",
+        "Remove the duplicated honeypot/automated-systems sentence and fix its stray quotation marks. Also reconsider the unsourced claim that credential and OTP breaches are where \u201cmost retail banking fraud begins,\u201d or attribute it to a specific source.",
+        "Add the exact title or date of the revised RBI customer-liability instructions and specify what protection changes on January 1, 2027. As written, readers cannot tell what the expanded framework covers or what they should do after a fraudulent transaction."
+      ],
+      "embed_opportunities": [
+        "Embed the relevant official RBI circular or notification on customer liability for fraudulent electronic banking transactions, so readers can verify the January 1, 2027 change and its terms."
+      ]
+    }
+  },
+  {
+    "id": "521ea6ed-84d5-4b21-aa1f-c928beffba98",
+    "headline": "Eleven-Year-Old Bodhana Sivanandan Beats Humpy, Sits Second at World Blitz",
+    "slug": "bodhana-sivanandan-unbeaten-second-world-blitz-day-1-humpy",
+    "category": "sports",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The 11-year-old finished Day 1 of the Women's World Blitz Championship in Istanb\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Resolve the repeated lead: the opening paragraph and the next paragraph both recap her 8.5/10 score and second-place standing. Keep one concise summary, then move directly into the decisive games.",
+        "Remove the stray standalone sentence, \u201cIn Round 8 she beat Mariya Muzychuk, the women's world champion of 2015.\u201d It repeats the same detail immediately in the following section and interrupts the flow.",
+        "Substantiate the key standings and schedule details with a direct link to FIDE\u2019s official tournament table or event page. That would let readers verify the Round 10 scores, Round 15 qualification rule and Day 2 pairing as results change."
+      ],
+      "embed_opportunities": [
+        "Add an official FIDE live standings or tournament-page embed for the women\u2019s blitz event, so readers can check the changing table and knockout qualification picture."
+      ]
+    }
+  },
+  {
+    "id": "723a5fc1-25dd-4ecd-8bf8-5194653d169f",
+    "headline": "Irandu Vaanam Posts Its Biggest Day Yet as Five-Day Worldwide Gross Reaches \u20b954 ",
+    "slug": "irandu-vaanam-day-5-box-office-biggest-day-54-crore-worldwide",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated passages: the Day 5 result appears twice, and the five-day cumulative is repeated nearly verbatim. Keep one concise day-by-day breakdown and one cumulative-total paragraph.",
+        "Make the tracker discrepancy easier to compare. Sacnilk\u2019s \u20b950.25 crore India gross and Pinkvilla\u2019s \u20b948.25 crore India gross are both reported, but the article does not establish whether their counting methods or cutoff times differ; clarify that if known, or state plainly that the reason for the gap is unconfirmed.",
+        "Attribute interpretation as carefully as the figures: \u201cpoints to word of mouth doing the work\u201d is not demonstrated by box-office totals alone. Replace it with a neutral description of the daily rise, or attribute the word-of-mouth explanation to a named source.",
+        "Tighten the headline\u2019s framing: \u201cPosts Its Biggest Day Yet\u201d is vague, while the article\u2019s most newsworthy specifics are the \u20b912.10 crore Tuesday India net and \u20b954 crore worldwide gross. Consider naming the film and specifying those figures in the headline."
+      ],
+      "embed_opportunities": [
+        "If Sacnilk has published a day-wise collection chart or post for Irandu Vaanam, embed it to let readers inspect the reported daily figures; identify it explicitly as Sacnilk\u2019s estimate."
+      ]
+    }
+  },
+  {
+    "id": "45ee231b-f68c-4dbd-984e-cb98d5dd1a50",
+    "headline": "Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role",
+    "slug": "johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Johnny Flynn, who plays Lucius Malfoy in HBO's Harry Potter series, said Isaacs \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Flynn plays Lucius Malfoy in HBO's Harry Potter series.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Flynn plays Lucius Malfoy in HBO\u2019s Harry Potter series.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Verify the claim that the first two episodes debuted on December 25 and state the year. The article\u2019s \u201cWhere the series stands\u201d section depends on this being accurate; link to HBO\u2019s release announcement or episode listing.",
+        "Remove the duplicated opening: the first two sentences repeat the same news and quotes. Also delete one of the two identical Aimee Lou Wood/Johnny Flynn photo captions.",
+        "Clarify when Isaacs posted his endorsement and link to the original social-media post, rather than relying on Entertainment Weekly\u2019s account of it. This would let readers verify the article\u2019s key claim directly."
+      ],
+      "embed_opportunities": [
+        "Embed Isaacs\u2019s original social-media post endorsing Flynn, if it is still publicly available."
+      ]
+    }
+  }
+]

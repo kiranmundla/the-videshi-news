@@ -2196,5 +2196,16 @@
     "top_story_slug": "india-four-launches-2026-spacex-139-china-99-record",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-30T14:58:10.384283+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 30, 2026",
+    "subscribers": 10,
+    "sent": 10,
+    "errors": 0,
+    "top_story_slug": "ibm-consulting-relocate-or-leave-december-31-microsoft-voluntary-exits",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]

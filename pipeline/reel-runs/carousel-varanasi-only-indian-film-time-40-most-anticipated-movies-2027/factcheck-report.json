@@ -1,0 +1,127 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "varanasi-only-indian-film-time-40-most-anticipated-movies-2027",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Rajamouli's 'Varanasi' Is the Only Indian Film on TIME's 40 Most Anticipated Movies of 2027",
+      "numbers": [
+        40.0,
+        2027.0
+      ],
+      "entities": [
+        "Rajamouli's Varanasi' Is",
+        "Only Indian Film",
+        "Most Anticipated Movies"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article states Varanasi is the only Indian film on the list.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Varanasi is the only Indian and only non-English film among TIME\u2019s 40 most anticipated movies of 2027.",
+      "numbers": [
+        40.0,
+        2027.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article confirms Varanasi is both the only Indian and non-English film on the list.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The Telugu-language epic stars Mahesh Babu, Priyanka Chopra Jonas and Prithviraj Sukumaran.",
+      "numbers": [],
+      "entities": [
+        "Mahesh Babu",
+        "Priyanka Chopra Jonas",
+        "Prithviraj Sukumaran"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article lists Mahesh Babu, Priyanka Chopra Jonas, and Prithviraj Sukumaran as stars.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The film is scheduled for a worldwide theatrical and IMAX release on April 7, 2027.",
+      "numbers": [
+        7.0,
+        2027.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article states the release date is April 7, 2027, including IMAX.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "Varanasi is the first Indian production shot in the 1.43:1 IMAX format.",
+      "numbers": [
+        1.0,
+        1.43
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions Varanasi is the first Indian production in 1.43:1 IMAX format.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000429,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

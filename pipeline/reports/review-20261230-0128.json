@@ -1,0 +1,74 @@
+[
+  {
+    "id": "82725adf-73d5-426c-8034-adbcb4be3735",
+    "headline": "US Measles Cases Reach 9,934 in CDC Year-End Count, With 23 Deaths",
+    "slug": "us-measles-cases-9934-cdc-december-2026-23-deaths",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify who formally determined that the US lost measles elimination status and when. The sentence currently presents this as settled without naming the authority or giving the date; include the relevant WHO/PAHO determination and its basis, or attribute the claim precisely.",
+        "Add the calendar date of the CDC update instead of saying only \u201con Tuesday.\u201d That makes the 9,934-case figure and the December 28 cutoff easier to verify, especially as the article is updated or recirculated.",
+        "Tighten the attribution around the 280,000 kindergartners figure: link directly to the underlying CDC data or report and explain what \u201cat risk\u201d means, rather than routing the claim through Contagion Live."
+      ],
+      "embed_opportunities": [
+        "Embed the CDC\u2019s live measles cases and outbreaks page near the national case-count figures so readers can check the latest total and state-level updates."
+      ]
+    }
+  },
+  {
+    "id": "4d9da8ff-f948-4c64-ad38-5a9b277cbaf2",
+    "headline": "Morgan Eastwood's Home Videos Show Clint Eastwood at the Piano and at Her Weddin",
+    "slug": "morgan-eastwood-home-videos-tribute-clint-eastwood-death",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 2,
+      "suggestions": [
+        "Verify the central breaking-news claim before publication: the article says Eastwood died at 96, but provides no direct statement or link from the family, coroner or other primary source. Link to the original confirmation and establish the year and exact dates; if the death cannot be independently confirmed, do not present it as fact.",
+        "Remove the unrelated Space Shuttle Columbia caption near the end. It appears to describe a different image and could mislead readers about the accompanying photo.",
+        "Delete the repeated opening paragraph at the end and consolidate the two versions of the death and family details. The duplication makes the story feel unfinished and obscures its chronology.",
+        "Replace \u201con Sunday\u201d with the calendar date of Morgan\u2019s Instagram post, and link the cited People, Variety and HELLO! reports to the specific passages supporting the attributed quotes and death details."
+      ],
+      "embed_opportunities": [
+        "If verified, embed Morgan Eastwood\u2019s original Instagram tribute; it is the primary source for the videos, photos and quoted reflections."
+      ]
+    }
+  },
+  {
+    "id": "4a0fb750-ab31-4aac-95d2-35b99f6c03fe",
+    "headline": "IBM Consulting Staff Face December 31 Deadline: Relocate Abroad or Leave",
+    "slug": "ibm-consulting-relocate-or-leave-december-31-microsoft-voluntary-exits",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct the immigration-deadline framing. An H-1B worker\u2019s status does not automatically end on the last working day: explain the applicable grace period (generally up to 60 days, or until the I-94 expires if sooner) and distinguish it from the deadline to secure a new employer\u2019s petition or another status. Have an immigration attorney verify the wording.",
+        "Clarify the scope of IBM\u2019s decision. The article says sponsorship ended for the \u201cmajority\u201d of Consulting roles, but does not establish whether every affected employee was given the same relocation-or-exit choice. Attribute that ultimatum precisely to the reporting and avoid implying it applies to all US-based Consulting staff.",
+        "Make the Microsoft comparison less likely to blur the two situations: state prominently that its December 31 departures are voluntary and apply only to employees who accepted the offer, while IBM\u2019s reported deadline concerns affected employees who declined relocation. The headline currently mentions only IBM, so consider whether the Microsoft material belongs in this story or needs clearer secondary framing."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "d280d6fd-0722-48dc-8f2d-ef30f785de14",
+    "headline": "Bollywood New Year's Eve Parties Across the US: Where to Dance Into 2027",
+    "slug": "bollywood-desi-new-years-eve-parties-us-cities-december-31-2026",
+    "category": "lifestyle-health",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Fix the New York/Chicago ticket details: the New York section lists $35, $65 and $120, then a stray quoted line gives a $34.99\u2013$180 range and 21+ rule that appears to belong to Chicago. Verify which listing each detail comes from, remove the orphaned quote and make the prices consistent with the linked ticket pages.",
+        "Add an \u201cPrices checked\u201d date and distinguish starting prices from checkout totals and fees across all four listings. The article says tiers rise as the date approaches, but does not say when that was verified or give a specific price-change deadline.",
+        "Support or soften \u201cfour of the biggest\u201d: the article does not explain how these events were selected or what \u201cbiggest\u201d means. Also give the named additional cities a linked listing or clearly label the guide as a selection rather than a comprehensive US roundup.",
+        "Trim the repeated overview: the opening paragraph and the following paragraph both describe the event format and point readers to the Namaste Community guide. Keep the practical summary once, then move directly into the city listings. "
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

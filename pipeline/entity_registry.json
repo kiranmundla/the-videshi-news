@@ -718,7 +718,9 @@
    "p18_quality": null,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "crypto-news-policeman-option02.webp"
+   ],
    "notes": ""
   },
   {
@@ -9206,7 +9208,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "uscis hq groundbreaking ceremony (38096356021).jpg"
+    "uscis hq groundbreaking ceremony (38096356021).jpg",
+    "maxresdefault.jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
@@ -35860,7 +35863,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "madame tussauds london - spider-man statue.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Spider-Man: Beyond the Spider-Verse - Trailer Out   Official trailer for Spider-Man: Beyond the Spider-Verse - — premieres Jun 18, 2027.    The trailer for  Spider-Man: Beyond the Spider-Verse -  dropped December 07, 2026.  New movie premiering Jun 18, 2027 on Sony Pictures.  You gotta make a choice. Or the choice makes you.    The makers of  Spider-Man: Beyond the Spider-Verse -  have released th",
@@ -43370,7 +43375,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "2007 december 24, fish sold in thouars, france 2.jpg"
+    "2007 december 24, fish sold in thouars, france 2.jpg",
+    "a view of the nave, southwark cathedral, 24th december 2021.png"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
@@ -47894,6 +47900,256 @@
    "resolved_confidence": "high",
    "resolved_context": "'Spider-Man: Brand New Day' Extended Cut Now Streaming on Netflix in the US   <div class=\"key-takeaways\"><ul><li><em>Spider-Man: Brand New Day</em> began streaming on Netflix in the United States on December 29, 2026 — and the version on the service is the extended cut, not the cut that opened in theatres in July.</li><li>The extended cut adds about 10 minutes, including a restored scene with Rosa",
    "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: '\\'Spider-Man: Brand New Day\\' Extended Cut Now Streaming on Netflix in the US   <div class=\"key-takeaways\"><ul><li><em>Spider-Man: Brand New Day</em> began streaming on Netflix in the United States on D'; description: American film director and screenwriter (born 1978)"
+  },
+  {
+   "name": "startup company",
+   "aliases": [
+    "Startup",
+    "startup company",
+    "startup",
+    "start-up",
+    "startups",
+    "start-ups",
+    "Startuptale",
+    "start up firm",
+    "start up company",
+    "start-up company",
+    "start up firms"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q129238",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Three Tallies, One Year: India Startup Funding Held Near $11 Billion in 2026",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Three Tallies, One Year: India Startup Funding Held Near $11 Billion in 2026'; description: company initiated by an entrepreneur to develop a scalable economic model"
+  },
+  {
+   "name": "Akshay Kumar",
+   "aliases": [
+    "Akshay Kumar"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q233748",
+   "p18_file": "Akshay Kumar.jpg",
+   "p18_quality": 463,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Pitch To Get Rich Season 2 Finale Streams Tonight With Rs 87.8 Crore in Deals Done   <div class=\"key-takeaways\"><ul><li>The <em>Pitch To Get Rich</em> Season 2 finale streams on JioHotstar at midnight on December 31, 2026, with three founders left competing for the final investment decisions.</li><li>Ahead of the finale, the show announced investment deals worth Rs 87.8 crore across 12 brands this",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Pitch To Get Rich Season 2 Finale Streams Tonight With Rs 87.8 Crore in Deals Done   <div class=\"key-takeaways\"><ul><li>The <em>Pitch To Get Rich</em> Season 2 finale streams on JioHotstar at midnight'; description: Actor"
+  },
+  {
+   "name": "Malaika Arora",
+   "aliases": [
+    "Malaika Arora"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q290322",
+   "p18_file": "Malaika Arora at Big Impact Awards.jpg",
+   "p18_quality": 865,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Pitch To Get Rich Season 2 Finale Streams Tonight With Rs 87.8 Crore in Deals Done   <div class=\"key-takeaways\"><ul><li>The <em>Pitch To Get Rich</em> Season 2 finale streams on JioHotstar at midnight on December 31, 2026, with three founders left competing for the final investment decisions.</li><li>Ahead of the finale, the show announced investment deals worth Rs 87.8 crore across 12 brands this",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Pitch To Get Rich Season 2 Finale Streams Tonight With Rs 87.8 Crore in Deals Done   <div class=\"key-takeaways\"><ul><li>The <em>Pitch To Get Rich</em> Season 2 finale streams on JioHotstar at midnight'; description: Indian actress"
+  },
+  {
+   "name": "Tracy",
+   "aliases": [
+    "Tracy",
+    "Tracy, California",
+    "Tracy, CA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q953409",
+   "p18_file": "2022-03-24 20 17 50 UTC minus 7 View north from an airplane towards the city of Tracy in San Joaquin County, California.jpg",
+   "p18_quality": 4032,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting'; description: city in San Joaquin County, California, United States"
+  },
+  {
+   "name": "gurdwara",
+   "aliases": [
+    "Gurdwara",
+    "gurdwara",
+    "gurudwārā",
+    "Sikh temple",
+    "guruduārā",
+    "gurudwara"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q337986",
+   "p18_file": "Gurdwara Sahib Johor Bahru.jpg",
+   "p18_quality": 2048,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting'; description: place of worship in Sikhism"
+  },
+  {
+   "name": "Utah",
+   "aliases": [
+    "Utah",
+    "State of Utah",
+    "Beehive State",
+    "Mormon State",
+    "UT",
+    "US-UT"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q829",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Utah Immigration Court Granted Asylum in Just 5% of Cases This Year, Down From 49% in 2024",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Utah Immigration Court Granted Asylum in Just 5% of Cases This Year, Down From 49% in 2024'; description: state of the United States of America"
+  },
+  {
+   "name": "2002 Winter Olympics",
+   "aliases": [
+    "Salt Lake City",
+    "2002 Winter Olympics",
+    "Salt Lake City 2002",
+    "Salt Lake 2002",
+    "SLC 2002"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q9668",
+   "p18_file": "Salt Lake 2002 torch cu.jpg",
+   "p18_quality": 747,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Utah Immigration Court Granted Asylum in Just 5% of Cases This Year, Down From 49% in 2024   <div class=\"key-takeaways\"><ul><li>Utah's immigration court granted asylum in about 5% of cases from January through November 2026, down from 15% in 2025 and 49% in 2024, according to Mobile Pathways figures reported by KUER; the national rate on the same measure was 2%.</li><li>The fall is driven mainly b",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Utah Immigration Court Granted Asylum in Just 5% of Cases This Year, Down From 49% in 2024   <div class=\"key-takeaways\"><ul><li>Utah\\'s immigration court granted asylum in about 5% of cases from Januar'; description: 19th edition of Winter Olympics, in Salt Lake City, Utah, United States"
+  },
+  {
+   "name": "French Camp",
+   "aliases": [
+    "French Camp",
+    "French Camp, California",
+    "French Camp, CA"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q600331",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting   <div class=\"key-takeaways\"><ul><li>Navdeep Randhava, 35, of Tracy, has been identified by the San Joaquin County Medical Examiner's Office as the man killed in the December 27 shooting at Gurdwara Sri Guru Hargobind Sahib Ji in French Camp, California.</li><li>Six men were shot shortly after 5 p.m. during the f",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting   <div class=\"key-takeaways\"><ul><li>Navdeep Randhava, 35, of Tracy, has been identified by the San Joaquin County'; description: census designated place in San Joaquin County, California, United States"
+  },
+  {
+   "name": "San Joaquin County Sheriff's Office",
+   "aliases": [
+    "San Joaquin County Sheriff's Office",
+    "SJCSO",
+    "San Joaquin County Sheriff's Department"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7414388",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting   <div class=\"key-takeaways\"><ul><li>Navdeep Randhava, 35, of Tracy, has been identified by the San Joaquin County Medical Examiner's Office as the man killed in the December 27 shooting at Gurdwara Sri Guru Hargobind Sahib Ji in French Camp, California.</li><li>Six men were shot shortly after 5 p.m. during the f",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Shooting   <div class=\"key-takeaways\"><ul><li>Navdeep Randhava, 35, of Tracy, has been identified by the San Joaquin County'; description: POST participating California Law Enforcement Agency"
+  },
+  {
+   "name": "Children of Blood and Bone",
+   "aliases": [
+    "Children of Blood and Bone"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q131854232",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Rajamouli's 'Varanasi' Is the Only Indian Film on TIME's 40 Most Anticipated Movies of 2027   <div class=\"key-takeaways\"><ul><li>S. S. Rajamouli's Telugu-language epic <em>Varanasi</em> is the only Indian film — and the only non-English film — on TIME magazine's list of the 40 Most Anticipated Movies of 2027.</li><li>Mahesh Babu stars in a dual role alongside Priyanka Chopra Jonas and Prithviraj S",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Rajamouli\\'s \\'Varanasi\\' Is the Only Indian Film on TIME\\'s 40 Most Anticipated Movies of 2027   <div class=\"key-takeaways\"><ul><li>S. S. Rajamouli\\'s Telugu-language epic <em>Varanasi</em> is the only In'; description: upcoming film directed by Gina Prince-Bythewood"
+  },
+  {
+   "name": "hostel",
+   "aliases": [
+    "Hostel",
+    "hostel",
+    "backpackers' hostels",
+    "hostels"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q654772",
+   "p18_file": "Hostel Porto Portugal.jpg",
+   "p18_quality": 4608,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Delhi Police Register Murder Case After JNU Student Found Dead in Hostel",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Delhi Police Register Murder Case After JNU Student Found Dead in Hostel'; description: cheap, sociable accommodation"
+  },
+  {
+   "name": "avalanche",
+   "aliases": [
+    "Avalanche",
+    "avalanche"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7935",
+   "p18_file": "Laviin MAL-Pamir 85 02.jpg",
+   "p18_quality": 1335,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Minamarg Avalanche Toll Rises to Seven as Evacuation Ends on Fifth Day",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Minamarg Avalanche Toll Rises to Seven as Evacuation Ends on Fifth Day'; description: sudden, drastic flow of snow down a steep slope"
   }
  ]
 }

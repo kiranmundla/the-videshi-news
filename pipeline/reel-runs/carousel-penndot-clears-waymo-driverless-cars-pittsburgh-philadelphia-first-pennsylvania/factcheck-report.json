@@ -1,0 +1,126 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "penndot-clears-waymo-driverless-cars-pittsburgh-philadelphia-first-pennsylvania",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania",
+      "numbers": [],
+      "entities": [
+        "PennDOT Clears Waymo Driverless Cars",
+        "Philadelphia Areas"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states PennDOT cleared Waymo for driverless cars in Pittsburgh and Philadelphia.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "PennDOT approved Waymo for driverless operations in select municipalities across four Pennsylvania counties.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article confirms PennDOT approved Waymo for driverless operations in four counties.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The certification covers 75 vehicles but does not authorize freeway driving or public robotaxi rides.",
+      "numbers": [
+        75.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states certification covers 75 vehicles and excludes freeway driving and public rides.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Commercial rides still require approvals from the Pennsylvania Public Utility Commission and, in Philadelphia, the Philadelphia Parking Authority.",
+      "numbers": [],
+      "entities": [
+        "Pennsylvania Public Utility Commission",
+        "Philadelphia Parking Authority"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article mentions approvals needed from both authorities for commercial rides.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "Waymo must notify affected municipalities at least 10 days before operations begin; no launch date has been announced.",
+      "numbers": [
+        10.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article states Waymo must notify municipalities 10 days prior and no launch date is set.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Waymo",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "PennDOT",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Pittsburgh",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Philadelphia",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Pennsylvania",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000424,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

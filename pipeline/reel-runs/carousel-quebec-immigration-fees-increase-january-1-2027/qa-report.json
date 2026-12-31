@@ -1,0 +1,417 @@
+{
+  "qa": "carousel_frame_qa.py",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/quebec-immigration-fees-increase-january-1-2027/master.mp4",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/quebec-immigration-fees-increase-january-1-2027/qa-plan.json",
+  "qa_passed": true,
+  "qa_score": 10.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.6,
+      "plan_duration_s": 18.6,
+      "fps": 30.0,
+      "audio_streams": 1
+    },
+    "end_card": {
+      "pass": true,
+      "footer_gold_px": 6033,
+      "wordmark_white_px": 12703,
+      "mark_px": 1479
+    }
+  },
+  "cards": [
+    {
+      "card": 1,
+      "role": "cover",
+      "card_text_px": 45924,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 0.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card1-settle.png",
+          "expected_text_px": 48594,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 102.1,
+            "std": 89.7,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 1.4,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card1-mid.png",
+          "expected_text_px": 48380,
+          "recall": 0.9999,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 101.2,
+            "std": 89.3,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 69.45
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.0,
+        "bg_luminance": 16.3,
+        "delta": 236.7
+      }
+    },
+    {
+      "card": 2,
+      "role": "photo",
+      "card_text_px": 21812,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 3.55,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card2-settle.png",
+          "expected_text_px": 23610,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 100.2,
+            "std": 66.7,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 4.2,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card2-mid.png",
+          "expected_text_px": 23687,
+          "recall": 0.9957,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 100.0,
+            "std": 66.5,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 51.66
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 248.4,
+        "bg_luminance": 46.7,
+        "delta": 201.7
+      }
+    },
+    {
+      "card": 3,
+      "role": "text",
+      "card_text_px": 34829,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 6.35,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card3-settle.png",
+          "expected_text_px": 36710,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 11.6,
+            "std": 32.0,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 7.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card3-mid.png",
+          "expected_text_px": 37149,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 11.6,
+            "std": 32.0,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 58.73
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.0,
+        "bg_luminance": 6.9,
+        "delta": 244.1
+      }
+    },
+    {
+      "card": 4,
+      "role": "text",
+      "card_text_px": 28674,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 9.15,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card4-settle.png",
+          "expected_text_px": 30421,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.7,
+            "std": 28.8,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 9.8,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card4-mid.png",
+          "expected_text_px": 30099,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.6,
+            "std": 28.8,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 57.67
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 250.6,
+        "bg_luminance": 6.9,
+        "delta": 243.7
+      }
+    },
+    {
+      "card": 5,
+      "role": "text",
+      "card_text_px": 26917,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 11.95,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card5-settle.png",
+          "expected_text_px": 28362,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.4,
+            "std": 27.7,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 12.6,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card5-mid.png",
+          "expected_text_px": 28570,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.3,
+            "std": 27.7,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 58.07
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 250.4,
+        "bg_luminance": 6.9,
+        "delta": 243.6
+      }
+    },
+    {
+      "card": 6,
+      "role": "end",
+      "card_text_px": 24185,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 14.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card6-settle.png",
+          "expected_text_px": 25269,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 16.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/card6-mid.png",
+          "expected_text_px": 24794,
+          "recall": 0.9996,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 53.36
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.1,
+        "bg_luminance": 6.9,
+        "delta": 244.2
+      }
+    }
+  ],
+  "dissolves": [
+    {
+      "into_card": 2,
+      "t": 3.1,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/dissolve2.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 99.2,
+        "std": 67.4,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 3,
+      "t": 5.9,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/dissolve3.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 55.4,
+        "std": 37.4,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 4,
+      "t": 8.7,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/dissolve4.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 11.1,
+        "std": 22.8,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 5,
+      "t": 11.5,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/dissolve5.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.5,
+        "std": 21.4,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 6,
+      "t": 14.3,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-quebec-immigration-fees-increase-january-1-2027/qa/frames/dissolve6.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 9.7,
+        "std": 18.6,
+        "blank": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "d767e931-2f3a-4cf3-a7ac-424c4a7fd5e7",
+    "headline": "Jaiswal's Unbeaten 137 Carries Mumbai Past Haryana by Six Runs in Vijay Hazare T",
+    "slug": "yashasvi-jaiswal-137-mumbai-beat-haryana-vijay-hazare-trophy",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Resolve the margin wording for readers: Haryana made 301 against a target of 308, so they finished seven runs short of the target, while Mumbai\u2019s winning margin is six runs compared with its 307. State both explicitly where the result is first summarized.",
+        "Explain why Jaiswal left the field on 134 and later returned. If he retired hurt or briefly went off for another reason, identify it and attribute the detail to the scorecard or a match report.",
+        "Remove the repeated result summary in the opening paragraph and the next paragraph; use the opening for the result and key performances, then move directly into the innings detail.",
+        "Replace the awkwardly spaced source references (\u201cmatch report .\u201d and \u201cscorecard .\u201d) with clean links and make clear which source supports the specific match details."
+      ],
+      "embed_opportunities": [
+        "If available, embed the official Vijay Hazare Trophy/BCCI scorecard or match-result post; it would let readers verify the close finish, fall of wickets and Jaiswal\u2019s return to the innings."
+      ]
+    }
+  },
+  {
+    "id": "bd19bfa2-1b1f-494a-8cad-7bdffb20a6a8",
+    "headline": "Five Labourers Missing After Chamba Avalanche as Snow Shuts 326 Himachal Roads",
+    "slug": "five-missing-chamba-avalanche-himachal-uttarakhand-snow-alerts",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both say five labourers are missing after the Chamba avalanche and summarize the snowfall disruption.",
+        "Clarify the alert timeline. The article says both alerts run through Wednesday afternoon, but gives an expiry time only for the Lahaul-Spiti red alert (5 p.m.); specify the Uttarakhand orange alert\u2019s expiry or avoid implying it ends at the same time. Also change \u201cWednesday evening\u201d in the final advice to the stated 5 p.m. expiry if that is the intended deadline.",
+        "Add clear attribution for the Uttarakhand avalanche, school closure and temperature forecast. The Sources line names only The Hindu and ANI, while the body also cites India Today and leaves several Uttarakhand claims unattributed.",
+        "Proofread the copy for the typo \u201caskedd,\u201d the stray space before the period in \u201cThe Hindu .\u201d and \u201c16 .,\u201d and ensure the reported death toll and road-closure figures are timestamped as of Tuesday evening."
+      ],
+      "embed_opportunities": [
+        "If the Chamba administration or Himachal Police has posted an official rescue-operation update, embed that post to give readers a direct, current source on the search for the missing workers."
+      ]
+    }
+  }
+]

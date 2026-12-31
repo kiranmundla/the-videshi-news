@@ -1,0 +1,133 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "quebec-immigration-fees-increase-january-1-2027",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Quebec Immigration Fees Rise 3.15% on January 1, 2027",
+      "numbers": [
+        1.0,
+        3.15,
+        2027.0
+      ],
+      "entities": [
+        "Quebec Immigration Fees Rise"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article states fees will rise by 3.15% on January 1, 2027.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Quebec will increase its immigration application fees by 3.15% starting January 1, 2027.",
+      "numbers": [
+        1.0,
+        3.15,
+        2027.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "The article confirms the fee increase of 3.15% effective January 1, 2027.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "A skilled worker\u2019s permanent selection fee will rise to CAD 970; each accompanying family member\u2019s fee will be CAD 207.",
+      "numbers": [
+        207.0,
+        970.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies these new fee amounts for skilled workers and family members.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The comparative evaluation of foreign studies will rise from CAD 141 to CAD 192, roughly 36%.",
+      "numbers": [
+        36.0,
+        141.0,
+        192.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the fee increase for the comparative evaluation and its percentage.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "The changes affect Quebec fees only; federal IRCC fees are separate and unchanged.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article clarifies that Quebec fees are separate from federal IRCC fees.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Quebec",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "MII",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Skilled worker",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000405,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

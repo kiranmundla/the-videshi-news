@@ -1,0 +1,18 @@
+{
+  "format": "carousel-video",
+  "hook_line": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania",
+  "news_summary": "PennDOT approved Waymo for driverless operations in select municipalities across four Pennsylvania counties.",
+  "diaspora_bullets": [
+    "The certification covers 75 vehicles but does not authorize freeway driving or public robotaxi rides.",
+    "Commercial rides still require approvals from the Pennsylvania Public Utility Commission and, in Philadelphia, the Philadelphia Parking Authority.",
+    "Waymo must notify affected municipalities at least 10 days before operations begin; no launch date has been announced."
+  ],
+  "key_entities": [
+    "Waymo",
+    "PennDOT",
+    "Pittsburgh",
+    "Philadelphia",
+    "Pennsylvania"
+  ],
+  "youtube_title": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in Pennsylvania"
+}

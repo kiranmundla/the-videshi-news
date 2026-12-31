@@ -1,0 +1,81 @@
+[
+  {
+    "id": "80727a9e-32b9-4784-a48c-9020d61f4ebc",
+    "headline": "South Africa Top WTC Table After Centurion Win; India Fourth, Needing a Sweep",
+    "slug": "wtc-final-scenarios-india-fourth-south-africa-top-table",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Revise the headline: \u201cSouth Africa Top WTC Table; India Need a Sweep\u2014and Help\u201d is more accurate than \u201cNeeding a Sweep,\u201d since the article says even a 5-0 India series win would not guarantee a final place.",
+        "Make the qualification scenarios auditable. Attribute the points-percentage projections to a named source and show the assumptions behind claims such as South Africa needing one win to \u201ccement\u201d a final place and New Zealand needing 44 points or fewer. Clarify whether those outcomes depend on other teams\u2019 results.",
+        "Reduce repetition: the opening paragraph and \u201cThe table after Centurion\u201d restate the result and standings. Use the opening for the news, then move directly to the table and qualification implications.",
+        "Add an official ICC standings or match-result social post if available, so readers can verify the live table and the Centurion result without relying only on secondary-source scenario calculations."
+      ],
+      "embed_opportunities": [
+        "Embed the ICC\u2019s official post or updated WTC standings graphic following the Centurion Test; it would directly support the article\u2019s central table and qualification claims."
+      ]
+    }
+  },
+  {
+    "id": "ca709656-1487-447a-bb0b-4c77d89cb8da",
+    "headline": "How 2026 Changed the H-1B Lottery: Wage Levels Now Weight Every Entry",
+    "slug": "h1b-weighted-lottery-wage-levels-how-2026-changed-selection",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify that the FY 2028 registration window is still in the future and give its dates only if USCIS has announced them; otherwise say they have not yet been announced. The current wording could leave readers unsure whether they can act now.",
+        "Qualify the claim that Level IV gets \u201cfour\u201d entries: explain that this is a four-to-one weighting in the selection pool, not a guarantee of four times the chance of selection. The actual probability depends on the pool and selection stages.",
+        "Add direct links to the Federal Register rule, USCIS registration FAQ and the separate DOL prevailing-wage rule, and attribute the detailed operational claims to those sources. The current references are difficult to verify from the text.",
+        "Add a brief status check on any court challenge or later agency action that could affect whether the rule remains in force; the phrase \u201cunless a court or a new rule displaces it\u201d does not tell readers whether either has occurred."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "ba7db346-8267-49cf-b203-ec0076ae183a",
+    "headline": "IndiGo Shifts Fujairah and Ras Al Khaimah Flights to Navi Mumbai From February 1",
+    "slug": "indigo-navi-mumbai-international-flights-february-15-2027-uae",
+    "category": "travel",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add the announced flight-number and local-time schedule. The article says those details are published, but the schedule section contains only a source line and an \u201cNavi Mumbai Airport\u201d label; include the actual timetable, especially the Ras Al Khaimah\u2013Navi Mumbai return that starts February 16 rather than February 15.",
+        "Clarify what happens to existing bookings. The article tells passengers their airport changes, but does not say whether IndiGo will update tickets automatically, notify passengers, or require any action. Confirm the process with the airline and state it explicitly; otherwise advise readers to verify their itinerary without implying the change is already applied.",
+        "Remove the repeated sentence about IndiGo beginning international flights from Navi Mumbai, which appears twice, and fix the broken attribution phrase \u201ccarried by the wire .\u201d Name the source and link or clearly attribute the relevant announcement."
+      ],
+      "embed_opportunities": [
+        "Embed IndiGo\u2019s December 29 official announcement or post confirming the February 15 launch and the three routes, so readers can check the airline\u2019s original schedule and booking details."
+      ]
+    }
+  },
+  {
+    "id": "3d05c8ec-1fe3-4bdc-91a1-02eee2f3c40d",
+    "headline": "Altman, Musk, Pichai, Zuckerberg and Amodei Set for February 9 House AI Hearing",
+    "slug": "ai-ceos-house-hearing-february-9-2027-pallone-guardrails",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Verify Musk\u2019s company and capacity for the hearing. The article identifies him as SpaceX\u2019s chief executive, but groups him with frontier-AI developers; name the company he is testifying on behalf of and explain any relevant relationship to SpaceX.",
+        "Add direct links to the committee\u2019s announcement and the October letters, and attribute the reported agreement by all five executives precisely. The current phrase \u201cThe New York Times reported, in a hearing \u2026 announced by the committee\u201d makes it hard to tell which details come from the committee and which from the newspaper.",
+        "Clarify the status of Amodei\u2019s 60-to-90-day proposal and Anthropic\u2019s 14-day pause: say whether these are a public policy proposal, a voluntary company practice, or a reported internal test, and link to the underlying statement or reporting.",
+        "Trim the repeated opening: the first paragraph and the next section both restate the five names, hearing date and announcement. Use the space to explain what is confirmed about the hearing\u2019s format or agenda, if available. Also change the category from \u201centertainment\u201d to a technology or politics category if one exists. "
+      ],
+      "embed_opportunities": [
+        "Embed the House Energy and Commerce Committee\u2019s official December 29 announcement of the hearing, if it was posted on an official social account; it would let readers verify the date and the chairman\u2019s stated purpose."
+      ]
+    }
+  }
+]

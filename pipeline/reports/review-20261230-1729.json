@@ -1,0 +1,102 @@
+[
+  {
+    "id": "7e013ed8-b136-4131-88d6-2543bf9673fe",
+    "headline": "Utah Immigration Court Granted Asylum in Just 5% of Cases This Year, Down From 4",
+    "slug": "utah-asylum-grant-rate-falls-5-percent-abandoned-cases",
+    "category": "immigration",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Utah's immigration court granted asylum in about 5 percent of cases in the first\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Define the grant-rate denominator at the top. The article gives 5% for January\u2013November 2026, 5.6% on a trailing-12-month decided-cases measure, and 67.4% for fiscal 2024 on that measure; explain which measure the headline uses and label each figure consistently so readers can compare like with like.",
+        "Add the yearly asylum fee\u2019s amount, who must pay it, when it is due, and how to confirm payment. The article\u2019s advice to pay on time is not actionable without those details; link to the official EOIR instructions.",
+        "Clarify the November 23 policy\u2019s status and scope: identify the memo, say when it took effect, and specify which represented applicants and proceedings the 10-day deadlines cover. The current summary could lead readers to assume the deadlines apply to every case.",
+        "Fix the visible copy errors and attribution: \u201cdocuments.ents\u201d is a typo, and \u201creported by KUER, the Latin Times reported\u201d is awkward and unclear about which outlet supports the figures. Attribute each key statistic and quote directly and consistently."
+      ],
+      "embed_opportunities": [
+        "Link or embed the official EOIR November 23, 2026, policy memo so readers can verify the filing deadlines and check whether they apply to their case."
+      ]
+    }
+  },
+  {
+    "id": "6396e51e-c216-4acd-ad28-5eaf76ba47b6",
+    "headline": "Tracy Man Navdeep Randhava, 35, Identified as Victim of French Camp Gurdwara Sho",
+    "slug": "navdeep-randhava-identified-french-camp-gurdwara-shooting",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Tracy resident was identified by the San Joaquin County Medical Examiner's O\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated identification paragraph in the opening and the near-identical copy later in the story; the latter appears to have been pasted into the body as an image caption and interrupts the flow.",
+        "Check the Shaheedi Week history: the sentence groups the deaths of Guru Gobind Singh\u2019s four sons and his mother in 1704, but their deaths are generally dated across 1704\u201305. Verify the dates with a reliable source or omit the year.",
+        "Clarify the fundraiser\u2019s provenance with a direct link and identify the platform. The article says the nephew organised it and that funds will go to the family, but readers cannot verify those claims from the text as presented.",
+        "Tighten attribution around key details: link or name the sheriff\u2019s office statement supporting the account of the earlier altercation, the released detainee and the number of people gathered, rather than leaving readers to infer which claims come from which source."
+      ],
+      "embed_opportunities": [
+        "Embed the San Joaquin County Sheriff\u2019s Office\u2019s official statement or briefing on the investigation, especially its updates on arrests, possible shooters and whether investigators believe the Sikh community was targeted."
+      ]
+    }
+  },
+  {
+    "id": "dd264b2b-736f-46fd-abf6-192748c06143",
+    "headline": "H-1B Lottery Registrations Have Fallen by More Than Half in Two Years",
+    "slug": "h1b-lottery-registrations-fall-more-than-half-two-years",
+    "category": "immigration",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Eligible H-1B registrations fell from 758,994 for fiscal 2024 to 343,981 for fis\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Update the headline to reflect the latest figure: registrations fell to 211,600 for FY2027, about 72% below FY2024\u2014not just \u201cmore than half in two years.\u201d",
+        "Clarify that the roughly 35% FY2026 selection rate is the share of registrations selected, not an individual worker\u2019s probability of selection. That distinction matters now that selection is weighted by wage level.",
+        "Explain the $100,000 fee\u2019s scope and timing more precisely: distinguish it from the $215 registration fee, state which petitions it applies to, and note any exceptions so readers do not assume every H-1B hire from abroad incurs it.",
+        "Remove the duplicated setup: the opening repeats the FY2024\u2013FY2027 registration figures before the article explains the two separate declines. Use the space to define the relevant fiscal-year cap seasons and tighten the transition into the FY2027 changes."
+      ],
+      "embed_opportunities": [
+        "Embed USCIS\u2019s official FY2027 H-1B registration results announcement, which can let readers verify the 211,600 figure and the weighted-selection details."
+      ]
+    }
+  },
+  {
+    "id": "3bf1d175-1c05-4fe3-8b4c-a0d37f2f659c",
+    "headline": "Rajamouli's 'Varanasi' Is the Only Indian Film on TIME's 40 Most Anticipated Mov",
+    "slug": "varanasi-only-indian-film-time-40-most-anticipated-movies-2027",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The Telugu film is the only Indian title on TIME's list of the 40 Most Anticipat\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening summary and the second mention that Varanasi is the sole Indian entry; the duplication makes the piece feel unfinished.",
+        "Fix the apparent image-caption or alt-text leak, \u201cVaranasi, India as seen from Ganga river,\u201d and remove the stray spaces before commas in film titles.",
+        "Clarify the release-date reporting: state that April 7, 2027 is the date listed by TIME, then separately explain that Filmfare reports postponement speculation but no official change. Avoid presenting a worldwide, day-and-date release as confirmed unless the film\u2019s team or distributor has announced it.",
+        "Tighten attribution around the list and production claims. Link directly to TIME\u2019s list and identify which claims come from TIME, TheWrap, Filmfare and TrackTollywood; verify the \u201cfirst Indian production filmed in the 1.43:1 IMAX format\u201d wording before stating it as fact."
+      ],
+      "embed_opportunities": [
+        "Embed the official TIME post or article announcing its 40 Most Anticipated Movies of 2027 list, so readers can verify Varanasi\u2019s inclusion and see the list\u2019s cover image."
+      ]
+    }
+  },
+  {
+    "id": "8104daab-2f9d-4350-85e1-3adf76fc560c",
+    "headline": "Feludar Goyendagiri: Baksho Rawhoshyo Teaser Out: Tota RC",
+    "slug": "feludar-goyendagiri-baksho-rawhoshyo-teaser-out-tota-rc",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove \u201c: Tota RC\u201d from the headline; use \u201cFeludar Goyendagiri: Baksho Rawhoshyo Teaser Out.\u201d",
+        "Keep one YouTube link and confirm it is the official teaser; the body currently includes two different video URLs.",
+        "State clearly that Hoichoi is the channel that released the teaser, rather than leaving it only in the source line."
+      ],
+      "embed_opportunities": []
+    }
+  }
+]

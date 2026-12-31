@@ -1,0 +1,82 @@
+[
+  {
+    "id": "5aa285b4-3404-4e3f-8ed8-5b4642a356da",
+    "headline": "Kashmir Cold Wave Freezes Dal Lake, Gulmarg Drops to Minus 12.5 Degrees",
+    "slug": "kashmir-cold-wave-freezes-dal-lake-gulmarg-minus-12-5",
+    "category": "news",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'A thin sheet of ice formed on parts of the lake as Srinagar recorded minus 4.5 d\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Narrow the headline: \u201cDal Lake\u201d is described as having a thin layer of ice in parts, not as frozen over. Say \u201cparts of Dal Lake freeze\u201d to match the reporting.",
+        "Pin down the temperature record and timeline. The article says \u22124.5\u00b0C was the lowest minimum \u201cthis December\u201d but also says the same temperature was recorded on December 15; clarify whether it is a tie and give the exact dates for \u201cMonday night\u201d and \u201cTuesday.\u201d",
+        "Strengthen attribution for the key claims. \u201cOfficials\u2019 account carried by multiple reports\u201d does not identify who supplied the temperature figures, and the 14-foot Sonamarg snow depth and rescue details rely on one cited report. Name the relevant department or report and make clear when the snow-depth estimate was measured.",
+        "Remove the repeated lede and temperature recap, then give the forecast and road closures a clear as-of date and time. The Srinagar\u2013Jammu highway status can change quickly, so attribute its opening to a named traffic authority or report and distinguish it from the still-closed routes. "
+      ],
+      "embed_opportunities": [
+        "Embed the latest official Jammu and Kashmir Traffic Police road-status update; it would let readers verify whether the named highways and passes remain open."
+      ]
+    }
+  },
+  {
+    "id": "31497234-ddb9-42c4-847c-ef4a9ec839ea",
+    "headline": "PennDOT Clears Waymo Driverless Cars in Pittsburgh, Philadelphia Areas, First in",
+    "slug": "penndot-clears-waymo-driverless-cars-pittsburgh-philadelphia-first-pennsylvania",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify exactly which municipalities are covered\u2014or state explicitly that PennDOT has not publicly identified them. \u201cSelect municipalities\u201d leaves readers unable to tell where the certification applies, while the headline names broad metro areas.",
+        "Reconcile the approval language. The article says PennDOT approved Waymo, but later says the department \u201cmust approve its application\u201d; explain that the latter describes the law\u2019s standard, not a pending decision.",
+        "Tighten the distinction between certification and launch in the headline and opening. \u201cClears way\u201d can suggest service is imminent; make clear that this is a state driverless-operation certification, not authorization to offer paid rides.",
+        "Remove the repeated, unfinished line near the end (\u201cnot clear when driverless operations will officially begin\u2026\u201d) and trim repeated launch-status guidance in the summary and \u201cBefore you plan a ride\u201d sections."
+      ],
+      "embed_opportunities": [
+        "Link or embed PennDOT\u2019s official announcement or certificate record so readers can verify the approved vehicle count, geographic scope and certification status."
+      ]
+    }
+  },
+  {
+    "id": "42d09e95-a6ec-4095-a938-6011f3c77ed4",
+    "headline": "Rupee Hits Over One-Month Low as Oil Firms, Corporates Step Up Dollar Buying",
+    "slug": "rupee-hits-over-one-month-low-oil-firms-corporates-dollar-buying",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next two paragraphs cover the same Monday and Tuesday moves. Keep one concise market recap, then move directly to the causes.",
+        "Recheck the forecast section. It says CR Forex expects the rupee to move toward 93.50\u201393.75, a range it is already trading in, and calls 92.40\u201392.50 \u201cresistance to appreciation,\u201d which appears inconsistent with the quoted USD/INR levels. Verify the figures and explain what the levels mean before publication.",
+        "Clarify the timeline and comparisons throughout: identify the year for December 28\u201331 and state which session each \u201cearly trade\u201d figure refers to. Also explain what benchmark makes 106.3 a \u201c21-month high\u201d if the dollar index is little changed at that level on Tuesday.",
+        "Make the reader impact more concrete without implying a guaranteed remittance rate: give an illustrative rupee amount for a stated dollar amount at 93.5, and note that provider rates and fees differ. The current \u201cfor readers\u201d line repeats the exchange-rate level but does not show its practical effect."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "c401ca54-901a-494e-adf8-938f63e7a5fb",
+    "headline": "Pakistan Courts Tarique Rahman With Five-Year Trade Plan as Hasina's Return Is B",
+    "slug": "pakistan-courts-tarique-rahman-five-year-trade-plan-hasina-return-blocked",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'The two sides agreed to draw up a five-year plan covering trade, investment and \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Fix the apparent chronology error at the end: the \u201c2026-04-05\u201d Easter caption predates the reported December events, and the caption is disconnected from the story. Verify its date and relevance or remove it.",
+        "Repair the truncated sentence, \u201cadesh last week signed a deal to buy Chinese J-10 fighter jets,\u201d by identifying the country and linking or attributing the claim. As written, the key actor is missing.",
+        "Remove the repeated opening: the first paragraph and the next paragraph both introduce Iqbal\u2019s visit, the five-year plan and the blocked crossing. Use one concise lead, then move directly to the plan\u2019s details.",
+        "Make the headline more precise: Hasina was reportedly prevented from entering during an attempted return, not necessarily blocked from returning altogether. Consider wording that reflects the specific border incident and avoids implying a permanent bar."
+      ],
+      "embed_opportunities": [
+        "Embed the Pakistan Ministry of Planning\u2019s statement announcing the proposed five-year plan, if it is publicly available, so readers can check exactly what the two sides agreed to."
+      ]
+    }
+  }
+]

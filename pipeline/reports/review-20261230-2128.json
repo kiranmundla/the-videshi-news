@@ -1,0 +1,61 @@
+[
+  {
+    "id": "292bbe39-d69d-4d25-98d1-a100f5364559",
+    "headline": "Minamarg Avalanche Toll Rises to Seven as Evacuation Ends on Fifth Day",
+    "slug": "minamarg-avalanche-toll-seven-evacuation-ends-drass-ladakh",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Reconcile the evacuation figures and define what each counts: the article says 65 people were rescued, around 80 stranded people were evacuated on Wednesday, and an earlier Defence Ministry update reported 53 helicopter evacuations. Clarify whether these groups overlap and note the timing of each figure.",
+        "Clarify the different aircraft figures in the roads-and-power section: six critically injured people evacuated by Cheetal helicopters and 28 civilians airlifted by Chinook may be part of the totals above, but the article does not say so. Attribute each number and identify the reporting period.",
+        "Trim the repeated opening summary: the first paragraph and the next paragraph both report the toll rising to seven and recount the recoveries. Use the space to state whether officials have given an estimate of how many people remain unaccounted for; if not, make that absence prominent earlier."
+      ],
+      "embed_opportunities": [
+        "If available, embed the official Fire and Fury Corps or Defence Ministry update on the Minamarg operation, especially one that gives a dated evacuation count or confirms the ongoing search."
+      ]
+    }
+  },
+  {
+    "id": "f2ca4dbe-c72d-43ef-960c-e9d8f999910b",
+    "headline": "Delhi Police Register Murder Case After JNU Student Found Dead in Hostel",
+    "slug": "jnu-student-ravi-teja-found-dead-barak-hostel-murder-case",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the start of the main story both say the student was found dead on Wednesday with a blunt-object head injury and that police registered a murder FIR.",
+        "Resolve the identity and attribution inconsistency. The article says reports identify him as Ravi Teja, while others use Ravi; give his name as confirmed by police or family, or explain clearly that reports differ.",
+        "Specify the FIR\u2019s exact legal sections and, if available, its number and filing date. Make clear that registering a murder FIR is an investigative step, not a police finding that murder occurred; the story says the circumstances remain unestablished.",
+        "Tighten sourcing around the reported overnight details: identify which claims come from named student witnesses versus Jagran\u2019s account, and keep those allegations clearly separate from police-confirmed facts."
+      ],
+      "embed_opportunities": [
+        "If Delhi Police or JNU has issued a public statement about the investigation or campus response, embed that original post; otherwise, no embed is necessary."
+      ]
+    }
+  },
+  {
+    "id": "7af1cb28-4ef7-4117-a6fb-871b6f4bc856",
+    "headline": "USCIS Moved Filing Addresses for Eight Forms on December 1; Old Addresses End Ja",
+    "slug": "uscis-filing-addresses-changed-december-1-old-addresses-january-4",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Fix the broken ending: \u201cstart date.ling window\u201d appears to be a copy-editing error and makes the final sentence difficult to understand.",
+        "Clarify the scope of the two Form I-131 changes. State explicitly which I-131 filings are covered by the December 1 change and which refugee travel document requests fall under the December 15 change and January 15 grace date.",
+        "Link the December 1 and December 15 claims directly to the relevant USCIS announcements or filing-location pages. The article names USCIS pages but does not provide usable links in the text, making it harder for readers to verify the address and deadline for their specific filing."
+      ],
+      "embed_opportunities": [
+        "If USCIS published an official social post announcing these address changes, embed that post and link readers from it to the agency\u2019s filing-location updates page."
+      ]
+    }
+  }
+]

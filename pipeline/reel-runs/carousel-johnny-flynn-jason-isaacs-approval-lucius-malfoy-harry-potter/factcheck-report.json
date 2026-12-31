@@ -1,0 +1,131 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Johnny Flynn Says Jason Isaacs Gave His Blessing for the Lucius Malfoy Role",
+      "numbers": [],
+      "entities": [
+        "Johnny Flynn Says Jason Isaacs Gave His Blessing",
+        "Lucius Malfoy Role"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Isaacs endorsed Flynn's casting and was supportive about the role.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Johnny Flynn says Jason Isaacs was supportive when they discussed Flynn taking on Lucius Malfoy.",
+      "numbers": [],
+      "entities": [
+        "Johnny Flynn",
+        "Jason Isaacs",
+        "Lucius Malfoy"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Flynn stated Isaacs was very sweet about him taking on the role.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Flynn and Isaacs previously co-starred in the 2021 film Operation Mincemeat.",
+      "numbers": [
+        2021.0
+      ],
+      "entities": [
+        "Operation Mincemeat"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2021
+        ]
+      },
+      "llm_reason": "The article confirms they co-starred in Operation Mincemeat.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Isaacs publicly praised Flynn\u2019s casting and said he expected Flynn to make the role his own.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Isaacs publicly endorsed Flynn and expected a different take.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "Flynn describes the HBO series as a new telling, distinct from the films.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Flynn framed the series as a retelling rather than a replacement.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [
+    {
+      "entity": "Harry Potter",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "HBO",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Johnny Flynn",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Jason Isaacs",
+      "deterministic": "pass"
+    },
+    {
+      "entity": "Lucius Malfoy",
+      "deterministic": "pass"
+    }
+  ],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000394,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "66a213ac-fdb4-4646-9f83-4e743903d3a1",
+    "headline": "Delhi Police Arrest 23 Across 10 States Over Suspected Rs 8,000-Crore Crypto Tra",
+    "slug": "delhi-police-operation-crypto-crackdown-23-arrested-8000-crore",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the paragraph beginning \u201cDelhi Police have arrested 23 people\u2026\u201d repeat the same core facts. Keep one concise lead, then move directly to what investigators say the network did.",
+        "Clarify the sourcing chain for the network\u2019s alleged methods. The article attributes details to crypto.news citing NewsX, while the arrest and operation details are attributed to PTI; label which claims come from police and which are secondary reporting, or verify the method details against the police briefing.",
+        "Update the article with the outcome of the December 30 press conference, if available. The story says police would share fuller details that day; readers would want any confirmed breakdown of arrests, seizures, alleged fraud cases, or named agencies/platforms. If no briefing occurred or details remain unavailable, say so explicitly.",
+        "Rephrase the \u201cReader takeaway\u201d so it does not imply that lending an account necessarily leads to arrest. State that police allege accounts were recruited for commissions in this case, and distinguish that allegation from a general legal conclusion about account holders."
+      ],
+      "embed_opportunities": [
+        "Embed Delhi Police\u2019s official December 30 press-conference video or post announcing the operation, if one is available; it would let readers verify the agency\u2019s claims and any updated figures."
+      ]
+    }
+  },
+  {
+    "id": "f360d0c0-b701-46c9-9eea-4a2e59981c9b",
+    "headline": "Three Tallies, One Year: India Startup Funding Held Near $11 Billion in 2026",
+    "slug": "india-startup-funding-2026-three-tallies-11-billion",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Inc42's annual report counts $11.1 billion in startup funding in 2026, a four-ye\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Spell out the trackers\u2019 actual scope differences\u2014not just \u201ctech-only versus the wider startup universe.\u201d State whether each includes only equity, which company types and geographies qualify, and how it treats undisclosed rounds; otherwise readers cannot tell what explains the roughly $1.6 billion spread.",
+        "Make the time windows prominent wherever the totals are compared: Inc42 runs through December 20, Tracxn through December 22, and Venture Intelligence\u2019s figure is reported on December 28. Label these as year-end estimates with different cutoffs rather than settled full-year totals.",
+        "Add direct links to the three underlying reports or the Moneycontrol report, and tie key figures to their source. That would let readers verify the unusually specific claims, including the stage-funding shift and the concentration of AI funding in two companies.",
+        "Clarify that these figures measure funding raised by companies, not investor returns or the performance of startup funds. The opening\u2019s reference to readers with money in startups or funds risks implying a direct investment takeaway that the data does not establish."
+      ],
+      "embed_opportunities": [
+        "If Inc42 has an official X post linking to its 2026 report or showing its funding breakdown, embed it alongside the Inc42 figures; it would give readers a direct path to the source data."
+      ]
+    }
+  },
+  {
+    "id": "cf039541-6080-48de-b127-9fd5ac99c808",
+    "headline": "Pitch To Get Rich Season 2 Finale Streams Tonight With Rs 87.8 Crore in Deals Do",
+    "slug": "pitch-to-get-rich-season-2-finale-87-8-crore-deals",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the finale release time: \u201cmidnight on December 31\u201d can mean the start or end of that date. Give the exact time in IST and say whether it becomes available late tonight or the following night.",
+        "Tighten attribution for the Rs 87.8 crore figure. Identify whether these are offers, commitments or completed investments, and link to the show's announcement; \u201cdeals done\u201d in the headline currently implies more certainty than \u201cinvestment deals facilitated\u201d in the story.",
+        "Reconcile the finale premise with the season totals: explain what the three remaining founders are still competing for if Rs 87.8 crore in deals across 12 brands has already been announced, and whether the Rs 100 crore pool is fully allocated.",
+        "Remove the repeated setup about the finale and JioHotstar, and distinguish official show figures from reported audience data and individual deal announcements so readers can quickly tell which claims come from which sources."
+      ],
+      "embed_opportunities": [
+        "Embed the show's official JioHotstar or Pitch To Get Rich social post announcing the finale date and release time; it would help verify the key breaking detail."
+      ]
+    }
+  },
+  {
+    "id": "daaa8d06-3a02-465d-bb01-1c4bfa1d2461",
+    "headline": "Nakhrewaalii Enters Netflix India's Top 10 Days After Christmas Eve Debut",
+    "slug": "nakhrewaalii-netflix-india-top-10-christmas-eve-debut",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Make clear in the headline and lead that No. 3 comes from JustWatch data published by Subspace, not necessarily Netflix\u2019s own viewing chart; explain briefly what the ranking measures so readers don\u2019t mistake it for an official Netflix ranking.",
+        "Tighten the article: the opening repeats the chart entry and release details, the plot and role-reversal premise are explained twice, and Pragati Srivastava\u2019s Netflix-run quote appears twice. Keep each detail once and remove the stray opening quotation mark before her name.",
+        "Clarify the release timeline with the year for both dates: the article gives December 24, 2026 in the final section but omits the year elsewhere, and says the theatrical release was October 30 without a year.",
+        "Attribute or remove the claim that the film\u2019s theatrical run did not guarantee an audience; as written, it reads as an editorial conclusion without supporting box-office figures or a cited source."
+      ],
+      "embed_opportunities": [
+        "Embed Netflix India\u2019s official post or trailer announcing the December 24 streaming release, if available; it would provide a direct, verifiable reference for the platform debut."
+      ]
+    }
+  }
+]

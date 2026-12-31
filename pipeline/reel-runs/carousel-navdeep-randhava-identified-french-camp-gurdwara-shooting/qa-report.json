@@ -1,0 +1,417 @@
+{
+  "qa": "carousel_frame_qa.py",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/navdeep-randhava-identified-french-camp-gurdwara-shooting/master.mp4",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/navdeep-randhava-identified-french-camp-gurdwara-shooting/qa-plan.json",
+  "qa_passed": true,
+  "qa_score": 10.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.6,
+      "plan_duration_s": 18.6,
+      "fps": 30.0,
+      "audio_streams": 1
+    },
+    "end_card": {
+      "pass": true,
+      "footer_gold_px": 6022,
+      "wordmark_white_px": 12685,
+      "mark_px": 1478
+    }
+  },
+  "cards": [
+    {
+      "card": 1,
+      "role": "cover",
+      "card_text_px": 56491,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 0.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card1-settle.png",
+          "expected_text_px": 59851,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 104.1,
+            "std": 72.4,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 1.4,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card1-mid.png",
+          "expected_text_px": 59574,
+          "recall": 0.9999,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 103.5,
+            "std": 72.4,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 59.53
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 253.9,
+        "bg_luminance": 58.3,
+        "delta": 195.6
+      }
+    },
+    {
+      "card": 2,
+      "role": "photo",
+      "card_text_px": 21983,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 3.55,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card2-settle.png",
+          "expected_text_px": 23751,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 99.6,
+            "std": 56.0,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 4.2,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card2-mid.png",
+          "expected_text_px": 23734,
+          "recall": 0.9944,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 99.6,
+            "std": 55.9,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 59.76
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.5,
+        "bg_luminance": 21.0,
+        "delta": 231.5
+      }
+    },
+    {
+      "card": 3,
+      "role": "text",
+      "card_text_px": 28480,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 6.35,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card3-settle.png",
+          "expected_text_px": 30188,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.7,
+            "std": 28.8,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 7.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card3-mid.png",
+          "expected_text_px": 30202,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.7,
+            "std": 28.9,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 58.36
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.0,
+        "bg_luminance": 6.9,
+        "delta": 244.1
+      }
+    },
+    {
+      "card": 4,
+      "role": "text",
+      "card_text_px": 24445,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 9.15,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card4-settle.png",
+          "expected_text_px": 25967,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.0,
+            "std": 26.4,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 9.8,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card4-mid.png",
+          "expected_text_px": 25883,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.0,
+            "std": 26.4,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 57.87
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 250.4,
+        "bg_luminance": 6.9,
+        "delta": 243.6
+      }
+    },
+    {
+      "card": 5,
+      "role": "text",
+      "card_text_px": 33812,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 11.95,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card5-settle.png",
+          "expected_text_px": 35599,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 11.5,
+            "std": 31.8,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 12.6,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card5-mid.png",
+          "expected_text_px": 35968,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 11.5,
+            "std": 31.8,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 59.14
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.1,
+        "bg_luminance": 6.9,
+        "delta": 244.2
+      }
+    },
+    {
+      "card": 6,
+      "role": "end",
+      "card_text_px": 24185,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 14.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card6-settle.png",
+          "expected_text_px": 25269,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 16.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/card6-mid.png",
+          "expected_text_px": 24794,
+          "recall": 0.9996,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 53.33
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.4,
+        "bg_luminance": 6.9,
+        "delta": 244.6
+      }
+    }
+  ],
+  "dissolves": [
+    {
+      "into_card": 2,
+      "t": 3.1,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/dissolve2.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 100.5,
+        "std": 53.7,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 3,
+      "t": 5.9,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/dissolve3.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 55.2,
+        "std": 32.5,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 4,
+      "t": 8.7,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/dissolve4.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.3,
+        "std": 20.8,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 5,
+      "t": 11.5,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/dissolve5.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.8,
+        "std": 21.8,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 6,
+      "t": 14.3,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/qa/frames/dissolve6.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.3,
+        "std": 20.2,
+        "blank": false
+      }
+    }
+  ]
+}

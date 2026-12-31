@@ -1,0 +1,24 @@
+{
+  "driver": "carousel_video_produce.py",
+  "format": "carousel-video",
+  "status": "ready",
+  "stage": "complete",
+  "article_slug": "johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter",
+  "name": "johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/master.mp4",
+  "script": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/script.json",
+  "carousel_manifest": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/manifest.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000394
+  },
+  "qa_module": "carousel_frame_qa.py",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa-plan.json",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "module": "carousel_frame_qa.py",
+    "failing_checks": []
+  }
+}

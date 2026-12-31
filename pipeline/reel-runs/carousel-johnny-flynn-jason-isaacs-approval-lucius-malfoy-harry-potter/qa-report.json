@@ -1,0 +1,417 @@
+{
+  "qa": "carousel_frame_qa.py",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/master.mp4",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa-plan.json",
+  "qa_passed": true,
+  "qa_score": 10.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.6,
+      "plan_duration_s": 18.6,
+      "fps": 30.0,
+      "audio_streams": 1
+    },
+    "end_card": {
+      "pass": true,
+      "footer_gold_px": 6045,
+      "wordmark_white_px": 12701,
+      "mark_px": 1475
+    }
+  },
+  "cards": [
+    {
+      "card": 1,
+      "role": "cover",
+      "card_text_px": 52296,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 0.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card1-settle.png",
+          "expected_text_px": 55261,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 82.0,
+            "std": 62.0,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 1.4,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card1-mid.png",
+          "expected_text_px": 55323,
+          "recall": 0.9978,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 81.6,
+            "std": 62.2,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 68.66
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.6,
+        "bg_luminance": 10.5,
+        "delta": 242.1
+      }
+    },
+    {
+      "card": 2,
+      "role": "photo",
+      "card_text_px": 22181,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 3.55,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card2-settle.png",
+          "expected_text_px": 24127,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 57.4,
+            "std": 55.1,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 4.2,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card2-mid.png",
+          "expected_text_px": 24109,
+          "recall": 0.9959,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 57.8,
+            "std": 55.0,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 58.28
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.4,
+        "bg_luminance": 25.3,
+        "delta": 226.1
+      }
+    },
+    {
+      "card": 3,
+      "role": "photo",
+      "card_text_px": 17373,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 6.35,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card3-settle.png",
+          "expected_text_px": 19646,
+          "recall": 0.9999,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 63.6,
+            "std": 54.2,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 7.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card3-mid.png",
+          "expected_text_px": 20508,
+          "recall": 0.9492,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 64.0,
+            "std": 54.1,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 65.15
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.0,
+        "bg_luminance": 7.4,
+        "delta": 244.6
+      }
+    },
+    {
+      "card": 4,
+      "role": "text",
+      "card_text_px": 29090,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 9.15,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card4-settle.png",
+          "expected_text_px": 30954,
+          "recall": 0.9992,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.7,
+            "std": 28.7,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 9.8,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card4-mid.png",
+          "expected_text_px": 30831,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.7,
+            "std": 28.7,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 56.95
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 250.4,
+        "bg_luminance": 6.9,
+        "delta": 243.6
+      }
+    },
+    {
+      "card": 5,
+      "role": "text",
+      "card_text_px": 24245,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 11.95,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card5-settle.png",
+          "expected_text_px": 25776,
+          "recall": 0.9995,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.9,
+            "std": 25.9,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 12.6,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card5-mid.png",
+          "expected_text_px": 25562,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.9,
+            "std": 25.9,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 55.78
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 249.6,
+        "bg_luminance": 6.9,
+        "delta": 242.7
+      }
+    },
+    {
+      "card": 6,
+      "role": "end",
+      "card_text_px": 24185,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 14.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card6-settle.png",
+          "expected_text_px": 25269,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 16.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/card6-mid.png",
+          "expected_text_px": 24794,
+          "recall": 0.9994,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.4,
+            "std": 24.1,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 53.36
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 251.1,
+        "bg_luminance": 6.9,
+        "delta": 244.2
+      }
+    }
+  ],
+  "dissolves": [
+    {
+      "into_card": 2,
+      "t": 3.1,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/dissolve2.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 68.6,
+        "std": 48.0,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 3,
+      "t": 5.9,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/dissolve3.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 61.0,
+        "std": 43.7,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 4,
+      "t": 8.7,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/dissolve4.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 37.6,
+        "std": 31.9,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 5,
+      "t": 11.5,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/dissolve5.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.3,
+        "std": 20.5,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 6,
+      "t": 14.3,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter/qa/frames/dissolve6.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 9.5,
+        "std": 18.0,
+        "blank": false
+      }
+    }
+  ]
+}

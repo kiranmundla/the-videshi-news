@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ae76a17c-d814-4d8d-9c90-53313ed0aded",
+    "headline": "Microsoft-Backed FarEye Files for IPO Built Entirely on Existing Shareholders' S",
+    "slug": "fareye-files-drhp-ofs-only-ipo-microsoft-elevation-sellers",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Replace \u201cfiled on Monday\u201d with the exact filing date and link the SEBI-hosted DRHP, so readers can verify this breaking development and consult the primary document.",
+        "Label the June 2026 quarter\u2019s results as audited or unaudited, and identify it as the quarter ended June 30, 2026; that will help readers distinguish it from FY26 results.",
+        "Tighten the headline to foreground the key news in plain language\u2014for example, \u201cFarEye files for IPO; all shares on offer are being sold by existing shareholders.\u201d"
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "1694b454-b662-4fc6-97c6-0e395f54750b",
+    "headline": "Former Bangladesh Captain Mashrafe Mortaza Arrested in Dhaka, Remanded for Six D",
+    "slug": "mashrafe-mortaza-arrested-dhaka-remand-six-days",
+    "category": "sports",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated summary: the opening paragraph is followed by a second paragraph that restates the arrest and allegations almost verbatim. Use the space to clarify the sequence of events instead.",
+        "Strengthen the sourcing for the court outcome. The six-day remand is attributed only to a MyKhel report; cite the court or a reporter present, and confirm whether the order applies to both Mortaza and his father, since the headline names only Mortaza.",
+        "Clarify the case count and legal status. Specify whether the five cases are separate from the Cantonment Police Station case, and replace \u201cthe Awami League is now banned from operating\u201d with the precise scope and date of the restriction."
+      ],
+      "embed_opportunities": [
+        "If the Dhaka Metropolitan Police has published it, embed the DB briefing video or official post announcing the arrest and allegations; label it clearly as the police account, not independent proof of the allegations."
+      ]
+    }
+  },
+  {
+    "id": "316ca8cd-d4be-4343-9aff-d4e295819761",
+    "headline": "India Flew Four Times in a 309-Launch Year as China Set a Record and SpaceX Flew",
+    "slug": "india-four-launches-2026-spacex-139-china-99-record",
+    "category": "technology",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'SpaceX flew 139 orbital missions in 2026, 45 per cent of the world total of 309.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the SpaceX totals: explain precisely what India Today includes in its 140-mission count that Launch Library 2 excludes from its 139 orbital attempts, rather than saying only that the method is wider. Also clarify whether the three Starship flights are included in the 139.",
+        "Make the cutoff explicit throughout. The article says the count runs through December 28 but also calls it a year-end total; label it a preliminary tally and update it if launches occur before the year ends.",
+        "Remove or turn \u201cEntrance to SpaceX headquarters\u201d into a properly attributed image caption; as inserted, it interrupts the section and does not support the launch-count claims.",
+        "Add a direct source link or citation for the specific Launch Library 2 figures and the India Today comparison, so readers can check the counts and definitions behind the article\u2019s central claims."
+      ],
+      "embed_opportunities": [
+        "Embed a Launch Library 2 or The Space Devs chart of 2026 orbital attempts by country and operator, if one is available; it would make the US\u2013China totals and SpaceX\u2019s share easy to verify."
+      ]
+    }
+  },
+  {
+    "id": "853ebac3-ef31-4cb9-845c-550a195d9eac",
+    "headline": "Qatari LNG Carrier Bu Samra Damaged by Unidentified Objects in Strait of Hormuz",
+    "slug": "qatari-lng-carrier-bu-samra-struck-strait-of-hormuz",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Nakilat said its LNG carrier Bu Samra was damaged in the strait on December 28, \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the opening and the later account of Monday\u2019s events: the lead says the carrier was struck on Dec. 28, while the article also describes separate tanker incidents that day. Make clear which details apply to Bu Samra and which to other vessels, and retain the caveat that the incidents have not been linked.",
+        "Tighten attribution around the India-supply claim. The article says QatarEnergy cut Petronet\u2019s 2027 deliveries by a third because of production-facility damage, but then implies further carrier strikes tighten that supply line. State whether any source connects this ship incident to additional supply cuts; otherwise present the connection as context, not a confirmed consequence.",
+        "Verify and precisely date the statement that a US-Iran war disrupted Hormuz shipping, and add a source for it. This is major context for the article; as written, readers are not told when the disruption began or what shipping conditions are now.",
+        "Remove the repeated opening summary and prioritize the new facts: Nakilat\u2019s damage and pollution assessment, the vessel\u2019s location/status, and whether any maritime authority has confirmed the strike details. The vessel specifications and broader trade figures can follow."
+      ],
+      "embed_opportunities": [
+        "Embed Nakilat\u2019s original statement on Bu Samra, if publicly available, so readers can check its exact wording and the limits of what the company has confirmed."
+      ]
+    }
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "a90011ee-db65-4f61-9fce-44693f36a2cb",
+    "headline": "A Bengaluru Chef Has Turned a 120-Year-Old London Pub Into an Indian Drinking De",
+    "slug": "talli-queen-avi-shashidhara-shepherds-bush-indian-pub",
+    "category": "food",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Add a current menu price range and a reservation link or booking details. The address and hours help readers plan a visit, but they still cannot tell whether a meal fits their budget or how to get a table.",
+        "Trim the repeated opening and biography: the first paragraph previews the pub, chef\u2019s career, menu and address, then the body repeats much of that information. Use the opening to establish the Bengaluru-to-London story, then move into the concept and food.",
+        "Give the opening a date or clear time reference. \u201cSix weeks after it opened\u201d is difficult to interpret without knowing when the article was published, and readers need that context to judge how new the venue is."
+      ],
+      "embed_opportunities": [
+        "Embed a specific post from Talli Queen\u2019s official Instagram announcing the opening or showing the menu and dining room; it would give readers a direct visual sense of how the pub combines Indian drinking-food traditions with a London pub setting."
+      ]
+    }
+  },
+  {
+    "id": "c99b030f-a8d4-465b-ba81-4126ff2227e9",
+    "headline": "Rajya Sabha Passes GI Amendment Bill: Producers Get Direct Rights, Registrations",
+    "slug": "rajya-sabha-passes-gi-amendment-bill-producer-rights-permanent-registration",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Revise the headline to make the conditional status unmistakable\u2014for example, \u201cRajya Sabha Passes GI Amendment Bill; Proposed Changes Would Give Producers Direct Rights.\u201d \u201cRegistrations Become Permanent\u201d reads as if the change is already in force, although the article says the bill still needs Lok Sabha passage and presidential assent.",
+        "Remove the repeated Rajya Sabha passage summary in the opening paragraphs and fix the broken ending, \u201clus GI products.\u201d These editing errors interrupt an otherwise clear progression.",
+        "Attribute the main claims to the bill\u2019s provisions or to a specific source, and link the bill text if available. In particular, explain what qualifies someone as a \u201cgenuine producer recognised as a beneficiary\u201d and how the proposed protection against \u201ckind,\u201d \u201ctype\u201d and \u201cstyle\u201d labels would apply; those details determine the practical scope of the changes.",
+        "The article says the bill was passed \u201con Tuesday, December 29\u201d but gives no year in that sentence. Add 2026 there, and state whether the Lok Sabha has scheduled consideration, if that information is confirmed, so readers can judge how soon the proposed changes might take effect."
+      ],
+      "embed_opportunities": [
+        "Embed the official Sansad recording or proceedings page for the Rajya Sabha debate and voice vote, if available; it would let readers verify the minister\u2019s claims and the opposition\u2019s objections directly."
+      ]
+    }
+  },
+  {
+    "id": "94ae72b0-b3da-4f09-8f62-7e20667ac9ba",
+    "headline": "Ottawa Nurse Neeraj Datta, 42, Killed in Stabbing at Mental Health Centre",
+    "slug": "neeraj-datta-ottawa-nurse-stabbed-royal-ottawa-mental-health-centre",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Police were called to the hospital on Carling Avenue at about 12:45 p.m.\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph duplicates the next account of the police response and Datta\u2019s death. Use one concise lead, then move to the hospital and association responses.",
+        "Clarify the Bill S-233 passage with its current legislative status and the CMA statement\u2019s date or source. As written, the policy appeal appears abruptly and readers cannot tell where the bill stands or whether it is connected to this investigation.",
+        "Cut or substantiate the broad claim that this case has intensified a debate about hospital security. The article gives no evidence of a security issue at the centre or reaction supporting that characterization; a brief, sourced account of the incident is stronger for breaking news.",
+        "Tighten the custody and charges wording: state clearly that police have not identified the person in custody and have not announced charges, rather than saying they have not \u201csaid whether any charges have been laid.\u201d"
+      ],
+      "embed_opportunities": [
+        "If Ottawa police have published an official post about the incident, embed it\u2014especially if it confirms the investigation status or gives the Homicide Unit tip line."
+      ]
+    }
+  },
+  {
+    "id": "9cf9d82a-d9a2-48bc-b138-2aad9df68733",
+    "headline": "Dune: Part Three Review: A Thunderous Finale That Keeps Its Heart at a Distance",
+    "slug": "dune-part-three-review-villeneuve-trilogy-finale",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Strengthen the diaspora angle beyond India-only box-office and language details: add a brief availability note for major NRI markets such as the US, UK, Canada and Australia, including local release dates and whether IMAX or other premium-format screenings are available. That would make \u201cSee it big or wait\u201d useful to readers outside India too.",
+        "Put the India box-office figure in context: give the exact date covered by \u201cby its eleventh day\u201d and clarify whether Rs 41.49 crore is net or gross. The article later links to a day-11 report but leaves readers without a clear, dated figure in the review itself.",
+        "Support the specific claim that reviewers compared the opening battle to Saving Private Ryan: identify the publications or critics making that comparison, or rephrase it as the reviewer\u2019s own comparison. The current wording implies a broad consensus without showing who said it.",
+        "Make the headline more distinctive to this review\u2019s central point. The current \u201cthunderous finale\u201d phrasing is broad; a version that signals the contrast between overwhelming spectacle and emotional distance would better match the article\u2019s strongest takeaway."
+      ],
+      "embed_opportunities": [
+        "Embed the official Warner Bros. Dune: Part Three trailer, ideally the version showing the film\u2019s premium-format visuals. It would directly support the recommendation to see the film on the biggest screen available."
+      ]
+    }
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "driver": "carousel_video_produce.py",
+  "format": "carousel-video",
+  "status": "ready",
+  "stage": "complete",
+  "article_slug": "navdeep-randhava-identified-french-camp-gurdwara-shooting",
+  "name": "navdeep-randhava-identified-french-camp-gurdwara-shooting",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/navdeep-randhava-identified-french-camp-gurdwara-shooting/master.mp4",
+  "script": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-navdeep-randhava-identified-french-camp-gurdwara-shooting/script.json",
+  "carousel_manifest": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/navdeep-randhava-identified-french-camp-gurdwara-shooting/manifest.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000416
+  },
+  "qa_module": "carousel_frame_qa.py",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/navdeep-randhava-identified-french-camp-gurdwara-shooting/qa-plan.json",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "module": "carousel_frame_qa.py",
+    "failing_checks": []
+  }
+}
