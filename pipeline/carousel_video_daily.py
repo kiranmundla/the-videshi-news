@@ -26,16 +26,23 @@ Pipeline per day:
   A gate FAIL is a normal outcome: recorded, nothing published
   for that article, the run moves on. One article's failure never
   blocks the others. Re-running is idempotent — an article with
-  a terminal state entry is never re-processed.
+  a terminal state entry is never re-processed. The one exception:
+  ENVIRONMENT failures (missing Python module/binary, subprocess
+  timeout — the VM package wipes that used to burn picks, e.g.
+  2026-12-31's cv2 ModuleNotFoundError) are recorded as retryable
+  env_error entries and stay eligible for later runs, up to
+  ENV_ERROR_MAX_ATTEMPTS attempts; only then do they go terminal.
 
 Music: rotation over pipeline/assets/carousel-music/ (see
 LICENSES.md there) — never the same track on consecutive videos.
 
 State: pipeline/.state/carousel-videos.json, atomic writes.
 Every attempted article gets an entry: status (published /
-gate_failed / render_gate_failed / render_error / gate_error /
-publish_failed / fb_failed / dry_run_ready / dry_run_held),
-verdict + QA score, YouTube + Facebook URLs, music track.
+gate_failed / render_gate_failed / render_error / env_error /
+gate_error / publish_failed / fb_failed / dry_run_ready /
+dry_run_held), verdict + QA score, YouTube + Facebook URLs,
+music track. env_error entries carry retryable + env_attempts
+and do not block re-processing until the attempt cap.
 
 CLI:
   python3 -u carousel_video_daily.py [--dry-run] [--count 3]
@@ -94,6 +101,57 @@ CATEGORY_FIT = {
     "immigration": 0.30,
 }
 DEFAULT_FIT = 0.50
+
+# Environment-failure handling (2026-12-31): a subprocess failure
+# caused by the environment — a wiped Python package
+# (ModuleNotFoundError / ImportError), a missing binary
+# (FileNotFoundError, e.g. ffmpeg), or a subprocess timeout — is
+# NOT a verdict on the article. Such failures are recorded as
+# retryable env_error entries; the article stays eligible until
+# it has burned this many attempts across runs, then goes
+# terminal so a genuinely broken environment can't loop forever.
+ENV_ERROR_MAX_ATTEMPTS = 3
+ENV_ERROR_MARKERS = ("ModuleNotFoundError", "ImportError",
+                     "FileNotFoundError")
+
+
+def is_env_error(text):
+    """True when subprocess output shows an environment failure
+    (missing module/binary) rather than a content/gate outcome."""
+    if not text:
+        return False
+    return any(m in text for m in ENV_ERROR_MARKERS)
+
+
+def entry_is_terminal(entry):
+    """A state entry blocks re-processing, except a retryable
+    environment failure still under the attempt cap."""
+    if not entry or not entry.get("retryable"):
+        return True
+    if entry.get("terminal"):
+        return True
+    return (entry.get("env_attempts") or 0) >= ENV_ERROR_MAX_ATTEMPTS
+
+
+def env_error_entry(entry, state, detail, stage):
+    """Mark `entry` as a retryable environment failure, carrying
+    the attempt count forward from the slug's previous entry.
+    At the cap the entry goes terminal with the reason recorded."""
+    slug = entry["slug"]
+    prev = (state.get("videos", {}) or {}).get(slug) or {}
+    attempts = (prev.get("env_attempts") or 0) + 1
+    entry["status"] = "env_error"
+    entry["retryable"] = True
+    entry["env_attempts"] = attempts
+    entry["env_stage"] = stage
+    entry["detail"] = (detail or "")[-400:]
+    if attempts >= ENV_ERROR_MAX_ATTEMPTS:
+        entry["terminal"] = True
+        entry["detail"] = (
+            f"environment retries exhausted "
+            f"({attempts}/{ENV_ERROR_MAX_ATTEMPTS} attempts, "
+            f"last stage: {stage}): " + (detail or "")[-300:])
+    return entry
 
 
 # -- env / IO ------------------------------------------------------
@@ -221,13 +279,16 @@ def select(pool, state, hours):
         skip = set(data if isinstance(data, list) else data.get("slugs", []))
     except (OSError, ValueError):
         skip = set()
-    done = set(state.get("videos", {}))
+    videos = state.get("videos", {})
     cands, rejected = [], []
     for article in pool:
         slug = article.get("slug") or "?"
-        if slug in done:
-            rejected.append({"slug": slug,
-                             "reason": "already has a carousel video"})
+        prev = videos.get(slug)
+        if prev is not None and entry_is_terminal(prev):
+            reason = ("environment failure retries exhausted"
+                      if prev.get("retryable")
+                      else "already has a carousel video")
+            rejected.append({"slug": slug, "reason": reason})
             continue
         outdir = BUILD_ROOT / slug
         outdir.mkdir(parents=True, exist_ok=True)
@@ -379,31 +440,43 @@ def process(cand, state, track, dry_run):
              "attempted_at": datetime.now(timezone.utc).isoformat()}
 
     # 1. Render.
-    r = run_step([sys.executable, "-u",
-                  str(PIPELINE_DIR / "carousel_video_render.py"),
-                  "--slug", slug,
-                  "--music", str(MUSIC_DIR / track["file"]),
-                  "--music-start", str(track["start"]),
-                  "--outdir", str(outdir)])
+    try:
+        r = run_step([sys.executable, "-u",
+                      str(PIPELINE_DIR / "carousel_video_render.py"),
+                      "--slug", slug,
+                      "--music", str(MUSIC_DIR / track["file"]),
+                      "--music-start", str(track["start"]),
+                      "--outdir", str(outdir)])
+    except subprocess.TimeoutExpired:
+        return env_error_entry(entry, state,
+                               "render subprocess timed out", "render")
     if r.returncode == 3:
         entry["status"] = "render_gate_failed"
         m = re.search(r"CAROUSEL GATE FAIL: (.*)", r.stdout + r.stderr)
         entry["detail"] = m.group(1)[:400] if m else "carousel gate"
         return entry
     if r.returncode != 0:
+        out = r.stdout + r.stderr
+        if is_env_error(out):
+            return env_error_entry(entry, state, out, "render")
         entry["status"] = "render_error"
-        entry["detail"] = (r.stdout + r.stderr)[-400:]
+        entry["detail"] = out[-400:]
         return entry
     master = outdir / "master.mp4"
     entry["video"] = str(master)
 
     # 2. Gates (fact-check + frame QA, unmodified).
-    r = run_step([sys.executable, "-u",
-                  str(PIPELINE_DIR / "carousel_video_produce.py"),
-                  "--slug", slug, "--video", str(master),
-                  "--outdir", str(run_dir),
-                  "--carousel-manifest", str(outdir / "manifest.json"),
-                  "--qa-plan", str(outdir / "qa-plan.json")])
+    try:
+        r = run_step([sys.executable, "-u",
+                      str(PIPELINE_DIR / "carousel_video_produce.py"),
+                      "--slug", slug, "--video", str(master),
+                      "--outdir", str(run_dir),
+                      "--carousel-manifest",
+                      str(outdir / "manifest.json"),
+                      "--qa-plan", str(outdir / "qa-plan.json")])
+    except subprocess.TimeoutExpired:
+        return env_error_entry(entry, state,
+                               "gate subprocess timed out", "gates")
     verdict_path = run_dir / "verdict.json"
     verdict = json.loads(verdict_path.read_text()) \
         if verdict_path.exists() else {}
@@ -416,6 +489,13 @@ def process(cand, state, track, dry_run):
     entry["factcheck"] = fc.get("verdict")
     entry["factcheck_held_claims"] = fc.get("held_claims")
     if r.returncode != 0 or verdict.get("status") != "ready":
+        # No verdict at all + an environment signature in the
+        # output = the gate machinery never ran (e.g. a wiped
+        # package): retryable, not a gate verdict on the article.
+        # A real verdict (held/failed) always stands as terminal.
+        if not verdict and is_env_error(r.stdout + r.stderr):
+            return env_error_entry(entry, state,
+                                   r.stdout + r.stderr, "gates")
         entry["status"] = "gate_failed"
         return entry
     if dry_run:

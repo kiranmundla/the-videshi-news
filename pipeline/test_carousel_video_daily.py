@@ -102,6 +102,142 @@ def test_music_rotation():
     assert daily.next_track(state)["file"] == t2["file"]
 
 
+CV2_TRACEBACK = (
+    "Traceback (most recent call last):\n"
+    '  File "carousel_video_render.py", line 81, in <module>\n'
+    "    from focal_point import compute_focal_point\n"
+    '  File "focal_point.py", line 11, in <module>\n'
+    "    import cv2\n"
+    "ModuleNotFoundError: No module named 'cv2'\n")
+
+
+def test_env_error_classification():
+    assert daily.is_env_error(CV2_TRACEBACK)
+    assert daily.is_env_error(
+        "FileNotFoundError: [Errno 2] No such file or directory: "
+        "'ffmpeg'")
+    assert daily.is_env_error("ImportError: cannot import name 'x'")
+    assert not daily.is_env_error("CAROUSEL GATE FAIL: no images")
+    assert not daily.is_env_error("ValueError: bad card plan")
+    assert not daily.is_env_error("")
+    assert not daily.is_env_error(None)
+
+
+def test_env_terminal_logic():
+    assert daily.entry_is_terminal({"status": "published"})
+    assert daily.entry_is_terminal({"status": "gate_failed"})
+    assert daily.entry_is_terminal({"status": "render_error"})
+    env1 = {"status": "env_error", "retryable": True, "env_attempts": 1}
+    assert not daily.entry_is_terminal(env1)
+    env_cap = {"status": "env_error", "retryable": True,
+               "env_attempts": daily.ENV_ERROR_MAX_ATTEMPTS}
+    assert daily.entry_is_terminal(env_cap)
+    env_flag = {"status": "env_error", "retryable": True,
+                "env_attempts": 1, "terminal": True}
+    assert daily.entry_is_terminal(env_flag)
+
+
+class _Result:
+    def __init__(self, returncode=0, stdout="", stderr=""):
+        self.returncode = returncode
+        self.stdout = stdout
+        self.stderr = stderr
+
+
+def _cand(slug):
+    return {"slug": slug,
+            "article": {"slug": slug, "headline": f"H {slug}",
+                        "category": "news"},
+            "score": {"photo": 0.7, "cards": 1.0, "fit": 0.7,
+                      "total": 0.79},
+            "n_cards": 6, "upscales": [1.0]}
+
+
+def test_process_env_render_error(monkey):
+    track = {"file": "deep-urban.mp3", "start": 20.0}
+    monkey(daily, "run_step",
+           lambda cmd, timeout=1800: _Result(1, "", CV2_TRACEBACK))
+    state = {"videos": {}}
+    e1 = daily.process(_cand("env-retry"), state, track, True)
+    assert e1["status"] == "env_error", e1["status"]
+    assert e1["retryable"] is True and e1["env_attempts"] == 1
+    assert not daily.entry_is_terminal(e1)
+    # Second run: the attempt count carries forward, still eligible.
+    state["videos"]["env-retry"] = e1
+    e2 = daily.process(_cand("env-retry"), state, track, True)
+    assert e2["env_attempts"] == 2
+    assert not daily.entry_is_terminal(e2)
+    # Third run: cap reached -> terminal, reason recorded.
+    state["videos"]["env-retry"] = e2
+    e3 = daily.process(_cand("env-retry"), state, track, True)
+    assert e3["env_attempts"] == daily.ENV_ERROR_MAX_ATTEMPTS
+    assert daily.entry_is_terminal(e3)
+    assert "retries exhausted" in e3["detail"]
+    # A non-environment render failure stays terminal render_error.
+    monkey(daily, "run_step",
+           lambda cmd, timeout=1800: _Result(
+               1, "", "ValueError: bad card plan"))
+    e4 = daily.process(_cand("plain-error"), {"videos": {}}, track,
+                       True)
+    assert e4["status"] == "render_error"
+    assert daily.entry_is_terminal(e4)
+
+
+def test_process_gate_failure_terminal(monkey):
+    import json as _json
+    import shutil
+    track = {"file": "deep-urban.mp3", "start": 20.0}
+    run_dir = daily.PIPELINE_DIR / "reel-runs" / "carousel-test-gate"
+
+    def fake_step(cmd, timeout=1800):
+        if any("carousel_video_produce" in str(c) for c in cmd):
+            outdir = Path(cmd[cmd.index("--outdir") + 1])
+            outdir.mkdir(parents=True, exist_ok=True)
+            (outdir / "verdict.json").write_text(_json.dumps({
+                "status": "held", "stage": "frame_qa",
+                "qa": {"score": 7.0, "failing_checks": ["edge"]},
+                "factcheck": {"verdict": "pass",
+                              "held_claims": []}}))
+            return _Result(1, "", "")
+        return _Result(0, "", "")
+
+    monkey(daily, "run_step", fake_step)
+    try:
+        e = daily.process(_cand("test-gate"), {"videos": {}}, track,
+                          True)
+    finally:
+        shutil.rmtree(run_dir, ignore_errors=True)
+    assert e["status"] == "gate_failed", e["status"]
+    assert daily.entry_is_terminal(e)
+
+
+def test_select_env_retry(monkey):
+    pool = [_article("env-retry"), _article("env-spent"),
+            _article("gate-done")]
+    state = {"videos": {
+        "env-retry": {"status": "env_error", "retryable": True,
+                      "env_attempts": 1},
+        "env-spent": {"status": "env_error", "retryable": True,
+                      "env_attempts": daily.ENV_ERROR_MAX_ATTEMPTS,
+                      "terminal": True},
+        "gate-done": {"status": "gate_failed"}}}
+
+    def fake_download(urls, outdir):
+        sizes = {}
+        for u in urls:
+            sizes[u] = (2000, 1500)
+        return sizes, {u: "/dev/null" for u in urls}
+
+    monkey(cb, "download_images", fake_download)
+    monkey(daily.flag_quarantine, "flagged_slugs", lambda: set())
+    ranked, rejected = daily.select(pool, state, 30)
+    slugs = [c["slug"] for c in ranked]
+    assert slugs == ["env-retry"], slugs
+    reasons = {r["slug"]: r["reason"] for r in rejected}
+    assert "retries exhausted" in reasons["env-spent"]
+    assert "already has a carousel video" in reasons["gate-done"]
+
+
 def test_fb_caption_shape():
     art = _article("some-story")
     art["headline"] = "A Headline"
@@ -133,12 +269,22 @@ def main():
     print("ok ranking: visual strength wins")
     test_ranking_tiebreak_recency()
     print("ok ranking: recency tiebreak")
+    test_env_error_classification()
+    print("ok env error classification")
+    test_env_terminal_logic()
+    print("ok env terminal logic")
     monkey = _Monkey()
     try:
         test_select_guards(monkey)
+        test_process_env_render_error(monkey)
+        test_process_gate_failure_terminal(monkey)
+        test_select_env_retry(monkey)
     finally:
         monkey.restore()
     print("ok select: one-per-article guard + gates")
+    print("ok process: env render error retryable + capped")
+    print("ok process: gate failure stays terminal")
+    print("ok select: env retry eligibility")
     test_music_rotation()
     print("ok music rotation")
     test_fb_caption_shape()
