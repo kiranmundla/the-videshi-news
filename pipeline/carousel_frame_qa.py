@@ -7,14 +7,17 @@ sibling approach 2026-12-29). reel_frame_qa measures a video through
 the v6 reel renderer's own artifacts (render-manifest, text-free
 background plate, per-beat overlays, its zoom_at model, ~35 s arc).
 A carousel video has none of those: it is finished card images
-(1080x1920) upscaled to a 2160x3840 canvas, moved by a per-card
-cosine-eased crop (zoom / pan), joined with 0.6 s xfade dissolves.
-This module grades THAT artifact with the same kind of rigor and
-the same pass bar: every number is computed from the rendered MP4,
-the QA plan the renderer emitted (qa-plan.json: per-card PNG,
-offset, duration, motion) is the ground truth for where text must
-land, and qa_passed requires all hard checks plus score >= 7.0 —
-the identical threshold to reel_frame_qa.PASS_SCORE.
+(1080x1920) whose PHOTO layer is moved by a per-card cosine-eased
+crop (zoom / pan) on a 4x canvas while the TEXT overlay is
+composited statically on top — locked text (renderer v3, Kiran
+approved the locked-text QA update 2026-12-31). Cards are joined
+with 0.6 s xfade dissolves. This module grades THAT artifact with
+the same kind of rigor and the same pass bar: every number is
+computed from the rendered MP4, the QA plan the renderer emitted
+(qa-plan.json: per-card PNG, offset, duration, motion) is the
+ground truth for where text must land, and qa_passed requires all
+hard checks plus score >= 7.0 — the identical threshold to
+reel_frame_qa.PASS_SCORE.
 
 Checks (frames extracted with ffmpeg at two settled moments per
 card — just after its fade-in and at its midpoint — plus the
@@ -22,15 +25,18 @@ midpoint of every dissolve):
   (a) TECHNICAL — ffprobe: exactly one video stream at the plan's
       output size, duration within 1.0 s of the plan total, fps
       matches the plan, at least one audio stream.
-  (b) TEXT RECALL — the card's text mask (glyph cores — near-pure
-      white or brand gold with strong local contrast — detected on
-      the source card PNG, small photo-texture components dropped)
-      is warped through the plan's own crop math to each sample
-      moment; >= 90% of the expected glyph pixels must be present
-      as glyph cores in the actual frame (5 px dilation tolerance
-      for codec softening). This is the "text fully inside the
-      frame, not clipped, still legible where it was designed to
-      be" check, in pixels.
+  (b) TEXT RECALL / LOCK — the card's text mask (glyph cores —
+      near-pure white or brand gold with strong local contrast —
+      detected on the source card PNG, small photo-texture
+      components dropped) is expected at its STATIC (identity)
+      position: the v3 renderer composites the text overlay after
+      the photo motion, so glyphs must sit exactly where the card
+      PNG puts them. >= 90% of the expected glyph pixels must be
+      present as glyph cores in the actual frame at each sample
+      moment (11 px dilation tolerance for codec softening). Text
+      that moved with the photo, blurred away or vanished fails.
+      This is the "text fully inside the frame, not clipped, still
+      legible where it was designed to be" check, in pixels.
   (c) EDGE OVERFLOW — glyph-signature clusters (glyph core adjacent
       to dark pixels) of >= 80 px inside the forbidden bands
       (x<36, x>1044, y<28, y>1916 — the design's 70 px margins minus
@@ -46,12 +52,18 @@ midpoint of every dissolve):
       cores inside the expected text region vs the background ring
       around it, per card. Delta < 30 fails (hard); delta < 50
       loses marks. Same thresholds as reel_frame_qa.
-  (e) BLANK / MOTION — every sampled frame must be a real picture
-      (mean luminance and variance floors), and within each card
-      the text region must actually move between the two samples
-      (mean |delta luminance| over the dilated text region >= 1.0):
-      motion present, while (b) at both moments proves the text
-      stayed stable and legible through it.
+  (e) BLANK / MOTION / LOCK — every sampled frame must be a real
+      picture (mean luminance and variance floors). Motion is
+      graded per layer, matching the v3 design: on photo-bearing
+      cards (cover / photo) the PHOTO region (frame minus the
+      dilated text region) must actually move between the two
+      samples (mean |delta luminance| >= 1.0, the pre-v3 motion
+      bar), while the TEXT region must NOT move: the phase-
+      correlation shift of the glyph-core mask between the two
+      samples must stay within TEXT_LOCK_TOL_PX. Solid text / end
+      cards are static by design in v3 — they are graded as
+      static-expected (text present per (b), sharp per (d),
+      unmoved per the lock) with no photo-motion requirement.
   (f) END CARD — the closing card must carry the brand: white
       wordmark glyph mass in the centre band, gold footer glyph
       mass in the footer band, and the "V." mark in its corner.
@@ -86,7 +98,12 @@ EDGE_X0, EDGE_X1 = 36, 1044     # forbidden bands (see docstring)
 EDGE_Y0, EDGE_Y1 = 28, 1916
 MARK_ZONE = (300, 220)          # brand-mark corner whitelist (w, h)
 DURATION_TOL = 1.0              # s vs the plan total
-MOTION_MIN = 1.0                # mean |delta lum| inside text region
+MOTION_MIN = 1.0                # mean |delta lum| in the PHOTO region
+TEXT_LOCK_TOL_PX = 1.0          # max glyph-mask shift between samples.
+                                # Production v3 render measured
+                                # <= 0.015 px (Kashmir prod-verify);
+                                # 1.0 px leaves ~65x headroom while
+                                # real moving text shifts 5-9 px.
 
 
 # ── Pixel helpers ─────────────────────────────────────────────────
@@ -202,6 +219,59 @@ def expected_frame(card_rgb, entry, t_local, plan):
     return warp(card_rgb, entry, t_local, plan, is_mask=False)
 
 
+def identity_mask(card_mask, plan):
+    """The card's text mask at its STATIC position — where the v3
+    renderer composites the text overlay, i.e. exactly where the
+    card PNG (already output-sized) puts it. No motion warp."""
+    ow, oh = plan["output"]
+    if card_mask.shape == (oh, ow):
+        return card_mask
+    img = Image.fromarray((card_mask * 255).astype(np.uint8))
+    return np.array(img.resize((ow, oh), Image.NEAREST)) > 127
+
+
+def identity_signature(card_rgb, plan):
+    """Glyph signature of the card PNG at its static position."""
+    ow, oh = plan["output"]
+    if card_rgb.shape[:2] != (oh, ow):
+        card_rgb = np.array(Image.fromarray(card_rgb).resize(
+            (ow, oh), Image.LANCZOS))
+    return glyph_signature(card_rgb)
+
+
+def expected_signature(card_rgb, card_mask, entry, t_local, plan):
+    """Expected glyph signature of a rendered frame under the v3
+    design, for the edge check's photo-content explanation: the
+    PHOTO layer warped through the plan's crop math (its bright
+    detail moves with the crop) UNION the TEXT at its static
+    identity position (the overlay never moves). The warped
+    composite's own text pixels are removed from the warped part
+    (dilated warped text mask) so moved-text positions explain
+    nothing."""
+    warped = expected_frame(card_rgb, entry, t_local, plan)
+    sig = glyph_signature(warped)
+    wtext = expected_mask(card_mask, entry, t_local, plan)
+    photo_sig = sig & ~_dilate(wtext, 15)
+    return photo_sig | identity_signature(card_rgb, plan)
+
+
+def text_lock_shift(frame_a, frame_b, region):
+    """Sub-pixel shift of the glyph-core mask between two frames,
+    phase-correlated inside `region` (the dilated expected text
+    region). Returns (shift_px, response) or (None, 0.0) when
+    either frame has too few glyph pixels in the region to
+    correlate — no measurable text motion then, and recall (b)
+    already guarantees the text is present."""
+    import cv2
+    ga = (glyph_core(frame_a) & region).astype(np.float32)
+    gb = (glyph_core(frame_b) & region).astype(np.float32)
+    if ga.sum() < 50 or gb.sum() < 50:
+        return None, 0.0
+    win = cv2.createHanningWindow(ga.shape[::-1], cv2.CV_32F)
+    (dx, dy), resp = cv2.phaseCorrelate(ga, gb, win)
+    return float(np.hypot(dx, dy)), float(resp)
+
+
 # ── Frame checks ──────────────────────────────────────────────────
 def edge_clusters(frame_rgb, exp_sig):
     """Offending glyph clusters in the forbidden bands: clusters
@@ -291,18 +361,19 @@ def run_qa(video, plan_path, outdir):
         card_rgb = np.array(Image.open(entry["png"]).convert("RGB"))
         cmask = card_text_mask(card_rgb)
         samples = []
+        ident = identity_mask(cmask, plan)
         # Two settled moments: just after fade-in, and mid-card.
         for tag, t_local in (("settle", 0.75),
                              ("mid", entry["duration"] / 2 - 0.3)):
             t = entry["offset"] + t_local
             frame, png = load_frame(t, f"card{idx}-{tag}")
-            exp = expected_mask(cmask, entry, t_local, plan)
+            exp = ident
             core = glyph_core(frame)
             recall = (float((exp & _dilate(core, 11)).sum())
                       / float(exp.sum())) if exp.sum() else 0.0
-            exp_frame = expected_frame(card_rgb, entry, t_local, plan)
             n_off, largest = edge_clusters(
-                frame, glyph_signature(exp_frame))
+                frame, expected_signature(card_rgb, cmask, entry,
+                                          t_local, plan))
             bs = blank_stats(frame)
             samples.append({
                 "at": tag, "t": round(t, 2), "frame": str(png),
@@ -315,18 +386,27 @@ def run_qa(video, plan_path, outdir):
                 edge_all = False
             if recall < RECALL_MIN or bs["blank"]:
                 integrity_all = False
-        # Motion: the text region must move between the two samples
-        # while (per-sample recall above) staying legible.
+        # Motion, graded per layer (v3 design): the PHOTO region
+        # must move on photo-bearing cards; the TEXT must stay
+        # locked on every card. Solid text / end cards are static
+        # by design — no photo-motion requirement for them.
         fa = np.array(Image.open(samples[0]["frame"]).convert("RGB"))
         fb = np.array(Image.open(samples[1]["frame"]).convert("RGB"))
-        exp_b = expected_mask(cmask, entry,
-                              entry["duration"] / 2 - 0.3, plan)
+        exp_b = ident
         region = _dilate(exp_b, 21)
         la = luminance(fa.astype(np.float32))
         lb = luminance(fb.astype(np.float32))
-        motion = float(np.abs(la - lb)[region].mean()) \
+        text_diff = float(np.abs(la - lb)[region].mean()) \
             if region.sum() else 0.0
-        motion_ok = motion >= MOTION_MIN
+        photo_region = ~region
+        photo_motion = float(np.abs(la - lb)[photo_region].mean()) \
+            if photo_region.sum() else 0.0
+        photo_required = entry["role"] in ("cover", "photo")
+        photo_ok = (photo_motion >= MOTION_MIN) if photo_required \
+            else True
+        lock_shift, lock_resp = text_lock_shift(fa, fb, region)
+        lock_ok = lock_shift is None or lock_shift <= TEXT_LOCK_TOL_PX
+        motion_ok = photo_ok and lock_ok
         if not motion_ok:
             integrity_all = False
         # (d) Contrast at the mid sample.
@@ -352,7 +432,17 @@ def run_qa(video, plan_path, outdir):
             "card_text_px": int(cmask.sum()),
             "samples": samples,
             "motion": {"pass": bool(motion_ok),
-                       "mean_abs_diff_text_region": round(motion, 2)},
+                       "mean_abs_diff_text_region": round(text_diff, 2),
+                       "photo": {"required": bool(photo_required),
+                                 "pass": bool(photo_ok),
+                                 "mean_abs_diff_photo_region":
+                                     round(photo_motion, 2)},
+                       "text_lock": {"pass": bool(lock_ok),
+                                     "shift_px": (round(lock_shift, 3)
+                                                  if lock_shift
+                                                  is not None else None),
+                                     "tolerance_px": TEXT_LOCK_TOL_PX,
+                                     "response": round(lock_resp, 3)}},
             "contrast": {"pass": bool(c_ok), "full_marks": bool(c_full),
                          "text_luminance": round(lt, 1),
                          "bg_luminance": round(lb_, 1),
@@ -369,8 +459,8 @@ def run_qa(video, plan_path, outdir):
         for ent, tl in ((prev, t - prev["offset"]),
                         (entry, t - entry["offset"])):
             ergb = np.array(Image.open(ent["png"]).convert("RGB"))
-            sig |= glyph_signature(
-                expected_frame(ergb, ent, tl, plan))
+            emask = card_text_mask(ergb)
+            sig |= expected_signature(ergb, emask, ent, tl, plan)
         n_off, largest = edge_clusters(frame, sig)
         bs = blank_stats(frame)
         if n_off:
@@ -428,8 +518,10 @@ def run_qa(video, plan_path, outdir):
                 failing.append(f"text_recall:card{c['card']}:{s['at']}")
             if s["blank"]["blank"]:
                 failing.append(f"blank_frame:card{c['card']}:{s['at']}")
-        if not c["motion"]["pass"]:
+        if not c["motion"]["photo"]["pass"]:
             failing.append(f"motion:card{c['card']}")
+        if not c["motion"]["text_lock"]["pass"]:
+            failing.append(f"text_lock:card{c['card']}")
         if not c["contrast"]["pass"]:
             failing.append(f"contrast:card{c['card']}")
     for d in dissolves_out:
@@ -481,8 +573,11 @@ def main():
           f"{'PASS' if report['qa_passed'] else 'FAIL'}")
     for c in report["cards"]:
         rec = "/".join(f"{s['recall']:.2f}" for s in c["samples"])
+        mo = c["motion"]
+        lock = mo["text_lock"]["shift_px"]
         print(f"  card{c['card']:2d} ({c['role']:5s}) recall={rec} "
-              f"motion={c['motion']['mean_abs_diff_text_region']} "
+              f"photo_motion={mo['photo']['mean_abs_diff_photo_region']} "
+              f"text_lock={lock if lock is not None else 'n/a'}px "
               f"contrast delta={c['contrast']['delta']}")
     if not report["qa_passed"]:
         print(f"🚫 HELD — failing: {', '.join(report['failing_checks'])}",
