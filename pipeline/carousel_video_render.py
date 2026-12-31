@@ -9,9 +9,21 @@ video: cards re-rendered at 9:16 from the article's ORIGINAL
 verified photos in the carousel_builder design system (Noto
 Serif, gold #D4A843, navy-black #05080E, gradient scrim, "V."
 mark, gold rule, branded end card), per-card Ken Burns motion via
-upscale-then-moving-crop over a 2160x3840 canvas (NO zoompan),
+upscale-then-moving-crop over a 4320x7680 canvas (NO zoompan),
 cosine-eased, 0.6s xfade dissolves, ~3.4s/card, royalty-free music
 loudnorm'd to -14 LUFS.
+
+LOCKED TEXT (v3, Kiran approved 2026-12-31): each card renders as
+TWO layers — a photo layer (the cropped photo only; solid navy
+for text/end cards) and a transparent overlay (scrim + "V." mark
++ kicker + headline/body + gold rule). Motion applies to the
+photo layer ONLY on the 4x canvas; the overlay is composited
+statically over each finished segment, and only then does the
+xfade chain run — so text dissolves at card boundaries but never
+pans, zooms or drifts inside a card. Motion travel is ~half the
+v2 family's (a gentle drift), per Kiran's 2026-12-30 feedback on
+the v2 sample. Port of the approved sample
+~/workspace/carousel-video-sample/v3/build_sample_v3.py.
 
 This is a port of the approved sample build
 (~/workspace/carousel-video-sample/v2/build_sample_v2.py — the
@@ -40,8 +52,10 @@ No AI-generated images; only the article's verified photos.
 
 Outputs (in --outdir, default
 pipeline/.state/carousel-videos/<slug>/):
-  cards/card1..N.png, master.mp4, preview.mp4, manifest.json
-  (carousel_builder schema), qa-plan.json, src/img* (downloads).
+  cards/card1..N.png (composited stills), layers/photo1..N.png +
+  layers/overlay1..N.png (the two render layers), master.mp4,
+  preview.mp4, manifest.json (carousel_builder schema),
+  qa-plan.json, src/img* (downloads).
 
 CLI:
   python3 -u carousel_video_render.py --slug <slug> \
@@ -73,10 +87,16 @@ W, H = 1080, 1920
 GOLD = (212, 168, 67)
 WHITE = (255, 255, 255)
 BLACK = (5, 8, 14)
+GOLD_A = GOLD + (255,)
+WHITE_A = WHITE + (255,)
 SERIF_B = "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf"
 SERIF_R = "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf"
 
-CW, CH = 2160, 3840          # motion canvas (2x output)
+CW, CH = 4320, 7680          # motion canvas (4x output — v3: at 2x
+                             # ffmpeg's integer crop steps landed as
+                             # ~0.43-output-px jumps with stall frames;
+                             # at 4x + Lanczos downscale the cadence
+                             # blends to ~0.25px steps)
 OW, OH = 1080, 1920
 FPS = 30
 FADE = 0.6
@@ -133,14 +153,18 @@ def validate_plan(plan_list):
                          + "\n  ".join(bad))
 
 
-# Motion assignment per role — the exact parameter family the
-# Kashmir sample passed frame QA with (10.0/10). Photo cards cycle
-# pan/zoom for variety; text cards settle out to full frame.
+# Motion assignment per role — v3 GENTLE DRIFT (Kiran 2026-12-30):
+# each card's total crop-window travel is ~half the v2 family's, in
+# OUTPUT px (the parameter values are the approved v3 sample's,
+# PLAN in build_sample_v3.py). On the 4x canvas the same numbers
+# give ~0.3 output px/frame at mid-ease — a broadcast-style slow
+# drift. Photo cards cycle pan/zoom for variety; text cards settle
+# out to full frame.
 _PHOTO_MOTIONS = [
-    dict(kind="pan_rl",  z0=1.045, z1=1.045, fy=0.45),
-    dict(kind="zoomout", z0=1.060, z1=1.005, fy=0.42),
-    dict(kind="pan_lr",  z0=1.045, z1=1.045, fy=0.45),
-    dict(kind="zoomin",  z0=1.030, z1=1.075, fy=0.42),
+    dict(kind="pan_rl",  z0=1.022, z1=1.022, fy=0.45),
+    dict(kind="zoomout", z0=1.040, z1=1.015, fy=0.42),
+    dict(kind="pan_lr",  z0=1.022, z1=1.022, fy=0.45),
+    dict(kind="zoomin",  z0=1.040, z1=1.062, fy=0.42),
 ]
 
 
@@ -152,17 +176,17 @@ def assign_motion(plan_specs):
     for spec in plan_specs:
         t = spec["type"]
         if t == "cover":
-            m = dict(kind="zoomin", z0=1.030, z1=1.080, fy=0.42)
+            m = dict(kind="zoomin", z0=1.045, z1=1.070, fy=0.42)
             dur = CARD_DUR
         elif t == "photo":
             m = dict(_PHOTO_MOTIONS[photo_i % len(_PHOTO_MOTIONS)])
             photo_i += 1
             dur = CARD_DUR
         elif t == "text":
-            m = dict(kind="zoomout", z0=1.030, z1=1.000, fy=0.42)
+            m = dict(kind="zoomout", z0=1.016, z1=1.000, fy=0.42)
             dur = CARD_DUR
         else:  # end
-            m = dict(kind="zoomout", z0=1.020, z1=1.000, fy=0.50)
+            m = dict(kind="zoomout", z0=1.010, z1=1.000, fy=0.50)
             dur = END_DUR
         out.append(dict(dur=dur, **m))
     return out
@@ -223,6 +247,34 @@ def gradient_scrim(img, top_frac=0.28, max_alpha=248):
     return Image.composite(black, img, ov)
 
 
+def gradient_alpha(top_frac=0.28, max_alpha=248):
+    """The scrim as an alpha mask ('L') — v3 overlay layer: black
+    with this alpha IS gradient_scrim()'s darkening, separable
+    from the photo so the photo can move underneath it."""
+    ov = Image.new("L", (1, H))
+    for y in range(H):
+        if y < H * top_frac:
+            a = 0
+        else:
+            a = int(max_alpha * ((y - H * top_frac) / (H * (1 - top_frac))) ** 1.15)
+        ov.putpixel((0, y), a)
+    return ov.resize((W, H))
+
+
+def _blank_overlay(with_scrim):
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    if with_scrim:
+        black = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+        black.putalpha(gradient_alpha())
+        ov = Image.alpha_composite(ov, black)
+    return ov
+
+
+def _measure():
+    """A throwaway draw used only for textlength measurement."""
+    return ImageDraw.Draw(Image.new("RGBA", (W, H)))
+
+
 def brand_mark(draw):
     # y=64 — extra headroom so the moving crop window can never
     # clip the mark (sample v2 placement, QA-verified).
@@ -239,6 +291,26 @@ def draw_kicker(draw, text, y):
 
 def bottom_rule(draw):
     draw.line([(70, H - 88), (W - 70, H - 88)], fill=GOLD, width=3)
+
+
+# Overlay-layer variants (RGBA fills) — same layout math as the
+# baked-card helpers above; the overlay is composited statically
+# over the moving photo layer, so its text never moves mid-card.
+def _brand_mark_a(draw):
+    f = _font(SERIF_B, 92)
+    draw.text((64, 64), "V", font=f, fill=WHITE_A)
+    w = draw.textlength("V", font=f)
+    draw.text((64 + w + 4, 64), ".", font=f, fill=GOLD_A)
+
+
+def _draw_kicker_a(draw, text, y):
+    if text:
+        draw.text((70, y), _spaced(text), font=_font(SERIF_B, 40),
+                  fill=GOLD_A)
+
+
+def _bottom_rule_a(draw):
+    draw.line([(70, H - 88), (W - 70, H - 88)], fill=GOLD_A, width=3)
 
 
 def crop_916(img, focal):
@@ -266,61 +338,92 @@ def upscale_factor(img):
     return round(W / win_w, 3)
 
 
-def render_cover(img, focal, kicker, headline):
-    card = gradient_scrim(crop_916(img, focal))
-    d = ImageDraw.Draw(card)
-    brand_mark(d)
-    f, lines, _ = _fit_lines(d, headline, SERIF_B, [76, 68, 60, 54],
-                             W - 140, 340, 1.25)
+def render_cover_layers(img, focal, kicker, headline):
+    """(photo, overlay) for the cover card: photo is the bare 9:16
+    crop; overlay carries scrim + mark + kicker + headline + rule."""
+    photo = crop_916(img, focal)
+    ov = _blank_overlay(with_scrim=True)
+    d = ImageDraw.Draw(ov, "RGBA")
+    _brand_mark_a(d)
+    f, lines, _ = _fit_lines(_measure(), headline, SERIF_B,
+                             [76, 68, 60, 54], W - 140, 340, 1.25)
     block_h = len(lines) * int(f.size * 1.25)
     head_top = (H - 290) - block_h
-    draw_kicker(d, kicker, head_top - 62)
-    _draw_lines(d, lines, f, f.size, head_top, 1.25)
-    bottom_rule(d)
-    return card
+    _draw_kicker_a(d, kicker, head_top - 62)
+    _draw_lines(d, lines, f, f.size, head_top, 1.25, fill=WHITE_A)
+    _bottom_rule_a(d)
+    return photo, ov
 
 
-def render_photo(img, focal, text):
-    card = gradient_scrim(crop_916(img, focal))
-    d = ImageDraw.Draw(card)
-    brand_mark(d)
+def render_photo_layers(img, focal, text):
+    photo = crop_916(img, focal)
+    ov = _blank_overlay(with_scrim=True)
+    d = ImageDraw.Draw(ov, "RGBA")
+    _brand_mark_a(d)
     if text:
-        f, lines, _ = _fit_lines(d, text, SERIF_R, [47, 44, 40, 36],
-                                 W - 140, 460, 1.42)
+        f, lines, _ = _fit_lines(_measure(), text, SERIF_R,
+                                 [47, 44, 40, 36], W - 140, 460, 1.42)
         block_h = len(lines) * int(f.size * 1.42)
-        _draw_lines(d, lines, f, f.size, H - 130 - block_h, 1.42)
-    bottom_rule(d)
-    return card
+        _draw_lines(d, lines, f, f.size, H - 130 - block_h, 1.42,
+                    fill=WHITE_A)
+    _bottom_rule_a(d)
+    return photo, ov
 
 
-def render_text(text, kicker):
-    card = Image.new("RGB", (W, H), BLACK)
-    d = ImageDraw.Draw(card)
-    brand_mark(d)
-    draw_kicker(d, kicker, 430)
-    f, lines, _ = _fit_lines(d, text, SERIF_R, [54, 50, 46, 42],
-                             W - 140, 760, 1.42)
-    _draw_lines(d, lines, f, f.size, 515, 1.42)
-    bottom_rule(d)
-    return card
+def render_text_layers(text, kicker):
+    photo = Image.new("RGB", (W, H), BLACK)
+    ov = _blank_overlay(with_scrim=False)
+    d = ImageDraw.Draw(ov, "RGBA")
+    _brand_mark_a(d)
+    _draw_kicker_a(d, kicker, 430)
+    f, lines, _ = _fit_lines(_measure(), text, SERIF_R,
+                             [54, 50, 46, 42], W - 140, 760, 1.42)
+    _draw_lines(d, lines, f, f.size, 515, 1.42, fill=WHITE_A)
+    _bottom_rule_a(d)
+    return photo, ov
 
 
-def render_end():
+def render_end_layers():
     # Always the branded end card (the frame QA measures the
     # wordmark / gold footer / "V." mark in the frame). A plan end
     # card's spare takeaway text is not part of the fact-check
     # claim inventory and is not shown — same as the sample.
-    card = Image.new("RGB", (W, H), BLACK)
-    d = ImageDraw.Draw(card)
-    brand_mark(d)
+    photo = Image.new("RGB", (W, H), BLACK)
+    ov = _blank_overlay(with_scrim=False)
+    d = ImageDraw.Draw(ov, "RGBA")
+    _brand_mark_a(d)
     f = _font(SERIF_B, 84)
     t = "THE VIDESHI"
     tw = d.textlength(t, font=f)
-    d.text(((W - tw) / 2, 800), t, font=f, fill=WHITE)
-    bottom_rule(d)
+    d.text(((W - tw) / 2, 800), t, font=f, fill=WHITE_A)
+    _bottom_rule_a(d)
     d.text((70, H - 66), "THE VIDESHI  ·  Full story at thevideshi.com",
-           font=_font(SERIF_B, 36), fill=GOLD)
-    return card
+           font=_font(SERIF_B, 36), fill=GOLD_A)
+    return photo, ov
+
+
+def _composite(photo, overlay):
+    return Image.alpha_composite(photo.convert("RGBA"),
+                                 overlay).convert("RGB")
+
+
+def render_cover(img, focal, kicker, headline):
+    """Composited still (photo + overlay) — the card PNG the
+    manifest / qa-plan reference."""
+    return _composite(*render_cover_layers(img, focal, kicker,
+                                           headline))
+
+
+def render_photo(img, focal, text):
+    return _composite(*render_photo_layers(img, focal, text))
+
+
+def render_text(text, kicker):
+    return _composite(*render_text_layers(text, kicker))
+
+
+def render_end():
+    return _composite(*render_end_layers())
 
 
 # -- motion + assembly (sample technique) -------------------------
@@ -352,12 +455,19 @@ def crop_expr(plan, dur):
     return f"crop=w='{w}':h='{h}':x='{x}':y='{y}'"
 
 
-def make_segment(card, plan, out):
+def make_segment(photo, overlay, plan, out):
+    """Motion on the PHOTO layer only (4x canvas moving crop);
+    the overlay is composited statically over the finished
+    segment — no scale, no crop, no independent fade — so the
+    card's text is pixel-locked for the whole card."""
     dur = plan["dur"]
     fc = (f"[0:v]scale={CW}:{CH}:flags=lanczos,"
           f"{crop_expr(plan, dur)},scale={OW}:{OH}:flags=lanczos,"
-          f"fps={FPS},settb=AVTB,format=yuv420p[v]")
-    run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(card),
+          f"fps={FPS},settb=AVTB[base];"
+          f"[1:v]format=rgba[ov];"
+          f"[base][ov]overlay=0:0,format=yuv420p[v]")
+    run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(photo),
+         "-i", str(overlay),
          "-filter_complex", fc, "-map", "[v]", "-t", str(dur),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "12",
          str(out)])
@@ -466,24 +576,34 @@ def render(slug, music, music_start=12.0, outdir=None):
 
     cards_dir = outdir / "cards"
     cards_dir.mkdir(exist_ok=True)
-    card_paths, manifest_cards, roles = [], [], []
+    layers_dir = outdir / "layers"
+    layers_dir.mkdir(exist_ok=True)
+    card_paths, layer_pairs, manifest_cards, roles = [], [], [], []
     for i, spec in enumerate(plan_specs, 1):
         t = spec["type"]
         roles.append(t)
         if t == "cover":
             img = Image.open(local[spec["image"]["url"]]).convert("RGB")
-            card = render_cover(img, focals[spec["image"]["url"]],
-                                spec["kicker"], spec["headline"])
+            photo, ov = render_cover_layers(
+                img, focals[spec["image"]["url"]],
+                spec["kicker"], spec["headline"])
         elif t == "photo":
             img = Image.open(local[spec["image"]["url"]]).convert("RGB")
-            card = render_photo(img, focals[spec["image"]["url"]],
-                                spec.get("text") or "")
+            photo, ov = render_photo_layers(
+                img, focals[spec["image"]["url"]],
+                spec.get("text") or "")
         elif t == "text":
-            card = render_text(spec["text"], spec.get("kicker") or "")
+            photo, ov = render_text_layers(spec["text"],
+                                           spec.get("kicker") or "")
         else:
-            card = render_end()
+            photo, ov = render_end_layers()
+        pp = layers_dir / f"photo{i}.png"
+        op = layers_dir / f"overlay{i}.png"
+        photo.save(pp)
+        ov.save(op)
+        layer_pairs.append((pp, op))
         p = cards_dir / f"card{i}.png"
-        card.save(p)
+        _composite(photo, ov).save(p)
         card_paths.append(p)
         entry = {"file": p.name, "type": t}
         if t in ("cover", "photo"):
@@ -506,9 +626,9 @@ def render(slug, music, music_start=12.0, outdir=None):
     work = outdir / "work"
     work.mkdir(exist_ok=True)
     segs = []
-    for i, (card, plan) in enumerate(zip(card_paths, motion), 1):
+    for i, ((pp, op), plan) in enumerate(zip(layer_pairs, motion), 1):
         seg = work / f"seg{i}.mp4"
-        make_segment(card, plan, seg)
+        make_segment(pp, op, plan, seg)
         segs.append(seg)
     silent, total = join_segments(segs, motion, work)
     audio = make_audio(total, music, music_start, work)
