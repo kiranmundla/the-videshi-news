@@ -1,6 +1,29 @@
 {
-  "generated_at": "2027-01-01T12:07:07.193241+00:00",
+  "generated_at": "2027-01-01T12:47:58.932650+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "First show verdict",
+      "title": "Mysaa gets a mixed response on opening day",
+      "brief": "Early audience reactions praise Rashmika Mandanna's effort while calling the storytelling clueless. The Telugu film collected just Rs 1.24 crore gross in India on its opening day.",
+      "body_text": [
+        "Early audience reactions praise Rashmika Mandanna's effort while calling the storytelling clueless. The Telugu film collected just Rs 1.24 crore gross in India on its opening day."
+      ],
+      "rows": [],
+      "url": "https://www.koimoi.com/south-indian-cinema/mysaa-x-review-rashmika-mandanna-shines-clueless-storytelling-missed-opportunity-tollywoods-first-film-of-2027-gets-mixed-response/",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/66c27358-245e-4623-a0e6-69c36e5382a7-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/66c27358-245e-4623-a0e6-69c36e5382a7-1.jpg"
+      ],
+      "image_dims": [
+        [
+          640,
+          360
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Three hundred deep",
@@ -261,34 +284,6 @@
         [
           480,
           360
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Stateside screen set",
-      "title": "India-Zimbabwe ODIs will air on Willow TV in the USA",
-      "brief": "The series opens at Eden Gardens in Kolkata on January 3, 2027. Zimbabwe are playing a bilateral ODI series in India for the first time in nearly 25 years.",
-      "body_text": [
-        "The series opens at Eden Gardens in Kolkata on January 3, 2027. Zimbabwe are playing a bilateral ODI series in India for the first time in nearly 25 years."
-      ],
-      "rows": [],
-      "url": "https://khelnow.com/cricket/ind-vs-zim-odis-2027-full-schedule-202612",
-      "days_left": null,
-      "category": "sports",
-      "image_url": "/data/briefs-media/ed3126ae-1fb6-4ed5-bc6f-899e5965c7aa-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/ed3126ae-1fb6-4ed5-bc6f-899e5965c7aa-1.jpg",
-        "/data/briefs-media/ed3126ae-1fb6-4ed5-bc6f-899e5965c7aa-2.jpg"
-      ],
-      "image_dims": [
-        [
-          2000,
-          1300
-        ],
-        [
-          1280,
-          853
         ]
       ]
     }
