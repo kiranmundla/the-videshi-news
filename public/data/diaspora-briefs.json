@@ -1,6 +1,120 @@
 {
-  "generated_at": "2027-01-01T02:30:18.092332+00:00",
+  "generated_at": "2027-01-01T02:48:10.123555+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Bonfire in San Jose",
+      "title": "Bay Area Lohri lands in San Jose on January 17, 2027",
+      "brief": "Bay Area Lohri 2027 runs from 6:30 to 11:30 p.m. at Atria Banquet Hall & Event Center in San Jose. Proceeds after expenses support Deaf artisans, a charitable turn for a night built around a grand…",
+      "body_text": [
+        "Bay Area Lohri 2027 runs from 6:30 to 11:30 p.m. at Atria Banquet Hall & Event Center in San Jose. Proceeds after expenses support Deaf artisans, a charitable turn for a night built around a grand Lohri bonfire."
+      ],
+      "rows": [
+        [
+          "Early bird, ages 18–65",
+          "$87.21"
+        ],
+        [
+          "Regular, ages 18–65",
+          "$93.61"
+        ]
+      ],
+      "url": "https://allevents.in/san-jose/bay-area-lohri-2027/100002006603557256",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/9aa8a672-6e39-4e4b-8c0e-7d195a4b22f7-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/9aa8a672-6e39-4e4b-8c0e-7d195a4b22f7-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          676
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "Green close, red year",
+      "title": "Sensex, Nifty end 2026 down over 3% despite final-day rally",
+      "brief": "The Sensex jumped 702.77 points on Thursday to close the last trading session of 2026 at 82,249.19. That still left both benchmarks with their first annual decline in 11 years, since 2015.",
+      "body_text": [
+        "The Sensex jumped 702.77 points on Thursday to close the last trading session of 2026 at 82,249.19. That still left both benchmarks with their first annual decline in 11 years, since 2015."
+      ],
+      "rows": [
+        [
+          "Nifty close",
+          "25,309.90"
+        ],
+        [
+          "Sensex in 2026",
+          "-3.48%"
+        ],
+        [
+          "Nifty in 2026",
+          "-3.13%"
+        ]
+      ],
+      "url": "https://thesentimes.com/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-pc-annually/",
+      "days_left": null,
+      "category": "markets-finance",
+      "image_url": "/data/briefs-media/0926dcc2-a377-46b3-bce0-c323cf7eb1f3-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/0926dcc2-a377-46b3-bce0-c323cf7eb1f3-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1600,
+          900
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "CRISPR to criminology",
+      "title": "Nine Indian American scholars win 2027 Marshall Scholarships",
+      "brief": "The Marshall Aid Commemoration Commission announced the 2027 cohort on December 18, with work spanning biotechnology, public policy and journalism. Harvard senior Shriya Bhat plans a Cambridge PhD…",
+      "body_text": [
+        "The Marshall Aid Commemoration Commission announced the 2027 cohort on December 18, with work spanning biotechnology, public policy and journalism. Harvard senior Shriya Bhat plans a Cambridge PhD after developing BADLOCK, a rapid CRISPR-based diagnostic for bloodstream infections."
+      ],
+      "rows": [],
+      "url": "https://americanbazaaronline.com/2026/12/23/nine-indian-american-scholars-win-2027-marshall-scholarships-495207/",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/7d01c715-2ac5-4bee-9809-bd3803c9f1bc-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/7d01c715-2ac5-4bee-9809-bd3803c9f1bc-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1365,
+          910
+        ]
+      ]
+    },
+    {
+      "kind": "feed",
+      "kicker": "Politics is personal",
+      "title": "Vishwak Sen unveils Legacy teaser, February release set",
+      "brief": "The official teaser for Legacy arrived December 31, with Vishwak Sen guarding a 25-year political inheritance. Its closing shot leaves him drenched in blood, a far harder avatar than his recent…",
+      "body_text": [
+        "The official teaser for Legacy arrived December 31, with Vishwak Sen guarding a 25-year political inheritance. Its closing shot leaves him drenched in blood, a far harder avatar than his recent entertainers."
+      ],
+      "rows": [],
+      "url": "http://telugurise.com/en/legacy-teaser-vishwak-sen-release-2027",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/3dc2380b-962a-463d-ad0e-3061690cfd1f-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/3dc2380b-962a-463d-ad0e-3061690cfd1f-1.jpg"
+      ],
+      "image_dims": [
+        [
+          480,
+          360
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Stateside screen set",
@@ -156,135 +270,6 @@
         [
           816,
           480
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Sankranti party starter",
-      "title": "Voy Voy from January 12 Vidudala released December 31",
-      "brief": "The lyrical video for Voy Voy arrived Thursday as the third single from Venkatesh and Nandamuri Kalyan Ram's film. January 12 Vidudala reaches theatres worldwide on January 12, 2027 for Sankranthi.",
-      "body_text": [
-        "The lyrical video for Voy Voy arrived Thursday as the third single from Venkatesh and Nandamuri Kalyan Ram's film. January 12 Vidudala reaches theatres worldwide on January 12, 2027 for Sankranthi."
-      ],
-      "rows": [
-        [
-          "Music",
-          "G.V. Prakash Kumar"
-        ],
-        [
-          "Vocals",
-          "Neeti Mohan, LV Revanth"
-        ]
-      ],
-      "url": "https://telugurise.com/en/january-12-vidudala-voy-song-release",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/4afbfd9e-7dd5-4124-b93c-97b437a9a819-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/4afbfd9e-7dd5-4124-b93c-97b437a9a819-1.jpg",
-        "/data/briefs-media/4afbfd9e-7dd5-4124-b93c-97b437a9a819-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          675
-        ],
-        [
-          1200,
-          630
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Uppal opens its gates",
-      "title": "India-Zimbabwe Hyderabad ODI tickets go on sale in three phases",
-      "brief": "The second sale window opens January 1 at 5pm IST, with a third on January 3 at 5pm IST. District by Zomato is the official channel for the January 6, 2027 match at Uppal.",
-      "body_text": [
-        "The second sale window opens January 1 at 5pm IST, with a third on January 3 at 5pm IST. District by Zomato is the official channel for the January 6, 2027 match at Uppal."
-      ],
-      "rows": [
-        [
-          "Tickets",
-          "About 28,000"
-        ],
-        [
-          "Prices",
-          "₹900 to ₹25,000"
-        ],
-        [
-          "Match",
-          "Jan. 6, 2027, 2 p.m. IST"
-        ]
-      ],
-      "url": "https://www.focusmore.in/en/article/telangana-india-zimbabwe-uppal-odi-paid-ticket-sale-phases-december-29-2026",
-      "days_left": null,
-      "category": "sports",
-      "image_url": "/data/briefs-media/52652586-fab7-46de-9be1-41501e714222-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/52652586-fab7-46de-9be1-41501e714222-1.jpg"
-      ],
-      "image_dims": [
-        [
-          3072,
-          4096
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "New Year, delayed",
-      "title": "Asareeri postponed amid censor board dispute",
-      "brief": "North American distributor Prime Media cancelled the January 1 screenings and said booked tickets would be refunded. Vels Film International cited unforeseen circumstances, with a new date later in…",
-      "body_text": [
-        "North American distributor Prime Media cancelled the January 1 screenings and said booked tickets would be refunded. Vels Film International cited unforeseen circumstances, with a new date later in January 2027 still to be announced."
-      ],
-      "rows": [],
-      "url": "https://madhyamamonline.com/entertainment/fahadh-faasils-asareeri-gets-postponed-due-to-censor-board-hurdles-1587113",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/d99ba353-afc8-46cb-8e03-f629ecd88315-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/d99ba353-afc8-46cb-8e03-f629ecd88315-1.jpg",
-        "/data/briefs-media/d99ba353-afc8-46cb-8e03-f629ecd88315-2.jpg"
-      ],
-      "image_dims": [
-        [
-          823,
-          494
-        ],
-        [
-          1200,
-          676
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Year-end rebound",
-      "title": "Rupee ends 2026 down 4% against dollar",
-      "brief": "The rupee closed stronger at ₹93.46 per dollar on Thursday. Incentives for non-resident Indian deposits were among the steps that drew more than $140 billion in capital during the year.",
-      "body_text": [
-        "The rupee closed stronger at ₹93.46 per dollar on Thursday. Incentives for non-resident Indian deposits were among the steps that drew more than $140 billion in capital during the year."
-      ],
-      "rows": [
-        [
-          "All-time low in May",
-          "₹96.96 per dollar"
-        ]
-      ],
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-2026-down-4-against-dollar-after-volatile-year-recovers-from-record-low/article71876300.ece",
-      "days_left": null,
-      "category": "markets-finance",
-      "image_url": "/data/briefs-media/9ff2fb4f-c626-4b9b-856c-a52a8f92cffc-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/9ff2fb4f-c626-4b9b-856c-a52a8f92cffc-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          675
         ]
       ]
     }
