@@ -1,6 +1,38 @@
 {
-  "generated_at": "2027-01-01T17:00:50.130469+00:00",
+  "generated_at": "2027-01-01T18:48:04.556650+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "A year, mapped",
+      "title": "India's full 2027 cricket schedule is out",
+      "brief": "The five-Test Border-Gavaskar Trophy against Australia runs from January 21 to March 3. India then chase an end to their 16-year wait for an ODI World Cup title in October and November.",
+      "body_text": [
+        "The five-Test Border-Gavaskar Trophy against Australia runs from January 21 to March 3. India then chase an end to their 16-year wait for an ODI World Cup title in October and November."
+      ],
+      "rows": [
+        [
+          "World Cup opener",
+          "Oct. 7 vs Australia, Cape Town"
+        ],
+        [
+          "India vs Pakistan",
+          "Oct. 10, Johannesburg"
+        ]
+      ],
+      "url": "https://khelnow.com/cricket/full-schedule-indian-mens-cricket-team-202701",
+      "days_left": null,
+      "category": "sports",
+      "image_url": "/data/briefs-media/be243b5c-a447-4f96-b495-a1084dbdb2ba-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/be243b5c-a447-4f96-b495-a1084dbdb2ba-1.jpg"
+      ],
+      "image_dims": [
+        [
+          2000,
+          1300
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Eight days in",
@@ -286,42 +318,6 @@
         [
           1200,
           676
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Green close, red year",
-      "title": "Sensex, Nifty end 2026 down over 3% despite final-day rally",
-      "brief": "The Sensex jumped 702.77 points on Thursday to close the last trading session of 2026 at 82,249.19. That still left both benchmarks with their first annual decline in 11 years, since 2015.",
-      "body_text": [
-        "The Sensex jumped 702.77 points on Thursday to close the last trading session of 2026 at 82,249.19. That still left both benchmarks with their first annual decline in 11 years, since 2015."
-      ],
-      "rows": [
-        [
-          "Nifty close",
-          "25,309.90"
-        ],
-        [
-          "Sensex in 2026",
-          "-3.48%"
-        ],
-        [
-          "Nifty in 2026",
-          "-3.13%"
-        ]
-      ],
-      "url": "https://thesentimes.com/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-pc-annually/",
-      "days_left": null,
-      "category": "markets-finance",
-      "image_url": "/data/briefs-media/0926dcc2-a377-46b3-bce0-c323cf7eb1f3-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/0926dcc2-a377-46b3-bce0-c323cf7eb1f3-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1600,
-          900
         ]
       ]
     }
