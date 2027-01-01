@@ -1,6 +1,57 @@
 {
-  "generated_at": "2027-01-01T16:16:39.299331+00:00",
+  "generated_at": "2027-01-01T16:47:47.865380+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Eight days in",
+      "title": "King nears Rs 450 crore worldwide after eight days",
+      "brief": "The overseas audience is doing the heavy lifting, supplying 38.8% of King's worldwide gross. The New Year weekend could prove decisive for its next box office jump.",
+      "body_text": [
+        "The overseas audience is doing the heavy lifting, supplying 38.8% of King's worldwide gross. The New Year weekend could prove decisive for its next box office jump."
+      ],
+      "rows": [
+        [
+          "Worldwide gross",
+          "Rs 432.51 crore"
+        ],
+        [
+          "Overseas gross",
+          "Rs 168 crore"
+        ],
+        [
+          "India net",
+          "Rs 220.56 crore"
+        ]
+      ],
+      "url": "https://www.thedailyjagran.com/entertainment/news/king-box-office-collection-day-8-shah-rukh-khans-movie-nears-rs-450-crore-worldwide-can-new-year-holiday-push-it-further-10342096",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/7e6f8f2d-8193-46bf-b782-c03a5b632a13-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/7e6f8f2d-8193-46bf-b782-c03a5b632a13-1.jpg",
+        "/data/briefs-media/7e6f8f2d-8193-46bf-b782-c03a5b632a13-2.jpg",
+        "/data/briefs-media/7e6f8f2d-8193-46bf-b782-c03a5b632a13-3.jpg",
+        "/data/briefs-media/7e6f8f2d-8193-46bf-b782-c03a5b632a13-4.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ],
+        [
+          960,
+          1200
+        ],
+        [
+          1200,
+          674
+        ],
+        [
+          600,
+          338
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "One visit, finally",
@@ -271,29 +322,6 @@
         [
           1600,
           900
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "CRISPR to criminology",
-      "title": "Nine Indian American scholars win 2027 Marshall Scholarships",
-      "brief": "The Marshall Aid Commemoration Commission announced the 2027 cohort on December 18, with work spanning biotechnology, public policy and journalism. Harvard senior Shriya Bhat plans a Cambridge PhD…",
-      "body_text": [
-        "The Marshall Aid Commemoration Commission announced the 2027 cohort on December 18, with work spanning biotechnology, public policy and journalism. Harvard senior Shriya Bhat plans a Cambridge PhD after developing BADLOCK, a rapid CRISPR-based diagnostic for bloodstream infections."
-      ],
-      "rows": [],
-      "url": "https://americanbazaaronline.com/2026/12/23/nine-indian-american-scholars-win-2027-marshall-scholarships-495207/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/7d01c715-2ac5-4bee-9809-bd3803c9f1bc-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/7d01c715-2ac5-4bee-9809-bd3803c9f1bc-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1365,
-          910
         ]
       ]
     }
