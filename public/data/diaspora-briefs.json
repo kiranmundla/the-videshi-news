@@ -1,6 +1,29 @@
 {
-  "generated_at": "2027-01-01T21:34:27.792210+00:00",
+  "generated_at": "2027-01-01T22:48:24.331661+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Twenty-one floors up",
+      "title": "Bollywood Penthouse afterparty lands in New York tonight",
+      "brief": "Bollywood Penthouse: The 2027 Afterparty runs tonight at The Crown Rooftop, 50 Bowery, from 10 p.m. to 3 a.m. No tickets will be sold at the door, so the RSVP has to happen before you head out.",
+      "body_text": [
+        "Bollywood Penthouse: The 2027 Afterparty runs tonight at The Crown Rooftop, 50 Bowery, from 10 p.m. to 3 a.m. No tickets will be sold at the door, so the RSVP has to happen before you head out."
+      ],
+      "rows": [],
+      "url": "https://partiful.com/e/w6WDIYyMBXp4NytgyhET?utm_source=foundthemove&utm_medium=event_card&utm_campaign=bollywood-penthouse-the-afterparty-new-york-2027-01-01",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/cac0cbd1-56d0-46d0-a32d-bdec1096d28e-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/cac0cbd1-56d0-46d0-a32d-bdec1096d28e-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1000,
+          1333
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Stool, meet forearm",
@@ -277,43 +300,6 @@
         [
           1122,
           1402
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Year-end scorecard",
-      "title": "Peddi is Tollywood's top grosser of 2026 at Rs 333 crore",
-      "brief": "Ram Charan and Janhvi Kapoor's film tops Pinkvilla's December 31 tally of Telugu films worldwide. Samantha's Maa Inti Bangaram is the only female-led title in the top 10.",
-      "body_text": [
-        "Ram Charan and Janhvi Kapoor's film tops Pinkvilla's December 31 tally of Telugu films worldwide. Samantha's Maa Inti Bangaram is the only female-led title in the top 10."
-      ],
-      "rows": [
-        [
-          "No. 2 worldwide",
-          "Mana Shankara Vara Prasad Garu, Rs 288 crore"
-        ],
-        [
-          "No. 3 worldwide",
-          "Irumudi, Rs 237 crore"
-        ]
-      ],
-      "url": "https://www.pinkvilla.com/entertainment/box-office/top-10-highest-grossing-telugu-films-of-2026-at-worldwide-box-office-ram-charans-peddi-rules-at-no-1-chiranjeevis-mana-shankara-vara-prasad-garu-follow-1407222",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/5bda9a63-1664-4121-9207-6af67abd59db-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/5bda9a63-1664-4121-9207-6af67abd59db-1.jpg",
-        "/data/briefs-media/5bda9a63-1664-4121-9207-6af67abd59db-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1280,
-          720
-        ],
-        [
-          1000,
-          1000
         ]
       ]
     }
