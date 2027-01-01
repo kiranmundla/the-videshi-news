@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31",
-  "current_month": 12,
-  "current_year": 2026,
+  "generated_at": "2027-01-01",
+  "current_month": 1,
+  "current_year": 2027,
   "destination_count": 50,
   "legend": {
     "season_fit_by_month": "2 = in best season, 1 = shoulder (adjacent month), 0 = off season",
@@ -13,44 +13,42 @@
   "trending_now": [
     "egypt",
     "maldives",
-    "tamil-nadu",
     "mexico",
-    "vietnam",
-    "hawaii",
-    "thailand",
-    "new-zealand",
     "switzerland",
-    "sri-lanka",
     "dominican-republic",
     "bahamas",
-    "kerala",
-    "goa",
     "jamaica",
-    "dubai",
-    "abu-dhabi",
+    "kenya",
+    "thailand",
     "cancun",
+    "new-zealand",
+    "sri-lanka",
     "karnataka",
     "puerto-vallarta",
-    "rajasthan",
+    "kerala",
+    "goa",
+    "tamil-nadu",
     "cabo",
-    "japan",
     "aruba",
+    "dubai",
     "oman",
+    "abu-dhabi",
     "northeast-india",
-    "australia",
     "banff",
     "riviera-maya",
-    "morocco",
-    "kenya",
-    "himachal-pradesh",
-    "uttarakhand",
-    "spain",
+    "rajasthan",
     "singapore",
+    "vietnam",
+    "hawaii",
+    "iceland",
+    "spain",
+    "japan",
+    "australia",
     "france",
     "south-africa",
     "london",
     "italy",
-    "iceland",
+    "morocco",
     "greece",
     "fiji",
     "portugal",
@@ -58,70 +56,72 @@
     "kashmir",
     "national-parks",
     "bali",
-    "scandinavia"
+    "himachal-pradesh",
+    "scandinavia",
+    "uttarakhand"
   ],
   "best_by_month": {
     "1": [
       "egypt",
       "maldives",
-      "tamil-nadu",
       "mexico",
-      "thailand",
       "bahamas",
       "dominican-republic",
-      "new-zealand",
-      "sri-lanka",
       "switzerland",
+      "jamaica",
+      "kenya",
+      "cancun",
+      "thailand",
+      "karnataka",
+      "new-zealand",
+      "puerto-vallarta",
+      "sri-lanka",
       "goa",
       "kerala",
-      "jamaica",
-      "abu-dhabi",
-      "cancun",
-      "dubai",
-      "karnataka",
-      "puerto-vallarta",
       "cabo",
-      "rajasthan",
+      "tamil-nadu",
+      "abu-dhabi",
       "aruba",
+      "dubai",
       "oman",
       "northeast-india",
       "banff",
       "riviera-maya",
-      "kenya",
+      "rajasthan",
+      "singapore",
       "hawaii",
       "vietnam",
-      "singapore",
       "iceland"
     ],
     "2": [
       "egypt",
       "maldives",
-      "tamil-nadu",
       "mexico",
-      "thailand",
-      "vietnam",
       "bahamas",
       "dominican-republic",
-      "new-zealand",
-      "sri-lanka",
       "switzerland",
+      "jamaica",
+      "kenya",
+      "cancun",
+      "thailand",
+      "karnataka",
+      "new-zealand",
+      "puerto-vallarta",
+      "sri-lanka",
       "goa",
       "kerala",
-      "jamaica",
-      "abu-dhabi",
-      "cancun",
-      "dubai",
-      "karnataka",
-      "puerto-vallarta",
       "cabo",
-      "rajasthan",
+      "tamil-nadu",
+      "abu-dhabi",
       "aruba",
+      "dubai",
       "oman",
       "northeast-india",
       "banff",
       "riviera-maya",
-      "kenya",
+      "rajasthan",
       "singapore",
+      "vietnam",
       "iceland",
       "japan",
       "australia",
@@ -133,38 +133,38 @@
       "egypt",
       "maldives",
       "mexico",
-      "thailand",
-      "vietnam",
       "bahamas",
       "dominican-republic",
+      "jamaica",
+      "cancun",
+      "thailand",
       "new-zealand",
+      "puerto-vallarta",
       "sri-lanka",
       "kerala",
-      "jamaica",
-      "abu-dhabi",
-      "cancun",
-      "dubai",
-      "puerto-vallarta",
       "cabo",
-      "rajasthan",
+      "abu-dhabi",
       "aruba",
-      "japan",
+      "dubai",
       "oman",
       "northeast-india",
-      "australia",
       "riviera-maya",
+      "rajasthan",
+      "singapore",
+      "vietnam",
+      "iceland",
+      "japan",
+      "australia",
       "morocco",
       "himachal-pradesh",
       "uttarakhand",
-      "singapore",
-      "iceland",
-      "tamil-nadu",
-      "hawaii",
       "switzerland",
-      "goa",
-      "karnataka",
-      "banff",
       "kenya",
+      "karnataka",
+      "goa",
+      "tamil-nadu",
+      "banff",
+      "hawaii",
       "spain",
       "france",
       "italy",
@@ -175,9 +175,7 @@
     "4": [
       "egypt",
       "maldives",
-      "hawaii",
       "mexico",
-      "vietnam",
       "bahamas",
       "dominican-republic",
       "jamaica",
@@ -185,30 +183,32 @@
       "puerto-vallarta",
       "cabo",
       "aruba",
-      "japan",
       "northeast-india",
-      "australia",
       "riviera-maya",
-      "morocco",
-      "himachal-pradesh",
-      "uttarakhand",
-      "spain",
       "singapore",
+      "hawaii",
+      "vietnam",
+      "spain",
+      "japan",
+      "australia",
       "france",
       "italy",
       "london",
+      "morocco",
       "kashmir",
       "bali",
+      "himachal-pradesh",
+      "uttarakhand",
       "thailand",
       "new-zealand",
       "sri-lanka",
       "kerala",
       "abu-dhabi",
       "dubai",
-      "rajasthan",
       "oman",
-      "south-africa",
+      "rajasthan",
       "iceland",
+      "south-africa",
       "greece",
       "fiji",
       "portugal",
@@ -216,29 +216,28 @@
       "scandinavia"
     ],
     "5": [
-      "hawaii",
       "mexico",
       "cabo",
+      "hawaii",
+      "spain",
       "japan",
       "australia",
-      "morocco",
-      "himachal-pradesh",
-      "uttarakhand",
-      "spain",
       "france",
       "italy",
       "london",
       "south-africa",
+      "morocco",
       "greece",
       "fiji",
       "kashmir",
       "portugal",
       "bali",
+      "himachal-pradesh",
       "national-parks",
       "scandinavia",
+      "uttarakhand",
       "egypt",
       "maldives",
-      "vietnam",
       "bahamas",
       "dominican-republic",
       "switzerland",
@@ -250,45 +249,46 @@
       "banff",
       "riviera-maya",
       "singapore",
+      "vietnam",
       "iceland",
       "alaska"
     ],
     "6": [
-      "hawaii",
       "switzerland",
       "banff",
-      "himachal-pradesh",
-      "uttarakhand",
-      "spain",
       "singapore",
+      "hawaii",
+      "iceland",
+      "spain",
       "france",
       "italy",
       "london",
       "south-africa",
-      "iceland",
       "greece",
       "fiji",
       "alaska",
       "kashmir",
       "portugal",
       "bali",
+      "himachal-pradesh",
       "national-parks",
       "scandinavia",
+      "uttarakhand",
       "mexico",
+      "kenya",
       "cabo",
       "japan",
       "australia",
-      "morocco",
-      "kenya"
+      "morocco"
     ],
     "7": [
       "switzerland",
-      "banff",
       "kenya",
+      "banff",
       "singapore",
+      "iceland",
       "london",
       "south-africa",
-      "iceland",
       "greece",
       "fiji",
       "alaska",
@@ -296,151 +296,151 @@
       "bali",
       "scandinavia",
       "hawaii",
-      "himachal-pradesh",
-      "uttarakhand",
       "spain",
       "france",
       "italy",
       "portugal",
-      "national-parks"
+      "himachal-pradesh",
+      "national-parks",
+      "uttarakhand"
     ],
     "8": [
       "switzerland",
-      "banff",
       "kenya",
-      "south-africa",
+      "banff",
       "iceland",
+      "south-africa",
       "fiji",
       "alaska",
       "kashmir",
       "bali",
       "scandinavia",
-      "hawaii",
-      "australia",
-      "himachal-pradesh",
-      "uttarakhand",
-      "spain",
       "singapore",
+      "hawaii",
+      "spain",
+      "australia",
       "france",
       "italy",
       "london",
       "greece",
       "portugal",
-      "national-parks"
+      "himachal-pradesh",
+      "national-parks",
+      "uttarakhand"
     ],
     "9": [
-      "hawaii",
       "switzerland",
-      "australia",
-      "banff",
       "kenya",
-      "himachal-pradesh",
-      "uttarakhand",
-      "spain",
+      "banff",
       "singapore",
+      "hawaii",
+      "iceland",
+      "spain",
+      "australia",
       "france",
       "italy",
       "london",
       "south-africa",
-      "iceland",
       "greece",
       "fiji",
       "kashmir",
       "portugal",
       "bali",
+      "himachal-pradesh",
       "national-parks",
+      "uttarakhand",
       "egypt",
-      "kerala",
       "karnataka",
+      "kerala",
       "cabo",
-      "rajasthan",
-      "japan",
       "oman",
       "northeast-india",
+      "rajasthan",
+      "japan",
       "morocco",
       "alaska",
       "scandinavia"
     ],
     "10": [
       "egypt",
-      "hawaii",
-      "kerala",
+      "kenya",
       "karnataka",
+      "kerala",
       "cabo",
-      "rajasthan",
-      "japan",
       "oman",
       "northeast-india",
-      "australia",
-      "morocco",
-      "kenya",
-      "himachal-pradesh",
-      "uttarakhand",
+      "rajasthan",
+      "hawaii",
+      "iceland",
       "spain",
+      "japan",
+      "australia",
       "france",
       "italy",
-      "iceland",
+      "morocco",
       "greece",
       "fiji",
       "kashmir",
       "portugal",
       "bali",
+      "himachal-pradesh",
       "national-parks",
+      "uttarakhand",
       "maldives",
-      "tamil-nadu",
       "mexico",
-      "thailand",
-      "vietnam",
       "switzerland",
-      "goa",
       "jamaica",
+      "thailand",
+      "puerto-vallarta",
+      "goa",
+      "tamil-nadu",
       "abu-dhabi",
       "dubai",
-      "puerto-vallarta",
       "banff",
       "riviera-maya",
       "singapore",
+      "vietnam",
       "london",
       "south-africa"
     ],
     "11": [
       "egypt",
       "maldives",
-      "tamil-nadu",
-      "hawaii",
       "mexico",
-      "thailand",
-      "vietnam",
-      "goa",
-      "kerala",
       "jamaica",
-      "abu-dhabi",
-      "dubai",
+      "thailand",
       "karnataka",
       "puerto-vallarta",
+      "goa",
+      "kerala",
       "cabo",
-      "rajasthan",
-      "japan",
+      "tamil-nadu",
+      "abu-dhabi",
+      "dubai",
       "oman",
       "northeast-india",
-      "australia",
       "riviera-maya",
+      "rajasthan",
+      "hawaii",
+      "vietnam",
+      "japan",
+      "australia",
       "morocco",
       "himachal-pradesh",
       "uttarakhand",
       "bahamas",
       "dominican-republic",
+      "switzerland",
+      "kenya",
+      "cancun",
       "new-zealand",
       "sri-lanka",
-      "switzerland",
-      "cancun",
       "aruba",
       "banff",
-      "kenya",
+      "iceland",
       "spain",
       "france",
       "italy",
-      "iceland",
       "greece",
       "fiji",
       "kashmir",
@@ -451,35 +451,35 @@
     "12": [
       "egypt",
       "maldives",
-      "tamil-nadu",
-      "hawaii",
       "mexico",
-      "thailand",
-      "vietnam",
       "bahamas",
       "dominican-republic",
-      "new-zealand",
-      "sri-lanka",
       "switzerland",
+      "jamaica",
+      "cancun",
+      "thailand",
+      "karnataka",
+      "new-zealand",
+      "puerto-vallarta",
+      "sri-lanka",
       "goa",
       "kerala",
-      "jamaica",
-      "abu-dhabi",
-      "cancun",
-      "dubai",
-      "karnataka",
-      "puerto-vallarta",
       "cabo",
-      "rajasthan",
+      "tamil-nadu",
+      "abu-dhabi",
       "aruba",
+      "dubai",
       "oman",
       "northeast-india",
       "banff",
       "riviera-maya",
+      "rajasthan",
+      "hawaii",
+      "vietnam",
+      "kenya",
       "japan",
       "australia",
       "morocco",
-      "kenya",
       "himachal-pradesh",
       "uttarakhand"
     ]
@@ -553,8 +553,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 59,
         "max_score": 80,
         "components": [
@@ -650,8 +650,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 24,
         "max_score": 80,
         "components": [
@@ -750,9 +750,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 55,
+        "month": 1,
+        "year": 2027,
+        "score": 59,
         "max_score": 80,
         "components": [
           {
@@ -775,9 +775,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -851,16 +851,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 53,
+        "month": 1,
+        "year": 2027,
+        "score": 29,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 24,
+            "points": 8,
             "max": 40,
-            "reason": "Shoulder season \u2014 season is starting/ending"
+            "reason": "Off season this month"
           },
           {
             "id": "search_interest",
@@ -876,9 +876,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 10,
+            "points": 2,
             "max": 10,
-            "reason": "Shoulder season: good conditions, lower demand and prices"
+            "reason": "Off season \u2014 cheapest, but conditions are a compromise"
           }
         ]
       }
@@ -951,9 +951,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 62,
+        "month": 1,
+        "year": 2027,
+        "score": 66,
         "max_score": 80,
         "components": [
           {
@@ -976,9 +976,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -1054,8 +1054,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 23,
         "max_score": 80,
         "components": [
@@ -1156,9 +1156,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 53,
+        "month": 1,
+        "year": 2027,
+        "score": 57,
         "max_score": 80,
         "components": [
           {
@@ -1181,9 +1181,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -1259,9 +1259,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 56,
+        "month": 1,
+        "year": 2027,
+        "score": 60,
         "max_score": 80,
         "components": [
           {
@@ -1284,9 +1284,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -1359,9 +1359,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 59,
+        "month": 1,
+        "year": 2027,
+        "score": 63,
         "max_score": 80,
         "components": [
           {
@@ -1384,9 +1384,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -1459,9 +1459,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 62,
+        "month": 1,
+        "year": 2027,
+        "score": 66,
         "max_score": 80,
         "components": [
           {
@@ -1484,9 +1484,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -1560,8 +1560,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 59,
         "max_score": 80,
         "components": [
@@ -1717,9 +1717,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 71,
+        "month": 1,
+        "year": 2027,
+        "score": 75,
         "max_score": 80,
         "components": [
           {
@@ -1742,9 +1742,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -1817,8 +1817,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 25,
         "max_score": 80,
         "components": [
@@ -1919,9 +1919,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 62,
+        "month": 1,
+        "year": 2027,
+        "score": 66,
         "max_score": 80,
         "components": [
           {
@@ -1944,9 +1944,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -2019,8 +2019,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 29,
         "max_score": 80,
         "components": [
@@ -2118,8 +2118,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 61,
         "max_score": 80,
         "components": [
@@ -2218,8 +2218,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 26,
         "max_score": 80,
         "components": [
@@ -2320,16 +2320,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 63,
+        "month": 1,
+        "year": 2027,
+        "score": 53,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 40,
+            "points": 24,
             "max": 40,
-            "reason": "In its best season right now"
+            "reason": "Shoulder season \u2014 season is starting/ending"
           },
           {
             "id": "search_interest",
@@ -2345,9 +2345,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 10,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "Shoulder season: good conditions, lower demand and prices"
           }
         ]
       }
@@ -2422,16 +2422,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 47,
+        "month": 1,
+        "year": 2027,
+        "score": 23,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 24,
+            "points": 8,
             "max": 40,
-            "reason": "Shoulder season \u2014 season is starting/ending"
+            "reason": "Off season this month"
           },
           {
             "id": "search_interest",
@@ -2447,9 +2447,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 10,
+            "points": 2,
             "max": 10,
-            "reason": "Shoulder season: good conditions, lower demand and prices"
+            "reason": "Off season \u2014 cheapest, but conditions are a compromise"
           }
         ]
       }
@@ -2523,16 +2523,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 27,
+        "month": 1,
+        "year": 2027,
+        "score": 51,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 8,
+            "points": 24,
             "max": 40,
-            "reason": "Off season this month"
+            "reason": "Shoulder season \u2014 season is starting/ending"
           },
           {
             "id": "search_interest",
@@ -2548,9 +2548,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 2,
+            "points": 10,
             "max": 10,
-            "reason": "Off season \u2014 cheapest, but conditions are a compromise"
+            "reason": "Shoulder season: good conditions, lower demand and prices"
           }
         ]
       }
@@ -2624,8 +2624,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 29,
         "max_score": 80,
         "components": [
@@ -2725,9 +2725,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 60,
+        "month": 1,
+        "year": 2027,
+        "score": 64,
         "max_score": 80,
         "components": [
           {
@@ -2750,9 +2750,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -2825,16 +2825,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 55,
+        "month": 1,
+        "year": 2027,
+        "score": 31,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 24,
+            "points": 8,
             "max": 40,
-            "reason": "Shoulder season \u2014 season is starting/ending"
+            "reason": "Off season this month"
           },
           {
             "id": "search_interest",
@@ -2850,9 +2850,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 10,
+            "points": 2,
             "max": 10,
-            "reason": "Shoulder season: good conditions, lower demand and prices"
+            "reason": "Off season \u2014 cheapest, but conditions are a compromise"
           }
         ]
       }
@@ -2875,39 +2875,9 @@
         12
       ],
       "season_note": "Bengaluru is mild year-round; Hampi and Coorg shine Oct\u2013Feb.",
-      "cheapest_month": {
-        "month": 3,
-        "year": 2027,
-        "price_min": 988,
-        "route": "SFO-BLR",
-        "duration_days": 20,
-        "weeks": null,
-        "source": "fare data"
-      },
-      "fare_from": {
-        "price_min": 988,
-        "route": "SFO-BLR",
-        "origin_metro": "Bay Area",
-        "dest_metro": "Bengaluru",
-        "date_range": "Mar 9 \u2192 Mar 29",
-        "duration_days": 20,
-        "weeks": null,
-        "as_of": "2026-12-31",
-        "cadence": "daily"
-      },
-      "fares_by_origin": {
-        "SFO": {
-          "price_min": 988,
-          "route": "SFO-BLR",
-          "origin_metro": "Bay Area",
-          "dest_metro": "Bengaluru",
-          "date_range": "Mar 9 \u2192 Mar 29",
-          "duration_days": 20,
-          "weeks": null,
-          "as_of": "2026-12-31",
-          "cadence": "daily"
-        }
-      },
+      "cheapest_month": null,
+      "fare_from": null,
+      "fares_by_origin": {},
       "highlights": [
         {
           "title": "Hampi \u2014 The Ruined Empire",
@@ -2947,14 +2917,16 @@
         "12": 2
       },
       "data_quality": {
-        "fare_data": "tracked",
+        "fare_data": "none",
         "guide_highlights": 5,
-        "notes": []
+        "notes": [
+          "Fare route mapped but no fare data in the latest snapshot"
+        ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 58,
+        "month": 1,
+        "year": 2027,
+        "score": 62,
         "max_score": 100,
         "components": [
           {
@@ -2977,9 +2949,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -3054,8 +3026,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 24,
         "max_score": 80,
         "components": [
@@ -3154,16 +3126,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 50,
+        "month": 1,
+        "year": 2027,
+        "score": 64,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 24,
+            "points": 40,
             "max": 40,
-            "reason": "Shoulder season \u2014 season is starting/ending"
+            "reason": "In its best season right now"
           },
           {
             "id": "search_interest",
@@ -3179,9 +3151,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 10,
+            "points": 8,
             "max": 10,
-            "reason": "Shoulder season: good conditions, lower demand and prices"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -3255,8 +3227,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 61,
         "max_score": 80,
         "components": [
@@ -3355,8 +3327,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 29,
         "max_score": 80,
         "components": [
@@ -3457,8 +3429,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 71,
         "max_score": 80,
         "components": [
@@ -3559,9 +3531,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 63,
+        "month": 1,
+        "year": 2027,
+        "score": 67,
         "max_score": 80,
         "components": [
           {
@@ -3584,9 +3556,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -3659,16 +3631,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 52,
+        "month": 1,
+        "year": 2027,
+        "score": 28,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 24,
+            "points": 8,
             "max": 40,
-            "reason": "Shoulder season \u2014 season is starting/ending"
+            "reason": "Off season this month"
           },
           {
             "id": "search_interest",
@@ -3684,9 +3656,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 10,
+            "points": 2,
             "max": 10,
-            "reason": "Shoulder season: good conditions, lower demand and prices"
+            "reason": "Off season \u2014 cheapest, but conditions are a compromise"
           }
         ]
       }
@@ -3757,8 +3729,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 23,
         "max_score": 80,
         "components": [
@@ -3859,16 +3831,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 55,
+        "month": 1,
+        "year": 2027,
+        "score": 31,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 24,
+            "points": 8,
             "max": 40,
-            "reason": "Shoulder season \u2014 season is starting/ending"
+            "reason": "Off season this month"
           },
           {
             "id": "search_interest",
@@ -3884,9 +3856,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 10,
+            "points": 2,
             "max": 10,
-            "reason": "Shoulder season: good conditions, lower demand and prices"
+            "reason": "Off season \u2014 cheapest, but conditions are a compromise"
           }
         ]
       }
@@ -3958,8 +3930,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 62,
         "max_score": 80,
         "components": [
@@ -4059,9 +4031,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 54,
+        "month": 1,
+        "year": 2027,
+        "score": 58,
         "max_score": 80,
         "components": [
           {
@@ -4084,9 +4056,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -4159,9 +4131,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 55,
+        "month": 1,
+        "year": 2027,
+        "score": 59,
         "max_score": 80,
         "components": [
           {
@@ -4184,9 +4156,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -4258,8 +4230,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 24,
         "max_score": 80,
         "components": [
@@ -4359,9 +4331,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 58,
+        "month": 1,
+        "year": 2027,
+        "score": 62,
         "max_score": 80,
         "components": [
           {
@@ -4384,9 +4356,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -4461,8 +4433,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 56,
         "max_score": 80,
         "components": [
@@ -4562,9 +4534,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 53,
+        "month": 1,
+        "year": 2027,
+        "score": 57,
         "max_score": 80,
         "components": [
           {
@@ -4587,9 +4559,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -4660,8 +4632,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 22,
         "max_score": 80,
         "components": [
@@ -4761,16 +4733,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 31,
+        "month": 1,
+        "year": 2027,
+        "score": 55,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 8,
+            "points": 24,
             "max": 40,
-            "reason": "Off season this month"
+            "reason": "Shoulder season \u2014 season is starting/ending"
           },
           {
             "id": "search_interest",
@@ -4786,9 +4758,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 2,
+            "points": 10,
             "max": 10,
-            "reason": "Off season \u2014 cheapest, but conditions are a compromise"
+            "reason": "Shoulder season: good conditions, lower demand and prices"
           }
         ]
       }
@@ -4861,8 +4833,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 29,
         "max_score": 80,
         "components": [
@@ -4961,8 +4933,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 32,
         "max_score": 80,
         "components": [
@@ -5060,8 +5032,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 62,
         "max_score": 80,
         "components": [
@@ -5162,9 +5134,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 62,
+        "month": 1,
+        "year": 2027,
+        "score": 66,
         "max_score": 80,
         "components": [
           {
@@ -5187,9 +5159,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 8,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "In season without peak-month demand"
           }
         ]
       }
@@ -5260,9 +5232,9 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 64,
+        "month": 1,
+        "year": 2027,
+        "score": 60,
         "max_score": 80,
         "components": [
           {
@@ -5285,9 +5257,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 8,
+            "points": 4,
             "max": 10,
-            "reason": "In season without peak-month demand"
+            "reason": "Peak demand month \u2014 expect top prices and crowds"
           }
         ]
       }
@@ -5360,8 +5332,8 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
+        "month": 1,
+        "year": 2027,
         "score": 63,
         "max_score": 80,
         "components": [
@@ -5462,16 +5434,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 46,
+        "month": 1,
+        "year": 2027,
+        "score": 22,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 24,
+            "points": 8,
             "max": 40,
-            "reason": "Shoulder season \u2014 season is starting/ending"
+            "reason": "Off season this month"
           },
           {
             "id": "search_interest",
@@ -5487,9 +5459,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 10,
+            "points": 2,
             "max": 10,
-            "reason": "Shoulder season: good conditions, lower demand and prices"
+            "reason": "Off season \u2014 cheapest, but conditions are a compromise"
           }
         ]
       }
@@ -5561,16 +5533,16 @@
         ]
       },
       "trending": {
-        "month": 12,
-        "year": 2026,
-        "score": 63,
+        "month": 1,
+        "year": 2027,
+        "score": 53,
         "max_score": 80,
         "components": [
           {
             "id": "season_fit",
-            "points": 40,
+            "points": 24,
             "max": 40,
-            "reason": "In its best season right now"
+            "reason": "Shoulder season \u2014 season is starting/ending"
           },
           {
             "id": "search_interest",
@@ -5586,9 +5558,9 @@
           },
           {
             "id": "offpeak_value",
-            "points": 4,
+            "points": 10,
             "max": 10,
-            "reason": "Peak demand month \u2014 expect top prices and crowds"
+            "reason": "Shoulder season: good conditions, lower demand and prices"
           }
         ]
       }
@@ -5615,16 +5587,28 @@
     "season_note": "The winter core (Oct\u2013Mar) suits most of India; Kashmir and the Himalayas run spring to autumn.",
     "cheapest_month": null,
     "fare_from": {
-      "price_min": 988,
-      "route": "SFO-BLR",
+      "price_min": 1005,
+      "route": "SFO-HYD",
       "origin_metro": "Bay Area",
-      "dest_metro": "Bengaluru",
-      "date_range": "Mar 9 \u2192 Mar 29",
-      "duration_days": 20,
-      "as_of": "2026-12-31",
-      "cadence": "daily"
+      "dest_metro": "Hyderabad",
+      "date_range": "Feb 23 \u2192 Mar 17",
+      "duration_days": 22,
+      "as_of": "2026-12-30",
+      "cadence": "weekly",
+      "indicative": true
     },
     "fares_by_origin": {
+      "SFO": {
+        "price_min": 1005,
+        "route": "SFO-HYD",
+        "origin_metro": "Bay Area",
+        "dest_metro": "Hyderabad",
+        "date_range": "Feb 23 \u2192 Mar 17",
+        "duration_days": 22,
+        "as_of": "2026-12-30",
+        "cadence": "weekly",
+        "indicative": true
+      },
       "JFK": {
         "price_min": 690,
         "route": "JFK-BOM",
@@ -5632,7 +5616,7 @@
         "dest_metro": "Mumbai",
         "date_range": "Mar 24 \u2192 Apr 13",
         "duration_days": 20,
-        "as_of": "2026-12-31",
+        "as_of": "2027-01-01",
         "cadence": "daily"
       },
       "DFW": {
@@ -5645,16 +5629,6 @@
         "as_of": "2026-12-30",
         "cadence": "weekly",
         "indicative": true
-      },
-      "SFO": {
-        "price_min": 988,
-        "route": "SFO-BLR",
-        "origin_metro": "Bay Area",
-        "dest_metro": "Bengaluru",
-        "date_range": "Mar 9 \u2192 Mar 29",
-        "duration_days": 20,
-        "as_of": "2026-12-31",
-        "cadence": "daily"
       },
       "LAX": {
         "price_min": 950,
@@ -5743,9 +5717,9 @@
     "photo_count": 1,
     "hero_image": "https://lboecaekpynbpyijrbfz.supabase.co/storage/v1/object/public/article-images/travel/india-1.jpg",
     "trending": {
-      "month": 12,
-      "year": 2026,
-      "score": 70,
+      "month": 1,
+      "year": 2027,
+      "score": 77,
       "max_score": 100,
       "components": [
         {
@@ -5756,9 +5730,9 @@
         },
         {
           "id": "offpeak_value",
-          "points": 8,
+          "points": 15,
           "max": 20,
-          "reason": "Peak demand month \u2014 expect top prices and crowds"
+          "reason": "In season without peak-month demand"
         },
         {
           "id": "fare_drop",
