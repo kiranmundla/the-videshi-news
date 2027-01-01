@@ -1,6 +1,29 @@
 {
-  "generated_at": "2027-01-01T10:16:47.296695+00:00",
+  "generated_at": "2027-01-01T10:47:54.760809+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Three hundred deep",
+      "title": "Rohit Sharma set for 300th ODI at Eden Gardens vs Zimbabwe",
+      "brief": "If named in the playing eleven on Sunday, January 3, Rohit will become the eighth Indian to reach 300 one-day internationals. Eden Gardens is also where he made 264 against Sri Lanka, still the…",
+      "body_text": [
+        "If named in the playing eleven on Sunday, January 3, Rohit will become the eighth Indian to reach 300 one-day internationals. Eden Gardens is also where he made 264 against Sri Lanka, still the highest individual score in ODI cricket."
+      ],
+      "rows": [],
+      "url": "https://www.neweratimes.in/article/rohit-sharma-300th-odi-at-eden-gardens-as-india-face-zimbabwe-on-sunday-a399e8c1",
+      "days_left": null,
+      "category": "sports",
+      "image_url": "/data/briefs-media/4caf19f1-7f6e-40dd-b0a6-b67eaae1be81-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/4caf19f1-7f6e-40dd-b0a6-b67eaae1be81-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "January, fully booked",
@@ -266,29 +289,6 @@
         [
           1280,
           853
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Lamps in Lansing",
-      "title": "South Asians take elected offices across US in new year",
-      "brief": "Michigan Representative Ranjeev Puri becomes the state House speaker in January, the first Indian American and Sikh American to hold that post in Michigan. Indian American Impact counts 65 South…",
-      "body_text": [
-        "Michigan Representative Ranjeev Puri becomes the state House speaker in January, the first Indian American and Sikh American to hold that post in Michigan. Indian American Impact counts 65 South Asian state legislators nationwide in 2027."
-      ],
-      "rows": [],
-      "url": "https://www.wmconnect.com/weather/story/0001/20261230/61266871b8534b621f007e5d71395521",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/02d5fbd2-329a-4645-b988-169474c34387-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/02d5fbd2-329a-4645-b988-169474c34387-1.jpg"
-      ],
-      "image_dims": [
-        [
-          512,
-          341
         ]
       ]
     }
