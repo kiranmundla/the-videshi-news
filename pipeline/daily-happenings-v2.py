@@ -706,6 +706,18 @@ US_MARKET_HOLIDAYS_2026 = {
     "2026-11-26", "2026-12-25",
 }
 
+# NYSE 2027 closures (verified 2027-01-01 against the NYSE 2027 trading
+# calendar): weekend holidays are listed on their observed closure date —
+# Juneteenth (Sat Jun 19) closes Fri Jun 18, Independence Day (Sun Jul 4)
+# closes Mon Jul 5, Christmas (Sat Dec 25) closes Fri Dec 24.
+US_MARKET_HOLIDAYS_2027 = {
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26",
+    "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06",
+    "2027-11-25", "2027-12-24",
+}
+
+US_MARKET_HOLIDAYS = US_MARKET_HOLIDAYS_2026 | US_MARKET_HOLIDAYS_2027
+
 # Official exchange holiday calendars — the canonical sources for a
 # market-holiday brief under the ≥2-source gate (Kiran, 2026-10-14). Both
 # verified live on 2026-10-14 (curl HTTP 200; titles "Holidays & Trading
@@ -728,7 +740,7 @@ def get_market_status(date: str) -> list[dict]:
         return []
     
     # Holiday closure is noteworthy
-    if d.weekday() < 5 and date in US_MARKET_HOLIDAYS_2026:
+    if d.weekday() < 5 and date in US_MARKET_HOLIDAYS:
         return [{
             "emoji": "🏛️",
             "label": "US Stock Markets Closed (Holiday)",
@@ -780,11 +792,57 @@ FESTIVALS_2026 = {
     "2026-11-26": ("🦃", "Thanksgiving", "thanksgiving"),
 }
 
+# 2027 calendar (added 2027-01-01). Hindu dates verified against
+# DrikPanchang (New Delhi) — the same India-date convention as the 2026
+# dict. Islamic dates are the India central-government gazetted dates,
+# which depend on moon sighting and may shift by a day. A date with two
+# observances maps to a LIST of tuples (get_festivals handles both).
+FESTIVALS_2027 = {
+    # Indian festivals (dates for 2027)
+    "2027-01-15": ("🪁", "Makar Sankranti / Pongal", "pongal"),
+    "2027-01-26": ("🇮🇳", "India Republic Day", "republic day"),
+    "2027-03-06": ("🔱", "Maha Shivaratri", "maha shivaratri"),
+    "2027-03-10": ("☪️", "Eid al-Fitr", "eid al-fitr"),
+    "2027-03-22": ("🎨", "Holi — Festival of Colors", "holi"),
+    "2027-03-26": ("✝️", "Good Friday", "good friday"),
+    "2027-04-07": ("🛕", "Ugadi / Gudi Padwa", "ugadi"),
+    "2027-04-14": ("🪔", "Baisakhi / Tamil New Year", "baisakhi"),
+    "2027-04-15": ("🕉️", "Ram Navami", "ram navami"),
+    "2027-04-19": ("🙏", "Mahavir Jayanti", "mahavir jayanti"),
+    "2027-05-17": ("☪️", "Eid al-Adha", "eid"),
+    "2027-05-20": ("🙏", "Buddha Purnima", "buddha purnima"),
+    "2027-06-16": ("☪️", "Muharram", "muharram"),
+    "2027-08-15": [("🇮🇳", "India Independence Day", "independence day"),
+                   ("☪️", "Milad un-Nabi", "milad")],
+    "2027-08-17": ("🪢", "Raksha Bandhan", "raksha bandhan"),
+    "2027-08-25": ("🕉️", "Janmashtami", "janmashtami"),
+    "2027-09-04": ("🐘", "Ganesh Chaturthi", "ganesh"),
+    "2027-09-05": ("📚", "Teachers' Day (India)", "teachers day"),
+    "2027-09-12": ("🌸", "Onam", "onam"),
+    "2027-09-30": ("🔱", "Navratri Begins", "navratri"),
+    "2027-10-09": ("🏹", "Dussehra / Vijayadashami", "dussehra"),
+    "2027-10-29": ("🪔", "Diwali — Festival of Lights", "diwali"),
+    "2027-10-31": ("🎊", "Bhai Dooj", "bhai dooj"),
+    "2027-11-14": ("🕯️", "Guru Nanak Jayanti", "guru nanak"),
+    "2027-12-25": ("🎄", "Christmas", "christmas"),
+    # US holidays
+    "2027-01-01": ("🎆", "New Year's Day", "new year"),
+    "2027-01-18": ("✊", "Martin Luther King Jr. Day", "martin luther king"),
+    "2027-02-15": ("🇺🇸", "Presidents' Day", "presidents day"),
+    "2027-05-31": ("🎖️", "Memorial Day", "memorial day"),
+    "2027-06-19": ("✊", "Juneteenth", "juneteenth"),
+    "2027-07-04": ("🇺🇸", "Independence Day (USA)", "july 4th"),
+    "2027-09-06": ("⚙️", "Labor Day", "labor day"),
+    "2027-11-25": ("🦃", "Thanksgiving", "thanksgiving"),
+}
+
+FESTIVALS = {**FESTIVALS_2026, **FESTIVALS_2027}
+
 # Verified reference sources per festival (≥2-source gate, Kiran
 # 2026-10-14) — same pattern as EARNINGS_IR_URLS: every URL below was
 # verified live on 2026-10-14 via curl (HTTP 200 AND the fetched page
 # title confirms it is about that festival). Keyed by the festival
-# keyword from FESTIVALS_2026. A festival with no entry here gets no
+# keyword from FESTIVALS. A festival with no entry here gets no
 # sources and its brief is suppressed by the gate — add entries only
 # after verifying both pages the same way.
 FESTIVAL_SOURCES = {
@@ -969,26 +1027,63 @@ FESTIVAL_SOURCES = {
         {"name": "Thanksgiving Day — Encyclopaedia Britannica",
          "url": "https://www.britannica.com/topic/Thanksgiving-Day"},
     ],
+    # Added 2027-01-01 with the 2027 calendar; every URL below verified
+    # live the same way (curl HTTP 200 AND fetched page title confirms
+    # the festival).
+    "maha shivaratri": [
+        {"name": "Maha Shivaratri — Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/Maha_Shivaratri"},
+        {"name": "Maha Shivaratri — DrikPanchang",
+         "url": "https://www.drikpanchang.com/hindu-festivals/maha-shivaratri/maha-shivaratri.html"},
+    ],
+    "eid al-fitr": [
+        {"name": "Eid al-Fitr — Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr"},
+        {"name": "Eid al-Fitr — timeanddate",
+         "url": "https://www.timeanddate.com/holidays/us/eid-al-fitr"},
+    ],
+    "mahavir jayanti": [
+        {"name": "Mahavir Jayanti — Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/Mahavir_Jayanti"},
+        {"name": "Mahavir Jayanti — timeanddate",
+         "url": "https://www.timeanddate.com/holidays/india/mahavir-jayanti"},
+    ],
+    "good friday": [
+        {"name": "Good Friday — Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/Good_Friday"},
+        {"name": "Good Friday — timeanddate",
+         "url": "https://www.timeanddate.com/holidays/us/good-friday"},
+    ],
+    "onam": [
+        {"name": "Onam — Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/Onam"},
+        {"name": "Onam — timeanddate",
+         "url": "https://www.timeanddate.com/holidays/india/onam"},
+    ],
 }
 
 def get_festivals(date: str) -> list[dict]:
     """Check if today is a festival or holiday."""
     items = []
-    if date in FESTIVALS_2026:
-        emoji, label, keyword = FESTIVALS_2026[date]
-        items.append({
-            "emoji": emoji,
-            "label": label,
-            "detail": None,
-            "category": "news",
-            "start_time_utc": None,
-            "search_terms": [],
-            "festival_key": keyword,
-            # Verified reference sources for the ≥2-source gate; a
-            # festival missing from FESTIVAL_SOURCES gets [] and its
-            # brief is suppressed rather than published source-less.
-            "sources": [dict(s) for s in FESTIVAL_SOURCES.get(keyword, [])],
-        })
+    if date in FESTIVALS:
+        entry = FESTIVALS[date]
+        # Most dates hold one (emoji, label, keyword) tuple; a date with
+        # two observances (e.g. 2027-08-15) holds a list of tuples.
+        observances = entry if isinstance(entry, list) else [entry]
+        for emoji, label, keyword in observances:
+            items.append({
+                "emoji": emoji,
+                "label": label,
+                "detail": None,
+                "category": "news",
+                "start_time_utc": None,
+                "search_terms": [],
+                "festival_key": keyword,
+                # Verified reference sources for the ≥2-source gate; a
+                # festival missing from FESTIVAL_SOURCES gets [] and its
+                # brief is suppressed rather than published source-less.
+                "sources": [dict(s) for s in FESTIVAL_SOURCES.get(keyword, [])],
+            })
     print(f"  Festivals: {len(items)}")
     return items
 
