@@ -1,0 +1,486 @@
+{
+  "qa": "carousel_frame_qa.py",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/master.mp4",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa-plan.json",
+  "qa_passed": false,
+  "qa_score": 7.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [
+    "edge_overflow:card2:settle",
+    "edge_overflow:card2:mid"
+  ],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.6,
+      "plan_duration_s": 18.6,
+      "fps": 30.0,
+      "audio_streams": 1
+    },
+    "end_card": {
+      "pass": true,
+      "footer_gold_px": 7300,
+      "wordmark_white_px": 13081,
+      "mark_px": 1539
+    }
+  },
+  "cards": [
+    {
+      "card": 1,
+      "role": "cover",
+      "card_text_px": 50274,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 0.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card1-settle.png",
+          "expected_text_px": 50274,
+          "recall": 0.9709,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 96.5,
+            "std": 67.8,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 1.4,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card1-mid.png",
+          "expected_text_px": 50274,
+          "recall": 0.9707,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 96.4,
+            "std": 67.8,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 3.23,
+        "photo": {
+          "required": true,
+          "pass": true,
+          "mean_abs_diff_photo_region": 5.5
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.013,
+          "tolerance_px": 1.0,
+          "response": 0.993
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 254.1,
+        "bg_luminance": 56.7,
+        "delta": 197.3
+      }
+    },
+    {
+      "card": 2,
+      "role": "photo",
+      "card_text_px": 22163,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 3.55,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card2-settle.png",
+          "expected_text_px": 22163,
+          "recall": 0.9586,
+          "edge": {
+            "pass": false,
+            "clusters": 1,
+            "largest_cluster": 136
+          },
+          "blank": {
+            "mean_luminance": 89.2,
+            "std": 58.0,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 4.2,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card2-mid.png",
+          "expected_text_px": 22163,
+          "recall": 0.968,
+          "edge": {
+            "pass": false,
+            "clusters": 1,
+            "largest_cluster": 125
+          },
+          "blank": {
+            "mean_luminance": 89.0,
+            "std": 58.2,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 6.0,
+        "photo": {
+          "required": true,
+          "pass": true,
+          "mean_abs_diff_photo_region": 7.18
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.019,
+          "tolerance_px": 1.0,
+          "response": 0.962
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.6,
+        "bg_luminance": 26.0,
+        "delta": 226.6
+      }
+    },
+    {
+      "card": 3,
+      "role": "photo",
+      "card_text_px": 19729,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 6.35,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card3-settle.png",
+          "expected_text_px": 19729,
+          "recall": 0.9942,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 87.2,
+            "std": 70.5,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 7.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card3-mid.png",
+          "expected_text_px": 19729,
+          "recall": 0.9898,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 87.0,
+            "std": 70.4,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 1.7,
+        "photo": {
+          "required": true,
+          "pass": true,
+          "mean_abs_diff_photo_region": 4.76
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.057,
+          "tolerance_px": 1.0,
+          "response": 0.92
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.4,
+        "bg_luminance": 15.3,
+        "delta": 237.1
+      }
+    },
+    {
+      "card": 4,
+      "role": "photo",
+      "card_text_px": 20142,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 9.15,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card4-settle.png",
+          "expected_text_px": 20142,
+          "recall": 0.9999,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 83.3,
+            "std": 50.6,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 9.8,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card4-mid.png",
+          "expected_text_px": 20142,
+          "recall": 0.9996,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 82.9,
+            "std": 50.6,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 1.86,
+        "photo": {
+          "required": true,
+          "pass": true,
+          "mean_abs_diff_photo_region": 7.69
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.017,
+          "tolerance_px": 1.0,
+          "response": 0.902
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.9,
+        "bg_luminance": 44.0,
+        "delta": 208.9
+      }
+    },
+    {
+      "card": 5,
+      "role": "text",
+      "card_text_px": 27433,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 11.95,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card5-settle.png",
+          "expected_text_px": 27433,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.6,
+            "std": 28.5,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 12.6,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card5-mid.png",
+          "expected_text_px": 27433,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.6,
+            "std": 28.5,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 0.11,
+        "photo": {
+          "required": false,
+          "pass": true,
+          "mean_abs_diff_photo_region": 0.0
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.002,
+          "tolerance_px": 1.0,
+          "response": 1.0
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.9,
+        "bg_luminance": 6.9,
+        "delta": 246.0
+      }
+    },
+    {
+      "card": 6,
+      "role": "end",
+      "card_text_px": 24185,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 14.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card6-settle.png",
+          "expected_text_px": 24185,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.6,
+            "std": 23.9,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 16.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/card6-mid.png",
+          "expected_text_px": 24185,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.6,
+            "std": 23.9,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 0.02,
+        "photo": {
+          "required": false,
+          "pass": true,
+          "mean_abs_diff_photo_region": 0.0
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.0,
+          "tolerance_px": 1.0,
+          "response": 1.0
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.6,
+        "bg_luminance": 6.9,
+        "delta": 245.7
+      }
+    }
+  ],
+  "dissolves": [
+    {
+      "into_card": 2,
+      "t": 3.1,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/dissolve2.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 92.5,
+        "std": 51.5,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 3,
+      "t": 5.9,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/dissolve3.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 88.2,
+        "std": 54.9,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 4,
+      "t": 8.7,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/dissolve4.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 84.8,
+        "std": 50.1,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 5,
+      "t": 11.5,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/dissolve5.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 46.7,
+        "std": 28.9,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 6,
+      "t": 14.3,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa/frames/dissolve6.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.1,
+        "std": 19.5,
+        "blank": false
+      }
+    }
+  ]
+}

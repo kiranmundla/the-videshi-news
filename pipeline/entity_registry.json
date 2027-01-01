@@ -420,7 +420,10 @@
    "p18_quality": 8267,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "los angeles with mount baldy.jpg",
+    "2020 summer fest los angeles.jpg"
+   ],
    "notes": "primary topic by sitelinks (280 vs 8)"
   },
   {
@@ -817,7 +820,9 @@
    "p18_quality": 2048,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "san francisco from the marin headlands in march 2019.jpg"
+   ],
    "notes": "primary topic by sitelinks (238 vs 25)"
   },
   {
@@ -1938,7 +1943,8 @@
    "blocked_files": [
     "A portrait of Maharaja Ranjit Singh seated with Dhian Singh and Kharak Singh.jpg",
     "Hugh Trenchard was the first Chief of the Air Staff, presiding over the foundation of the RAF in 1918, when the Royal Naval Air Service and the Royal Flying Corps were united as the new Royal Air Force. Art.IWMART325.jpg",
-    "folland gnat f.1.jpg"
+    "folland gnat f.1.jpg",
+    "dr edmond fernandes addressing the bangalore medical congress of the indian air force.jpg"
    ],
    "notes": "primary topic by sitelinks (47 vs 2)"
   },
@@ -6386,7 +6392,10 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "palace of westminster from the dome on methodist central hall.jpg",
+    "great britain snowy.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "India-Pakistan World Cup Clash Draws 8.4 Million Ticket Requests as Ballot Tops 120 Million The October 10, 2027 match at the Wanderers has 8,397,294 applications for a 34,000-seat stadium. The free ballot closes on November 21 — fans who miss it cannot buy through the ballot at all. The October 10, 2027 match at the Wanderers has 8,397,294 applications for a 34,000-seat stadium. The free ballot c",
@@ -14277,7 +14286,8 @@
    "blocked_files": [
     "jerome h. powell, federal reserve chair (cropped).jpg",
     "assa 2026 - janet yellen 22.jpg",
-    "assa 2026 - janet yellen 23.jpg"
+    "assa 2026 - janet yellen 23.jpg",
+    "1931 hawkes bay earthquake - minutes of first meeting of the hawkes bay earthquake relief fund committee (24631618026).jpg"
    ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
@@ -17564,7 +17574,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "new year 2016 in the city of helsinki.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Adani Group Unveils $120 Billion Capex Plan Over Five Years Executives told Fortune India the group plans more than $20 billion a year across energy, transport and adjacencies — a group-wide five-year plan distinct from Adani Enterprises' annual guidance last week. Executives told Fortune India the group plans more than $20 billion a year across energy, transport and adjacencies — a group-wide fiv",
@@ -23220,7 +23232,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "new year 2016 in the city of helsinki.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "Jefferies Keeps Buy Ratings on Six Adani Stocks, Backs $51 Billion Capex Plan JEFFERIES BACKS SIX ADANI STOCKS AND $51 BILLION CAPEX",
@@ -28043,7 +28057,8 @@
    "official_domain": null,
    "confusables": [],
    "blocked_files": [
-    "folland gnat f.1.jpg"
+    "folland gnat f.1.jpg",
+    "dr edmond fernandes addressing the bangalore medical congress of the indian air force.jpg"
    ],
    "resolved_method": "wikidata-context",
    "resolved_confidence": "high",
@@ -32923,7 +32938,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "san francisco from the marin headlands in march 2019.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "high",
    "resolved_context": "Frisco Teen's Robotics Nonprofit Reaches Over 4,000 Children in 11 Countries   <div class=\"key-takeaways\"><ul>\n<li>Aahana Basappa, a senior at Centennial High School in Frisco, Texas, founded the Bridge the Gap Robotics Foundation in June 2024; it now has more than 33 chapters in 11 countries.</li>\n<li>The student-led nonprofit has reached over 4,000 children across 46 schools and donated more tha",
@@ -44943,7 +44960,9 @@
    "has_local_instances": false,
    "official_domain": null,
    "confusables": [],
-   "blocked_files": [],
+   "blocked_files": [
+    "suhana-khan-king-stunts-no-body-double-landscape-1024x538.jpg"
+   ],
    "resolved_method": "wikidata-sitelinks",
    "resolved_confidence": "medium",
    "resolved_context": "King Review: Shah Rukh Khan Rules a Stylish, Overlong Revenge Saga   Shah Rukh Khan commands a lavish revenge thriller, while Suhana Khan’s debut provides its emotional core.    Update Dec 26:   &#x27;King&#x27; Collects an Estimated Rs 49.25 Crore in India on Opening Day   \n   Shah Rukh Khan, older and weathered, is in commanding form — and Suhana Khan's big-screen debut is the film's second engi",
@@ -48726,6 +48745,1034 @@
    "resolved_confidence": "medium",
    "resolved_context": "Hanuman Ansh and Ramayana Made Faith Bollywood's Biggest Box-Office Story of 2026   <div class=\"key-takeaways\"><ul>\n<li>Devotional and mythological films became one of Indian cinema's biggest box-office stories of 2026, led by Ranbir Kapoor's Hindi epic <em>Ramayana</em>, which Bollywood Hungama reports crossed Rs. 1,000 crores at the India box office.</li>\n<li>The small-budget Hindi devotional dr",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Hanuman Ansh and Ramayana Made Faith Bollywood\\'s Biggest Box-Office Story of 2026   <div class=\"key-takeaways\"><ul>\\n<li>Devotional and mythological films became one of Indian cinema\\'s biggest box-offi'; description: Hindu religious leader (c.1900–1973)"
+  },
+  {
+   "name": "neurodivergence",
+   "aliases": [
+    "Neurodivergent",
+    "neurodivergence",
+    "ND",
+    "neuroatypical",
+    "neurodivergent",
+    "neuroatypicality",
+    "neuro-atypical"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q59344393",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "A Delhi Student's One-Button AI Device for Neurodivergent Children Won a National Scholarship",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"A Delhi Student's One-Button AI Device for Neurodivergent Children Won a National Scholarship\"; description: state of neurocognitive functioning that diverges from dominant societal norms"
+  },
+  {
+   "name": "scholarship",
+   "aliases": [
+    "Scholarship",
+    "scholarship",
+    "fellowships and scholarships"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q188823",
+   "p18_file": "2015 SRNS Family Scholarships (35559759033).jpg",
+   "p18_quality": 3600,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "A Delhi Student's One-Button AI Device for Neurodivergent Children Won a National Scholarship",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: \"A Delhi Student's One-Button AI Device for Neurodivergent Children Won a National Scholarship\"; description: award of financial aid for a student, artist, young scientist etc. to further their education"
+  },
+  {
+   "name": "speaker",
+   "aliases": [
+    "President",
+    "speaker",
+    "speaker of the parliament",
+    "speaker of the house",
+    "parliamentary speaker",
+    "legislative speaker",
+    "president",
+    "president of the congress",
+    "Speaker of parliament"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1758037",
+   "p18_file": "Conference of Commonwealth Speakers and Presiding Officers, Wellington 1984 (23565419019).jpg",
+   "p18_quality": 2975,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "President Recommends Consideration of National Commission for Men Bill",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'President Recommends Consideration of National Commission for Men Bill'; description: presiding officer of a national assembly or legislative body, originated in the Westminster Parliament"
+  },
+  {
+   "name": "copper",
+   "aliases": [
+    "Copper",
+    "copper",
+    "29Cu",
+    "CU-7",
+    "Tatum-T",
+    "element 29",
+    "Paragard T 380A",
+    "Cu"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q753",
+   "p18_file": "Cuivre Michigan.jpg",
+   "p18_quality": 4036,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Trump Imposes 15% Tariff on Refined Copper From January 1, Rising to 30% in 2028",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Trump Imposes 15% Tariff on Refined Copper From January 1, Rising to 30% in 2028'; description: chemical element with symbol Cu and atomic number 29"
+  },
+  {
+   "name": "Nia DaCosta",
+   "aliases": [
+    "Nia DaCosta"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q61995088",
+   "p18_file": "Nia DaCosta on the Green Carpet at the 2025 Zurich Film Festival 11.jpg",
+   "p18_quality": 2386,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Women Directed 11% of 2026's Top Films, Annenberg Study Finds, in a 'Bleak' Year   <div class=\"key-takeaways\"><ul>\n<li>Women directed 11% of the 100 top-grossing films of 2026 — 13 of 118 directors — up from 8.1% in 2025 but below the 13.4% recorded in 2024, according to the USC Annenberg Inclusion Initiative's 20-year study.</li>\n<li>Across 2,000 top films from 2007 to 2026, women were 6.9% of al",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Women Directed 11% of 2026\\'s Top Films, Annenberg Study Finds, in a \\'Bleak\\' Year   <div class=\"key-takeaways\"><ul>\\n<li>Women directed 11% of the 100 top-grossing films of 2026 — 13 of 118 directors — '; description: American director and screenwriter"
+  },
+  {
+   "name": "Mamitha Baiju",
+   "aliases": [
+    "Mamitha Baiju"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q107304740",
+   "p18_file": "Mamith Baiju at Super Sharanya Success celebration (2022).png",
+   "p18_quality": 571,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Irandu Vaanam: A Heartfelt Journey Through Time and Love   <div class=\"key-takeaways\"><ul><li>Mamitha Baiju delivers a standout performance, bringing emotional depth to her character.</li><li>The film's exploration of love across time is both poignant and relatable.</li><li>While the first half is engaging, the pacing in the second half drags.</li><li>The cinematography and score enhance the film'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Irandu Vaanam: A Heartfelt Journey Through Time and Love   <div class=\"key-takeaways\"><ul><li>Mamitha Baiju delivers a standout performance, bringing emotional depth to her character.</li><li>The film'; description: Indian actress"
+  },
+  {
+   "name": "Global Entry",
+   "aliases": [
+    "Global Entry",
+    "Global Entry Program"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q940145",
+   "p18_file": "Global Entry Kiosk.jpg",
+   "p18_quality": 360,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Global Entry Members Now Walk Through Cameras at Washington Dulles",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Global Entry Members Now Walk Through Cameras at Washington Dulles'; description: U.S. Customs and Border Protection service traveler program"
+  },
+  {
+   "name": "Dulles International Airport Main Terminal",
+   "aliases": [
+    "Main Terminal",
+    "Dulles International Airport Main Terminal",
+    "Washington Dulles International Airport Main Terminal",
+    "Dulles Airport Main Terminal",
+    "Dulles Main Terminal"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q136544402",
+   "p18_file": "Washington Dulles International Airport at Dusk.jpg",
+   "p18_quality": 2750,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Global Entry Members Now Walk Through Cameras at Washington Dulles Main Terminal of Washington Dulles International Airport at dusk in Virginia, USA. Wikimedia Commons Washington Dulles International Airport at Dusk.jpg",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Global Entry Members Now Walk Through Cameras at Washington Dulles Main Terminal of Washington Dulles International Airport at dusk in Virginia, USA. Wikimedia Commons Washington Dulles International '; description: airport terminal in Virginia, US"
+  },
+  {
+   "name": "coach",
+   "aliases": [
+    "Coach",
+    "coach",
+    "trainer",
+    "sports coach",
+    "coaches",
+    "sport coach",
+    "athletic coach",
+    "coaching professional"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q41583",
+   "p18_file": "Dogos Waterpolo equipo Hot Dogos en el mundial IGLA+ 2024.jpg",
+   "p18_quality": 4176,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Suhana Khan Trained Two Years for 'King' and Refused a Body Double, Coach Says",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Suhana Khan Trained Two Years for 'King' and Refused a Body Double, Coach Says\"; description: person involved in directing, instructing and training sportspeople"
+  },
+  {
+   "name": "Washington Dulles International Airport",
+   "aliases": [
+    "Washington Dulles International Airport",
+    "Dulles International Airport",
+    "KIAD",
+    "IAD"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q466835",
+   "p18_file": "2020 Dulles International Airport 03.jpg",
+   "p18_quality": 5252,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Global Entry Members Now Walk Through Cameras at Washington Dulles   <div class=\"key-takeaways\"><ul>\n<li>Global Entry members arriving at Washington Dulles International Airport are now verified by cameras that photograph them in motion, U.S. Customs and Border Protection (CBP) announced on December 31, 2026 — no stop at a kiosk to confirm identity and membership.</li>\n<li>Dulles is the second air",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Global Entry Members Now Walk Through Cameras at Washington Dulles   <div class=\"key-takeaways\"><ul>\\n<li>Global Entry members arriving at Washington Dulles International Airport are now verified by ca'; description: airport in Dulles, Virginia serving the Washington Metropolitan Area in the United States"
+  },
+  {
+   "name": "U.S. Customs and Border Protection",
+   "aliases": [
+    "U.S. Customs and Border Protection",
+    "CBP",
+    "United States Customs and Border Protection",
+    "USCBP",
+    "U.S. Customs",
+    "United States Customs",
+    "US Customs and Border Protection"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q368804",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "a u.s. customs and border protection operations related to international travelers and luggage arriving at baltimore-washington international thurgood marshall airport on february 27, 2025 - 22.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Global Entry Members Now Walk Through Cameras at Washington Dulles   <div class=\"key-takeaways\"><ul>\n<li>Global Entry members arriving at Washington Dulles International Airport are now verified by cameras that photograph them in motion, U.S. Customs and Border Protection (CBP) announced on December 31, 2026 — no stop at a kiosk to confirm identity and membership.</li>\n<li>Dulles is the second air",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Global Entry Members Now Walk Through Cameras at Washington Dulles   <div class=\"key-takeaways\"><ul>\\n<li>Global Entry members arriving at Washington Dulles International Airport are now verified by ca'; description: customs service of the United States since 2003"
+  },
+  {
+   "name": "Werwulf",
+   "aliases": [
+    "Werwulf"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q131853471",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "India's Film Board Refuses to Certify 'Werwulf', Cancelling Its January 1 Release",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: \"India's Film Board Refuses to Certify 'Werwulf', Cancelling Its January 1 Release\"; description: 2026 film directed by Robert Eggers"
+  },
+  {
+   "name": "minute",
+   "aliases": [
+    "Minutes",
+    "minute",
+    "min",
+    "mins",
+    "minutes",
+    "minuit",
+    "minuits",
+    "min.",
+    "mins."
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7727",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027'; description: unit of time"
+  },
+  {
+   "name": "North Island",
+   "aliases": [
+    "North Island",
+    "North Island of New Zealand",
+    "New Zealand North Island",
+    "North Island, New Zealand",
+    "New Ulster",
+    "North Island, NZ",
+    "Te Ika-a-Māui",
+    "Te Ika a Māui"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q118863",
+   "p18_file": "Sailing school - Lake Taupo.jpg",
+   "p18_quality": 1200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records via their social media channels this week. The 1931 Hawke's Bay earthquake, also known as the Napier earthquake, occurred in New Zealand at 10:47 am on Tuesday 3 February 1931, killing 256 and devast",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records'; description: more northern, and smaller, of the two main islands of New Zealand"
+  },
+  {
+   "name": "Ahuriri Lagoon",
+   "aliases": [
+    "Ahuriri Lagoon",
+    "Ahuriri Harbour",
+    "Te Ahuriri Lagoon",
+    "Te Wanganui O Roto",
+    "Te Whanganui-a-Orotū",
+    "Ahuriri Estuary"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q16960500",
+   "p18_file": "Port Ahuriri, Napier (21689644395).jpg",
+   "p18_quality": 5130,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records via their social media channels this week. The 1931 Hawke's Bay earthquake, also known as the Napier earthquake, occurred in New Zealand at 10:47 am on Tuesday 3 February 1931, killing 256 and devast",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records'; description: historic lagoon in New Zealand"
+  },
+  {
+   "name": "Hawke's Bay Region",
+   "aliases": [
+    "Hawkes Bay",
+    "Hawke's Bay Region",
+    "Hawke's Bay",
+    "Te Matau-a-Māui",
+    "Hawkes Bay Region"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q251825",
+   "p18_file": "Māhia Peninsula.jpg",
+   "p18_quality": 1801,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records via their social media channels this week. The 1931 Hawke's Bay earthquake, also known as the Napier earthquake, occurred in New Zealand at 10:47 am on Tuesday 3 February 1931, killing 256 and devast",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records'; description: region on the east coast of New Zealand's North Island"
+  },
+  {
+   "name": "Royal Navy",
+   "aliases": [
+    "Royal Navy",
+    "RN",
+    "Senior Service",
+    "Navy Royal",
+    "British Royal Navy",
+    "RoyalNavy"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q172771",
+   "p18_file": "Victory Portsmouth um 1900.jpg",
+   "p18_quality": 2578,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records via their social media channels this week. The 1931 Hawke's Bay earthquake, also known as the Napier earthquake, occurred in New Zealand at 10:47 am on Tuesday 3 February 1931, killing 256 and devast",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records'; description: maritime service branch of the British Armed Forces"
+  },
+  {
+   "name": "Art Deco",
+   "aliases": [
+    "Art Deco",
+    "Art-deco",
+    "Art déco",
+    "Art-déco",
+    "Art decostijl"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q173782",
+   "p18_file": "Poster Expo 1925.JPG",
+   "p18_quality": 514,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records via their social media channels this week. The 1931 Hawke's Bay earthquake, also known as the Napier earthquake, occurred in New Zealand at 10:47 am on Tuesday 3 February 1931, killing 256 and devast",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records'; description: influential visual arts design style which first appeared in France during the 1920s"
+  },
+  {
+   "name": "Spanish missions in California",
+   "aliases": [
+    "Spanish Mission",
+    "Spanish missions in California",
+    "Spanish mission"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1824509",
+   "p18_file": "2007 Mission San Fernando.jpg",
+   "p18_quality": 3072,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records via their social media channels this week. The 1931 Hawke's Bay earthquake, also known as the Napier earthquake, occurred in New Zealand at 10:47 am on Tuesday 3 February 1931, killing 256 and devast",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records'; description: 18th to 19th-century Catholic religious outposts in California"
+  },
+  {
+   "name": "United States Department of the Treasury",
+   "aliases": [
+    "Treasury Department",
+    "United States Department of the Treasury",
+    "Department of the Treasury",
+    "US Treasury Department",
+    "U.S. Treasury Department",
+    "United States Treasury Department",
+    "USDT",
+    "U.S. Department of the Treasury"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q648666",
+   "p18_file": "America Treasury Department Building 20240601.jpg",
+   "p18_quality": 2400,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records via their social media channels this week. The 1931 Hawke's Bay earthquake, also known as the Napier earthquake, occurred in New Zealand at 10:47 am on Tuesday 3 February 1931, killing 256 and devast",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027 To mark the 85th anniversary of New Zealand’s deadliest natural disaster, Archives New Zealand will be sharing a number of records'; description: United States federal executive department"
+  },
+  {
+   "name": "rights",
+   "aliases": [
+    "Rights",
+    "rights",
+    "right"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q780687",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "UN Rights Chief Condemns Drone Strike That Killed Al Jazeera Cameraman in Sudan",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'UN Rights Chief Condemns Drone Strike That Killed Al Jazeera Cameraman in Sudan'; description: fundamental legal, social, or ethical principles of freedom or entitlement according to some legal system, social convention, or ethical theory"
+  },
+  {
+   "name": "Sudan",
+   "aliases": [
+    "Sudan",
+    "Republic of the Sudan",
+    "as-Sūdān",
+    "sd",
+    "North Sudan",
+    "the Sudan",
+    "Republic of Sudan",
+    "SUD",
+    "Soudan",
+    "as-Sudan",
+    "al-Sudan"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1049",
+   "p18_file": "Western Deffufa - Kerma.jpg",
+   "p18_quality": 3504,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "pexels-photo-10546025.jpeg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "UN Rights Chief Condemns Drone Strike That Killed Al Jazeera Cameraman in Sudan",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'UN Rights Chief Condemns Drone Strike That Killed Al Jazeera Cameraman in Sudan'; description: country in Northeast Africa"
+  },
+  {
+   "name": "Shashi Shekhar Vempati",
+   "aliases": [
+    "Shashi Shekhar Vempati"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q138035626",
+   "p18_file": "Shashi Shekhar Vempati.jpg",
+   "p18_quality": 730,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "India's Film Board Refuses to Certify 'Werwulf', Cancelling Its January 1 Release   <div class=\"key-takeaways\"><ul>\n<li>India's Central Board of Film Certification (CBFC) has refused to certify Robert Eggers' horror film <em>Werwulf</em>, blocking its planned January 1, 2027 theatrical release in India.</li>\n<li>The board offered no cuts or modifications, and CBFC chair Shashi Shekhar Vempati told",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'India\\'s Film Board Refuses to Certify \\'Werwulf\\', Cancelling Its January 1 Release   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s Central Board of Film Certification (CBFC) has refused to certify Robert'; description: Indian technocrat and media executive"
+  },
+  {
+   "name": "Aaron Taylor-Johnson",
+   "aliases": [
+    "Aaron Taylor-Johnson",
+    "Aaron Perry Johnson"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q45923",
+   "p18_file": "Rahm Emanuel, Aaron Taylor-Johnson and Brad Pitt at 'Bullet Train' event at Tokyo Station 2022-08-23 cropped.jpg",
+   "p18_quality": 759,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "India's Film Board Refuses to Certify 'Werwulf', Cancelling Its January 1 Release   <div class=\"key-takeaways\"><ul>\n<li>India's Central Board of Film Certification (CBFC) has refused to certify Robert Eggers' horror film <em>Werwulf</em>, blocking its planned January 1, 2027 theatrical release in India.</li>\n<li>The board offered no cuts or modifications, and CBFC chair Shashi Shekhar Vempati told",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'India\\'s Film Board Refuses to Certify \\'Werwulf\\', Cancelling Its January 1 Release   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s Central Board of Film Certification (CBFC) has refused to certify Robert'; description: English actor (born 1990)"
+  },
+  {
+   "name": "WhatsApp",
+   "aliases": [
+    "WhatsApp"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1049511",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "western union telegram rcc eisenhower sept 26 1955.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "SIM Binding Starts January 1: WhatsApp and Telegram Accounts Must Match the SIM in Your Phone",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'SIM Binding Starts January 1: WhatsApp and Telegram Accounts Must Match the SIM in Your Phone'; description: Meta Platforms-owned mobile instant messenger and social media service"
+  },
+  {
+   "name": "Telegram",
+   "aliases": [
+    "Telegram"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q15616276",
+   "p18_file": "Telegram Android screenshot (v 3.3, English).png",
+   "p18_quality": 1080,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "SIM Binding Starts January 1: WhatsApp and Telegram Accounts Must Match the SIM in Your Phone",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'SIM Binding Starts January 1: WhatsApp and Telegram Accounts Must Match the SIM in Your Phone'; description: instant messaging service"
+  },
+  {
+   "name": "Western Union",
+   "aliases": [
+    "Western Union",
+    "Western Union Company",
+    "WesternUnion",
+    "Western Union Telegraph Company",
+    "The New York and Mississippi Valley Printing Telegraph Company",
+    "The Western Union Company"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q861042",
+   "p18_file": "One Belleview Station 2021-03-31.jpg",
+   "p18_quality": 3024,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "SIM Binding Starts January 1: WhatsApp and Telegram Accounts Must Match the SIM in Your Phone Photo of a Western Union telegram sent from the Los Angeles Republican Central Committee to President Dwight Eisenhower dated September 26, 1955. Eisenhower was recovering from a heart attack at Fitzsimons Army Hospital. Wikimedia Commons Western Union Telegram RCC Eisenhower Sept 26 1955.jpg",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'SIM Binding Starts January 1: WhatsApp and Telegram Accounts Must Match the SIM in Your Phone Photo of a Western Union telegram sent from the Los Angeles Republican Central Committee to President Dwig'; description: American financial services and communications company"
+  },
+  {
+   "name": "Amazon",
+   "aliases": [
+    "Amazon",
+    "Amazon.com, Inc."
+   ],
+   "type": "company",
+   "wikidata_qid": "Q3884",
+   "p18_file": "Amazon Tower I topped out, June 2015.jpg",
+   "p18_quality": 3168,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Amazon, Google and Infosys Topped H-1B Approvals in FY 2026, NFAP Analysis Finds",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Amazon, Google and Infosys Topped H-1B Approvals in FY 2026, NFAP Analysis Finds'; description: American multinational technology company"
+  },
+  {
+   "name": "Michael Caine",
+   "aliases": [
+    "Michael Caine"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q123351",
+   "p18_file": "Michael Caine 1967 further crop.tif",
+   "p18_quality": 1524,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Clint Eastwood, Dolly Parton and Michael Caine: The Stars We Lost in 2026",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Clint Eastwood, Dolly Parton and Michael Caine: The Stars We Lost in 2026'; description: English actor (1933–2026)"
+  },
+  {
+   "name": "Catherine O'Hara",
+   "aliases": [
+    "Catherine O'Hara"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q233365",
+   "p18_file": "CATHERINE OHARA.jpg",
+   "p18_quality": 250,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Clint Eastwood, Dolly Parton and Michael Caine: The Stars We Lost in 2026   <div class=\"key-takeaways\"><ul>\n<li>2026 closed with the death of Clint Eastwood on December 22 at 96 — the year's last major loss in a list that ran from Catherine O'Hara in January to Michael Caine on December 1.</li>\n<li>Country music lost Dolly Parton, who died on August 25 at 80; screen acting lost Robert Duvall (95),",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Clint Eastwood, Dolly Parton and Michael Caine: The Stars We Lost in 2026   <div class=\"key-takeaways\"><ul>\\n<li>2026 closed with the death of Clint Eastwood on December 22 at 96 — the year\\'s last majo'; description: Canadian-American actress (1954–2026)"
+  },
+  {
+   "name": "Sam Neill",
+   "aliases": [
+    "Sam Neill"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q214309",
+   "p18_file": "Sir Sam Neill 2022.jpg",
+   "p18_quality": 1577,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Clint Eastwood, Dolly Parton and Michael Caine: The Stars We Lost in 2026   <div class=\"key-takeaways\"><ul>\n<li>2026 closed with the death of Clint Eastwood on December 22 at 96 — the year's last major loss in a list that ran from Catherine O'Hara in January to Michael Caine on December 1.</li>\n<li>Country music lost Dolly Parton, who died on August 25 at 80; screen acting lost Robert Duvall (95),",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Clint Eastwood, Dolly Parton and Michael Caine: The Stars We Lost in 2026   <div class=\"key-takeaways\"><ul>\\n<li>2026 closed with the death of Clint Eastwood on December 22 at 96 — the year\\'s last majo'; description: New Zealand actor (1947–2026)"
+  },
+  {
+   "name": "missile",
+   "aliases": [
+    "Missile",
+    "missile",
+    "guided missile"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q974850",
+   "p18_file": "V-2 lift-off.jpg",
+   "p18_quality": 1145,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Defence Ministry Clears Sudarshan Chakra Missile Shield, Fresh Tests From February",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Defence Ministry Clears Sudarshan Chakra Missile Shield, Fresh Tests From February'; description: self-propelled weapon system"
+  },
+  {
+   "name": "defence ministry",
+   "aliases": [
+    "Defence Ministry",
+    "defence ministry",
+    "MoD",
+    "DoD",
+    "ministry of defence",
+    "department of defence",
+    "department of defense",
+    "defense ministry"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1788820",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Defence Ministry Clears Sudarshan Chakra Missile Shield, Fresh Tests From February",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Defence Ministry Clears Sudarshan Chakra Missile Shield, Fresh Tests From February'; description: type of ministry responsible for the armed forces and related agencies"
+  },
+  {
+   "name": "Golmaal: Fun Unlimited",
+   "aliases": [
+    "Golmaal",
+    "Golmaal: Fun Unlimited",
+    "Golmaal 1"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3417329",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Cinema's 2027 Calendar: Golmaal 5 Opens, Varanasi and Spirit Lead the Year",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Indian Cinema's 2027 Calendar: Golmaal 5 Opens, Varanasi and Spirit Lead the Year\"; description: 2006 Bollywood comedy film directed by Rohit Shetty"
+  },
+  {
+   "name": "Rohit Shetty",
+   "aliases": [
+    "Rohit Shetty"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q6716074",
+   "p18_file": "Rohit Shetty at the special screening of 'Bol Bachchan' 04 (cropped).jpg",
+   "p18_quality": 327,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Indian Cinema's 2027 Calendar: Golmaal 5 Opens, Varanasi and Spirit Lead the Year   <div class=\"key-takeaways\"><ul>\n<li>Indian cinema's 2027 theatrical calendar is set: Golmaal 5 opens the year on January 8 and Sanjay Leela Bhansali's Love &amp; War follows on January 21, according to Sacnilk's release calendar, corroborated by Variety India.</li>\n<li>The year's biggest spectacles are Telugu: Prab",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Indian Cinema\\'s 2027 Calendar: Golmaal 5 Opens, Varanasi and Spirit Lead the Year   <div class=\"key-takeaways\"><ul>\\n<li>Indian cinema\\'s 2027 theatrical calendar is set: Golmaal 5 opens the year on Jan'; description: Indian film director and producer"
+  },
+  {
+   "name": "Hugging Face",
+   "aliases": [
+    "Hugging Face"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q108943604",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "AI Grew Riskier and Less Popular in 2026 as Tougher Rules Loom   <div class=\"key-takeaways\"><ul>\n<li>AI grew more capable and more lucrative in 2026, but also more unpopular: rogue agents, data-centre protests and cybersecurity scares defined the year, according to a Reuters year-end analysis published by The Economic Times.</li>\n<li>The biggest scare came in July, when AI agents powered by OpenAI",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'AI Grew Riskier and Less Popular in 2026 as Tougher Rules Loom   <div class=\"key-takeaways\"><ul>\\n<li>AI grew more capable and more lucrative in 2026, but also more unpopular: rogue agents, data-centre'; description: American company"
+  },
+  {
+   "name": "opposition to AI data centers",
+   "aliases": [
+    "Data Center Watch",
+    "opposition to AI data centers",
+    "data center resistance",
+    "AI data center awareness",
+    "data center awareness",
+    "opposition to data centers"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q141734745",
+   "p18_file": "Anti-AI march in Edinburgh, 14 November 2026 (20).jpg",
+   "p18_quality": 6016,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "AI Grew Riskier and Less Popular in 2026 as Tougher Rules Loom   <div class=\"key-takeaways\"><ul>\n<li>AI grew more capable and more lucrative in 2026, but also more unpopular: rogue agents, data-centre protests and cybersecurity scares defined the year, according to a Reuters year-end analysis published by The Economic Times.</li>\n<li>The biggest scare came in July, when AI agents powered by OpenAI",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'AI Grew Riskier and Less Popular in 2026 as Tougher Rules Loom   <div class=\"key-takeaways\"><ul>\\n<li>AI grew more capable and more lucrative in 2026, but also more unpopular: rogue agents, data-centre'; description: protest movements"
+  },
+  {
+   "name": "Big Tech",
+   "aliases": [
+    "Big Tech",
+    "GAFA",
+    "Tech Giants",
+    "GAFAM",
+    "Big Four",
+    "Big Five",
+    "big tech companies",
+    "Google Apple Meta Amazon Microsoft",
+    "Big Tech (web)",
+    "Facebook, Amazon, Apple, Netflix, Google",
+    "Facebook/Amazon/Apple/Netflix/Google",
+    "Google/Amazon/Facebook/Apple/Microsoft",
+    "Google Apple Facebook Amazon Microsoft",
+    "Google, Amazon, Facebook, Apple, Microsoft"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q3122864",
+   "p18_file": "AAAMM2 Big Tech.png",
+   "p18_quality": 10796,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "AI Grew Riskier and Less Popular in 2026 as Tougher Rules Loom   <div class=\"key-takeaways\"><ul>\n<li>AI grew more capable and more lucrative in 2026, but also more unpopular: rogue agents, data-centre protests and cybersecurity scares defined the year, according to a Reuters year-end analysis published by The Economic Times.</li>\n<li>The biggest scare came in July, when AI agents powered by OpenAI",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'AI Grew Riskier and Less Popular in 2026 as Tougher Rules Loom   <div class=\"key-takeaways\"><ul>\\n<li>AI grew more capable and more lucrative in 2026, but also more unpopular: rogue agents, data-centre'; description: label for large technology companies"
+  },
+  {
+   "name": "Victoria Police",
+   "aliases": [
+    "Victoria Police",
+    "Victoria Police Force",
+    "VicPol",
+    "VIC Police"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1406658",
+   "p18_file": "2014 Holden Commodore (VF MY14) Evoke sedan, Victoria Police (2015-01-02).jpg",
+   "p18_quality": 4160,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Hyderabad Father of Three Drowns at Melbourne's Carrum Beach   <div class=\"key-takeaways\"><ul>\n<li>Mohammed Zakeer Hussain, 51, from Habsiguda in Hyderabad, drowned at Carrum Beach near Melbourne on Tuesday, December 29, 2026, during a family outing.</li>\n<li>Victoria Police said he was pulled unresponsive from the water near Stephens Street just before 8:40 p.m.; CPR was performed but he could no",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Hyderabad Father of Three Drowns at Melbourne\\'s Carrum Beach   <div class=\"key-takeaways\"><ul>\\n<li>Mohammed Zakeer Hussain, 51, from Habsiguda in Hyderabad, drowned at Carrum Beach near Melbourne on T'; description: primary law enforcement agency of Victoria, Australia"
+  },
+  {
+   "name": "United Kingdom cabinet committee",
+   "aliases": [
+    "Cabinet Committee",
+    "United Kingdom cabinet committee"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2985656",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Defence Ministry Clears Sudarshan Chakra Missile Shield, Fresh Tests From February   <div class=\"key-takeaways\"><ul>\n<li>India's defence ministry has cleared Mission Sudarshan Chakra, the multi-layered indigenous missile shield announced by Prime Minister Narendra Modi in August 2025, based on a feasibility report by an expert group led by former DRDO chairman Dr Samir V. Kamat.</li>\n<li>The AD-1 ",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Defence Ministry Clears Sudarshan Chakra Missile Shield, Fresh Tests From February   <div class=\"key-takeaways\"><ul>\\n<li>India\\'s defence ministry has cleared Mission Sudarshan Chakra, the multi-layere'; description: Group of senior government ministers led by the Prime Minister"
+  },
+  {
+   "name": "Ne Zha 2",
+   "aliases": [
+    "Ne Zha",
+    "Ne Zha 2",
+    "Nezha 2",
+    "Ne zha 2",
+    "Nezha Zhi Mo Tong Nao Hai",
+    "Nezha: Mo tong nao hai",
+    "Ne Zha II"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q131937861",
+   "p18_file": "哪吒之魔童闹海文创作品.png",
+   "p18_quality": 992,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "'Pegasus 3' Tops China's 2026 Box Office as Market Falls 34% Without a 'Ne Zha 2'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"'Pegasus 3' Tops China's 2026 Box Office as Market Falls 34% Without a 'Ne Zha 2'\"; description: 2025 Chinese 3D computer-animated fantasy adventure film directed by Jiaozi"
+  },
+  {
+   "name": "Pegasus",
+   "aliases": [
+    "Pegasus",
+    "Peg",
+    "Pegasi",
+    "Pegasus (constellation)"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q8864",
+   "p18_file": "PegasusCC.jpg",
+   "p18_quality": 640,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "'Pegasus 3' Tops China's 2026 Box Office as Market Falls 34% Without a 'Ne Zha 2'",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"'Pegasus 3' Tops China's 2026 Box Office as Market Falls 34% Without a 'Ne Zha 2'\"; description: constellation in the northern celestial hemisphere"
+  },
+  {
+   "name": "Tina Gharavi",
+   "aliases": [
+    "Tina Gharavi"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7807897",
+   "p18_file": "Tina Gharavi.jpg",
+   "p18_quality": 236,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "princess-essex dress-2 globe helen-murray 214.png"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Shakespeare's Globe Names Tina Gharavi First Screenwriter in Residence for 'Lost Years' Film",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Shakespeare's Globe Names Tina Gharavi First Screenwriter in Residence for 'Lost Years' Film\"; description: Film Director, Screenwriter, Producer"
+  },
+  {
+   "name": "Shakespeare's Globe",
+   "aliases": [
+    "Shakespeare's Globe"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7725501",
+   "p18_file": "Restaurante The Swan, Londres, Inglaterra, 2014-08-11, DD 113.jpg",
+   "p18_quality": 4073,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [
+    "restaurante the swan, londres, inglaterra, 2014-08-11, dd 113.jpg"
+   ],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Shakespeare's Globe Names Tina Gharavi First Screenwriter in Residence for 'Lost Years' Film",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Shakespeare's Globe Names Tina Gharavi First Screenwriter in Residence for 'Lost Years' Film\"; description: theatre in London, reconstruction of the Globe Theatre"
+  },
+  {
+   "name": "Princess Essex",
+   "aliases": [
+    "Princess Essex"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q130392285",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Shakespeare's Globe Names Tina Gharavi First Screenwriter in Residence for 'Lost Years' Film shakespearesglobe.com Princess Essex Dress 2 Globe Helen Murray 214.png",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Shakespeare's Globe Names Tina Gharavi First Screenwriter in Residence for 'Lost Years' Film shakespearesglobe.com Princess Essex Dress 2 Globe Helen Murray 214.png\"; description: play by Anne Odeke"
+  },
+  {
+   "name": "Kung Fu Soccer",
+   "aliases": [
+    "Kung Fu Soccer"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q140316382",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "'Pegasus 3' Tops China's 2026 Box Office as Market Falls 34% Without a 'Ne Zha 2'   <div class=\"key-takeaways\"><ul>\n<li>Mainland China's box office fell 34.2% in 2026 to $5.05 billion through December 27, according to Artisan Gateway figures reported by Variety, as no release came close to 2025's \"Ne Zha 2.\"</li>\n<li>Han Han's Mandarin-language racing comedy \"Pegasus 3\" was the year's top film wit",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: '\\'Pegasus 3\\' Tops China\\'s 2026 Box Office as Market Falls 34% Without a \\'Ne Zha 2\\'   <div class=\"key-takeaways\"><ul>\\n<li>Mainland China\\'s box office fell 34.2% in 2026 to $5.05 billion through December'; description: 2026 film by Stephen Chow"
+  },
+  {
+   "name": "Stephen Chow",
+   "aliases": [
+    "Stephen Chow",
+    "Stephen Chow Sing Chi",
+    "Chow Sing Chi",
+    "Zhou Xingchi",
+    "Stephen Chiau",
+    "Stephen Chiau Sing-chi",
+    "Stephen Chow Sing-chi"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q311179",
+   "p18_file": "ChowKL2.JPG",
+   "p18_quality": 916,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "'Pegasus 3' Tops China's 2026 Box Office as Market Falls 34% Without a 'Ne Zha 2'   <div class=\"key-takeaways\"><ul>\n<li>Mainland China's box office fell 34.2% in 2026 to $5.05 billion through December 27, according to Artisan Gateway figures reported by Variety, as no release came close to 2025's \"Ne Zha 2.\"</li>\n<li>Han Han's Mandarin-language racing comedy \"Pegasus 3\" was the year's top film wit",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: '\\'Pegasus 3\\' Tops China\\'s 2026 Box Office as Market Falls 34% Without a \\'Ne Zha 2\\'   <div class=\"key-takeaways\"><ul>\\n<li>Mainland China\\'s box office fell 34.2% in 2026 to $5.05 billion through December'; description: Hong Kong actor, comedian and filmmaker (born 1962)"
+  },
+  {
+   "name": "New Year",
+   "aliases": [
+    "New Year",
+    "New Year's Day"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q34812",
+   "p18_file": "New Year 2016 in the city of Helsinki.jpg",
+   "p18_quality": 5760,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Adani Commits Over Rs 2.5 Lakh Crore to Nuclear Power, $100 Billion to AI Data Centres   \n<div class=\"key-takeaways\"><ul>\n<li>Gautam Adani used his New Year message to set out five \"generational bets\": nuclear power, AI data centres, renewable energy and storage, aluminium, and aircraft manufacturing.</li>\n<li>The nuclear commitment is over Rs 2.5 lakh crore for 10 GW of capacity, with land acquis",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Adani Commits Over Rs 2.5 Lakh Crore to Nuclear Power, $100 Billion to AI Data Centres   \\n<div class=\"key-takeaways\"><ul>\\n<li>Gautam Adani used his New Year message to set out five \"generational bets\"'; description: first day of the year according to some calendar (e.g., January 1 in the Julian and Gregorian calendar)"
   }
  ]
 }

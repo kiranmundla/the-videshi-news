@@ -1,0 +1,111 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Lyon 'In the Plans' for India Tour as McDonald Urges Smith to Keep Playing",
+      "numbers": [],
+      "entities": [
+        "Lyon In",
+        "India Tour",
+        "McDonald Urges Smith",
+        "Keep Playing"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Lyon is confirmed in plans for India tour; McDonald urges Smith to continue.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Andrew McDonald says Nathan Lyon remains in Australia\u2019s plans for the five-Test India tour.",
+      "numbers": [],
+      "entities": [
+        "Andrew McDonald",
+        "Nathan Lyon"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "McDonald confirmed Lyon is in plans for the five-Test tour.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "McDonald publicly urged Steve Smith to keep playing and lead Australia\u2019s batting in India.",
+      "numbers": [],
+      "entities": [
+        "Steve Smith"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "McDonald made a public appeal for Smith to continue playing.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Australia fly to Bengaluru on January 9, with the first Test starting in Nagpur on January 21.",
+      "numbers": [
+        9.0,
+        21.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Dates for travel and first Test are mentioned in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "Injuries to Matthew Kuhnemann and Corey Rocchiccioli complicate Australia\u2019s spin selections.",
+      "numbers": [],
+      "entities": [
+        "Matthew Kuhnemann",
+        "Corey Rocchiccioli"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Injuries to both players are discussed as complications for selections.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000427,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

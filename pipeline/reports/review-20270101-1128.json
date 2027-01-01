@@ -1,0 +1,84 @@
+[
+  {
+    "id": "a5cba406-01c1-46ea-8086-95630d2db843",
+    "headline": "Boiled Eggs Beat Biryani as India's Most-Requested ChatGPT Recipe of 2026",
+    "slug": "boiled-eggs-beat-biryani-india-chatgpt-recipe-requests-2026",
+    "category": "food",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Link directly to OpenAI\u2019s December 10 report and identify the exact section or table behind the ranking; the current attribution relies on secondary coverage and does not let readers verify the list.",
+        "Clarify what OpenAI counted as a \u201cmost-requested recipe\u201d and the period covered. Without a methodology or a caveat that the report provides none, readers cannot tell whether this is a ranking of prompts, recipe requests, or another measure.",
+        "Cut the repeated opening: the first paragraph and the later \u201cIndia\u2019s most-requested recipe\u2026\u201d paragraph restate the same result. Use the space to explain the rankings\u2019 limits or verify the Google comparison against Google\u2019s own Year in Search page.",
+        "Rework the concluding interpretation: claims that ChatGPT users sought everyday cooking help while Google users explored unfamiliar cuisines go beyond the rankings shown. Present this as a possible reading, not a demonstrated difference in user intent. "
+      ],
+      "embed_opportunities": [
+        "Embed OpenAI\u2019s official year-end report or its official post announcing the India rankings, if available, so readers can inspect the original data."
+      ]
+    }
+  },
+  {
+    "id": "a1ce56ac-bf7c-471c-a3be-bee0f3e5b5f6",
+    "headline": "Adani Commits Over Rs 2.5 Lakh Crore to Nuclear Power, $100 Billion to AI Data C",
+    "slug": "adani-rs-2-5-lakh-crore-nuclear-100-billion-ai-data-centres",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'In his New Year message, Adani committed over Rs 2.5 lakh crore to nuclear power\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Identify and link to Adani\u2019s original New Year message, and give its publication date. The article relies on reported excerpts but does not let readers check the announcement directly.",
+        "Clarify the scale and schedule of the nuclear commitment: state whether the Rs 2.5 lakh crore is the estimated investment for the full 10 GW programme, and name the four states where land acquisition is underway if the source provides them.",
+        "Tighten the copy and remove the duplicated AI quote and repeated summary of the commitments. Fix the stray punctuation around \u201cThe Hindu BusinessLine\u201d and \u201cIANS\u201d; these errors interrupt the story and make attribution harder to follow.",
+        "Attribute the 2026 operating and investment figures individually to the company\u2019s message, and distinguish reported company claims from independently verified results. The article does this in a general caveat, but readers need that distinction beside the figures."
+      ],
+      "embed_opportunities": [
+        "Embed Gautam Adani\u2019s original New Year message or official post announcing the five bets, if publicly available, so readers can inspect the commitments and their wording."
+      ]
+    }
+  },
+  {
+    "id": "45bbe886-c9d0-46cb-aaf0-3d86ea867e75",
+    "headline": "RBI Upgrades Rs 10 and Rs 20 Notes, Adds Protective Varnish to Rs 100 Notes",
+    "slug": "rbi-rs-10-rs-20-notes-enhanced-security-varnish-rs-100",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Give the announcement\u2019s exact date and link to the RBI\u2019s original notice. \u201cOn Friday\u201d is difficult to verify or place in context without a publication date, and the article currently relies on secondary reports for some details.",
+        "Clarify when the upgraded notes are expected to enter circulation. The article says they will circulate alongside existing notes but gives no issuance or rollout timing; if the RBI has not specified one, say that explicitly.",
+        "Verify the claimed benefits against the RBI notice and attribute them precisely. In particular, the article adds \u201cextreme weather\u201d as a protection the Rs 100 varnish provides and says the notes\u2019 durability work is \u201caimed\u201d at fast-wearing denominations; distinguish official statements from the article\u2019s inference.",
+        "Trim the repeated opening: the first paragraph summarizes the changes, then the next paragraph restates the announcement and design point. A tighter lead would make the key changes and legal-tender reassurance easier to scan."
+      ],
+      "embed_opportunities": [
+        "Embed the RBI\u2019s original announcement or an official RBI post about the revised Rs 10, Rs 20 and Rs 100 notes, if one is available."
+      ]
+    }
+  },
+  {
+    "id": "2ba1967e-e90a-4864-8315-158e4ef2720d",
+    "headline": "India Presses Pakistan to Free 196 Prisoners Who Have Finished Their Sentences",
+    "slug": "india-pakistan-prisoner-lists-january-2027-196-release",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the conflicting counts before publication: the MEA account gives 425 people in India\u2019s list (375 civil prisoners and 50 fishermen), while Pakistan\u2019s Foreign Office says India handed over a list of 487 (432 civilians and 55 fishermen). Attribute each figure precisely and make clear which government\u2019s custody each list concerns.",
+        "Remove the duplicated opening summary and fix the stray, quote-marked sentence \u201cNeither statement explained the discrepancy\u2026\u201d in the middle of the article; it currently interrupts the paragraph and is repeated immediately afterward.",
+        "Clarify what \u201c196 named cases\u201d means in the final line. The article does not establish that the exchanged lists are public or contain names; say instead that the request covers 196 prisoners, if that is what the official statements confirm.",
+        "Attribute the agreement\u2019s deadlines directly to the text of the 2008 agreement or an official statement, and distinguish the one-month release-and-repatriation provision from the three-month consular-access provision so readers can see which timeline applies to each group."
+      ],
+      "embed_opportunities": [
+        "Embed the Ministry of External Affairs\u2019 January 1, 2027 statement or official post announcing the exchange, with the figures and India\u2019s requests, so readers can verify the primary-source account."
+      ]
+    }
+  }
+]

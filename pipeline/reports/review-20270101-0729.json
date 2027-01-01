@@ -1,0 +1,78 @@
+[
+  {
+    "id": "7fa15fda-5dcb-47bc-ab0b-bfda0cc6ed34",
+    "headline": "Indian Cinema's 2027 Calendar: Golmaal 5 Opens, Varanasi and Spirit Lead the Yea",
+    "slug": "indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Correct the headline and lead: the body says Mysaa opens on January 1, so Golmaal 5 does not \u201copen the year.\u201d Call Golmaal the first Hindi tentpole or first major franchise release instead.",
+        "Add the missing July\u2013September section, or stop describing the calendar as quarter by quarter. The current structure jumps from April\u2013June to October\u2013December and leaves readers without a clear account of the third quarter.",
+        "Tighten the opening: the calendar is introduced twice, and the standalone quoted sentence about Kaaka appears to be stray copy. Consolidate the source/date caveats into one concise introduction.",
+        "Clarify the basis for calling Varanasi the year\u2019s \u201cmost-watched date,\u201d or remove that phrase; it is presented as a factual ranking without a measure or attribution."
+      ],
+      "embed_opportunities": [
+        "Embed SS Rajamouli\u2019s or the production\u2019s official announcement of Varanasi\u2019s April 7 date, so readers can distinguish the confirmed announcement from Sacnilk\u2019s reported August window."
+      ]
+    }
+  },
+  {
+    "id": "0615693f-9acd-4158-bb0c-4155f9ae7099",
+    "headline": "AI Grew Riskier and Less Popular in 2026 as Tougher Rules Loom",
+    "slug": "ai-2026-risks-backlash-regulation-reuters-year-end",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening material: the lead and the next paragraph restate the same year-end assessment, and the $130 billion figure is repeated again in the body. Use the space for new reporting or context.",
+        "Recheck and precisely attribute the Hugging Face episode and California lawsuit. The article calls it both a cyberattack and a case about an unsafe product, and says it was the first state lawsuit \u201cover the cyberattacks\u201d; specify what the complaint alleges and what \u201cfirst\u201d means, with a link to the complaint or attorney general\u2019s announcement.",
+        "Qualify or substantiate the claim that data-centre opposition helped Democrats win the midterms. Identify the candidates, races or evidence behind that causal link; otherwise describe it as a campaign issue rather than an election result it caused.",
+        "Clarify the causal link between AI-driven vulnerability discoveries and the cited service outages. Attribute that explanation to a named source and distinguish confirmed causes from contemporaneous concerns; also replace \u201clast year\u201d and \u201cthis year\u201d with 2026 and 2027 for clarity."
+      ],
+      "embed_opportunities": [
+        "Embed the California Attorney General\u2019s official announcement or complaint about the OpenAI lawsuit, so readers can check the allegations and the article\u2019s description of the case."
+      ]
+    }
+  },
+  {
+    "id": "e74324b0-d278-4b68-943d-1113e49bb7ea",
+    "headline": "Hyderabad Father of Three Drowns at Melbourne's Carrum Beach",
+    "slug": "mohammed-zakeer-hussain-hyderabad-drowns-carrum-beach-melbourne",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph and the next paragraph repeat Hussain\u2019s identity, location, date, and the police account. Use one concise lede, then move to the family\u2019s account.",
+        "Clarify the status of the cause of death. Police say the matter will be reported to the Coroner, so distinguish the reported drowning from any formally determined cause of death.",
+        "Tighten the \u201cthird beach death in a week\u201d wording: the cited deaths were on December 21, 22 and 29, spanning nine days. Consider \u201cthree beach deaths involving Indian community members in Victoria in nine days,\u201d and attribute the community connection to the reporting cited.",
+        "Attribute the closing safety advice to a named source or link to the council\u2019s specific guidance. The article says the council urged swimmers to use patrolled areas, but does not say whether \u201cbetween the flags\u201d comes from the council or another authority."
+      ],
+      "embed_opportunities": [
+        "If available, embed Kingston City Council\u2019s December 30 post or notice about the death and its beach-safety guidance; it would give readers a direct source for the council\u2019s response and the safety advice."
+      ]
+    }
+  },
+  {
+    "id": "40a8cd72-3b5b-4efe-bddb-25a31f55f59d",
+    "headline": "Defence Ministry Clears Sudarshan Chakra Missile Shield, Fresh Tests From Februa",
+    "slug": "sudarshan-chakra-missile-shield-defence-ministry-clearance-february-tests",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Resolve the test-timing ambiguity: the opening says a February trial and one more test in the first half of 2027, while the later section describes the February re-test as the one additional test. State clearly whether these are one test or two.",
+        "Tighten and clarify sourcing. The article says its account is drawn from Hindustan Times and corroborated by multiple outlets, but the source line lists only The CSR Journal and INVC News. Name the outlets used for corroboration and link or cite the original reporting; distinguish that reporting from the ministry\u2019s lack of a public statement.",
+        "Explain what \u201ccleared\u201d means in the headline and first paragraph. The article later says only development has been sanctioned and deployment approval is still awaited; make clear upfront that this is roadmap/development clearance, not approval to deploy the shield.",
+        "Remove the repeated opening summary and clean up the quoted passage (\u201cM-2, M3 missile systems\u2026 to be tested this year\u201d), which is difficult to parse. Identify what M-2 and M-3 refer to and clarify whether \u201cthis year\u201d means 2027."
+      ],
+      "embed_opportunities": [
+        "Embed DRDO\u2019s official AD-1 interceptor test announcement or footage, with the test date and the agency\u2019s description of what was demonstrated."
+      ]
+    }
+  }
+]

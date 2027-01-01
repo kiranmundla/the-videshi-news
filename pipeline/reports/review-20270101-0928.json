@@ -1,0 +1,82 @@
+[
+  {
+    "id": "374bab15-0a36-4849-abfb-9dfab0d1412a",
+    "headline": "Army Teams Trek Nearly 10 Hours to Reach Gurez Village; 107 Rescued, 26 Missing",
+    "slug": "gurez-avalanche-army-reaches-gg-sheikh-107-rescued-26-missing",
+    "category": "nri-world",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Fix the broken passage beginning \u201cThe count, as the Army gives it\u201d and remove the stray quoted fragment about evacuations; as written, the transition into the casualty figures is confusing and appears to contain an editing error.",
+        "Resolve the place-name inconsistency: the article refers to both \u201cGG Sheikh\u201d and \u201cGund Gul Sheikh.\u201d Use the official name consistently and explain any alternate spelling on first reference.",
+        "Clarify that the Army\u2019s 163-person breakdown (107 rescued, 30 dead, 26 missing) is for the affected area, while the separate figure of 140 evacuated covers the wider Gurez sector and may overlap. This will prevent readers from adding the figures together.",
+        "Make the headline reflect the reported deaths as well as rescues and missing people\u2014for example, \u201cArmy Reaches Gurez Avalanche Village; 30 Dead, 107 Rescued, 26 Missing\u201d\u2014and add the date/year for the Friday update so readers can assess how current the warning and restrictions are."
+      ],
+      "embed_opportunities": [
+        "Embed the Army or Defence PRO\u2019s official social post announcing the 163-person assessment, if one is available; it would let readers verify the latest casualty figures directly."
+      ]
+    }
+  },
+  {
+    "id": "04f69635-48c2-48f0-b6fb-51c2427d812f",
+    "headline": "Shakespeare's Globe Names Tina Gharavi First Screenwriter in Residence for 'Lost",
+    "slug": "shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Clarify the date of Deadline\u2019s report by including the year; \u201cDecember 31\u201d is ambiguous, especially alongside the Globe\u2019s 2026\u201327 programme listing.",
+        "Revise the headline: \u201c'Lost Years' Film\u201d makes it sound as if the film has a confirmed title. The article says it is a feature about Shakespeare\u2019s lost years and gives no title.",
+        "Remove the repeated material: the opening repeats the appointment and project details, and Gharavi\u2019s quote appears twice. The image captions also interrupt the body; format them as captions instead.",
+        "Make the attribution boundary explicit: the Globe listing confirms Gharavi is an Artist on Attachment, while Deadline is the cited source for the screenwriter-in-residence appointment and film details. Avoid implying the Globe listing independently confirms those details."
+      ],
+      "embed_opportunities": [
+        "If the Globe has published a social post announcing Gharavi\u2019s appointment, embed that post to give readers a direct institutional source."
+      ]
+    }
+  },
+  {
+    "id": "268a1361-6691-42c1-bf74-f955f279412f",
+    "headline": "'Pegasus 3' Tops China's 2026 Box Office as Market Falls 34% Without a 'Ne Zha 2",
+    "slug": "pegasus-3-tops-china-box-office-2026-market-falls-34-percent",
+    "category": "entertainment",
+    "structural_issues": [
+      "Possibly irrelevant YouTube: \"Pegasus 3 | Official Trailer | Experience It In IMAX\u00ae\" vs headline",
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Han Han's racing comedy topped China's 2026 box office with RMB4.42 billion ($66\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the box-office totals and cutoffs: the opening says Artisan Gateway counted $5.05 billion through Dec. 27, while Maoyan put the total above RMB34 billion ($5.08 billion) on Dec. 30. Explain that these are different trackers and dates, and identify which figure supports the 34.2% decline.",
+        "Fix the broken text before the ranked list: \u201cThe 2026 top 10\u201d is followed by a stray, duplicated \u201cKung Fu Soccer\u201d entry. Keep the film\u2019s details only in its numbered position and make clear whether all rankings use the same data source and cutoff date.",
+        "Qualify the claim that the absence of a film like \u201cNe Zha 2\u201d explains the decline. Compare the 2025 total with and without \u201cNe Zha 2,\u201d if reliable figures are available, or describe its outsized contribution without presenting it as the sole cause.",
+        "Tighten the opening summary around the strongest verified figures, and attribute the detailed holiday and monthly comparisons where they appear. The current body shifts between Variety, Artisan Gateway and Maoyan without consistently showing which source supports each figure."
+      ],
+      "embed_opportunities": [
+        "Replace or supplement the generic YouTube embed with the official Maoyan 2026 year-end box-office chart or a Maoyan post showing the Dec. 30 total, if available; it would let readers verify the ranking and clarify the later cutoff."
+      ]
+    }
+  },
+  {
+    "id": "b22820ec-0f16-4b30-85b7-4026c2a2f156",
+    "headline": "GST Collections Jump 24% to Rs 2.16 Lakh Crore in December on Import Surge",
+    "slug": "gst-collections-jump-24-percent-december-2026-2-16-lakh-crore",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'India's gross GST collections rose 24% year on year in December 2026, provisiona\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct or substantiate the January annual-return claim: FY 2025-26 GST annual returns are generally due by December 31, 2026, so explain what reconciliation or additional-liability activity is expected in January rather than describing it as the annual-return season.",
+        "Identify the source behind \u201ctax analysts say\u201d and clarify which parts of the import-dependence interpretation are Agarwal\u2019s view, not a finding in the government data.",
+        "Remove the repeated opening summary: the first paragraph and the next paragraph restate the same gross-collection figure and year-on-year increase. Use the space for a concise explanation of what the provisional figures include and when they may be revised."
+      ],
+      "embed_opportunities": [
+        "Embed the Finance Ministry or GST portal\u2019s official December 2026 collection release or data table so readers can verify the provisional totals and category breakdown."
+      ]
+    }
+  }
+]

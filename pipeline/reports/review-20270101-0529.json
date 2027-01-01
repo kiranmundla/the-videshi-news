@@ -1,0 +1,84 @@
+[
+  {
+    "id": "1d1a06b0-9ab4-4cbb-a71a-f562dc784dd7",
+    "headline": "Supreme Court to Decide Whether Air India 171 Crash Report Goes Public",
+    "slug": "supreme-court-air-india-171-crash-report-sealed-cover-public-release",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the paragraph beginning \u201cIndia's Supreme Court will decide\u201d report the same ruling and timeline. Use one concise lede, then move directly to the hearing details.",
+        "Correct the final section\u2019s sentence fragment: \u201cthe matter up again\u201d should say that the court will take up the matter again. Also clarify the government\u2019s deadline: three weeks from December 15 is around January 5, while hearings are expected in the second week of January.",
+        "Link or cite the December 15 court order or a direct hearing record for the sealed-cover direction, the three-week extension and the bench\u2019s stated next steps. The article relies on attributed accounts for these central developments but does not give readers a primary record to check.",
+        "Reconsider \u201cwhether the report is ever made public\u201d in the headline and opening. The article says the court will decide on disclosure after reviewing the report; \u201cever\u201d implies a permanent refusal that the reported ruling does not establish."
+      ],
+      "embed_opportunities": [
+        "Embed the AAIB\u2019s July 2025 preliminary report, or its June 2026 interim statement, so readers can consult the official documents discussed in the story."
+      ]
+    }
+  },
+  {
+    "id": "70850e0c-355b-46b5-a8be-2fe47c62f571",
+    "headline": "Clint Eastwood, Dolly Parton and Michael Caine: The Stars We Lost in 2026",
+    "slug": "celebrities-who-died-in-2026-eastwood-parton-caine-remembered",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Eastwood died on December 22, 2026, at the age of 96, the last major entertainme\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 1,
+      "suggestions": [
+        "Do not publish until every death is verified. The article presents Clint Eastwood, Dolly Parton, Michael Caine, Patrick Stewart, Sam Neill and Tim Curry as dead; these claims conflict with reliable biographical information available to the newsroom and require direct confirmation before inclusion. Check each claim against a family or representative statement and contemporaneous reporting.",
+        "Recheck the dates and ages for the deaths that may be real, too: Catherine O\u2019Hara, Robert Duvall and Chuck Norris, for example, are dated in the article as 2026 deaths, though their deaths were reported in 2025. Correct the year and rebuild the chronology from verified records.",
+        "Remove the two photo-caption passages from the body and the repeated Eastwood death paragraph. They interrupt the sections and repeat the opening; place each verified caption with its image instead.",
+        "Replace vague sourcing such as \u201cUSA TODAY reported\u201d and \u201cwhat was reported\u201d with links and named sources for the specific claims, especially causes of death and the account of Hayden Panettiere\u2019s death."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "4ca19a1a-8776-4190-a757-94dca2a182c0",
+    "headline": "Amazon, Google and Infosys Topped H-1B Approvals in FY 2026, NFAP Analysis Finds",
+    "slug": "amazon-google-infosys-top-h1b-approvals-fy-2026-nfap",
+    "category": "immigration",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Infosys recorded 2,108 H-1B approvals for initial employment in FY 2026, up from\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Fix the timeline and forward-looking framing. The article says the FY 2027 March registration round will be the \u201cfirst clean test,\u201d but the article is dated after FY 2027 registrations and the September 2026 court rulings. State when registrations occurred and what the data show; update the fee\u2019s legal status as of publication, including whether enforcement remains blocked or an appeal changed that status.",
+        "Clarify what the approval figures count and how they relate to the annual cap. The article reports 126,985 initial-employment approvals alongside the 65,000-plus-20,000 cap; explain that these are petition approvals, not simply cap-subject visas, and identify any major categories that can be cap-exempt so readers do not see the figures as contradictory.",
+        "Remove the duplicated \u201cThe league table\u201d passage and the stray Amazon building caption embedded in the body. Keep the table reference once, and present any image caption separately from the article text.",
+        "Attribute the 91% and 95% registration declines more precisely: give the comparison period and the underlying registration counts, if available, so readers can judge the scale as well as the percentage change."
+      ],
+      "embed_opportunities": [
+        "Embed or link the NFAP policy brief\u2019s employer table and USCIS H-1B Employer Data Hub, with the exact table or dataset cited, so readers can verify the rankings and year-over-year comparisons."
+      ]
+    }
+  },
+  {
+    "id": "c5a26c2f-0f51-4970-a904-f9a4ccd16999",
+    "headline": "SIM Binding Starts January 1: WhatsApp and Telegram Accounts Must Match the SIM ",
+    "slug": "sim-binding-messaging-apps-india-january-1-2027-whatsapp",
+    "category": "technology",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Qualify the headline: it implies all WhatsApp and Telegram accounts must immediately match a SIM in the phone, but the article says existing accounts will transition in phases. Make the distinction between new and existing accounts explicit.",
+        "Give the exact rollout details for existing accounts: the article says restrictions will be gradual and users may eventually be logged out, but does not say when checks begin, how many prompts users get, or what triggers a restriction. State what is confirmed and what remains unspecified.",
+        "Clarify whether the once-every-24-hours verification requirement applies to all covered accounts from January 1 or only to new accounts initially; the current wording leaves that important scope unclear.",
+        "Remove the repeated opening summary: the first paragraph substantially duplicates the next paragraph, delaying the explanation of what changes."
+      ],
+      "embed_opportunities": [
+        "Embed the official DoT or Press Information Bureau announcement of the December 12, 2026 revised directions, so readers can check the rule\u2019s wording and rollout terms directly."
+      ]
+    }
+  }
+]

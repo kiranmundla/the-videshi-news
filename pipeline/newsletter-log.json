@@ -2207,5 +2207,16 @@
     "top_story_slug": "ibm-consulting-relocate-or-leave-december-31-microsoft-voluntary-exits",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2026-12-31T14:58:09.734157+00:00Z",
+    "subject": "The Videshi Daily \u2014 December 31, 2026",
+    "subscribers": 10,
+    "sent": 10,
+    "errors": 0,
+    "top_story_slug": "bengaluru-new-year-2027-police-metro-flyovers-closed",
+    "quick_hit_count": 5,
+    "deadline_count": 2
   }
 ]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "46095527-377e-46da-9d42-dc20f7a94a52",
+    "headline": "King Debutant Amreen Bhui on Burqa Bomber Row: 'I Did Full Justice to the Scene'",
+    "slug": "king-amreen-bhui-burqa-bomber-scene-response",
+    "category": "entertainment",
+    "structural_issues": [
+      "Possibly irrelevant YouTube: \"SCENE Title Teaser | Suriya | Nazriya Nazim | Naslen | Sushi\" vs headline"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Add the year to the December 24 and December 27 dates, and replace \u201cthis week\u201d with a clear publication-date reference so the release and revised-cut timeline is unambiguous.",
+        "Clarify the complaint\u2019s current status: distinguish a request for an FIR from an FIR actually registered, and report whether Goregaon police have confirmed receipt or taken any action. Attribute the allegation that the scene defames Muslims explicitly to the complainant.",
+        "The opening repeats the same debut and controversy details in the next paragraph. Remove the duplicated setup and use the space to establish what is known about the hospital scene and whether the filmmakers have commented on it.",
+        "Reconcile the interview sourcing: the opening says Bhui spoke to Zoom, while the next paragraph cites Bollywood Hungama. State whether Bollywood Hungama reported or republished the Zoom interview, and link to the original interview if available."
+      ],
+      "embed_opportunities": [
+        "Add an official statement or post from the film\u2019s makers confirming the Durga Puja sequence\u2019s removal and the revised-cut screening date; keep it separate from any claims about the hospital sequence unless the statement addresses that scene."
+      ]
+    }
+  },
+  {
+    "id": "a3ae5806-4806-4f13-b08b-aba2fbc32f37",
+    "headline": "A Delhi Student's One-Button AI Device for Neurodivergent Children Won a Nationa",
+    "slug": "kush-garg-ai-device-neurodivergent-children-iet-scholarship",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Explain the device\u2019s privacy safeguards: whether it records audio temporarily to transcribe conversations, how long the text is retained, who can access it, and how a child or caregiver can consent or delete it. This is especially important given the intended users are children.",
+        "Clarify what testing has actually been done. The article says the prototype needs rigorous testing, but does not say whether it has been tried with children, families or therapists, or whether its suggested prompts have been evaluated for reliability and safety. Attribute any test claims to Garg or another named source.",
+        "Tighten the opening: the summary repeats much of the first section. Use the opening to establish the award and prototype status, then move directly into how the device works and what remains untested."
+      ],
+      "embed_opportunities": [
+        "Embed the IET India\u2019s official announcement of the 2026 scholarship winners, so readers can verify the result, applicant count and runner-up names."
+      ]
+    }
+  },
+  {
+    "id": "f892a732-efd4-4f95-aef8-a7957a8125de",
+    "headline": "Sensex Jumps 703 Points on Final Day of 2026, but Ends the Year Down 3.48%",
+    "slug": "sensex-jumps-703-points-final-day-2026-year-down",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Remove the repeated summary: the opening paragraph, the next paragraph and the \u201cA strong day at the end of a down year\u201d section all restate the session\u2019s gains and annual losses. Keep one concise top summary, then move directly to the close and year-end context.",
+        "Clarify the market-moving explanation. The article first attributes the rally to bank stocks and Reliance Industries, then says buying in metals, banking and IT supported it. Specify which sectors or stocks led, and attribute each explanation to its source rather than presenting it as established cause.",
+        "Add concrete details for the refined-copper tariff cited as a market catalyst: identify the announcing authority, the tariff rate and when it takes effect, or omit the claim if those details cannot be verified. As written, readers cannot assess the significance of the announcement.",
+        "Make the annual performance figures easier to interpret by stating the comparison points\u2014for example, the 2025 year-end closes used to calculate the 2026 declines\u2014and briefly clarify that benchmark returns do not necessarily match an individual investor\u2019s portfolio returns. "
+      ],
+      "embed_opportunities": [
+        "Embed the BSE or NSE\u2019s official year-end closing-data post or market summary, if available, to let readers verify the Sensex and Nifty closing figures."
+      ]
+    }
+  },
+  {
+    "id": "535d6f2f-5c4c-4644-9492-b28b29e637e3",
+    "headline": "2026 Was India's Warmest Year Since 1901, IMD Says, Breaking 2024 Record",
+    "slug": "india-warmest-year-2026-imd-record-1901",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two sentences are restated almost verbatim in the next paragraph, delaying the seasonal details.",
+        "Link the IMD\u2019s 2026 annual assessment and name the temperature-normal baseline and reference period. \u201cAbove normal\u201d is difficult to interpret without knowing which years the comparison covers.",
+        "Cut or substantiate the claim that the record means India\u2019s heat, water and travel-planning baseline has shifted. The article reports a national annual average, which by itself does not establish local impacts or specific planning changes."
+      ],
+      "embed_opportunities": [
+        "If IMD has published an official post announcing the 2026 annual temperature assessment, embed that post; otherwise, link the primary IMD assessment rather than using a generic weather embed."
+      ]
+    }
+  }
+]

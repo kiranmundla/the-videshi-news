@@ -1,0 +1,23 @@
+[
+  {
+    "id": "4d97489b-edb2-4fff-bfc2-de1013da1de6",
+    "headline": "The Diaspora's 2026: Costlier Visas, Bigger Screens, Quieter Lotteries",
+    "slug": "diaspora-2026-in-review-visas-box-office-community",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Reconcile the H-1B fee timeline in the opening: \u201cspent the year blocked in court\u201d suggests it was blocked throughout 2026, but the article later says the court vacated the relevant policies on September 30. State when the fee took effect, when enforcement was blocked, and which court issued the order.",
+        "Give readers the missing FY2025 registration total alongside FY2024 and FY2026. That would show when the biggest drop occurred and support the claim that the beneficiary-centric process explains much of it; distinguish registrations from selected beneficiaries if the figures are not directly comparable.",
+        "Resolve the box-office figures in the lead or explain why estimates vary. Sacnilk and Pinkvilla differ by roughly \u20b990 crore for each film and disagree on which finished first; present a consistent, dated comparison and retain the caveat that these are trade estimates.",
+        "Consider a more specific headline that signals this is a 2026 year-in-review and identifies its main developments; \u201cBigger Screens\u201d is vague, while the article also covers a shooting, honours and a food drive."
+      ],
+      "embed_opportunities": [
+        "Embed USCIS\u2019s official notice or filing-locations page for the eight forms, so readers facing the January 4 postmark cutoff can check the current address directly."
+      ]
+    }
+  }
+]

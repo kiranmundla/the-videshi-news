@@ -1,0 +1,124 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "bengaluru-new-year-2027-police-metro-flyovers-closed",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Bengaluru Rings In 2027 With 20,000 Police, 152 Women's Safety Islands and Metro Till 3 AM",
+      "numbers": [
+        3.0,
+        152.0,
+        2027.0,
+        20000.0
+      ],
+      "entities": [
+        "Bengaluru Rings In",
+        "Women's Safety Islands",
+        "Metro Till"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "All facts about police, safety islands, and metro hours are in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "More than 20,000 police personnel and about 1,000 Civil Defence personnel will be on duty across Bengaluru.",
+      "numbers": [
+        1000.0,
+        20000.0
+      ],
+      "entities": [
+        "Civil Defence"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states over 20,000 police and about 1,000 civil defence personnel will be on duty.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "The city will deploy 152 women-staffed safety islands and add 2,201 CCTV cameras.",
+      "numbers": [
+        152.0,
+        2201.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms 152 safety islands and 2,201 CCTV cameras will be deployed.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Flyovers close from 11 p.m.; central roads close from 8 p.m. on December 31.",
+      "numbers": [
+        8.0,
+        11.0,
+        31.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article specifies flyovers close at 11 p.m. and central roads at 8 p.m.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "Metro service runs until 3 a.m. on January 1, with special BMTC buses on 51 routes.",
+      "numbers": [
+        1.0,
+        3.0,
+        51.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states metro runs until 3 a.m. and special buses on 51 routes.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000456,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

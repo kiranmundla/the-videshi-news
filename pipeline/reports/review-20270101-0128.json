@@ -1,0 +1,66 @@
+[
+  {
+    "id": "c6dac198-b5d0-4e7f-97c8-2e5735ce4ffa",
+    "headline": "UN Rights Chief Condemns Drone Strike That Killed Al Jazeera Cameraman in Sudan",
+    "slug": "un-condemns-drone-strike-al-jazeera-cameraman-sudan-gadarif",
+    "category": "nri-world",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first two paragraphs convey the same condemnation and call for an investigation. Use the space to establish the sequence of events and what is confirmed so far.",
+        "Tighten attribution around the competing claims. The phrase \u201chad been attributed to the RSF\u201d does not identify who made that attribution; state clearly that the UN office did not name the source, and distinguish that from Sudan\u2019s separate allegation about a drone launched from Ethiopia.",
+        "Clarify the status of the investigation. The article says no investigation has been announced, but Turk called for one; specify whether Sudanese authorities or any other body has opened a probe, and attribute that update.",
+        "Replace \u201cthe first obstacle it faces\u201d with a more precise statement. It is unclear whether \u201cit\u201d means a prospective investigation or the UN\u2019s demand, and the line implies a conclusion about the dispute without explaining its basis."
+      ],
+      "embed_opportunities": [
+        "If available, embed the UN Human Rights Office\u2019s official post or statement announcing Turk\u2019s condemnation and call for an independent investigation."
+      ]
+    }
+  },
+  {
+    "id": "73c33001-bb64-4dcc-b46a-a1eef7a24c76",
+    "headline": "Fed Minutes Show Almost All Officials Backing More Rate Hikes in 2027",
+    "slug": "fed-minutes-december-almost-all-officials-more-hikes-2027",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Minutes of the Fed's December 8-9 meeting show almost all officials backing furt\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 4,
+      "suggestions": [
+        "Reconcile the market outlook: the article says futures showed only an uptick in bets on a second hike by March, then states investors expect hikes in both January and March or April. Attribute that stronger forecast to a specific survey or market measure, or qualify it as a possibility rather than a consensus expectation.",
+        "Tighten the borrower takeaway. The federal funds rate directly influences some borrowing costs, such as credit-card APRs, but mortgage and auto-loan rates also depend on other market rates and can move differently. Avoid implying they will necessarily rise; explain what the Fed\u2019s projected path does and does not indicate for borrowers.",
+        "Add direct links or precise citations for the key evidence: the Fed minutes and projections, the November core PCE figure, and the jobs data. The article currently attributes several concrete claims only to Reuters, making it difficult to verify the underlying figures and distinguish Fed findings from news-service interpretation.",
+        "Clarify the timeline and projection: say explicitly that 4.6% is the median end-of-2027 projection, not a promised path, and explain how that compares with the current 4.00\u20134.25% target range. This would make the headline\u2019s 2027 claim easier to assess."
+      ],
+      "embed_opportunities": [
+        "Embed the Federal Reserve\u2019s official December 8\u20139, 2026 FOMC minutes or the official projections table; these directly substantiate the article\u2019s central claims."
+      ]
+    }
+  },
+  {
+    "id": "9b301295-daf6-4cc6-921e-4002bde2454f",
+    "headline": "India's Film Board Refuses to Certify 'Werwulf', Cancelling Its January 1 Releas",
+    "slug": "werwulf-denied-certification-india-cbfc-january-release",
+    "category": "entertainment",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'India's Central Board of Film Certification has refused to certify the film, blo\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo",
+      "Inline caption appends the article's lede/takeaway sentence to the photo description: 'Eggers' latest film, Werwulf, has been refused certification for theatrical rele\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Resolve the account of how the application ended: the article says the applicant closed it \u201cwithout seeking further revision or appeal,\u201d but later says it \u201caccepted the committee\u2019s recommendations.\u201d Explain whether the applicant accepted a refusal or withdrew after being offered any revisions; as written, these imply different outcomes.",
+        "Separate confirmed facts from reported allegations in the refusal section. Attribute the claims about abusive language, sex scenes, Satanism and cannibalism to their respective unnamed sources, and make clear that the CBFC has not publicly identified the specific guideline violations.",
+        "Trim the repeated opening: the first paragraph and the next section both restate that certification was refused and the January 1 Indian release is blocked. Use the space to clarify whether a fresh application or appeal remains possible and what would need to happen for a new Indian release date.",
+        "Replace the 2015 Fantastic Fest caption with a current, relevant image or caption it more explicitly as an archival photo; it does not show the film or its release context."
+      ],
+      "embed_opportunities": [
+        "Embed Variety\u2019s social post or report featuring CBFC chair Shashi Shekhar Vempati\u2019s confirmation, if available, so readers can see the primary attributed statement directly."
+      ]
+    }
+  }
+]

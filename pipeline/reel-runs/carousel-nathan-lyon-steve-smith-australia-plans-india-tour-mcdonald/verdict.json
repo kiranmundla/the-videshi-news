@@ -1,0 +1,27 @@
+{
+  "driver": "carousel_video_produce.py",
+  "format": "carousel-video",
+  "status": "held",
+  "stage": "frame_qa",
+  "article_slug": "nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald",
+  "name": "nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/master.mp4",
+  "script": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/script.json",
+  "carousel_manifest": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/manifest.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000427
+  },
+  "qa_module": "carousel_frame_qa.py",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/nathan-lyon-steve-smith-australia-plans-india-tour-mcdonald/qa-plan.json",
+  "qa": {
+    "score": 7.0,
+    "passed": false,
+    "module": "carousel_frame_qa.py",
+    "failing_checks": [
+      "edge_overflow:card2:settle",
+      "edge_overflow:card2:mid"
+    ]
+  }
+}

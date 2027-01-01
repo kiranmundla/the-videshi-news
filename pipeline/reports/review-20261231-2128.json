@@ -1,0 +1,82 @@
+[
+  {
+    "id": "95f8ab13-d532-4b47-aaf9-aa387f04aa7d",
+    "headline": "India and Hosts USA Among Five Teams With Direct Entry to LA28 Olympic Cricket",
+    "slug": "india-usa-five-teams-direct-qualification-la28-olympic-cricket",
+    "category": "sports",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the next paragraph both announce the five men's qualifiers. Use one concise lead, then move directly to how each place was awarded.",
+        "Clarify the USA's host-place condition. The article says the USA qualified as host after ranking in the top 15, but does not explain what the ranking condition means or how it affected the host berth; state the rule precisely and attribute it.",
+        "Add a direct source link for the ICC/IOC confirmation and for the quoted Jay Shah statement. The ESPNcricinfo attribution is also incomplete as written (\u201creported .\u201d).",
+        "Cut or substantiate the closing claim about the composition of the USA team, and remove the self-referential \u201cwe have tracked\u201d line; both distract from the qualification update and need sourcing."
+      ],
+      "embed_opportunities": [
+        "Embed the ICC\u2019s official announcement of the LA28 men's qualifiers, or the corresponding IOC post, so readers can verify the teams and qualification details directly."
+      ]
+    }
+  },
+  {
+    "id": "259df0dc-4fcb-4c7a-9a22-c661d5439131",
+    "headline": "Suhana Khan Trained Two Years for 'King' and Refused a Body Double, Coach Says",
+    "slug": "suhana-khan-king-two-years-training-refused-body-double-coach",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Qualify the claim that Suhana performed the sequence herself: it rests on Yadhav\u2019s account. Make clear the article has not independently verified which shots she performed or whether doubles were used elsewhere.",
+        "Identify the \u201cHollywood stunt team\u201d or name its stunt director, if the reporting supports it; otherwise use the more precise \u201cinternational stunt team\u201d attributed in the article. The current wording shifts between the two.",
+        "Trim the repeated account of the body-double refusal and two years of training: it appears in the opening and is retold at length below. Keep the strongest detail in the lead, then use the space for distinct reporting, such as how the sequence was filmed.",
+        "Add direct links to the India Today, Bollywood Hungama and Filmfare interviews beside the relevant claims and quotes, so readers can check the coach\u2019s account and Suhana\u2019s own description."
+      ],
+      "embed_opportunities": [
+        "Consider embedding the film\u2019s official action trailer or a verified behind-the-scenes clip of Suhana\u2019s training, if one is available; label promotional footage clearly and don\u2019t present it as independent verification of the specific sequence."
+      ]
+    }
+  },
+  {
+    "id": "b3fff549-409d-4c87-a6b3-2a1ad9f4bd0d",
+    "headline": "22 States and D.C. Ask Ninth Circuit to Keep $100,000 H-1B Fee Blocked",
+    "slug": "22-states-dc-brief-ninth-circuit-keep-h1b-fee-blocked",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Resolve the procedural-status inconsistency: the article says the September 30 order both vacated the policies and enjoined enforcement, but later describes the relief as a preliminary injunction. Specify exactly what the district court ordered and what the Ninth Circuit is being asked to affirm.",
+        "Trim the duplicated opening: the first paragraph and the start of the next section repeat the filing date, coalition size, lead state, and request to the court. Keep the concise status update, then move directly to the coalition\u2019s arguments.",
+        "Strengthen attribution for the central developments. Link or cite the states\u2019 amicus brief and the Ninth Circuit docket notice directly, rather than relying on secondary reports for the filing and argument date; attribute the quoted New Jersey doctor-to-population figure to its underlying source."
+      ],
+      "embed_opportunities": [
+        "Embed the New Jersey Attorney General\u2019s official X post announcing the amicus filing, if it is the source of the quoted statement; otherwise link the official brief or docket notice."
+      ]
+    }
+  },
+  {
+    "id": "e3ba7631-8d7e-4593-b365-caba48ce8964",
+    "headline": "Global Entry Members Now Walk Through Cameras at Washington Dulles",
+    "slug": "global-entry-walk-through-cameras-washington-dulles-cbp",
+    "category": "immigration",
+    "structural_issues": [
+      "Inline caption names venue 'Washington Dulles International Airport' not supported by the image file name (2020_Dulles_International_Airport_03.jpg\u2026) \u2014 verify the venue or reword"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Separate what CBP confirmed at Dulles from what was reported at Philadelphia: the article says the cameras replace kiosks, then notes Dulles\u2019s announcement does not confirm kiosk removal. State plainly that Dulles uses moving-camera verification, but that the kiosk change is unconfirmed there; avoid promising a \u201cno-stop\u201d process until CBP confirms it.",
+        "Trim the repeated announcement in the opening: the first paragraph and the next paragraph both announce the December 31 deployment and explain the cameras. Use the saved space to clarify the practical Dulles arrival steps, based on CBP\u2019s specific announcement.",
+        "Fix the broken or incomplete source links (\u201cGlobal Entry page .\u201d and \u201cJune report on Global Entry camera capture\u201d) and link the Dulles announcement directly. Also attribute the five-million annual international-arrivals figure to its source so readers can verify it."
+      ],
+      "embed_opportunities": [
+        "Embed CBP\u2019s official December 31, 2026, Dulles announcement or a CBP video showing the moving-camera process, if one is available; it would help readers understand what the new arrival procedure looks like."
+      ]
+    }
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "660e2329-bca0-4bca-8e6f-465b29a65744",
+    "headline": "Irandu Vaanam: A Heartfelt Journey Through Time and Love",
+    "slug": "irandu-vaanam-review-roundup-critics",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 3,
+      "suggestions": [
+        "Verify the film\u2019s release status before calling it a current cinema release. Add the release date, territories and screening-language/subtitle details, and confirm the stated 140-minute runtime against an official listing; as written, readers cannot tell when or where they can watch it.",
+        "Replace the bare \u201cTimes of India \u00b7 The Hindu\u201d source list with links and attribution for specific facts. Make clear which claims come from reporting and which are the reviewer\u2019s judgments, especially the cast, director, composer and release details.",
+        "Tighten the review by removing the repeated praise of Mamitha Baiju\u2019s performance and the duplicated pacing point. The headline is also generic: identify it as a review and give a more specific indication of the film\u2019s central strength or weakness."
+      ],
+      "embed_opportunities": [
+        "If available, embed the film\u2019s official trailer or a verified production-house announcement to establish the film\u2019s identity and release details."
+      ]
+    }
+  },
+  {
+    "id": "19bf1c4e-d3b2-430c-a205-417ce606090b",
+    "headline": "Women Directed 11% of 2026's Top Films, Annenberg Study Finds, in a 'Bleak' Year",
+    "slug": "women-directors-11-percent-2026-annenberg-study",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Correct the opening and headline to distinguish films from directors: the 11% is 13 of 118 directors, not 11% of the 100 films. State this consistently wherever the result is summarized.",
+        "Clarify that the figures are based on a year-end list pulled on December 29, before the box-office year had officially closed, and explain whether the ranking or percentages could change when the study\u2019s final numbers are issued in August.",
+        "Remove or rewrite the broken final fragment, \u201cbox-office year had not officially closed when the film list was pulled on December 29.\u201d It currently interrupts the closing paragraph; integrate the caveat cleanly with the explanation of the study\u2019s methodology.",
+        "Add a direct link to the USC Annenberg report beside its first mention so readers can verify the study\u2019s definitions, calculations and director list."
+      ],
+      "embed_opportunities": [
+        "Embed the USC Annenberg Inclusion Initiative\u2019s official report or announcement, ideally with its chart comparing women directors across the study\u2019s 20 years."
+      ]
+    }
+  },
+  {
+    "id": "43ca01d8-5207-49f7-bc2a-fbaedafb4898",
+    "headline": "Trump Imposes 15% Tariff on Refined Copper From January 1, Rising to 30% in 2028",
+    "slug": "trump-refined-copper-tariff-15-percent-2027",
+    "category": "markets-finance",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify the production figure\u2019s unit: the article says the US produced \u201c850,000 tons\u201d of refined copper, while the inventory figure is explicitly in metric tons. Use the source\u2019s exact unit and label it consistently.",
+        "Tighten the opening: the second paragraph repeats the tariff rate, dates and proclamation, while the lead already gives them. Use that space to state the immediate practical point\u2014that the duty applies to refined copper entered for consumption from 12:01 a.m. Eastern on Jan. 1, 2027\u2014and link to the proclamation.",
+        "Make the price reaction easier to interpret by anchoring \u201cThursday\u201d to the date and specifying whether the reported moves refer to US futures, London prices or Shanghai prices. The figures come from different markets and should not read as directly comparable."
+      ],
+      "embed_opportunities": [
+        "Embed the White House\u2019s official proclamation or fact sheet on the copper tariff, with a caption highlighting the Jan. 1, 2027 start date and the 15% rate."
+      ]
+    }
+  },
+  {
+    "id": "8d1885be-dfc0-452f-81ae-27ca2d71a467",
+    "headline": "President Recommends Consideration of National Commission for Men Bill",
+    "slug": "national-commission-for-men-bill-presidential-recommendation",
+    "category": "immigration",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Replace the headline with a more precise formulation, such as \u201cPresident\u2019s recommendation clears procedural hurdle for men\u2019s commission bill\u201d; the current wording is vague and could imply the President has endorsed the bill itself.",
+        "Remove the repeated opening: the first paragraph and the next paragraph both say the President recommended consideration and identify the bill\u2019s introduction. Use the space to state the recommendation date and link directly to the Rajya Sabha Secretariat communication, if available.",
+        "Clarify the procedural explanation by naming the constitutional basis for the recommendation requirement and distinguishing it from presidential assent. That would help readers understand exactly what hurdle has been cleared.",
+        "Reconcile the status wording with a dated primary-source record: the article says the bill is pending and no debate date has been reported, but should give the date of the latest parliamentary-status check so readers know how current that information is."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "94ff06bd-a242-4f6f-8dbc-49828b461c1c",
+    "headline": "Gurez Avalanche: 31 Bodies Recovered, 25 Missing as Snow Pauses Air Rescue",
+    "slug": "gurez-avalanche-31-dead-25-missing-gg-sheikh",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Add exact dates and times to the key updates. \u201cThursday,\u201d \u201cby 2 p.m.\u201d and \u201cthe past week\u201d are hard to place without a publication date, especially when the avalanche is dated December 27 and was reported days later.",
+        "Reconcile the air-rescue timeline: the article says air rescue is paused, but also says 36 people had been evacuated by helicopter and aircraft were on standby. State when the evacuation occurred and whether flights are currently paused or merely weather-dependent.",
+        "Remove the duplicated opening account and repeated Omar Abdullah quotation. The article gives the same casualty count and quote more than once, which obscures the latest confirmed update.",
+        "Clarify whether the figures of 31 recovered and 25 missing are from the same reporting time and authority. Keep the distinction between recovered bodies and officials\u2019 estimates of the eventual toll explicit, and avoid implying the count will necessarily resolve to either estimate."
+      ],
+      "embed_opportunities": [
+        "Embed Omar Abdullah\u2019s original X post giving the estimate of around 60, with its posting time, so readers can check the quote and distinguish it from the police ground count."
+      ]
+    }
+  }
+]
