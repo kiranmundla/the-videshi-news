@@ -1,6 +1,34 @@
 {
-  "generated_at": "2027-01-01T18:48:04.556650+00:00",
+  "generated_at": "2027-01-01T20:47:39.597938+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Stool, meet forearm",
+      "title": "Hasan Minhaj breaks Ronny Chieng's arm during special taping",
+      "brief": "Their former Daily Show feud becomes a stand-up debate in Hasan vs Ronny, now streaming on Netflix. Chieng says the injury required surgery with 10 screws and a metal plate.",
+      "body_text": [
+        "Their former Daily Show feud becomes a stand-up debate in Hasan vs Ronny, now streaming on Netflix. Chieng says the injury required surgery with 10 screws and a metal plate."
+      ],
+      "rows": [],
+      "url": "https://www.avclub.com/hasan-minhaj-breaks-ronny-chiengs-arm-during-comedy-taping-hasan-vs-ronny",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/5414205e-dc4f-4c70-87b4-036719d9c23f-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/5414205e-dc4f-4c70-87b4-036719d9c23f-1.jpg",
+        "/data/briefs-media/5414205e-dc4f-4c70-87b4-036719d9c23f-2.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ],
+        [
+          720,
+          1280
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "A year, mapped",
@@ -286,38 +314,6 @@
         [
           1000,
           1000
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Bonfire in San Jose",
-      "title": "Bay Area Lohri lands in San Jose on January 17, 2027",
-      "brief": "Bay Area Lohri 2027 runs from 6:30 to 11:30 p.m. at Atria Banquet Hall & Event Center in San Jose. Proceeds after expenses support Deaf artisans, a charitable turn for a night built around a grand…",
-      "body_text": [
-        "Bay Area Lohri 2027 runs from 6:30 to 11:30 p.m. at Atria Banquet Hall & Event Center in San Jose. Proceeds after expenses support Deaf artisans, a charitable turn for a night built around a grand Lohri bonfire."
-      ],
-      "rows": [
-        [
-          "Early bird, ages 18–65",
-          "$87.21"
-        ],
-        [
-          "Regular, ages 18–65",
-          "$93.61"
-        ]
-      ],
-      "url": "https://allevents.in/san-jose/bay-area-lohri-2027/100002006603557256",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/9aa8a672-6e39-4e4b-8c0e-7d195a4b22f7-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/9aa8a672-6e39-4e4b-8c0e-7d195a4b22f7-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          676
         ]
       ]
     }
