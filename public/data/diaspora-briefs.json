@@ -1,6 +1,35 @@
 {
-  "generated_at": "2027-01-01T05:20:00.439829+00:00",
+  "generated_at": "2027-01-01T06:47:49.026717+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Comments close in January",
+      "title": "Labor Department proposes sweeping PERM reforms",
+      "brief": "Public comments on the overhaul close January 19, 2027 through Regulations.gov. The proposal would bar a PERM filing when U.S. workers in the same or a similar occupation were laid off within two…",
+      "body_text": [
+        "Public comments on the overhaul close January 19, 2027 through Regulations.gov. The proposal would bar a PERM filing when U.S. workers in the same or a similar occupation were laid off within two years before filing, replacing today's six-month review period."
+      ],
+      "rows": [
+        [
+          "Recruitment",
+          "At least 90 days proposed"
+        ],
+        [
+          "Schedule A",
+          "Would be eliminated"
+        ],
+        [
+          "Docket",
+          "ETA-2026-0133"
+        ]
+      ],
+      "url": "https://thevisaqueue.com/news/dol-proposes-sweeping-perm-labor-certification-reforms/",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": null,
+      "image_urls": [],
+      "image_dims": []
+    },
     {
       "kind": "feed",
       "kicker": "Small puris, big bragging",
@@ -251,29 +280,6 @@
         [
           1200,
           622
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "One basket at a time",
-      "title": "India Day takes over Magic-Nets game on Jan. 31, 2027",
-      "brief": "India Day 2027 pairs a street festival from 2 to 5 p.m. with pre-game and halftime performances at the Orlando Magic's game against the Brooklyn Nets. The Indian American Chamber of Commerce of…",
-      "body_text": [
-        "India Day 2027 pairs a street festival from 2 to 5 p.m. with pre-game and halftime performances at the Orlando Magic's game against the Brooklyn Nets. The Indian American Chamber of Commerce of Orlando directs ticket buyers to IACCOOrlando.com."
-      ],
-      "rows": [],
-      "url": "https://www.instagram.com/reel/DhnO3E8ShdR/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/bca5de65-f7c7-423a-a1fb-82b03d0ad8fe-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/bca5de65-f7c7-423a-a1fb-82b03d0ad8fe-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1024,
-          1820
         ]
       ]
     }
