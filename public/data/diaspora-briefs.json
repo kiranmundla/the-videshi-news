@@ -1,6 +1,38 @@
 {
-  "generated_at": "2027-01-01T07:02:04.539555+00:00",
+  "generated_at": "2027-01-01T08:48:34.130925+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "January, fully booked",
+      "title": "At least 16 films hit theatres in January 2027",
+      "brief": "The month's slate runs across Hindi, Tamil, Telugu, Malayalam and English releases. The next big Hindi opening is Golmaal 5 on January 8.",
+      "body_text": [
+        "The month's slate runs across Hindi, Tamil, Telugu, Malayalam and English releases. The next big Hindi opening is Golmaal 5 on January 8."
+      ],
+      "rows": [
+        [
+          "Jan. 21",
+          "Love & War"
+        ],
+        [
+          "Jan. 29",
+          "Inji Vellam"
+        ]
+      ],
+      "url": "https://www.mensxp.com/entertainment/bollywood/187539-january-2027-theatrical-watchlist-golmaal-5-love-war-kaaka-the-beekeeper-2.html",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/dcb716bb-86c6-415a-a96d-94a886d7e5fc-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/dcb716bb-86c6-415a-a96d-94a886d7e5fc-1.jpg"
+      ],
+      "image_dims": [
+        [
+          800,
+          420
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Comments close in January",
@@ -257,29 +289,6 @@
         [
           512,
           341
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Chicago Subbarao, feature-length",
-      "title": "VISA – Vintara Saradaga brings love and laughter to theatres",
-      "brief": "Ashok Galla and Sri Gouri Priya headline the Telugu romantic comedy, which opens worldwide on January 1, 2027. Director Udbhav Raghu built it from his own years living in the United States, where he…",
-      "body_text": [
-        "Ashok Galla and Sri Gouri Priya headline the Telugu romantic comedy, which opens worldwide on January 1, 2027. Director Udbhav Raghu built it from his own years living in the United States, where he made everyday-life videos as Chicago Subbarao."
-      ],
-      "rows": [],
-      "url": "https://www.telugucinemas.in/2026/12/visa-vintara-saradaga-naga-vamsi-ashok-galla-new-year-release-2027.html",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/d6387db3-8e9f-431d-a982-2e59a57b43b2-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/d6387db3-8e9f-431d-a982-2e59a57b43b2-1.jpg"
-      ],
-      "image_dims": [
-        [
-          1200,
-          622
         ]
       ]
     }
