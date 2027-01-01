@@ -1,6 +1,39 @@
 {
-  "generated_at": "2027-01-01T13:34:03.140324+00:00",
+  "generated_at": "2027-01-01T14:47:45.076426+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "One visit, finally",
+      "title": "Fresh OCI applicants can do biometrics and verification in one visit",
+      "brief": "From today, the Embassy of India's new process lets fresh OCI applicants complete biometrics and original-document verification in one visit in San Francisco and eight other consular cities. The…",
+      "body_text": [
+        "From today, the Embassy of India's new process lets fresh OCI applicants complete biometrics and original-document verification in one visit in San Francisco and eight other consular cities. The alternative splits the process, with biometrics at a VFS centre in San Jose and verification afterward at a consular location."
+      ],
+      "rows": [],
+      "url": "https://www.instagram.com/p/DhllHsNGmiv/",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": "/data/briefs-media/b9d2f1e1-2937-485e-ba44-8085ecae6fdf-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/b9d2f1e1-2937-485e-ba44-8085ecae6fdf-1.jpg",
+        "/data/briefs-media/b9d2f1e1-2937-485e-ba44-8085ecae6fdf-2.jpg",
+        "/data/briefs-media/b9d2f1e1-2937-485e-ba44-8085ecae6fdf-3.jpg"
+      ],
+      "image_dims": [
+        [
+          1080,
+          1350
+        ],
+        [
+          1080,
+          1350
+        ],
+        [
+          1080,
+          1350
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "First show verdict",
@@ -261,29 +294,6 @@
         [
           1365,
           910
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Politics is personal",
-      "title": "Vishwak Sen unveils Legacy teaser, February release set",
-      "brief": "The official teaser for Legacy arrived December 31, with Vishwak Sen guarding a 25-year political inheritance. Its closing shot leaves him drenched in blood, a far harder avatar than his recent…",
-      "body_text": [
-        "The official teaser for Legacy arrived December 31, with Vishwak Sen guarding a 25-year political inheritance. Its closing shot leaves him drenched in blood, a far harder avatar than his recent entertainers."
-      ],
-      "rows": [],
-      "url": "http://telugurise.com/en/legacy-teaser-vishwak-sen-release-2027",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/3dc2380b-962a-463d-ad0e-3061690cfd1f-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/3dc2380b-962a-463d-ad0e-3061690cfd1f-1.jpg"
-      ],
-      "image_dims": [
-        [
-          480,
-          360
         ]
       ]
     }
