@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T00:17:31Z",
-  "as_of": "2027-01-01",
+  "generated_at": "2027-01-02T00:20:29Z",
+  "as_of": "2027-01-02",
   "market": "india",
   "band": {
     "id": "in-3wk",
@@ -11,38 +11,38 @@
   },
   "months_ahead": 3,
   "routes": {
-    "SFO-DEL": {
+    "SFO-BLR": {
       "origin": "SFO",
-      "destination": "DEL",
+      "destination": "BLR",
       "origin_metro": "Bay Area",
-      "dest_metro": "Delhi",
+      "dest_metro": "Bengaluru",
       "band": "in-3wk",
       "calendar": [
         {
-          "date_range": "2027-01-26 \u2192 2027-02-17",
-          "dep_date": "2027-01-26",
-          "ret_date": "2027-02-17",
-          "duration_days": 22,
+          "date_range": "2027-01-12 \u2192 2027-02-01",
+          "dep_date": "2027-01-12",
+          "ret_date": "2027-02-01",
+          "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1306,
-          "price_max": 1541,
-          "cheapest_airline": "JAL",
+          "price_min": 1082,
+          "price_max": 1355,
+          "cheapest_airline": "Qatar Airways",
           "num_samples": 4,
-          "fetched_as_of": "2027-01-01",
+          "fetched_as_of": "2027-01-02",
           "cache_samples": 0,
           "year": 2027,
           "month": 1,
-          "route": "SFO-DEL",
+          "route": "SFO-BLR",
           "origin_metro": "Bay Area",
-          "dest_metro": "Delhi",
+          "dest_metro": "Bengaluru",
           "change_vs_prev": {
-            "prev_price_min": 1306,
-            "prev_as_of": "2026-12-29",
-            "delta": 0,
-            "delta_pct": 0.0,
-            "trailing_avg_price_min": 1059,
-            "delta_vs_trailing_avg": -247,
-            "delta_vs_trailing_avg_pct": -23.3
+            "prev_price_min": 1081,
+            "prev_as_of": "2026-12-30",
+            "delta": -1,
+            "delta_pct": -0.1,
+            "trailing_avg_price_min": 1071,
+            "delta_vs_trailing_avg": -11,
+            "delta_vs_trailing_avg_pct": -1.1
           }
         },
         {
@@ -51,25 +51,25 @@
           "ret_date": "2027-03-15",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1039,
-          "price_max": 1364,
-          "cheapest_airline": "Qatar Airways",
+          "price_min": 1047,
+          "price_max": 1176,
+          "cheapest_airline": "Singapore Airlines",
           "num_samples": 4,
-          "fetched_as_of": "2027-01-01",
+          "fetched_as_of": "2027-01-02",
           "cache_samples": 0,
           "year": 2027,
           "month": 2,
-          "route": "SFO-DEL",
+          "route": "SFO-BLR",
           "origin_metro": "Bay Area",
-          "dest_metro": "Delhi",
+          "dest_metro": "Bengaluru",
           "change_vs_prev": {
-            "prev_price_min": 1039,
-            "prev_as_of": "2026-12-29",
-            "delta": 0,
-            "delta_pct": 0.0,
-            "trailing_avg_price_min": 972,
-            "delta_vs_trailing_avg": -67,
-            "delta_vs_trailing_avg_pct": -6.9
+            "prev_price_min": 1010,
+            "prev_as_of": "2026-12-30",
+            "delta": -37,
+            "delta_pct": -3.7,
+            "trailing_avg_price_min": 951,
+            "delta_vs_trailing_avg": -96,
+            "delta_vs_trailing_avg_pct": -10.1
           }
         },
         {
@@ -78,18 +78,24 @@
           "ret_date": "2027-03-29",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 1032,
-          "price_max": 1257,
+          "price_min": 989,
+          "price_max": 1114,
           "cheapest_airline": "Singapore Airlines",
           "num_samples": 4,
-          "fetched_as_of": "2027-01-01",
+          "fetched_as_of": "2027-01-02",
           "cache_samples": 0,
           "year": 2027,
           "month": 3,
-          "route": "SFO-DEL",
+          "route": "SFO-BLR",
           "origin_metro": "Bay Area",
-          "dest_metro": "Delhi",
-          "cheapest_month": true
+          "dest_metro": "Bengaluru",
+          "cheapest_month": true,
+          "change_vs_prev": {
+            "prev_price_min": 988,
+            "prev_as_of": "2026-12-30",
+            "delta": -1,
+            "delta_pct": -0.1
+          }
         }
       ],
       "cheapest_overall": {
@@ -97,7 +103,7 @@
         "month": 3,
         "band": "in-3wk",
         "duration_days": 20,
-        "price_min": 1032,
+        "price_min": 989,
         "date_range": "2027-03-09 \u2192 2027-03-29"
       }
     },
@@ -107,8 +113,89 @@
       "origin_metro": "Chicago",
       "dest_metro": "Delhi",
       "band": "in-3wk",
-      "calendar": [],
-      "cheapest_overall": null
+      "calendar": [
+        {
+          "date_range": "2027-01-26 \u2192 2027-02-17",
+          "dep_date": "2027-01-26",
+          "ret_date": "2027-02-17",
+          "duration_days": 22,
+          "band": "in-3wk",
+          "price_min": 1205,
+          "price_max": 1423,
+          "cheapest_airline": "Etihad Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2027-01-02",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 1,
+          "route": "ORD-DEL",
+          "origin_metro": "Chicago",
+          "dest_metro": "Delhi",
+          "change_vs_prev": {
+            "prev_price_min": 1216,
+            "prev_as_of": "2026-12-29",
+            "delta": 11,
+            "delta_pct": 0.9,
+            "trailing_avg_price_min": 1056,
+            "delta_vs_trailing_avg": -149,
+            "delta_vs_trailing_avg_pct": -14.1
+          }
+        },
+        {
+          "date_range": "2027-02-23 \u2192 2027-03-15",
+          "dep_date": "2027-02-23",
+          "ret_date": "2027-03-15",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 1079,
+          "price_max": 1424,
+          "cheapest_airline": "Qatar Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2027-01-02",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 2,
+          "route": "ORD-DEL",
+          "origin_metro": "Chicago",
+          "dest_metro": "Delhi",
+          "change_vs_prev": {
+            "prev_price_min": 958,
+            "prev_as_of": "2026-12-29",
+            "delta": -121,
+            "delta_pct": -12.6,
+            "trailing_avg_price_min": 1031,
+            "delta_vs_trailing_avg": -48,
+            "delta_vs_trailing_avg_pct": -4.7
+          }
+        },
+        {
+          "date_range": "2027-03-24 \u2192 2027-04-13",
+          "dep_date": "2027-03-24",
+          "ret_date": "2027-04-13",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 957,
+          "price_max": 1251,
+          "cheapest_airline": "Qatar Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2027-01-02",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 3,
+          "route": "ORD-DEL",
+          "origin_metro": "Chicago",
+          "dest_metro": "Delhi",
+          "cheapest_month": true
+        }
+      ],
+      "cheapest_overall": {
+        "year": 2027,
+        "month": 3,
+        "band": "in-3wk",
+        "duration_days": 20,
+        "price_min": 957,
+        "date_range": "2027-03-24 \u2192 2027-04-13"
+      }
     },
     "LAX-DEL": {
       "origin": "LAX",
@@ -116,8 +203,89 @@
       "origin_metro": "Los Angeles",
       "dest_metro": "Delhi",
       "band": "in-3wk",
-      "calendar": [],
-      "cheapest_overall": null
+      "calendar": [
+        {
+          "date_range": "2027-01-26 \u2192 2027-02-15",
+          "dep_date": "2027-01-26",
+          "ret_date": "2027-02-15",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 1126,
+          "price_max": 1410,
+          "cheapest_airline": "Qatar Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2027-01-02",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 1,
+          "route": "LAX-DEL",
+          "origin_metro": "Los Angeles",
+          "dest_metro": "Delhi",
+          "change_vs_prev": {
+            "prev_price_min": 1124,
+            "prev_as_of": "2026-12-29",
+            "delta": -2,
+            "delta_pct": -0.2,
+            "trailing_avg_price_min": 1110,
+            "delta_vs_trailing_avg": -16,
+            "delta_vs_trailing_avg_pct": -1.4
+          }
+        },
+        {
+          "date_range": "2027-02-23 \u2192 2027-03-15",
+          "dep_date": "2027-02-23",
+          "ret_date": "2027-03-15",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 1126,
+          "price_max": 1263,
+          "cheapest_airline": "Qatar Airways",
+          "num_samples": 4,
+          "fetched_as_of": "2027-01-02",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 2,
+          "route": "LAX-DEL",
+          "origin_metro": "Los Angeles",
+          "dest_metro": "Delhi",
+          "change_vs_prev": {
+            "prev_price_min": 1124,
+            "prev_as_of": "2026-12-29",
+            "delta": -2,
+            "delta_pct": -0.2,
+            "trailing_avg_price_min": 1093,
+            "delta_vs_trailing_avg": -33,
+            "delta_vs_trailing_avg_pct": -3.0
+          }
+        },
+        {
+          "date_range": "2027-03-24 \u2192 2027-04-13",
+          "dep_date": "2027-03-24",
+          "ret_date": "2027-04-13",
+          "duration_days": 20,
+          "band": "in-3wk",
+          "price_min": 1057,
+          "price_max": 1263,
+          "cheapest_airline": "Emirates",
+          "num_samples": 4,
+          "fetched_as_of": "2027-01-02",
+          "cache_samples": 0,
+          "year": 2027,
+          "month": 3,
+          "route": "LAX-DEL",
+          "origin_metro": "Los Angeles",
+          "dest_metro": "Delhi",
+          "cheapest_month": true
+        }
+      ],
+      "cheapest_overall": {
+        "year": 2027,
+        "month": 3,
+        "band": "in-3wk",
+        "duration_days": 20,
+        "price_min": 1057,
+        "date_range": "2027-03-24 \u2192 2027-04-13"
+      }
     },
     "SEA-DEL": {
       "origin": "SEA",
@@ -164,19 +332,10 @@
       "calendar": [],
       "cheapest_overall": null
     },
-    "SFO-BLR": {
+    "SFO-DEL": {
       "origin": "SFO",
-      "destination": "BLR",
-      "origin_metro": "Bay Area",
-      "dest_metro": "Bengaluru",
-      "band": "in-3wk",
-      "calendar": [],
-      "cheapest_overall": null
-    },
-    "JFK-DEL": {
-      "origin": "JFK",
       "destination": "DEL",
-      "origin_metro": "New York",
+      "origin_metro": "Bay Area",
       "dest_metro": "Delhi",
       "band": "in-3wk",
       "calendar": [
@@ -186,121 +345,25 @@
           "ret_date": "2027-02-17",
           "duration_days": 22,
           "band": "in-3wk",
-          "price_min": 901,
-          "price_max": 1298,
-          "cheapest_airline": "Etihad Airways",
+          "price_min": 1306,
+          "price_max": 1541,
+          "cheapest_airline": "JAL",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
+          "fetched_as_of": "2027-01-01",
           "cache_samples": 4,
           "year": 2027,
           "month": 1,
-          "route": "JFK-DEL",
-          "origin_metro": "New York",
+          "route": "SFO-DEL",
+          "origin_metro": "Bay Area",
           "dest_metro": "Delhi",
           "change_vs_prev": {
-            "prev_price_min": 901,
-            "prev_as_of": "2026-12-31",
+            "prev_price_min": 1306,
+            "prev_as_of": "2027-01-01",
             "delta": 0,
             "delta_pct": 0.0,
-            "trailing_avg_price_min": 912,
-            "delta_vs_trailing_avg": 11,
-            "delta_vs_trailing_avg_pct": 1.2
-          }
-        },
-        {
-          "date_range": "2027-02-23 \u2192 2027-03-17",
-          "dep_date": "2027-02-23",
-          "ret_date": "2027-03-17",
-          "duration_days": 22,
-          "band": "in-3wk",
-          "price_min": 851,
-          "price_max": 1070,
-          "cheapest_airline": "Etihad Airways",
-          "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
-          "cache_samples": 4,
-          "year": 2027,
-          "month": 2,
-          "route": "JFK-DEL",
-          "origin_metro": "New York",
-          "dest_metro": "Delhi",
-          "change_vs_prev": {
-            "prev_price_min": 851,
-            "prev_as_of": "2026-12-31",
-            "delta": 0,
-            "delta_pct": 0.0,
-            "trailing_avg_price_min": 874,
-            "delta_vs_trailing_avg": 23,
-            "delta_vs_trailing_avg_pct": 2.6
-          }
-        },
-        {
-          "date_range": "2027-03-24 \u2192 2027-04-13",
-          "dep_date": "2027-03-24",
-          "ret_date": "2027-04-13",
-          "duration_days": 20,
-          "band": "in-3wk",
-          "price_min": 730,
-          "price_max": 975,
-          "cheapest_airline": "Gulf Air Bahrain",
-          "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
-          "cache_samples": 4,
-          "year": 2027,
-          "month": 3,
-          "route": "JFK-DEL",
-          "origin_metro": "New York",
-          "dest_metro": "Delhi",
-          "cheapest_month": true,
-          "change_vs_prev": {
-            "prev_price_min": 730,
-            "prev_as_of": "2026-12-31",
-            "delta": 0,
-            "delta_pct": 0.0
-          }
-        }
-      ],
-      "cheapest_overall": {
-        "year": 2027,
-        "month": 3,
-        "band": "in-3wk",
-        "duration_days": 20,
-        "price_min": 730,
-        "date_range": "2027-03-24 \u2192 2027-04-13"
-      }
-    },
-    "JFK-BOM": {
-      "origin": "JFK",
-      "destination": "BOM",
-      "origin_metro": "New York",
-      "dest_metro": "Mumbai",
-      "band": "in-3wk",
-      "calendar": [
-        {
-          "date_range": "2027-01-26 \u2192 2027-02-17",
-          "dep_date": "2027-01-26",
-          "ret_date": "2027-02-17",
-          "duration_days": 22,
-          "band": "in-3wk",
-          "price_min": 826,
-          "price_max": 1071,
-          "cheapest_airline": "Etihad Airways",
-          "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
-          "cache_samples": 4,
-          "year": 2027,
-          "month": 1,
-          "route": "JFK-BOM",
-          "origin_metro": "New York",
-          "dest_metro": "Mumbai",
-          "change_vs_prev": {
-            "prev_price_min": 826,
-            "prev_as_of": "2026-12-31",
-            "delta": 0,
-            "delta_pct": 0.0,
-            "trailing_avg_price_min": 842,
-            "delta_vs_trailing_avg": 16,
-            "delta_vs_trailing_avg_pct": 1.9
+            "trailing_avg_price_min": 1063,
+            "delta_vs_trailing_avg": -243,
+            "delta_vs_trailing_avg_pct": -22.8
           }
         },
         {
@@ -309,48 +372,48 @@
           "ret_date": "2027-03-15",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 826,
-          "price_max": 863,
-          "cheapest_airline": "Etihad Airways",
+          "price_min": 1039,
+          "price_max": 1364,
+          "cheapest_airline": "Qatar Airways",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
+          "fetched_as_of": "2027-01-01",
           "cache_samples": 4,
           "year": 2027,
           "month": 2,
-          "route": "JFK-BOM",
-          "origin_metro": "New York",
-          "dest_metro": "Mumbai",
+          "route": "SFO-DEL",
+          "origin_metro": "Bay Area",
+          "dest_metro": "Delhi",
           "change_vs_prev": {
-            "prev_price_min": 826,
-            "prev_as_of": "2026-12-31",
+            "prev_price_min": 1039,
+            "prev_as_of": "2027-01-01",
             "delta": 0,
             "delta_pct": 0.0,
-            "trailing_avg_price_min": 815,
-            "delta_vs_trailing_avg": -11,
-            "delta_vs_trailing_avg_pct": -1.4
+            "trailing_avg_price_min": 975,
+            "delta_vs_trailing_avg": -64,
+            "delta_vs_trailing_avg_pct": -6.6
           }
         },
         {
-          "date_range": "2027-03-24 \u2192 2027-04-13",
-          "dep_date": "2027-03-24",
-          "ret_date": "2027-04-13",
+          "date_range": "2027-03-09 \u2192 2027-03-29",
+          "dep_date": "2027-03-09",
+          "ret_date": "2027-03-29",
           "duration_days": 20,
           "band": "in-3wk",
-          "price_min": 690,
-          "price_max": 863,
-          "cheapest_airline": "Gulf Air Bahrain",
+          "price_min": 1032,
+          "price_max": 1257,
+          "cheapest_airline": "Singapore Airlines",
           "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
+          "fetched_as_of": "2027-01-01",
           "cache_samples": 4,
           "year": 2027,
           "month": 3,
-          "route": "JFK-BOM",
-          "origin_metro": "New York",
-          "dest_metro": "Mumbai",
+          "route": "SFO-DEL",
+          "origin_metro": "Bay Area",
+          "dest_metro": "Delhi",
           "cheapest_month": true,
           "change_vs_prev": {
-            "prev_price_min": 690,
-            "prev_as_of": "2026-12-31",
+            "prev_price_min": 1032,
+            "prev_as_of": "2027-01-01",
             "delta": 0,
             "delta_pct": 0.0
           }
@@ -361,9 +424,27 @@
         "month": 3,
         "band": "in-3wk",
         "duration_days": 20,
-        "price_min": 690,
-        "date_range": "2027-03-24 \u2192 2027-04-13"
+        "price_min": 1032,
+        "date_range": "2027-03-09 \u2192 2027-03-29"
       }
+    },
+    "JFK-DEL": {
+      "origin": "JFK",
+      "destination": "DEL",
+      "origin_metro": "New York",
+      "dest_metro": "Delhi",
+      "band": "in-3wk",
+      "calendar": [],
+      "cheapest_overall": null
+    },
+    "JFK-BOM": {
+      "origin": "JFK",
+      "destination": "BOM",
+      "origin_metro": "New York",
+      "dest_metro": "Mumbai",
+      "band": "in-3wk",
+      "calendar": [],
+      "cheapest_overall": null
     },
     "DFW-HYD": {
       "origin": "DFW",
@@ -371,95 +452,8 @@
       "origin_metro": "Dallas",
       "dest_metro": "Hyderabad",
       "band": "in-3wk",
-      "calendar": [
-        {
-          "date_range": "2027-01-26 \u2192 2027-02-17",
-          "dep_date": "2027-01-26",
-          "ret_date": "2027-02-17",
-          "duration_days": 22,
-          "band": "in-3wk",
-          "price_min": 1281,
-          "price_max": 1937,
-          "cheapest_airline": "Emirates",
-          "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
-          "cache_samples": 4,
-          "year": 2027,
-          "month": 1,
-          "route": "DFW-HYD",
-          "origin_metro": "Dallas",
-          "dest_metro": "Hyderabad",
-          "cheapest_month": true,
-          "change_vs_prev": {
-            "prev_price_min": 1281,
-            "prev_as_of": "2026-12-31",
-            "delta": 0,
-            "delta_pct": 0.0,
-            "trailing_avg_price_min": 1308,
-            "delta_vs_trailing_avg": 27,
-            "delta_vs_trailing_avg_pct": 2.1
-          }
-        },
-        {
-          "date_range": "2027-02-09 \u2192 2027-03-01",
-          "dep_date": "2027-02-09",
-          "ret_date": "2027-03-01",
-          "duration_days": 20,
-          "band": "in-3wk",
-          "price_min": 1281,
-          "price_max": 1379,
-          "cheapest_airline": "Emirates",
-          "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
-          "cache_samples": 4,
-          "year": 2027,
-          "month": 2,
-          "route": "DFW-HYD",
-          "origin_metro": "Dallas",
-          "dest_metro": "Hyderabad",
-          "change_vs_prev": {
-            "prev_price_min": 1281,
-            "prev_as_of": "2026-12-31",
-            "delta": 0,
-            "delta_pct": 0.0,
-            "trailing_avg_price_min": 1294,
-            "delta_vs_trailing_avg": 13,
-            "delta_vs_trailing_avg_pct": 1.0
-          }
-        },
-        {
-          "date_range": "2027-03-09 \u2192 2027-03-29",
-          "dep_date": "2027-03-09",
-          "ret_date": "2027-03-29",
-          "duration_days": 20,
-          "band": "in-3wk",
-          "price_min": 1281,
-          "price_max": 1376,
-          "cheapest_airline": "Emirates",
-          "num_samples": 4,
-          "fetched_as_of": "2026-12-31",
-          "cache_samples": 4,
-          "year": 2027,
-          "month": 3,
-          "route": "DFW-HYD",
-          "origin_metro": "Dallas",
-          "dest_metro": "Hyderabad",
-          "change_vs_prev": {
-            "prev_price_min": 1281,
-            "prev_as_of": "2026-12-31",
-            "delta": 0,
-            "delta_pct": 0.0
-          }
-        }
-      ],
-      "cheapest_overall": {
-        "year": 2027,
-        "month": 1,
-        "band": "in-3wk",
-        "duration_days": 22,
-        "price_min": 1281,
-        "date_range": "2027-01-26 \u2192 2027-02-17"
-      }
+      "calendar": [],
+      "cheapest_overall": null
     }
   },
   "biggest_drops": [],
@@ -558,6 +552,6 @@
     "min_checked_bags": 2,
     "note": "Excludes basic economy. Prices are snapshots, not live."
   },
-  "fetched_as_of_oldest": "2026-12-31",
-  "fetched_as_of_newest": "2027-01-01"
+  "fetched_as_of_oldest": "2027-01-01",
+  "fetched_as_of_newest": "2027-01-02"
 }
