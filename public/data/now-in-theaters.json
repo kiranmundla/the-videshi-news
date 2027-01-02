@@ -344,33 +344,6 @@
       "poster_height": 354
     },
     {
-      "title": "Tu Hai Meri Kiran",
-      "slug": "tu-hai-meri-kiran-2026",
-      "release_date": "2026-10-23",
-      "status": "now_playing",
-      "language": "Hindi",
-      "director": "Karan Rawal",
-      "cast": [
-        "Sonakshi Sinha Zaheer Iqbal Ankit Gupta Sherlin Seth Zarina Wahab Purnendu Bhattacharya"
-      ],
-      "genre": "",
-      "is_indian": true,
-      "year": 2026,
-      "ticket_url": "https://www.google.com/search?q=Tu%20Hai%20Meri%20Kiran%20showtimes%20near%20me",
-      "why_watch": "Tu Hai Meri Kiran is a Hindi film directed by Karan Rawal, starring Sonakshi Sinha Zaheer Iqbal Ankit Gupta Sherlin Seth Zarina Wahab Purnendu Bhattacharya.",
-      "trailer_url": "https://www.youtube.com/watch?v=_Hmds6apet4",
-      "cast_details": [
-        {
-          "name": "Sonakshi Sinha Zaheer Iqbal Ankit Gupta Sherlin Seth Zarina Wahab Purnendu Bhattacharya",
-          "photo_url": ""
-        }
-      ],
-      "fandango_url": "https://www.fandango.com/tu-hai-meri-kiran-248127/movie-overview",
-      "poster_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2e/Tu_Hai_Meri_Kiran.jpg/500px-Tu_Hai_Meri_Kiran.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "poster_width": 464,
-      "poster_height": 570
-    },
-    {
       "title": "Cult",
       "slug": "cult-2026",
       "release_date": "2026-10-30",
@@ -800,6 +773,34 @@
         }
       ],
       "review_slug": "irandu-vaanam-review-roundup-critics"
+    },
+    {
+      "title": "Surya: The Power of Love",
+      "slug": "surya-the-power-of-love-2027",
+      "release_date": "2027-01-15",
+      "status": "coming_soon",
+      "language": "Kannada",
+      "director": "Sagar Das",
+      "cast": [
+        "Prashanth Surya Harshitha MK Pramod Shetty Shruti P. Ravi Shankar T. S. Nagabharana Kaddipudi Chandru Bhajarangi Prasanna Bala Rajwadi"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2027,
+      "ticket_url": "https://www.google.com/search?q=Surya%3A%20The%20Power%20of%20Love%20showtimes%20near%20me",
+      "why_watch": "Surya: The Power of Love is a Kannada film directed by Sagar Das, starring Prashanth Surya Harshitha MK Pramod Shetty Shruti P. Ravi Shankar T. S. Nagabharana Kaddipudi Chandru Bhajarangi Prasanna Bala Rajwadi.",
+      "rating": "Opens Jan 15",
+      "rating_source": "Release date",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/fb/Surya_Power_of_Love.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster_width": 282,
+      "poster_height": 353,
+      "trailer_url": "https://www.youtube.com/watch?v=yufwu9VeafQ",
+      "cast_details": [
+        {
+          "name": "Prashanth Surya Harshitha MK Pramod Shetty Shruti P. Ravi Shankar T. S. Nagabharana Kaddipudi Chandru Bhajarangi Prasanna Bala Rajwadi",
+          "photo_url": ""
+        }
+      ]
     },
     {
       "title": "With Love",
