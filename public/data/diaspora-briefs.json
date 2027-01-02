@@ -1,6 +1,29 @@
 {
-  "generated_at": "2027-01-02T11:01:34.556843+00:00",
+  "generated_at": "2027-01-02T12:47:43.128325+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Dinner, then dancing",
+      "title": "Bollywood cruise sails New York tonight with desi dinner buffet",
+      "brief": "Tickets are $39 for tonight's Bollywood and bhangra cruise from Skyport Marina in New York. Admission includes an unlimited desi dinner buffet, and the 21-and-over party runs 5:30–9:30 PM Eastern.",
+      "body_text": [
+        "Tickets are $39 for tonight's Bollywood and bhangra cruise from Skyport Marina in New York. Admission includes an unlimited desi dinner buffet, and the 21-and-over party runs 5:30–9:30 PM Eastern."
+      ],
+      "rows": [],
+      "url": "https://www.eventbrite.com/e/new-year-weekend-bollywood-cruise-desi-dinner-buffet-saturday-night-jan-2-tickets-2007241009894",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/712d38be-0423-4622-9988-f49f56b7efb0-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/712d38be-0423-4622-9988-f49f56b7efb0-1.jpg"
+      ],
+      "image_dims": [
+        [
+          480,
+          854
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Staff, not stethoscope",
@@ -244,39 +267,6 @@
         [
           2000,
           1300
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "One visit, finally",
-      "title": "Fresh OCI applicants can do biometrics and verification in one visit",
-      "brief": "From today, the Embassy of India's new process lets fresh OCI applicants complete biometrics and original-document verification in one visit in San Francisco and eight other consular cities. The…",
-      "body_text": [
-        "From today, the Embassy of India's new process lets fresh OCI applicants complete biometrics and original-document verification in one visit in San Francisco and eight other consular cities. The alternative splits the process, with biometrics at a VFS centre in San Jose and verification afterward at a consular location."
-      ],
-      "rows": [],
-      "url": "https://www.instagram.com/p/DhllHsNGmiv/",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": "/data/briefs-media/b9d2f1e1-2937-485e-ba44-8085ecae6fdf-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/b9d2f1e1-2937-485e-ba44-8085ecae6fdf-1.jpg",
-        "/data/briefs-media/b9d2f1e1-2937-485e-ba44-8085ecae6fdf-2.jpg",
-        "/data/briefs-media/b9d2f1e1-2937-485e-ba44-8085ecae6fdf-3.jpg"
-      ],
-      "image_dims": [
-        [
-          1080,
-          1350
-        ],
-        [
-          1080,
-          1350
-        ],
-        [
-          1080,
-          1350
         ]
       ]
     }
