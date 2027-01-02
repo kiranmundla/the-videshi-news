@@ -1,0 +1,77 @@
+[
+  {
+    "id": "68b316c5-310f-4fa3-a8e2-e5f12a822662",
+    "headline": "CrowdStrike to Acquire Zscaler in About $43.9 Billion Deal Built by IIT Graduate",
+    "slug": "crowdstrike-zscaler-43-9-billion-deal-jay-chaudhry",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the repeated deal summary in the opening paragraphs; the same $43.9 billion all-stock terms and announcement date are stated twice before the article moves on.",
+        "Clarify the closing timetable in calendar dates. CrowdStrike\u2019s \u201csecond half of fiscal 2028\u201d is difficult to interpret without its fiscal-year calendar; state the corresponding expected calendar window and retain the caveat that closing depends on approvals and other conditions.",
+        "Explain that the $260.41 per-share figure is an implied value based on CrowdStrike\u2019s November 20 closing price, so it can change with CrowdStrike\u2019s share price before closing. Also distinguish the stated enterprise value from the implied per-share value to avoid suggesting they are interchangeable.",
+        "Tighten the final section: it repeats the closing conditions and Chaudhry\u2019s post-close role already covered earlier, and the article ends with a stray comma after \u201cdescribes.\u201d"
+      ],
+      "embed_opportunities": [
+        "Embed the companies\u2019 official November 23 deal announcement or investor-relations post, so readers can check the exchange ratio, ownership split and stated closing conditions against the primary source."
+      ]
+    }
+  },
+  {
+    "id": "b1f0d544-6d08-4fbf-a72b-3ce3e121eca4",
+    "headline": "Australia to Require a New Student Visa for Provider Transfers From 1 July 2027",
+    "slug": "australia-student-visa-transfer-stream-july-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Clarify when the six-month principal-course requirement applies. The article first says non-school students face a 12-month restriction through 30 June 2027, then lists six months as a condition from the Assistant Minister\u2019s keynote without specifying its effective date. State explicitly whether that six-month rule applies only to the transfer stream from 1 July 2027, and distinguish it from the transition rule.",
+        "Tighten the description of the transition period: explain whether a student must have completed 12 months before requesting a provider release, enrolling with a new provider, or both. Those are distinct steps, and the current wording alternates between \u201cseeking a transfer\u201d and the provider\u2019s enrolment restriction.",
+        "Add direct links to the Home Affairs announcement, the Assistant Minister\u2019s keynote and the Department of Education\u2019s Standard 7 guidance. The article relies on these documents for key dates and conditions, but the displayed source references are not clickable in the supplied copy."
+      ],
+      "embed_opportunities": []
+    }
+  },
+  {
+    "id": "a58a0eae-72da-49c3-b4a4-345640be2a15",
+    "headline": "The Most Anticipated Films of 2027: Secret Wars, Gollum and a December 17 Showdo",
+    "slug": "most-anticipated-films-2027-variety-secret-wars-gollum",
+    "category": "entertainment",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Correct the cast name \u201cThuso Mbeda\u201d to \u201cThuso Mbedu\u201d in the Children of Blood and Bone section.",
+        "The article says release dates can move, but closes by calling the calendar \u201cset.\u201d Reconcile that: describe the dates as currently announced and identify which are confirmed by studios versus reported by Variety, AP or Entertainment Weekly.",
+        "Tighten the opening, which repeats the franchise-heavy-calendar point and the December 17 clash in the next paragraph. Use the space to clarify the article\u2019s date cutoff and how readers should interpret the schedule."
+      ],
+      "embed_opportunities": [
+        "If available, embed the official studio social announcement confirming the December 17 release date for Avengers: Secret Wars; that date anchors the headline\u2019s central showdown."
+      ]
+    }
+  },
+  {
+    "id": "a96773b0-7394-432b-87d4-971d044a8601",
+    "headline": "Avengers Doomsday Passes Spider-Man in India on Sacnilk Count",
+    "slug": "avengers-doomsday-passes-spider-man-india-sacnilk-count",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Make the record comparison more apples-to-apples: Sacnilk says Doomsday\u2019s gross includes 3D charges and estimates about Rs 545 crore without them, but the article does not establish whether Brand New Day\u2019s Rs 599.29 crore figure uses the same treatment. Clarify that before presenting the comparison, or foreground the net totals and explain their limitations.",
+        "Tighten the opening: the first paragraph and the next section repeat the central claim and figures. Lead once with the attributed result, the 16-day timeframe and the fact that Pinkvilla\u2019s lower estimate disputes the record; then move directly into the tracker-by-tracker comparison.",
+        "Add the exact date King opened and clarify the period meant by \u201csecond Thursday.\u201d That would let readers assess the timing behind the reported show-count drop and its relationship to Doomsday\u2019s collections."
+      ],
+      "embed_opportunities": [
+        "If Sacnilk published a January 1 post or chart showing its Day 16 India figures, embed that specific item alongside the YouTube video; it would let readers inspect the estimate behind the record claim."
+      ]
+    }
+  }
+]

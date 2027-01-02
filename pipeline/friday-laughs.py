@@ -185,8 +185,20 @@ def gpt_script(category):
     assert len(script["panels"]) == 4, "GPT returned != 4 panels"
     # Normalize character keys to lowercase (GPT sometimes returns 'ammA')
     script["characters"] = [c.lower() for c in script.get("characters", [])]
-    for p in script["panels"]:
+    for i, p in enumerate(script["panels"]):
+        # GPT sometimes omits the 'panel' number or uses another key
+        # ('number', 'panel_number', 'panelNumber', 'id') — normalize to
+        # the sequential panel number so build_image_prompt/composite
+        # don't KeyError (2027-01-01 run crashed on this).
+        num = p.get("panel") or p.get("number") or p.get("panel_number") \
+            or p.get("panelNumber") or p.get("id")
+        try:
+            num = int(num)
+        except (TypeError, ValueError):
+            num = i + 1
+        p["panel"] = num if 1 <= num <= 4 else i + 1
         p["dialogue"] = {k.lower(): v for k, v in p.get("dialogue", {}).items()}
+    script["panels"].sort(key=lambda p: p["panel"])
     return script
 
 

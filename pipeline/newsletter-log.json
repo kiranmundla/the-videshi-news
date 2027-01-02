@@ -2218,5 +2218,16 @@
     "top_story_slug": "bengaluru-new-year-2027-police-metro-flyovers-closed",
     "quick_hit_count": 5,
     "deadline_count": 2
+  },
+  {
+    "type": "daily",
+    "sent_at": "2027-01-01T14:58:08.198203+00:00Z",
+    "subject": "The Videshi Daily \u2014 January 01, 2027",
+    "subscribers": 10,
+    "sent": 10,
+    "errors": 0,
+    "top_story_slug": "adani-rs-2-5-lakh-crore-nuclear-100-billion-ai-data-centres",
+    "quick_hit_count": 5,
+    "deadline_count": 3
   }
 ]

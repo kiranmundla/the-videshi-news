@@ -1,0 +1,120 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Indian Cinema's 2027 Calendar: Golmaal 5 Opens, Varanasi and Spirit Lead the Year",
+      "numbers": [
+        5.0,
+        2027.0
+      ],
+      "entities": [
+        "Indian Cinema's",
+        "Spirit Lead"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "Golmaal 5 opens the year; Varanasi and Spirit are significant releases.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Golmaal 5 opens the year on January 8, followed by Bhansali\u2019s Love & War on January 21.",
+      "numbers": [
+        5.0,
+        8.0,
+        21.0
+      ],
+      "entities": [
+        "Love War"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Dates for Golmaal 5 and Love War are confirmed in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Prabhas has two scheduled releases: Fauzi on April 14 and Spirit on October 29.",
+      "numbers": [
+        14.0,
+        29.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Both release dates for Prabhas's films are mentioned in the article.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Varanasi\u2019s makers announced April 7, but Sacnilk lists an August window; no change is confirmed.",
+      "numbers": [
+        7.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article discusses the April 7 announcement and the August listing.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "Rajinikanth\u2019s Dharman, Kamal Haasan\u2019s Sandiyar and Rishab Shetty\u2019s Jai Hanuman remain undated.",
+      "numbers": [],
+      "entities": [
+        "Kamal Haasan",
+        "Rishab Shetty",
+        "Jai Hanuman"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states these films are expected in 2027 but undated.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000446,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

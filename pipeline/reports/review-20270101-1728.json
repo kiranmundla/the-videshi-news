@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7c98049f-36d6-4990-848f-3893f534631d",
+    "headline": "Gurez Toll Climbs to 72 as Omar Abdullah Orders Probe Into Rejected Safety Plan",
+    "slug": "gurez-toll-72-omar-abdullah-probe-rejected-safety-proposal",
+    "category": "news",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 6,
+      "suggestions": [
+        "Remove the duplicated opening: the first paragraph and the next paragraph repeat the 72-death toll, the 10 missing people and the inquiry. Use one concise lead, then move into the village-by-village figures.",
+        "Add the year and the calendar date for \u201cFriday,\u201d and specify when the toll and missing-person count were last verified. \u201cDecember 27\u201d and \u201con Friday\u201d are ambiguous without that timestamp in a breaking story.",
+        "Strengthen attribution for the key figures and the safety-plan account. Identify which official or agency confirmed the toll and missing count, and link or refer to the inquiry announcement; make clear the rejection is alleged and the inquiry has not yet established responsibility.",
+        "Explain what \u201cavalanche-mitigation pit plates\u201d are and what the proposal would have involved. The article makes the rejected plan central to the headline but gives readers little basis to understand its intended safety effect or status. "
+      ],
+      "embed_opportunities": [
+        "Embed an official Jammu and Kashmir government or Omar Abdullah post/video from the Bandipora briefing that confirms the inquiry and the current rescue situation, if available."
+      ]
+    }
+  },
+  {
+    "id": "15f58572-fc7a-4d83-a872-3dd38a16d13c",
+    "headline": "India Rejects Pakistan's Bangladesh Interference Claims as Baseless",
+    "slug": "india-rejects-pakistan-bangladesh-interference-claims-baseless",
+    "category": "news",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Correct the reported name of India's High Commissioner to Bangladesh: the article identifies him as Dinesh Trivedi. Verify the name against the date of the reported summons and update it.",
+        "Rework the headline and opening to make clear that Pakistan's spokesperson did not name India; the article says Pakistan voiced a general principle about one country's territory being used against another. The current headline presents that as a direct allegation against New Delhi.",
+        "Remove the repeated account of India's rejection: the opening paragraph and the next paragraph largely report the same statement. Use the space to give the exact date of Friday's briefing and clarify the sequence of Pakistan's remarks, Dhaka's summons and India's response.",
+        "Check the December 28 border account against the cited sources and state precisely what happened at the crossing; the article currently says Hasina attempted to return, while India's account says Bangladesh's border force refused her entry at Zero Point."
+      ],
+      "embed_opportunities": [
+        "Embed the official MEA briefing video or transcript containing Jaiswal's remarks, if available, so readers can check the full context of his response."
+      ]
+    }
+  },
+  {
+    "id": "38188343-db74-414c-ad82-7aa51f4d1ec0",
+    "headline": "CERT-In to Triple Its Workforce as AI-Led Cyberattacks Surge in India",
+    "slug": "cert-in-triple-workforce-ai-led-cyberattacks",
+    "category": "technology",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Reconcile the timing of the staffing plan: the article cites Krishnan\u2019s December 23 statement and a separate comment \u201clast week,\u201d but gives no dates for the latter. Add the date and clarify whether either statement provides new information or simply repeats the same plan.",
+        "Substantiate the claim that AI-enabled attacks forced banks to suspend services: name the affected institutions and dates, or state clearly that the report does not identify them. Also distinguish confirmed AI involvement from officials\u2019 broader concern about AI-assisted attacks.",
+        "Remove the repeated opening: the first paragraph and the later paragraph beginning \u201cThe Indian Computer Emergency Response Team\u201d restate the same hiring announcement. Use the space to explain what is known about recruitment\u2014such as roles, vacancies or a timeline\u2014or explicitly say those details have not been disclosed.",
+        "Clarify the 2026 status upgrade and the disclosure backlog with precise dates and attribution. The article says the upgrade gave CERT-In greater autonomy, then describes researchers\u2019 complaints; specify what the change formally involved and keep individual allegations clearly attributed to the named researchers."
+      ],
+      "embed_opportunities": [
+        "Embed the specific official CERT-In advisory or public post referenced in the article about AI-assisted attacks or unauthorised bank payments; label its date and the concrete precaution it recommends."
+      ]
+    }
+  },
+  {
+    "id": "387f1ea5-2a81-4560-b3ee-cad43861d45d",
+    "headline": "Sunny Deol's 'Suryaa' Clears CBFC After Courts Halted Its Uncertified Teaser",
+    "slug": "sunny-deol-suryaa-cbfc-clearance-courts-teaser",
+    "category": "entertainment",
+    "structural_issues": [],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Remove the repeated opening: the first paragraph and the later \u201cSunny Deol's Suryaa\u2026\u201d paragraph largely repeat the clearance, release-formalities caveat and missing release date.",
+        "Resolve the sourcing chain for the clearance and the rules-review claim. The article cites ANI, Bollywood Hungama and NewKerala in different places; identify the original source for each claim and link to it, especially for the assertion that a review of the rules is under way.",
+        "Delete or explain the stray reference to \u201cKing\u201d and \u201cdebutant Amreen Bhui we spoke to this week.\u201d It interrupts the Suryaa report and reads like copy carried over from another story.",
+        "Add links to the Madhya Pradesh and Delhi court orders, or give their case names and dates, so readers can verify what each court actually directed and distinguish the teaser restraint from the Delhi undertaking."
+      ],
+      "embed_opportunities": [
+        "If the filmmakers or production company have posted a verified announcement confirming CBFC clearance, embed that post; otherwise, avoid an unsourced social embed."
+      ]
+    }
+  }
+]

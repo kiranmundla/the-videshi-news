@@ -1,0 +1,126 @@
+[
+  {
+    "id": "1fd5e3bf-b9df-47cd-9542-98e30d2e4e78",
+    "headline": "11 Million Orders in One Night: Delivery Apps Post a Record New Year's Eve",
+    "slug": "quick-commerce-food-delivery-record-orders-new-year-eve-2027",
+    "category": "food",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Tighten the headline: the 11 million-order record is Eternal\u2019s, while the Swiggy figures describe selected categories and peaks\u2014not a comparable total-order record. Make that distinction clear so \u201cDelivery Apps\u201d does not imply both platforms set an overall record.",
+        "Link or directly cite Akshant Goyal\u2019s X post and Swiggy\u2019s original New Year\u2019s Eve figures. The article attributes key numbers partly to media reports, but readers should be able to check the companies\u2019 underlying claims.",
+        "Clarify what Eternal\u2019s \u201c90% delivered on time\u201d figure measures\u2014such as the promised delivery window, which services it covers, and whether it applies to all orders. Without that context, the performance claim is hard to interpret.",
+        "Check and source the definition of net order value. The article says it is order value after discounts; use Eternal\u2019s stated definition and note any relevant exclusions so readers do not confuse NOV with revenue."
+      ],
+      "embed_opportunities": [
+        "Embed Akshant Goyal\u2019s X post reporting Eternal\u2019s 11 million orders, \u20b9635 crore+ NOV and delivery-time figures."
+      ]
+    }
+  },
+  {
+    "id": "c2f829a5-185f-41b1-a9ee-36c1240587ab",
+    "headline": "NASA Astronaut Anil Menon Rings In 2027 Over a Lit-Up India",
+    "slug": "anil-menon-nasa-new-year-2027-india-from-iss",
+    "category": "nri-world",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'Menon, a flight engineer on Expedition 75, welcomed 2027 from the International \u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 3,
+      "suggestions": [
+        "Verify Menon\u2019s flight assignment and launch details against NASA\u2019s current crew manifest. The article says he launched aboard Soyuz MS-29 with Dubrov and Kikina; that conflicts with reporting that assigned Menon to a SpaceX Crew-12 mission. Correct the vehicle, date, crew and expedition number before publication.",
+        "Remove the duplicated paragraphs and broken copy fragments, including \u201cNASA\u2019s 2021 astronaut candidate class reported for duty on Mon., Jan.\u201d and \u201cThe station pictured from the SpaceX Crew Dragon jsc2021e064211_alt (Dec.\u201d They interrupt the story and make the published copy look unfinished.",
+        "Attribute the central claim directly to Menon\u2019s X post and give readers a working link or embed. The current text cites India Today for the post, while later saying the post is on X without linking it; also clarify whether the video itself shows the named cities or only a nighttime view of the region."
+      ],
+      "embed_opportunities": [
+        "Embed Menon\u2019s original X post containing the New Year video, if available, so readers can verify the footage, caption and posting date directly."
+      ]
+    }
+  },
+  {
+    "id": "0d3ffe63-04e9-4868-bf60-3229aa01a2b5",
+    "headline": "RBI Rules From January 1: Up to \u20b925,000 in Fraud Relief, No Forced Insurance Sal",
+    "slug": "rbi-rules-january-2027-fraud-relief-sms-alerts-mis-selling",
+    "category": "markets-finance",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 5,
+      "suggestions": [
+        "Link and attribute each major claim to the specific RBI amendment direction, rather than relying on Upstox as the only named source. This is especially important for the \u20b925,000 fraud-relief formula and the new recovery-agent requirements.",
+        "Clarify exactly when the five-calendar-day fraud-reporting period starts and whether customers must notify both the bank and the cybercrime portal, or the bank plus either the portal or helpline. The current wording leaves the reporting steps and deadline trigger unclear.",
+        "Separate the four rule changes into a short, clearly dated opening summary and the detailed sections; the current opening repeats the fraud and alert details before the article explains the full package. Also identify which rule applies to which category of regulated institution where coverage differs."
+      ],
+      "embed_opportunities": [
+        "Embed or link the relevant official RBI amendment directions, ideally with the provisions on fraud relief, transaction alerts, recovery agents and third-party product sales clearly identified."
+      ]
+    }
+  },
+  {
+    "id": "f227c3eb-bd22-4ff2-b6b4-2d6642695ba1",
+    "headline": "Canada's Rural Immigration Route Is Now Permanent, With 5,500 Places Targeted in",
+    "slug": "canada-rural-community-immigration-program-permanent-2027",
+    "category": "immigration",
+    "structural_issues": [
+      "No hero image"
+    ],
+    "llm_review": {
+      "quality_score": 7,
+      "suggestions": [
+        "Fix the broken closing sentence: \u201cover time.he coming weeks\u201d appears to contain a stray fragment and makes the final instruction hard to understand.",
+        "Clarify in the headline or beside the 5,500 figure that this is a target for permanent-residence admissions under RCIP, not a cap or a set number of places available to applicants; the body makes this distinction, but readers may take \u201c5,500 places\u201d literally.",
+        "The article gives a $10,507 settlement-funds minimum without identifying the applicable household size or linking to the current IRCC table. Specify who that amount applies to and point readers to the full table so families can check their requirement.",
+        "Avoid repeating the permanence and January 1 launch information in both the opening paragraph and the next section. Use the space to link directly to IRCC\u2019s 2027 eligibility and community pages, especially for the employer lists and intake dates that are still being finalised."
+      ],
+      "embed_opportunities": [
+        "Embed IRCC\u2019s official announcement or program-page post confirming RCIP\u2019s permanent launch and 2027 admissions target, if one is available."
+      ]
+    }
+  },
+  {
+    "id": "88ca495c-3431-444c-bc3c-facdfd52c766",
+    "headline": "US Stock Markets Closed Today for New Year's Day Holiday",
+    "slug": "happening-2027-01-01-us-stock-markets-closed-holiday",
+    "category": "markets-finance",
+    "structural_issues": [
+      "Caption appends the article's lede/takeaway sentence to the photo description: 'US stock markets are closed on January 1 for the New Year's Day holiday\u2026' \u2014 captions describe the image; drop the appended claim or re-source the photo"
+    ],
+    "llm_review": {
+      "quality_score": 3,
+      "suggestions": [
+        "Correct the reopening date: January 3, 2027 is a Sunday, so regular NYSE and Nasdaq trading resumes Monday, January 4\u2014not January 3. State the date prominently because it changes when readers can trade.",
+        "Add a concrete NRI takeaway: for example, the next regular U.S. session begins at 9:30 a.m. ET, which is 8:00 p.m. IST in January. Clarify that Indian investors using U.S. brokerages cannot execute regular-session trades during the holiday, though they may be able to place orders for the next session.",
+        "Replace the generic advice to monitor market trends with useful holiday context: note that U.S. markets are closed for the full session on January 1 and that the closure does not itself change the Indian market calendar or trading hours.",
+        "Make the headline more useful and accurate by naming the date and, if retained, the next session\u2014for example: \u201cNYSE and Nasdaq Closed Jan. 1; Trading Resumes Jan. 4\u201d."
+      ],
+      "embed_opportunities": [
+        "No social embed is necessary for this short calendar notice. If an embed is available, use the official NYSE or Nasdaq 2027 holiday calendar rather than an unrelated market commentary post."
+      ]
+    }
+  },
+  {
+    "id": "05576cf2-93e9-4f4c-a4cc-ecdac004bbaf",
+    "headline": "Celebrating New Year's Day: A Global Tradition",
+    "slug": "happening-2027-01-01-new-year-s-day",
+    "category": "news",
+    "structural_issues": [
+      "Missing key takeaways section (article is 300+ words)"
+    ],
+    "llm_review": {
+      "quality_score": 3,
+      "suggestions": [
+        "Strengthen the NRI angle with specific examples of how Indian diaspora families mark Jan. 1\u2014such as temple visits, kirtan, or Bollywood events\u2014and distinguish these from Indian regional New Year observances that fall on other dates.",
+        "Turn the event list into a useful local guide: add ticket or RSVP links, start times and addresses, and label which events are happening on Jan. 1, 2027. The current listings give readers no clear way to plan or attend.",
+        "Replace the generic headline with a specific one that reflects the article\u2019s actual value, such as \u201cNew Year\u2019s Day 2027: Indian Diaspora Events in the U.S.\u201d",
+        "Remove the stray \u201cHelsinki, Finland\u201d fragment and the repeated sentence about resolutions; add a short, concrete takeaway for readers, such as how to find nearby listed events or what to check before attending."
+      ],
+      "embed_opportunities": [
+        "Embed an official organizer\u2019s Instagram post or event announcement for one listed gathering\u2014such as the Sri Siva Vishnu Temple\u2019s New Year\u2019s Day event in Lanham\u2014so readers can verify details and follow updates."
+      ]
+    }
+  }
+]

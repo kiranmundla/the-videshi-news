@@ -1,0 +1,102 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Shakespeare's Globe Names Tina Gharavi First Screenwriter in Residence for 'Lost Years' Film",
+      "numbers": [],
+      "entities": [
+        "Shakespeare's Globe Names Tina Gharavi First Screenwriter",
+        "Lost Years' Film"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states Gharavi is the first screenwriter in residence.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Tina Gharavi is Shakespeare\u2019s Globe\u2019s first screenwriter in residence.",
+      "numbers": [],
+      "entities": [
+        "Tina Gharavi"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms Gharavi's appointment as the first screenwriter in residence.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "She will develop a feature exploring Shakespeare\u2019s seven \u201clost years.\u201d",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article mentions Gharavi will develop a feature about Shakespeare's lost years.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "The film will investigate a possible connection between Shakespeare and Renaissance Rome.",
+      "numbers": [],
+      "entities": [
+        "Renaissance Rome"
+      ],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article states the film will explore Shakespeare's connection to Renaissance Rome.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "The project is in development; no cast, financing or release plan has been announced.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "The article confirms the project is in development with no details on cast or financing.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000323,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

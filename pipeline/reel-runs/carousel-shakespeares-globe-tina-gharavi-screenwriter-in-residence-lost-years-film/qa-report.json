@@ -1,0 +1,488 @@
+{
+  "qa": "carousel_frame_qa.py",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/master.mp4",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa-plan.json",
+  "qa_passed": false,
+  "qa_score": 5.0,
+  "pass_threshold": 7.0,
+  "failing_checks": [
+    "edge_overflow:card3:settle",
+    "text_recall:card3:settle",
+    "edge_overflow:card3:mid",
+    "text_recall:card3:mid"
+  ],
+  "checks": {
+    "technical": {
+      "pass": true,
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.6,
+      "plan_duration_s": 18.6,
+      "fps": 30.0,
+      "audio_streams": 1
+    },
+    "end_card": {
+      "pass": true,
+      "footer_gold_px": 7306,
+      "wordmark_white_px": 13075,
+      "mark_px": 1537
+    }
+  },
+  "cards": [
+    {
+      "card": 1,
+      "role": "cover",
+      "card_text_px": 60414,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 0.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card1-settle.png",
+          "expected_text_px": 60414,
+          "recall": 0.9986,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 46.1,
+            "std": 56.4,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 1.4,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card1-mid.png",
+          "expected_text_px": 60414,
+          "recall": 0.9987,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 46.0,
+            "std": 56.4,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 2.04,
+        "photo": {
+          "required": true,
+          "pass": true,
+          "mean_abs_diff_photo_region": 5.6
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.001,
+          "tolerance_px": 1.0,
+          "response": 1.0
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 255.0,
+        "bg_luminance": 6.0,
+        "delta": 249.0
+      }
+    },
+    {
+      "card": 2,
+      "role": "photo",
+      "card_text_px": 15224,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 3.55,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card2-settle.png",
+          "expected_text_px": 15224,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 103.0,
+            "std": 50.2,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 4.2,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card2-mid.png",
+          "expected_text_px": 15224,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 102.7,
+            "std": 50.1,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 0.86,
+        "photo": {
+          "required": true,
+          "pass": true,
+          "mean_abs_diff_photo_region": 4.98
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.004,
+          "tolerance_px": 1.0,
+          "response": 0.997
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.4,
+        "bg_luminance": 23.0,
+        "delta": 229.4
+      }
+    },
+    {
+      "card": 3,
+      "role": "photo",
+      "card_text_px": 27684,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 6.35,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card3-settle.png",
+          "expected_text_px": 27684,
+          "recall": 0.7454,
+          "edge": {
+            "pass": false,
+            "clusters": 1,
+            "largest_cluster": 252
+          },
+          "blank": {
+            "mean_luminance": 107.4,
+            "std": 98.3,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 7.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card3-mid.png",
+          "expected_text_px": 27684,
+          "recall": 0.8661,
+          "edge": {
+            "pass": false,
+            "clusters": 1,
+            "largest_cluster": 106
+          },
+          "blank": {
+            "mean_luminance": 107.5,
+            "std": 98.6,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 10.66,
+        "photo": {
+          "required": true,
+          "pass": true,
+          "mean_abs_diff_photo_region": 12.99
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.031,
+          "tolerance_px": 1.0,
+          "response": 0.657
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.0,
+        "bg_luminance": 12.8,
+        "delta": 239.2
+      }
+    },
+    {
+      "card": 4,
+      "role": "text",
+      "card_text_px": 29532,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 9.15,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card4-settle.png",
+          "expected_text_px": 29532,
+          "recall": 0.9996,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.8,
+            "std": 28.8,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 9.8,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card4-mid.png",
+          "expected_text_px": 29532,
+          "recall": 0.9996,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.8,
+            "std": 28.8,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 0.04,
+        "photo": {
+          "required": false,
+          "pass": true,
+          "mean_abs_diff_photo_region": 0.0
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.001,
+          "tolerance_px": 1.0,
+          "response": 1.0
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.0,
+        "bg_luminance": 6.9,
+        "delta": 245.1
+      }
+    },
+    {
+      "card": 5,
+      "role": "text",
+      "card_text_px": 27366,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 11.95,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card5-settle.png",
+          "expected_text_px": 27366,
+          "recall": 0.9996,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.4,
+            "std": 27.5,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 12.6,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card5-mid.png",
+          "expected_text_px": 27366,
+          "recall": 0.9996,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 10.4,
+            "std": 27.5,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 0.01,
+        "photo": {
+          "required": false,
+          "pass": true,
+          "mean_abs_diff_photo_region": 0.0
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.0,
+          "tolerance_px": 1.0,
+          "response": 1.0
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.0,
+        "bg_luminance": 6.9,
+        "delta": 245.1
+      }
+    },
+    {
+      "card": 6,
+      "role": "end",
+      "card_text_px": 24185,
+      "samples": [
+        {
+          "at": "settle",
+          "t": 14.75,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card6-settle.png",
+          "expected_text_px": 24185,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.6,
+            "std": 23.9,
+            "blank": false
+          }
+        },
+        {
+          "at": "mid",
+          "t": 16.0,
+          "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/card6-mid.png",
+          "expected_text_px": 24185,
+          "recall": 1.0,
+          "edge": {
+            "pass": true,
+            "clusters": 0,
+            "largest_cluster": 0
+          },
+          "blank": {
+            "mean_luminance": 9.6,
+            "std": 23.9,
+            "blank": false
+          }
+        }
+      ],
+      "motion": {
+        "pass": true,
+        "mean_abs_diff_text_region": 0.02,
+        "photo": {
+          "required": false,
+          "pass": true,
+          "mean_abs_diff_photo_region": 0.0
+        },
+        "text_lock": {
+          "pass": true,
+          "shift_px": 0.0,
+          "tolerance_px": 1.0,
+          "response": 1.0
+        }
+      },
+      "contrast": {
+        "pass": true,
+        "full_marks": true,
+        "text_luminance": 252.4,
+        "bg_luminance": 6.9,
+        "delta": 245.6
+      }
+    }
+  ],
+  "dissolves": [
+    {
+      "into_card": 2,
+      "t": 3.1,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/dissolve2.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 74.0,
+        "std": 44.3,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 3,
+      "t": 5.9,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/dissolve3.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 104.8,
+        "std": 68.2,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 4,
+      "t": 8.7,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/dissolve4.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 59.4,
+        "std": 51.8,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 5,
+      "t": 11.5,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/dissolve5.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.6,
+        "std": 24.4,
+        "blank": false
+      }
+    },
+    {
+      "into_card": 6,
+      "t": 14.3,
+      "frame": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-shakespeares-globe-tina-gharavi-screenwriter-in-residence-lost-years-film/qa/frames/dissolve6.png",
+      "edge": {
+        "pass": true,
+        "clusters": 0,
+        "largest_cluster": 0
+      },
+      "blank": {
+        "mean_luminance": 10.0,
+        "std": 19.2,
+        "blank": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "driver": "carousel_video_produce.py",
+  "format": "carousel-video",
+  "status": "ready",
+  "stage": "complete",
+  "article_slug": "indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit",
+  "name": "indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit",
+  "video": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit/master.mp4",
+  "script": "/home/hatch/workspace/the-videshi-news/pipeline/reel-runs/carousel-indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit/script.json",
+  "carousel_manifest": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit/manifest.json",
+  "factcheck": {
+    "verdict": "pass",
+    "held_claims": [],
+    "llm_cost_usd": 0.000446
+  },
+  "qa_module": "carousel_frame_qa.py",
+  "qa_plan": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit/qa-plan.json",
+  "qa": {
+    "score": 10.0,
+    "passed": true,
+    "module": "carousel_frame_qa.py",
+    "failing_checks": []
+  }
+}

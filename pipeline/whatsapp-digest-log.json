@@ -798,5 +798,15 @@
     "quick_hit_count": 5,
     "deadline_count": 2,
     "chars": 2662
+  },
+  {
+    "type": "whatsapp-digest",
+    "sent_at": "2027-01-01T15:12:56.893942+00:00Z",
+    "subject": "WhatsApp digest \u2014 Jan 01 (ready to paste)",
+    "sent_to": "editor@thevideshi.com",
+    "top_story_slug": "amazon-google-infosys-top-h1b-approvals-fy-2026-nfap",
+    "quick_hit_count": 5,
+    "deadline_count": 3,
+    "chars": 2544
   }
 ]

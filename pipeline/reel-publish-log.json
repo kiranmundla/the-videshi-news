@@ -1616,5 +1616,31 @@
     "factcheck_verdict": "pass",
     "qa_score": 10.0,
     "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "-S0sAeK74CY",
+    "article_slug": "indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit",
+    "article_id": "7fa15fda-5dcb-47bc-ab0b-bfda0cc6ed34",
+    "title": "Cinema's 2027 Calendar: Golmaal 5 Opens, Varanasi and Spirit Lead the Year #Shorts #Entertainment",
+    "privacy": "public",
+    "uploaded_at": "2027-01-01T21:16:48.978343+00:00",
+    "video_path": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/indian-movies-2027-release-calendar-golmaal-5-varanasi-spirit/master.mp4",
+    "video_sha256": "fb659b9ea277ef4bfc85c71e774590dbce96b8a3be47268e4cb77ac0a7ef5b36",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
+  },
+  {
+    "video_id": "HUmmn-FLGqk",
+    "article_slug": "amazon-google-infosys-top-h1b-approvals-fy-2026-nfap",
+    "article_id": "4ca19a1a-8776-4190-a757-94dca2a182c0",
+    "title": "Amazon, Google and Infosys Topped H-1B Approvals in FY 2026, NFAP Analysis Finds #Shorts #H1B",
+    "privacy": "public",
+    "uploaded_at": "2027-01-01T21:34:24.883771+00:00",
+    "video_path": "/home/hatch/workspace/the-videshi-news/pipeline/.state/carousel-videos/amazon-google-infosys-top-h1b-approvals-fy-2026-nfap/master.mp4",
+    "video_sha256": "b4ea01307bf18dbe68625ec58c235170efc82705571bbb0eaca7ce3622e2ee27",
+    "factcheck_verdict": "pass",
+    "qa_score": 10.0,
+    "publisher": "reel_publish.py"
   }
 ]

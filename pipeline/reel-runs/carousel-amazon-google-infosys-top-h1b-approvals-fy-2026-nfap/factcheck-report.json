@@ -1,0 +1,125 @@
+{
+  "gate": "reel_factcheck.py",
+  "article_slug": "amazon-google-infosys-top-h1b-approvals-fy-2026-nfap",
+  "verdict": "pass",
+  "held_claims": [],
+  "claims": [
+    {
+      "field": "hook_line",
+      "text": "Amazon, Google and Infosys Topped H-1B Approvals in FY 2026, NFAP Analysis Finds",
+      "numbers": [
+        1.0,
+        2026.0
+      ],
+      "entities": [
+        "Infosys Topped H-1B Approvals",
+        "NFAP Analysis Finds"
+      ],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026
+        ]
+      },
+      "llm_reason": "Article states these companies topped H-1B approvals in FY 2026 according to NFAP.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "news_summary",
+      "text": "Amazon led FY 2026 initial-employment H-1B approvals with 6,035, ahead of Google and Infosys.",
+      "numbers": [
+        1.0,
+        2026.0,
+        6035.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2026
+        ]
+      },
+      "llm_reason": "Amazon's 6,035 approvals are mentioned as leading FY 2026 initial-employment H-1B approvals.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[0]",
+      "text": "Infosys and TCS approvals surged, but NFAP says delayed processing may explain part of the increase.",
+      "numbers": [],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Article notes NFAP's warning about delayed processing affecting approvals.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[1]",
+      "text": "Initial-employment denial rates rose to 3.4%, while continuing-employment denials reached 2.7%.",
+      "numbers": [
+        2.7,
+        3.4
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {},
+      "llm_reason": "Denial rates of 3.4% for new employment and 2.7% for continuing employment are stated.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    },
+    {
+      "field": "diaspora_bullets[2]",
+      "text": "FY 2027 cap registrations fell 91% at Infosys and 95% at TCS after a $100,000 fee was introduced.",
+      "numbers": [
+        91.0,
+        95.0,
+        2027.0,
+        100000.0
+      ],
+      "entities": [],
+      "deterministic": "pass",
+      "detail": {
+        "years_checked": [
+          2027
+        ]
+      },
+      "llm_reason": "Article confirms FY 2027 cap registrations fell by these percentages at Infosys and TCS.",
+      "verdicts": {
+        "deterministic": "pass",
+        "llm": "supported"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "eyebrow": {
+    "value": "",
+    "ok": true,
+    "detail": "closed vocabulary"
+  },
+  "key_entities": [],
+  "judge_errors": [],
+  "llm": {
+    "model": "gpt-4o-mini",
+    "ran": true,
+    "error": null,
+    "cost_usd": 0.000481,
+    "rounds": 1,
+    "reasked_claims": [],
+    "unmatched_verdicts": 0,
+    "judge_error_claims": []
+  }
+}

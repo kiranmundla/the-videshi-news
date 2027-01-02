@@ -49773,6 +49773,245 @@
    "resolved_confidence": "medium",
    "resolved_context": "Adani Commits Over Rs 2.5 Lakh Crore to Nuclear Power, $100 Billion to AI Data Centres   \n<div class=\"key-takeaways\"><ul>\n<li>Gautam Adani used his New Year message to set out five \"generational bets\": nuclear power, AI data centres, renewable energy and storage, aluminium, and aircraft manufacturing.</li>\n<li>The nuclear commitment is over Rs 2.5 lakh crore for 10 GW of capacity, with land acquis",
    "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Adani Commits Over Rs 2.5 Lakh Crore to Nuclear Power, $100 Billion to AI Data Centres   \\n<div class=\"key-takeaways\"><ul>\\n<li>Gautam Adani used his New Year message to set out five \"generational bets\"'; description: first day of the year according to some calendar (e.g., January 1 in the Julian and Gregorian calendar)"
+  },
+  {
+   "name": "New Year's Eve",
+   "aliases": [
+    "New Year's Eve",
+    "New Years Eve"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q11269",
+   "p18_file": "Fireworks on New Year's Eve in a small Swabian village (1), brightened.jpg",
+   "p18_quality": 6366,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "11 Million Orders in One Night: Delivery Apps Post a Record New Year's Eve",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"11 Million Orders in One Night: Delivery Apps Post a Record New Year's Eve\"; description: last day of the year in the Gregorian calendar; 31 December"
+  },
+  {
+   "name": "Nova Scotia",
+   "aliases": [
+    "Nova Scotia",
+    "Province of Nova Scotia",
+    "CA-NS",
+    "Canada's Ocean Playground",
+    "New Scotland"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1952",
+   "p18_file": "Lighthouse DSC01066 - Peggy's Cove Lighthouse (7612052968).jpg",
+   "p18_quality": 6035,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Canada's Rural Immigration Route Is Now Permanent, With 5,500 Places Targeted in 2027   <div class=\"key-takeaways\"><ul><li>Canada's Rural Community Immigration Program (RCIP) opened as a permanent program on January 1, 2027, replacing the pilot that closed the same day, according to Immigration, Refugees and Citizenship Canada (IRCC).</li><li>The route runs through 14 communities: you need a job o",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Canada\\'s Rural Immigration Route Is Now Permanent, With 5,500 Places Targeted in 2027   <div class=\"key-takeaways\"><ul><li>Canada\\'s Rural Community Immigration Program (RCIP) opened as a permanent pro'; description: province of Canada"
+  },
+  {
+   "name": "Suryaa",
+   "aliases": [
+    "Suryaa"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q7647390",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Sunny Deol's 'Suryaa' Clears CBFC After Courts Halted Its Uncertified Teaser",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: \"Sunny Deol's 'Suryaa' Clears CBFC After Courts Halted Its Uncertified Teaser\"; description: India newspaper"
+  },
+  {
+   "name": "Colwyn Bay F.C.",
+   "aliases": [
+    "CBFC",
+    "Colwyn Bay F.C.",
+    "Colwyn Bay Football Club",
+    "Colwyn Bay FC",
+    "Colwyn Bay",
+    "Seagulls",
+    "The Bay"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q2479641",
+   "p18_file": "Colwyn Bay FC ground - geograph.org.uk - 2416343.jpg",
+   "p18_quality": 640,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Sunny Deol's 'Suryaa' Clears CBFC After Courts Halted Its Uncertified Teaser",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: \"Sunny Deol's 'Suryaa' Clears CBFC After Courts Halted Its Uncertified Teaser\"; description: association football club"
+  },
+  {
+   "name": "Umar ibn Al-Khattāb",
+   "aliases": [
+    "Omar",
+    "Umar ibn Al-Khattāb",
+    "Farooq the Great",
+    "Leader of the Faithful",
+    "'Umar ibn al-Khaṭṭâb",
+    "'Umar ibn al-Khaṭṭâb ibn Nufayl ibn 'Abdul-'Uzza ibn Riyâḥ ibn 'Abdullah ibn Qurut ibn Razâh ibn 'Adiyy ibn Ka'b ibn Lu'ayy ibn Ghâlib al-Qurashi al-'Adawi",
+    "Omar ibn al-Khattab"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q8467",
+   "p18_file": "Rashidun Caliphs Umar ibn Al-Khattāb - عُمر بن الخطّاب ثاني الخلفاء الراشدين.svg",
+   "p18_quality": 1200,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "medium",
+   "resolved_context": "Gurez Toll Climbs to 72 as Omar Abdullah Orders Probe Into Rejected Safety Plan",
+   "notes": "auto-resolved via wikidata-context (confidence medium); context: 'Gurez Toll Climbs to 72 as Omar Abdullah Orders Probe Into Rejected Safety Plan'; description: second Rashidun Caliph from 634 to 644"
+  },
+  {
+   "name": "Omar Abdullah",
+   "aliases": [
+    "Omar Abdullah"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q2745305",
+   "p18_file": "Omar Abdullah (cropped).jpg",
+   "p18_quality": 316,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Gurez Toll Climbs to 72 as Omar Abdullah Orders Probe Into Rejected Safety Plan",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Gurez Toll Climbs to 72 as Omar Abdullah Orders Probe Into Rejected Safety Plan'; description: Indian politician"
+  },
+  {
+   "name": "M. Padmakumar",
+   "aliases": [
+    "M. Padmakumar",
+    "M.B. Padmakumar"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q6712988",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "low",
+   "resolved_context": "Sunny Deol's 'Suryaa' Clears CBFC After Courts Halted Its Uncertified Teaser   \n<div class=\"key-takeaways\"><ul>\n<li>Sunny Deol's Hindi film <em>Suryaa: Ant Se Aarambh Tak</em> has received CBFC clearance, news agency ANI reported on January 1, clearing the way for a theatrical release once the makers complete the remaining formalities.</li>\n<li>The film was held up by court cases in Madhya Pradesh",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence low); context: 'Sunny Deol\\'s \\'Suryaa\\' Clears CBFC After Courts Halted Its Uncertified Teaser   \\n<div class=\"key-takeaways\"><ul>\\n<li>Sunny Deol\\'s Hindi film <em>Suryaa: Ant Se Aarambh Tak</em> has received CBFC cleara'; description: Indian film director"
+  },
+  {
+   "name": "Ravi Kishan",
+   "aliases": [
+    "Ravi Kishan",
+    "Ravindra Shyamnarayan Shukla"
+   ],
+   "type": "person",
+   "wikidata_qid": "Q7296641",
+   "p18_file": "Ravi Kishan celebrates his 44th birthday.jpg",
+   "p18_quality": 462,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "Sunny Deol's 'Suryaa' Clears CBFC After Courts Halted Its Uncertified Teaser   \n<div class=\"key-takeaways\"><ul>\n<li>Sunny Deol's Hindi film <em>Suryaa: Ant Se Aarambh Tak</em> has received CBFC clearance, news agency ANI reported on January 1, clearing the way for a theatrical release once the makers complete the remaining formalities.</li>\n<li>The film was held up by court cases in Madhya Pradesh",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'Sunny Deol\\'s \\'Suryaa\\' Clears CBFC After Courts Halted Its Uncertified Teaser   \\n<div class=\"key-takeaways\"><ul>\\n<li>Sunny Deol\\'s Hindi film <em>Suryaa: Ant Se Aarambh Tak</em> has received CBFC cleara'; description: Indian film actor, voice actor and television personality"
+  },
+  {
+   "name": "Sunny",
+   "aliases": [
+    "Sunny"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q492504",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-context",
+   "resolved_confidence": "high",
+   "resolved_context": "Sunny Deol's 'Suryaa' Clears CBFC After Courts Halted Its Uncertified Teaser   \n<div class=\"key-takeaways\"><ul>\n<li>Sunny Deol's Hindi film <em>Suryaa: Ant Se Aarambh Tak</em> has received CBFC clearance, news agency ANI reported on January 1, clearing the way for a theatrical release once the makers complete the remaining formalities.</li>\n<li>The film was held up by court cases in Madhya Pradesh",
+   "notes": "auto-resolved via wikidata-context (confidence high); context: 'Sunny Deol\\'s \\'Suryaa\\' Clears CBFC After Courts Halted Its Uncertified Teaser   \\n<div class=\"key-takeaways\"><ul>\\n<li>Sunny Deol\\'s Hindi film <em>Suryaa: Ant Se Aarambh Tak</em> has received CBFC cleara'; description: 2011 South Korean film directed by Kang Hyeong-cheol"
+  },
+  {
+   "name": "Secret Wars",
+   "aliases": [
+    "Secret Wars",
+    "Marvel Super Heroes Secret Wars",
+    "Marvel Secret Wars"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q472166",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "The Most Anticipated Films of 2027: Secret Wars, Gollum and a December 17 Showdown",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'The Most Anticipated Films of 2027: Secret Wars, Gollum and a December 17 Showdown'; description: 1984 comic book limited series"
+  },
+  {
+   "name": "transfer",
+   "aliases": [
+    "Transfers",
+    "transfer",
+    "team transfer"
+   ],
+   "type": "other",
+   "wikidata_qid": "Q1811518",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "high",
+   "resolved_context": "Australia to Require a New Student Visa for Provider Transfers From 1 July 2027",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence high); context: 'Australia to Require a New Student Visa for Provider Transfers From 1 July 2027'; description: sports action in which a player moves between clubs"
+  },
+  {
+   "name": "Zscaler",
+   "aliases": [
+    "Zscaler"
+   ],
+   "type": "company",
+   "wikidata_qid": "Q8074786",
+   "p18_file": null,
+   "p18_quality": null,
+   "has_local_instances": false,
+   "official_domain": null,
+   "confusables": [],
+   "blocked_files": [],
+   "resolved_method": "wikidata-sitelinks",
+   "resolved_confidence": "medium",
+   "resolved_context": "CrowdStrike to Acquire Zscaler in About $43.9 Billion Deal Built by IIT Graduate Jay Chaudhry",
+   "notes": "auto-resolved via wikidata-sitelinks (confidence medium); context: 'CrowdStrike to Acquire Zscaler in About $43.9 Billion Deal Built by IIT Graduate Jay Chaudhry'; description: American Cybersecurity Company"
   }
  ]
 }
