@@ -1,6 +1,39 @@
 {
-  "generated_at": "2027-01-02T00:57:50.674342+00:00",
+  "generated_at": "2027-01-02T02:47:48.379093+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Five languages, one haunting",
+      "title": "Jayasurya's Mayan debuts on JioHotstar",
+      "brief": "Mayan - Beyond The Shadows is now streaming on JioHotstar in Malayalam, Hindi, Tamil, Telugu and Kannada. Jayasurya plays Sub-Inspector Jeson Varghese, whose search for a minister's missing son leads…",
+      "body_text": [
+        "Mayan - Beyond The Shadows is now streaming on JioHotstar in Malayalam, Hindi, Tamil, Telugu and Kannada. Jayasurya plays Sub-Inspector Jeson Varghese, whose search for a minister's missing son leads him to a secretive community tied to occult practices."
+      ],
+      "rows": [],
+      "url": "https://www.zoomtventertainment.com/south/jayasurya-mayan-beyond-the-shadows-jiohotstar-release-article-156747236",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/3a850f7a-8ef2-4479-9ca1-baa78000cbf0-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/3a850f7a-8ef2-4479-9ca1-baa78000cbf0-1.jpg",
+        "/data/briefs-media/3a850f7a-8ef2-4479-9ca1-baa78000cbf0-2.jpg",
+        "/data/briefs-media/3a850f7a-8ef2-4479-9ca1-baa78000cbf0-3.jpg"
+      ],
+      "image_dims": [
+        [
+          1280,
+          718
+        ],
+        [
+          1200,
+          675
+        ],
+        [
+          600,
+          338
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "A year forward",
@@ -266,35 +299,6 @@
           420
         ]
       ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "Comments close in January",
-      "title": "Labor Department proposes sweeping PERM reforms",
-      "brief": "Public comments on the overhaul close January 19, 2027 through Regulations.gov. The proposal would bar a PERM filing when U.S. workers in the same or a similar occupation were laid off within two…",
-      "body_text": [
-        "Public comments on the overhaul close January 19, 2027 through Regulations.gov. The proposal would bar a PERM filing when U.S. workers in the same or a similar occupation were laid off within two years before filing, replacing today's six-month review period."
-      ],
-      "rows": [
-        [
-          "Recruitment",
-          "At least 90 days proposed"
-        ],
-        [
-          "Schedule A",
-          "Would be eliminated"
-        ],
-        [
-          "Docket",
-          "ETA-2026-0133"
-        ]
-      ],
-      "url": "https://thevisaqueue.com/news/dol-proposes-sweeping-perm-labor-certification-reforms/",
-      "days_left": null,
-      "category": "immigration",
-      "image_url": null,
-      "image_urls": [],
-      "image_dims": []
     }
   ]
 }
