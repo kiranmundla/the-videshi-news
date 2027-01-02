@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T12:35:09.302945+00:00",
+  "last_updated": "2027-01-02T00:35:04.162400+00:00",
   "indices": [
     {
       "symbol": "GOLD",
@@ -21,9 +21,9 @@
       "symbol": "USDINR",
       "name": "USD/INR",
       "flag": "\ud83d\udcb1",
-      "value": 93.77,
-      "change": 0.14,
-      "change_pct": 0.14
+      "value": 93.63,
+      "change": -0.14,
+      "change_pct": -0.15
     },
     {
       "symbol": "SENSEX",
