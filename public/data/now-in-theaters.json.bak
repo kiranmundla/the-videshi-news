@@ -800,6 +800,117 @@
         }
       ],
       "review_slug": "irandu-vaanam-review-roundup-critics"
+    },
+    {
+      "title": "With Love",
+      "slug": "with-love-2027",
+      "release_date": "2027-02-06",
+      "status": "coming_soon",
+      "language": "Tamil",
+      "director": "Madhan",
+      "cast": [
+        "Abishan Jeevinth",
+        "Anaswara Rajan",
+        "Kavya Anil"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2027,
+      "ticket_url": "https://www.google.com/search?q=With%20Love%20showtimes%20near%20me",
+      "why_watch": "With Love is a Tamil film directed by Madhan, starring Abishan Jeevinth, Anaswara Rajan.",
+      "rating": "Opens Feb 6",
+      "rating_source": "Release date",
+      "trailer_url": "https://www.youtube.com/watch?v=je1xB5ColOQ",
+      "cast_details": [
+        {
+          "name": "Abishan Jeevinth",
+          "photo_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c1/Abishan_Jeevinth_at_With_Love_%282026%29_promotion_event.jpg/300px-Abishan_Jeevinth_at_With_Love_%282026%29_promotion_event.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Anaswara Rajan",
+          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Anaswara_Rajan.png/300px-Anaswara_Rajan.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Kavya Anil",
+          "photo_url": ""
+        }
+      ]
+    },
+    {
+      "title": "My Lord",
+      "slug": "my-lord-2027",
+      "release_date": "2027-02-13",
+      "status": "coming_soon",
+      "language": "Tamil",
+      "director": "Raju Murugan",
+      "cast": [
+        "M. Sasikumar",
+        "Chaithra J Achar",
+        "Asha Sharath"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2027,
+      "ticket_url": "https://www.google.com/search?q=My%20Lord%20showtimes%20near%20me",
+      "why_watch": "My Lord is a Tamil film directed by Raju Murugan, starring M. Sasikumar, Chaithra J Achar.",
+      "rating": "Opens Feb 13",
+      "rating_source": "Release date",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/ea/My_Lord_%28film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster_width": 273,
+      "poster_height": 364,
+      "trailer_url": "https://www.youtube.com/watch?v=KR05JMlq8K8",
+      "cast_details": [
+        {
+          "name": "M. Sasikumar",
+          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Director_M_Sasikumar_at_the_Thalaimuraigal_Team_Press_Meet_showing_their_National_Award_for_2013.jpg/300px-Director_M_Sasikumar_at_the_Thalaimuraigal_Team_Press_Meet_showing_their_National_Award_for_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Chaithra J Achar",
+          "photo_url": ""
+        },
+        {
+          "name": "Asha Sharath",
+          "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Asha_Sharath_2015.jpg/300px-Asha_Sharath_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ]
+    },
+    {
+      "title": "Son Of",
+      "slug": "son-of-2027",
+      "release_date": "2027-02-27",
+      "status": "coming_soon",
+      "language": "Telugu",
+      "director": "Bathula Sateesh",
+      "cast": [
+        "Sai Simhadri",
+        "Vinod Kumar",
+        "Vasu Inturi"
+      ],
+      "genre": "",
+      "is_indian": true,
+      "year": 2027,
+      "ticket_url": "https://www.google.com/search?q=Son%20Of%20showtimes%20near%20me",
+      "why_watch": "Son Of is a Telugu film directed by Bathula Sateesh, starring Sai Simhadri, Vinod Kumar.",
+      "rating": "Opens Feb 27",
+      "rating_source": "Release date",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Son_Of_%282026_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster_width": 278,
+      "poster_height": 359,
+      "trailer_url": "https://www.youtube.com/watch?v=HuxBn7CJ6ow",
+      "cast_details": [
+        {
+          "name": "Sai Simhadri",
+          "photo_url": ""
+        },
+        {
+          "name": "Vinod Kumar",
+          "photo_url": ""
+        },
+        {
+          "name": "Vasu Inturi",
+          "photo_url": ""
+        }
+      ]
     }
   ],
   "week_of": "Dec 28 – Jan 03, 2027"
