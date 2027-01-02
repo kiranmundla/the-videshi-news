@@ -1,6 +1,29 @@
 {
-  "generated_at": "2027-01-02T09:18:07.150002+00:00",
+  "generated_at": "2027-01-02T10:47:44.692556+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "Staff, not stethoscope",
+      "title": "Suriya's next film with Jai Bhim director titled Government Doctor",
+      "brief": "The title glimpse released Saturday shows Suriya practising silambam on a hill before the name lands. It reunites him with T. J. Gnanavel, director of their 2021 courtroom drama Jai Bhim.",
+      "body_text": [
+        "The title glimpse released Saturday shows Suriya practising silambam on a hill before the name lands. It reunites him with T. J. Gnanavel, director of their 2021 courtroom drama Jai Bhim."
+      ],
+      "rows": [],
+      "url": "https://www.vtr24.com/en/news/suriya-s-next-tamil-film-with-jai-bhim-director-t-j-gnanavel-titled-go-1798872017.html",
+      "days_left": null,
+      "category": "entertainment",
+      "image_url": "/data/briefs-media/14f61782-7b65-4aae-a111-016e740c6f29-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/14f61782-7b65-4aae-a111-016e740c6f29-1.jpg"
+      ],
+      "image_dims": [
+        [
+          1200,
+          675
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Free in Chicago",
@@ -254,29 +277,6 @@
         [
           1080,
           1350
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "First show verdict",
-      "title": "Mysaa gets a mixed response on opening day",
-      "brief": "Early audience reactions praise Rashmika Mandanna's effort while calling the storytelling clueless. The Telugu film collected just Rs 1.24 crore gross in India on its opening day.",
-      "body_text": [
-        "Early audience reactions praise Rashmika Mandanna's effort while calling the storytelling clueless. The Telugu film collected just Rs 1.24 crore gross in India on its opening day."
-      ],
-      "rows": [],
-      "url": "https://www.koimoi.com/south-indian-cinema/mysaa-x-review-rashmika-mandanna-shines-clueless-storytelling-missed-opportunity-tollywoods-first-film-of-2027-gets-mixed-response/",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/66c27358-245e-4623-a0e6-69c36e5382a7-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/66c27358-245e-4623-a0e6-69c36e5382a7-1.jpg"
-      ],
-      "image_dims": [
-        [
-          640,
-          360
         ]
       ]
     }
