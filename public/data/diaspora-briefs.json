@@ -1,6 +1,27 @@
 {
-  "generated_at": "2027-01-01T22:48:24.331661+00:00",
+  "generated_at": "2027-01-02T00:47:54.395973+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "A year forward",
+      "title": "India EB-5 filing date jumps a year to May 1, 2025",
+      "brief": "The January 2027 Dates for Filing chart puts the India EB-5 unreserved cutoff at May 1, 2025, a full year ahead of December. USCIS is using that chart through January 31, so India-born applicants…",
+      "body_text": [
+        "The January 2027 Dates for Filing chart puts the India EB-5 unreserved cutoff at May 1, 2025, a full year ahead of December. USCIS is using that chart through January 31, so India-born applicants with earlier priority dates can file Form I-485 this month if otherwise eligible."
+      ],
+      "rows": [
+        [
+          "Filing window",
+          "Jan. 1-31, 2027"
+        ]
+      ],
+      "url": "https://www.ellis.com/visa-bulletin/january-2027",
+      "days_left": null,
+      "category": "immigration",
+      "image_url": null,
+      "image_urls": [],
+      "image_dims": []
+    },
     {
       "kind": "feed",
       "kicker": "Twenty-one floors up",
@@ -274,34 +295,6 @@
       "image_url": null,
       "image_urls": [],
       "image_dims": []
-    },
-    {
-      "kind": "feed",
-      "kicker": "Small puris, big bragging",
-      "title": "Orlando India Fair adds pani puri contest on Jan. 24, 2027",
-      "brief": "The Great Pani Puri Eating Contest at IABA's 6th Annual India Fair will pit 30 contestants against each other for one winner, with $20 registration for ages 18 and up. The fair itself is free with…",
-      "body_text": [
-        "The Great Pani Puri Eating Contest at IABA's 6th Annual India Fair will pit 30 contestants against each other for one winner, with $20 registration for ages 18 and up. The fair itself is free with advance RSVP, running 10 a.m. to 2 p.m. at Barnett Park Pavilions 3 and 4 in Orlando."
-      ],
-      "rows": [],
-      "url": "https://www.instagram.com/p/DhmnQD4Edpu/",
-      "days_left": null,
-      "category": "nri-world",
-      "image_url": "/data/briefs-media/6c1c011a-b4a9-4737-972a-09a3c58a73ec-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/6c1c011a-b4a9-4737-972a-09a3c58a73ec-1.jpg",
-        "/data/briefs-media/6c1c011a-b4a9-4737-972a-09a3c58a73ec-2.jpg"
-      ],
-      "image_dims": [
-        [
-          1122,
-          1402
-        ],
-        [
-          1122,
-          1402
-        ]
-      ]
     }
   ]
 }
