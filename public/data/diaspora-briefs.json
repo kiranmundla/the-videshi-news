@@ -1,6 +1,48 @@
 {
-  "generated_at": "2027-01-02T02:47:48.379093+00:00",
+  "generated_at": "2027-01-02T04:48:08.535884+00:00",
   "briefs": [
+    {
+      "kind": "feed",
+      "kicker": "A golden jubilee stage",
+      "title": "North Texas India Day turns 50 in Irving on Jan. 30",
+      "brief": "India Day 2027 runs from 10 a.m. to 9 p.m. at the SLPS Community Center in Irving, with free tickets through the India Association of North Texas. Performers and vendor booths must register by…",
+      "body_text": [
+        "India Day 2027 runs from 10 a.m. to 9 p.m. at the SLPS Community Center in Irving, with free tickets through the India Association of North Texas. Performers and vendor booths must register by January 8, 2027."
+      ],
+      "rows": [
+        [
+          "Performances planned",
+          "100+"
+        ],
+        [
+          "Performers expected",
+          "1,200+"
+        ]
+      ],
+      "url": "https://jay-ho.com/2026-12-30-news-iant-india-day-2027-golden-jubilee-irving/",
+      "days_left": null,
+      "category": "nri-world",
+      "image_url": "/data/briefs-media/e1e14c7c-5ef8-4acf-a63b-9aaa0809de3d-1.jpg",
+      "image_urls": [
+        "/data/briefs-media/e1e14c7c-5ef8-4acf-a63b-9aaa0809de3d-1.jpg",
+        "/data/briefs-media/e1e14c7c-5ef8-4acf-a63b-9aaa0809de3d-2.jpg",
+        "/data/briefs-media/e1e14c7c-5ef8-4acf-a63b-9aaa0809de3d-3.jpg"
+      ],
+      "image_dims": [
+        [
+          1290,
+          1622
+        ],
+        [
+          1080,
+          761
+        ],
+        [
+          1496,
+          1995
+        ]
+      ]
+    },
     {
       "kind": "feed",
       "kicker": "Five languages, one haunting",
@@ -265,38 +307,6 @@
         [
           1200,
           675
-        ]
-      ]
-    },
-    {
-      "kind": "feed",
-      "kicker": "January, fully booked",
-      "title": "At least 16 films hit theatres in January 2027",
-      "brief": "The month's slate runs across Hindi, Tamil, Telugu, Malayalam and English releases. The next big Hindi opening is Golmaal 5 on January 8.",
-      "body_text": [
-        "The month's slate runs across Hindi, Tamil, Telugu, Malayalam and English releases. The next big Hindi opening is Golmaal 5 on January 8."
-      ],
-      "rows": [
-        [
-          "Jan. 21",
-          "Love & War"
-        ],
-        [
-          "Jan. 29",
-          "Inji Vellam"
-        ]
-      ],
-      "url": "https://www.mensxp.com/entertainment/bollywood/187539-january-2027-theatrical-watchlist-golmaal-5-love-war-kaaka-the-beekeeper-2.html",
-      "days_left": null,
-      "category": "entertainment",
-      "image_url": "/data/briefs-media/dcb716bb-86c6-415a-a96d-94a886d7e5fc-1.jpg",
-      "image_urls": [
-        "/data/briefs-media/dcb716bb-86c6-415a-a96d-94a886d7e5fc-1.jpg"
-      ],
-      "image_dims": [
-        [
-          800,
-          420
         ]
       ]
     }
